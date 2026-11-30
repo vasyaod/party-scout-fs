@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "tracks": {
     "music": [
       {
@@ -102,7 +102,7 @@
         "name": "Hunxho",
         "day": "Mon",
         "date": "2026-12-14",
-        "time": "8:00 PM",
+        "time": "8:00PM",
         "start": "20:00",
         "end": null,
         "area": "Western Addition",
@@ -181,7 +181,7 @@
         "day": "Mon",
         "date": "2026-12-14",
         "time": "10:00 PM",
-        "start": null,
+        "start": "22:00",
         "end": null,
         "area": "Mission",
         "venue": "The Valencia Room",
@@ -224,8 +224,8 @@
         "name": "Willi Carlisle",
         "day": "Mon",
         "date": "2026-12-14",
-        "time": "8:00 PM",
-        "start": null,
+        "time": "8:00PM",
+        "start": "20:00",
         "end": null,
         "area": "NoPa",
         "venue": "The Independent",
@@ -310,7 +310,7 @@
         "name": "Labiahead - California Tour 2026",
         "day": "Tue",
         "date": "2026-12-15",
-        "time": "8:00 PM",
+        "time": "8:00PM",
         "start": "20:00",
         "end": null,
         "area": "Western Addition",
@@ -436,8 +436,8 @@
         "name": "Syd",
         "day": "Tue",
         "date": "2026-12-15",
-        "time": "7:00 PM (doors)",
-        "start": null,
+        "time": "7:00PM",
+        "start": "19:00",
         "end": null,
         "area": "Castro",
         "venue": "The Castro",
@@ -480,7 +480,7 @@
         "name": "The Velvet Teen, Shutups, Pocket Full of Crumbs",
         "day": "Tue",
         "date": "2026-12-15",
-        "time": "Doors 7:30 PM, music 8:00 PM",
+        "time": "7:00PM",
         "start": "20:00",
         "end": null,
         "area": "Mission",
@@ -498,7 +498,8 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/15/the-velvet-teen-shutups-pocket-full-of-crumbs-tickets",
-          "https://www.bottomofthehill.com/20261215.html"
+          "https://www.bottomofthehill.com/20261215.html",
+          "https://dothebay.com/events/2026/12/15/father-john-misty-tickets"
         ],
         "tickets": [
           "http://www.bottomofthehill.com/dice/event20261215.html"
@@ -524,7 +525,7 @@
         "name": "Xlov",
         "day": "Tue",
         "date": "2026-12-15",
-        "time": "7:30 PM",
+        "time": "7:30PM",
         "start": "19:30",
         "end": null,
         "area": "Tenderloin",
@@ -611,8 +612,8 @@
         "name": "Labiahead - California Tour 2026 - 2 Nights!",
         "day": "Wed",
         "date": "2026-12-16",
-        "time": "8:00 PM",
-        "start": null,
+        "time": "8:00PM",
+        "start": "20:00",
         "end": null,
         "area": "Western Addition",
         "venue": "The Independent",
@@ -651,9 +652,9 @@
         "name": "Pokey LaFarge",
         "day": "Wed",
         "date": "2026-12-16",
-        "time": "Doors 7pm, show 8pm",
-        "start": null,
-        "end": null,
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": "20:00",
         "area": "North Beach",
         "venue": "Bimbo's 365 Club",
         "address": "1025 Columbus Ave, San Francisco, CA",
@@ -698,9 +699,9 @@
         "name": "Sugar Candy Mountain, The Breathing Room, Marika Christine",
         "day": "Wed",
         "date": "2026-12-16",
-        "time": "7:30 PM doors, music at 8:00 PM",
-        "start": null,
-        "end": null,
+        "time": "7:30PM",
+        "start": "19:30",
+        "end": "20:00",
         "area": "Lower Potrero",
         "venue": "Bottom Of The Hill",
         "address": "",
@@ -831,7 +832,7 @@
         "name": "Christopher Owens",
         "day": "Thu",
         "date": "2026-12-17",
-        "time": "7:30 PM doors, music 8 PM",
+        "time": "7:30PM",
         "start": "20:00",
         "end": null,
         "area": "Potrero Hill",
@@ -953,7 +954,7 @@
         "name": "The Polish Ambassador",
         "day": "Thu",
         "date": "2026-12-17",
-        "time": "20:00",
+        "time": "20:00-01:00",
         "start": "20:00",
         "end": "01:00",
         "area": "San Francisco",
@@ -970,7 +971,10 @@
           "dance"
         ],
         "sources": [
-          "https://www.ticketweb.com/event/id/14368804",
+          {
+            "url": "https://www.ticketweb.com/event/id/14368804",
+            "hidden": true
+          },
           "https://dothebay.com/events/2026/12/17/the-polish-ambassador-tickets",
           "https://edmtrain.com/san-francisco-ca/the-polish-ambassador-543795",
           "https://ra.co/events/2558158"
@@ -1082,7 +1086,7 @@
         "name": "3BallMTY",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -1100,7 +1104,10 @@
           "club"
         ],
         "sources": [
-          "https://tixr.com/e/211417",
+          {
+            "url": "https://tixr.com/e/211417",
+            "hidden": true
+          },
           "https://ra.co/events/2587731"
         ],
         "tickets": [
@@ -1168,7 +1175,7 @@
         "name": "Blow The Whistle",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "22:00",
+        "time": "22:00-02:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Bayview",
@@ -1201,7 +1208,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/blow-the-whistle-c315.jpg",
+        "image": "https://images.ra.co/adfca90b87f82ea04eb0d8ce128902d3af832295.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1262,7 +1269,7 @@
         "name": "Club CVNT: WOR$T RAVE IN AMERICA",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "22:00",
+        "time": "22:00-02:00",
         "start": "22:00",
         "end": "02:00",
         "area": "SoMa",
@@ -1376,7 +1383,10 @@
           "live-music"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/18/death-angel-another-11th-annual-death-angel-xmas-show-tickets"
+          {
+            "url": "https://dothebay.com/events/2026/12/18/death-angel-another-11th-annual-death-angel-xmas-show-tickets",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1442,7 +1452,7 @@
         "name": "GENESI",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "22:00",
+        "time": "22:00-02:00",
         "start": "22:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -1460,7 +1470,10 @@
         ],
         "sources": [
           "https://www.tixr.com/groups/1015/events/genesi-213379",
-          "https://ra.co/events/2579275",
+          {
+            "url": "https://ra.co/events/2579275",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/genesi-550077"
         ],
         "tickets": [
@@ -1565,7 +1578,8 @@
           "immersive"
         ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/michael-leathers-550537"
+          "https://edmtrain.com/san-francisco-ca/michael-leathers-550537",
+          "https://edmtrain.com/tours/michael-leathers-114378"
         ],
         "tickets": [],
         "maps": {
@@ -1575,8 +1589,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/michael-leathers-5192.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1590,7 +1604,7 @@
         "day": "Fri",
         "date": "2026-12-18",
         "time": "9:00 PM",
-        "start": null,
+        "start": "21:00",
         "end": null,
         "area": "Hayes Valley",
         "venue": "Rickshaw Stop",
@@ -1652,7 +1666,8 @@
           "21+"
         ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/namito-555133"
+          "https://edmtrain.com/san-francisco-ca/namito-555133",
+          "https://edmtrain.com/tours/namito-60712"
         ],
         "tickets": [],
         "maps": {
@@ -1662,8 +1677,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/namito-75e9.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1676,7 +1691,7 @@
         "name": "NO BIAS: Oak City Slums b2b Bored Lord",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "22:00",
+        "time": "22:00-02:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Oakland",
@@ -1707,11 +1722,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/no-bias-oak-city-slums-b-838b.jpg",
-        "image_generated": true,
+        "image": "https://images.ra.co/ec5920f03d1bc73020bf1df086e5cac5bf52dddf.jpg",
+        "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Oak City Slums",
+            "instagram": null
+          },
+          {
+            "name": "Bored Lord",
+            "instagram": null
+          },
+          {
+            "name": "Yuca Frita",
+            "instagram": null
+          },
+          {
+            "name": "KIMOSABE",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-nyx-late-night-clubbing-102-fr-5897a9",
@@ -1763,7 +1796,7 @@
         "name": "Petey Usa",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "9:00 PM",
+        "time": "9:00PM",
         "start": "21:00",
         "end": null,
         "area": "Western Addition",
@@ -1791,8 +1824,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/petey-usa-42d7.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1805,7 +1838,7 @@
         "name": "PROX. DJ CZ, Shaper, Héloïse, Bjørne, Peter Clarke, 480P",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "18:00",
+        "time": "18:00-02:00",
         "start": "18:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -1894,7 +1927,7 @@
         "name": "SABO x 20 Yrs of Sol Selectas, 360 Experience x Open 2 Close By SET & Safra",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "21:00",
+        "time": "21:00-03:00",
         "start": "21:30",
         "end": "02:30",
         "area": "San Francisco",
@@ -1913,9 +1946,13 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/18/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets",
-          "https://www.eventbrite.com/e/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets-2004692586491",
+          {
+            "url": "https://www.eventbrite.com/e/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets-2004692586491",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/sabo-551985",
-          "https://ra.co/events/2586773"
+          "https://ra.co/events/2586773",
+          "https://ra.co/events/2593253"
         ],
         "tickets": [
           "https://www.eventbrite.com/e/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets-2004692586491",
@@ -1932,7 +1969,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sabo",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-two-gallants-c1ad38",
@@ -1943,8 +1986,8 @@
         "day": "Fri",
         "date": "2026-12-18",
         "time": "Doors 8pm, music 9pm",
-        "start": null,
-        "end": null,
+        "start": "20:00",
+        "end": "21:00",
         "area": "Potrero Hill",
         "venue": "Bottom Of The Hill",
         "address": "1233 17th St, San Francisco",
@@ -1988,7 +2031,7 @@
         "name": "Venna",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "8:00 PM",
+        "time": "7:00PM",
         "start": "20:00",
         "end": null,
         "area": "Castro",
@@ -2017,7 +2060,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/venna-7829.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -2393,8 +2436,8 @@
         "name": "The Emo Night Tour",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "",
-        "start": null,
+        "time": "9:00PM",
+        "start": "21:00",
         "end": null,
         "area": "SF",
         "venue": "The Independent",
@@ -2411,7 +2454,8 @@
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/19/the-emo-night-tour-tickets"
+          "https://dothebay.com/events/2026/12/19/the-emo-night-tour-tickets",
+          "https://dothebay.com/events/2026/12/19/ali-siddiq-the-custom-fit-tour-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -2435,7 +2479,7 @@
         "name": "Frozen: Joseph James, Kaeno, Sequence Six, Derek Ryan, Duvala, Blurr, Triceradrops, Brenden Bartels, Dirty n Divine, Alastair James",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "20:00",
+        "time": "8pm-2am",
         "start": "20:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -2452,8 +2496,15 @@
           "club"
         ],
         "sources": [
-          "https://www.dnalounge.com/calendar/2026/12-19d.html",
-          "https://edmtrain.com/san-francisco-ca/frozen-543933"
+          {
+            "url": "https://www.dnalounge.com/calendar/2026/12-19d.html",
+            "hidden": true
+          },
+          "https://edmtrain.com/san-francisco-ca/frozen-543933",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2477,7 +2528,7 @@
         "name": "Giolì & Assia",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "21:30",
+        "time": "21:30-02:00",
         "start": "21:30",
         "end": "02:00",
         "area": "San Francisco",
@@ -2507,8 +2558,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/gioli-assia-6904.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/gioli-assia-6037.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true,
@@ -2527,7 +2578,7 @@
         "name": "Hedex presents Nu Era",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -2559,11 +2610,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/hedex-a77d.jpg",
+        "image": "https://images.ra.co/13bc129fc913b4220959d265ab7ee66f90c4d8d9.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Hedex",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-late-night-clubbing-102-f71f26",
@@ -2616,7 +2673,7 @@
         "name": "Moulton Music Holiday Party: Give Back to the Groove",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SoMa",
@@ -2645,11 +2702,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/moulton-music-holiday-pa-82f1.jpg",
+        "image": "https://images.ra.co/9ee4c23533540a0c33b8eee5304ce3145ce3d001.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "David Harness",
+            "instagram": null
+          },
+          {
+            "name": "Chris Lum",
+            "instagram": null
+          },
+          {
+            "name": "Homero Espinosa",
+            "instagram": null
+          },
+          {
+            "name": "John Glass",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-nyx-late-night-clubbing-103-sa-d0dad6",
@@ -2754,7 +2829,7 @@
         "name": "PURA Saturdays",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "10PM-3AM",
+        "time": "10:00PM",
         "start": "22:00",
         "end": "03:00",
         "area": "SoMa",
@@ -2784,8 +2859,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/pura-saturdays-199c.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -2799,7 +2874,7 @@
         "day": "Sat",
         "date": "2026-12-19",
         "time": "8:00 PM",
-        "start": null,
+        "start": "20:00",
         "end": null,
         "area": "North Beach",
         "venue": "Bimbo's 365 Club",
@@ -2896,7 +2971,7 @@
         "name": "Supertask & Goopsteppa presented by Public Works & Bicycle Day",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -2916,7 +2991,10 @@
         "sources": [
           "https://dothebay.com/events/2026/12/19/supertask-goopsteppa-presented-by-public-works-bicycle-day-tickets",
           "https://ra.co/events/2571062",
-          "https://www.eventbrite.com/e/supertask-goopsteppa-presented-by-public-works-bicycle-day-tickets-2003991662007",
+          {
+            "url": "https://www.eventbrite.com/e/supertask-goopsteppa-presented-by-public-works-bicycle-day-tickets-2003991662007",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/supertask-goopsteppa-549920"
         ],
         "tickets": [
@@ -2950,11 +3028,11 @@
         "name": "Takuya Nakamura",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "19:00",
+        "time": "20:00-00:00",
         "start": "20:00",
         "end": "00:00",
         "area": "San Francisco",
-        "venue": "Regency Ballroom",
+        "venue": "The Regency Ballroom",
         "address": "1290 Sutter St, San Francisco, CA 94109, USA",
         "why": "A stop on the Shape The Future North America tour.",
         "summary": "Part of the Shape The Future North America tour, the bill features Takuya Nakamura with support from RP Boo.",
@@ -2967,7 +3045,10 @@
           "club"
         ],
         "sources": [
-          "https://www.axs.com/events/1601808",
+          {
+            "url": "https://www.axs.com/events/1601808",
+            "hidden": true
+          },
           "https://dothebay.com/events/2026/12/19/takuya-nakamura-tickets",
           "https://edmtrain.com/san-francisco-ca/takuya-nakamura-537518",
           "https://ra.co/events/2532668",
@@ -3276,7 +3357,7 @@
         "name": "Holiday Party with Monkey Safari at Via Hotel Rooftop",
         "day": "Sun",
         "date": "2026-12-20",
-        "time": "13:00",
+        "time": "13:00-18:00",
         "start": "13:00",
         "end": "18:00",
         "area": "SF",
@@ -3327,9 +3408,9 @@
         "name": "Just Friends, Carpool Tunnel, Bones Shredder",
         "day": "Sun",
         "date": "2026-12-20",
-        "time": "Doors 6:30 PM, music 7:30 PM",
-        "start": null,
-        "end": null,
+        "time": "6:30PM",
+        "start": "18:30",
+        "end": "19:30",
         "area": "Lower Potrero Hill",
         "venue": "Bottom Of The Hill",
         "address": "",
@@ -3479,6 +3560,522 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-bjork-vespertine-envelop-immer-da3fcc",
+        "eid": "bjork-vespertine-envelop-3083",
+        "track": "music",
+        "category": "",
+        "name": "Bjork - Vespertine (Envelop immersive listening experience)",
+        "day": "Mon",
+        "date": "2026-12-14",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-frank-ocean-blonde-envelop-imm-43cbc9",
+        "eid": "frank-ocean-blonde-envel-2957",
+        "track": "music",
+        "category": "",
+        "name": "Frank Ocean - Blonde (Envelop immersive listening experience)",
+        "day": "Tue",
+        "date": "2026-12-15",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-amigo-the-devil-solo-with-nate-4e4245",
+        "eid": "amigo-the-devil-solo-wit-1864",
+        "track": "music",
+        "category": "",
+        "name": "Amigo the Devil [SOLO] with Nate Bergman",
+        "day": "Wed",
+        "date": "2026-12-16",
+        "time": "8:00PM",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://wl.seetickets.us/event/amigo-the-devil-solo/708933?afflky=GreatAmericanMusicHall"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-82major-60e2d1",
+        "eid": "82major-ff9c",
+        "track": "music",
+        "category": "",
+        "name": "82MAJOR",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-after-dark-winter-session-6501bf",
+        "eid": "after-dark-winter-sessio-ab95",
+        "track": "music",
+        "category": "",
+        "name": "After Dark - 'Winter Session'",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Knockout",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593134"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Knockout",
+          "apple": "https://maps.apple.com/?q=The%20Knockout"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-envelop-holiday-benefit-972f98",
+        "eid": "envelop-holiday-benefit-0cd7",
+        "track": "music",
+        "category": "",
+        "name": "Envelop Holiday Benefit",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/envelop-holiday-benefit-envelop-sf-8-pm-tickets-2005012664854?utm_source=themidway&utm_medium=venuewebsite"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-after-life-dark-electronica-ex-46c85e",
+        "eid": "after-life-dark-electron-2b9a",
+        "track": "music",
+        "category": "",
+        "name": "After Life: Dark Electronica Experience",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:30-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "DNA Lounge",
+        "address": "375 Eleventh Street, San Francisco, CA 94103, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10-$15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596056"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/1f58a30e28e3f69a75a5599b5d589e78c803c9d9.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-crystal-city-club-fa6b6a",
+        "eid": "crystal-city-club-40c2",
+        "track": "music",
+        "category": "",
+        "name": "Crystal City Club",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Mothership",
+        "address": "3152 Mission Street San Francisco, CA 94110",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596416"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3152%20Mission%20Street%20San%20Francisco%2C%20CA%2094110",
+          "apple": "https://maps.apple.com/?q=3152%20Mission%20Street%20San%20Francisco%2C%20CA%2094110"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/d726f4e3156be7af022cfc9c834dbef33e32f19b.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-the-mother-hips-annual-holiday-58d610",
+        "eid": "the-mother-hips-annual-h-0a8c",
+        "track": "music",
+        "category": "",
+        "name": "The Mother Hips Annual Holiday Show with The New Suburbans",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "8:00PM",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://gamh.com/calendar/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-bingo-loco-christmas-special-492e7e",
+        "eid": "bingo-loco-christmas-spe-8f34",
+        "track": "music",
+        "category": "",
+        "name": "Bingo Loco: Christmas Special",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.tixr.com/groups/midwaysf/events/bingo-loco-christmas-special-214312"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/bingo-loco-christmas-spe-8f34.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-the-mother-hips-annual-holiday-12821e",
+        "eid": "the-mother-hips-annual-h-a051",
+        "track": "music",
+        "category": "",
+        "name": "The Mother Hips Annual Holiday Show with Little Worth",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "8:00PM",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://gamh.com/calendar/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/the-mother-hips-annual-h-a051.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-o-x-i-d-e-w-zero-mad-max-gizmo-376e97",
+        "eid": "o-x-i-d-e-w-zero-mad-max-566d",
+        "track": "music",
+        "category": "",
+        "name": "! O X I D E ! w/ Zero, Mad Max, Gizmo, Purple, Maka",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "10pm-3:30am",
+        "start": "22:00",
+        "end": "03:30",
+        "area": "",
+        "venue": "TBA (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://luma.com/rwvaltq6?utm_id=97760_v0_s00_e0_tv3"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/o-x-i-d-e-w-zero-mad-max-566d.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-keith-jarrett-the-koln-concert-a36bb2",
+        "eid": "keith-jarrett-the-koln-c-bf64",
+        "track": "music",
+        "category": "",
+        "name": "Keith Jarrett - The Köln Concert (Envelop immersive listening experience)",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "2:30PM",
+        "start": "14:30",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-the-mother-hips-annual-holiday-52238c",
+        "eid": "the-mother-hips-annual-h-8793",
+        "track": "music",
+        "category": "",
+        "name": "The Mother Hips Annual Holiday Show - Acoustic Matinee with Anna Hillburg",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "1:00PM",
+        "start": "13:00",
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show-acoustic-matinee/704856?afflky=GreatAmericanMusicHall"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -3809,7 +4406,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/squash-in-the-mission-sa-63e8.jpg",
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/464680391/676x676.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3951,7 +4548,7 @@
         "name": "Invisalign Bay Area Women's Classic: Cal vs. Nebraska & Stanford vs. Ohio State",
         "day": "Sun",
         "date": "2026-12-20",
-        "time": "3:00 PM",
+        "time": "2:00PM",
         "start": "15:00",
         "end": null,
         "area": "Mission Bay",
@@ -3985,7 +4582,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/invisalign-bay-area-wome-9ee3.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4070,6 +4667,259 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-squash-in-the-mission-tuesday-bf742c",
+        "eid": "squash-in-the-mission-tu-d72a",
+        "track": "sports",
+        "category": "",
+        "name": "Squash in the Mission (Tuesday)",
+        "day": "Tue",
+        "date": "2026-12-15",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "",
+        "venue": "Mission Recreation Center, 2450 Harrison St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-racquet-sports/events/317588730/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mission%20Recreation%20Center%2C%202450%20Harrison%20St",
+          "apple": "https://maps.apple.com/?q=Mission%20Recreation%20Center%2C%202450%20Harrison%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-rise-run-w-morgan-4b51fa",
+        "eid": "rise-run-w-morgan-701e",
+        "track": "sports",
+        "category": "",
+        "name": "RISE + RUN W/ MORGAN",
+        "day": "Wed",
+        "date": "2026-12-16",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "",
+        "venue": "WeWork Office Space & Coworking, 156 2nd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-fitness-meetup-group/events/317594114/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=WeWork%20Office%20Space%20%26%20Coworking%2C%20156%202nd%20St",
+          "apple": "https://maps.apple.com/?q=WeWork%20Office%20Space%20%26%20Coworking%2C%20156%202nd%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-san-francisco-thursday-pickup-a7b2a2",
+        "eid": "san-francisco-thursday-p-d432",
+        "track": "sports",
+        "category": "",
+        "name": "San Francisco - Thursday Pickup Spikeball",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Raymond Kimbell Playground Park, 1901 Geary Blvd, San Francisco, CA 94115, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/bay-area-roundnet/events/317614696/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Raymond%20Kimbell%20Playground%20Park%2C%201901%20Geary%20Blvd%2C%20San%20Francisco%2C%20CA%2094115%2C%20USA",
+          "apple": "https://maps.apple.com/?q=Raymond%20Kimbell%20Playground%20Park%2C%201901%20Geary%20Blvd%2C%20San%20Francisco%2C%20CA%2094115%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-queer-crush-mission-cliffs-52489c",
+        "eid": "queer-crush-mission-clif-a7de",
+        "track": "sports",
+        "category": "",
+        "name": "Queer Crush @ Mission Cliffs",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Mission Cliffs, 2295 Harrison St",
+        "address": "2295 Harrison St, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/queer-crush-norcal/events/317624525/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2295%20Harrison%20St%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=2295%20Harrison%20St%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/512230356/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-founders-running-club-easy-5-1-80ddc4",
+        "eid": "founders-running-club-ea-3c30",
+        "track": "sports",
+        "category": "",
+        "name": "Founders Running Club :: Easy 5-10km Run + Talks",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "09:30",
+        "start": "09:30",
+        "end": null,
+        "area": "",
+        "venue": "Murphy Windmill, San Francisco, CA 94121, USA",
+        "address": "San Francisco, CA 94121, USA, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/founders-running-club/events/317631674/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%2C%20CA%2094121%2C%20USA%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=San%20Francisco%2C%20CA%2094121%2C%20USA%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/536977256/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-roaming-to-mile-rock-119a14",
+        "eid": "roaming-to-mile-rock-ebed",
+        "track": "sports",
+        "category": "",
+        "name": "Roaming to Mile Rock",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "13:30",
+        "start": "13:30",
+        "end": null,
+        "area": "",
+        "venue": "Land's End Lookout Gift Shop, 680 Point Lobos Ave",
+        "address": "680 Point Lobos Ave, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/roaming-zen/events/317544819/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=680%20Point%20Lobos%20Ave%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=680%20Point%20Lobos%20Ave%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/531353681/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-volleyball-training-and-playin-4ddb96",
+        "eid": "volleyball-training-and-4366",
+        "track": "sports",
+        "category": "",
+        "name": "Volleyball. Training and Playing.",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "Ocean Beach, Stairwell 17, just across from Beach Chalet, 1000 Great Hwy",
+        "address": "1000 Great Hwy, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317630712/",
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317630737/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/499116954/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
