@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "tracks": {
     "music": [
       {
@@ -17,7 +17,7 @@
         "day": "Wed",
         "date": "2026-12-09",
         "time": "19:00",
-        "start": null,
+        "start": "19:00",
         "end": null,
         "area": "Hollywood",
         "venue": "The Masonic Lodge at Hollywood Forever",
@@ -864,7 +864,7 @@
         "day": "Thu",
         "date": "2026-12-10",
         "time": "9:00 PM",
-        "start": null,
+        "start": "21:00",
         "end": null,
         "area": "Los Angeles",
         "venue": "Fonda Theatre",
@@ -1389,7 +1389,7 @@
         "day": "Fri",
         "date": "2026-12-11",
         "time": "9:00 PM",
-        "start": null,
+        "start": "21:00",
         "end": null,
         "area": "Los Angeles",
         "venue": "Fonda Theatre",
@@ -1943,7 +1943,7 @@
         "why": "For a late-night, bass-heavy DJ lineup and a dance-oriented crowd.",
         "summary": "Bass Freq is a bass-focused DJ night in Los Angeles on 2026-12-12 starting at 21:00, with the artists listed in the event title; venue TBA.",
         "promoter": "",
-        "price": "",
+        "price": "dubstep, bass music, drum and bass",
         "tags": [
           "bass",
           "dj",
@@ -1956,7 +1956,10 @@
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           },
-          "https://www.instagram.com/hagiophoria/p/DfoYbLnG5ju/"
+          {
+            "url": "https://www.instagram.com/hagiophoria/p/DfoYbLnG5ju/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2372,7 +2375,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "14:00",
-        "start": null,
+        "start": "14:00",
         "end": null,
         "area": "Redondo Beach",
         "venue": "Redondo Beach Performing Arts Center",
@@ -3115,7 +3118,7 @@
         "why": "Two of LA's long-running underground crews break down how to throw your first party, and DJs can play open decks (bring a USB).",
         "summary": "An intro workshop plus open decks from ArtistMap, 6AM and Kenopsic Events on launching an event brand and building a loyal community. Covers concept, branding, venues, budgets and promotion, with a live Q&A.",
         "promoter": "",
-        "price": "0",
+        "price": "Free",
         "tags": [
           "workshop",
           "networking",
@@ -3529,7 +3532,7 @@
         "why": "Combines tea‑house service with a club‑style sound system that moves between listening and dancing.",
         "summary": "A tea house that flips into a techno night where the sound system builds from ambient into full-on techno while loose-leaf tea is served; the room stays intimate enough to hear each other so you can sit with your tea or get up and dance. Lineups are posted to Instagram the day of.",
         "promoter": "",
-        "price": "0",
+        "price": "techno, ambient",
         "tags": [
           "techno",
           "dj",
@@ -3769,11 +3772,11 @@
         "name": "ORIGIN Presents: Sabo, Apache",
         "day": "Sat",
         "date": "2026-12-12",
-        "time": "",
-        "start": null,
+        "time": "22:00",
+        "start": "22:00",
         "end": null,
-        "area": "Arts District",
-        "venue": "613 Imperial St (Los Angeles)",
+        "area": "Los Angeles",
+        "venue": "ORIGIN",
         "address": "",
         "why": "Hosted at a recently opened music-first warehouse that blends patio chill and intense late-night DJ sets.",
         "summary": "An electronic music night of DJ-led dance sets in a music-first warehouse setting that balances daytime patio vibes with harder late-night energy.",
@@ -3787,7 +3790,8 @@
           "outdoor"
         ],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca/origin-presents-sabo-554806"
+          "https://edmtrain.com/los-angeles-ca/origin-presents-sabo-554806",
+          "https://ra.co/events/2593372"
         ],
         "tickets": [],
         "maps": {
@@ -3797,11 +3801,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/origin-presents-sabo-apa-06cf.jpg",
-        "image_generated": true,
+        "image": "https://images.ra.co/092491015741e23db2313c0981fdb0eb8bdb11b1.jpg",
+        "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sabo",
+            "instagram": null
+          },
+          {
+            "name": "Apache",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-2026-castle-green-holiday-tour-0d08c5",
@@ -3898,10 +3912,10 @@
         "name": "Chanté Moore",
         "day": "Tue",
         "date": "2026-12-08",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A smooth, soulful R&B night with a veteran voice, up close in a supper-club room.",
@@ -3919,7 +3933,8 @@
         ],
         "sources": [
           "https://www.ticketweb.com/event/chant-moore-blue-note-los-angeles-tickets/14395684?pl=bluenotela",
-          "https://www.bluenotejazz.com/la/tm-event/chante-moore/"
+          "https://www.bluenotejazz.com/la/tm-event/chante-moore/",
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [
           "https://www.bluenotejazz.com/la/tm-event/chante-moore/"
@@ -3945,10 +3960,10 @@
         "name": "Katalyst The Holiday Throwdown!",
         "day": "Wed",
         "date": "2026-12-09",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A high-energy live-band night in the middle of the week, with a holiday-party crowd and a room built for listening and dancing.",
@@ -3966,7 +3981,8 @@
         ],
         "sources": [
           "https://www.ticketweb.com/event/katalyst-blue-note-los-angeles-tickets/14368304?pl=bluenotela",
-          "https://www.bluenotejazz.com/la/tm-event/katalyst-3/"
+          "https://www.bluenotejazz.com/la/tm-event/katalyst-3/",
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -3976,8 +3992,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/katalyst-the-holiday-thr-32bc.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/katalyst-the-holiday-thr-312c.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -3993,7 +4009,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": "02:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "TBA - DTLA",
         "address": "",
         "why": "Limited-capacity, sound-focused underground room with a high-fidelity system.",
@@ -4045,7 +4061,7 @@
         "day": "Wed",
         "date": "2026-12-09",
         "time": "20:30",
-        "start": null,
+        "start": "20:30",
         "end": null,
         "area": "Hollywood",
         "venue": "B-Side at Blue Note Los Angeles",
@@ -4066,7 +4082,8 @@
         ],
         "sources": [
           "https://www.ticketweb.com/event/stefan-mahendra-b-side-at-blue-note-tickets/15059923?pl=bluenotela",
-          "https://www.bluenotejazz.com/la/tm-event/stefan-mahendra/"
+          "https://www.bluenotejazz.com/la/tm-event/stefan-mahendra/",
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4132,10 +4149,10 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Thu",
         "date": "2026-12-10",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "Residency-style run with multiple sets each evening, blending live instruments and turntable elements.",
@@ -4151,7 +4168,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-holiday-residency/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4162,7 +4180,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/robert-glasper-holiday-r-5a7f.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4262,10 +4280,10 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Fri",
         "date": "2026-12-11",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A rare chance to see Glasper's genre-blurring jazz, R&B and hip-hop piano up close in an intimate club room.",
@@ -4286,7 +4304,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-holiday-residency/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4297,7 +4316,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/robert-glasper-holiday-r-304e.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4311,7 +4330,7 @@
         "day": "Fri",
         "date": "2026-12-11",
         "time": "10 PM",
-        "start": null,
+        "start": "22:00",
         "end": null,
         "area": "Hollywood",
         "venue": "Boardner's by La Belle",
@@ -4400,7 +4419,7 @@
         "time": "23:00",
         "start": "23:00",
         "end": "05:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "TBA - DTLA",
         "address": "",
         "why": "A focused, full-length psytrance DJ/producer set.",
@@ -4480,10 +4499,10 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Sat",
         "date": "2026-12-12",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "Glasper blends jazz, R&B and hip-hop, and an intimate club room is the best way to catch him.",
@@ -4503,7 +4522,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-holiday-residency/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4514,7 +4534,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/robert-glasper-holiday-r-5d37.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4527,10 +4547,10 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Sun",
         "date": "2026-12-13",
-        "time": "19:00",
-        "start": null,
+        "time": "19:30",
+        "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "6801 Hollywood Blvd, Los Angeles, CA 90028",
         "why": "A rare chance to see a genre-blurring Grammy winner up close at an intimate jazz club in Hollywood.",
@@ -4551,7 +4571,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-holiday-residency/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotejazz.com/la/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4562,7 +4583,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/robert-glasper-holiday-r-4946.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4608,6 +4629,1155 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-isaiah-rashad-bdce46",
+        "eid": "isaiah-rashad-1bc6",
+        "track": "music",
+        "category": "",
+        "name": "Isaiah Rashad",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/la/shows/",
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/isaiah-rashad/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/isaiah-rashad-1bc6.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-705a0c",
+        "eid": "nightshift-after-hours-9d43",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556602"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-yasiin-bey-archives-new-works-039cfb",
+        "eid": "yasiin-bey-archives-new-9b52",
+        "track": "music",
+        "category": "",
+        "name": "yasiin bey: Archives & New Works",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "23:30",
+        "start": "23:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/la/shows/",
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/yasiin-bey-archives-new-works/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/yasiin-bey-archives-new-9b52.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-demola-38e272",
+        "eid": "demola-64c6",
+        "track": "music",
+        "category": "",
+        "name": "Demola",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Teragram Ballroom (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "afrobeats, hip-hop, reggae",
+        "tags": [],
+        "sources": [
+          "https://www.ticketmaster.com/demola-los-angeles-california-12-08-2026/event/09006545B5F99CFC"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Teragram%20Ballroom%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=The%20Teragram%20Ballroom%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-larry-heard-mr-fingers-d81d35",
+        "eid": "larry-heard-mr-fingers-8188",
+        "track": "music",
+        "category": "",
+        "name": "Larry Heard (Mr. Fingers)",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Zizou",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Zizou%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Zizou%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-441cb0",
+        "eid": "nightshift-after-hours-364e",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556603"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-yasiin-bey-archives-new-works-22d1b3",
+        "eid": "yasiin-bey-archives-new-ac8f",
+        "track": "music",
+        "category": "",
+        "name": "yasiin bey: Archives & New Works",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "23:30",
+        "start": "23:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/la/shows/",
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/yasiin-bey-archives-new-works/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-272a80",
+        "eid": "nightshift-after-hours-feb9",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556604"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-very-be-careful-21f358",
+        "eid": "very-be-careful-451a",
+        "track": "music",
+        "category": "",
+        "name": "Very Be Careful",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Redwood Bar And Grill",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2591186"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Redwood%20Bar%20And%20Grill%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=The%20Redwood%20Bar%20And%20Grill%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-2000s-house-holiday-party-91e719",
+        "eid": "2000s-house-holiday-part-13a6",
+        "track": "music",
+        "category": "",
+        "name": "2000s + house holiday party",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "22:30",
+        "start": "22:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Gold Diggers",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593049"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gold%20Diggers%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Gold%20Diggers%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-change-the-beat-sound-los-ange-f1fe18",
+        "eid": "change-the-beat-sound-lo-a501",
+        "track": "music",
+        "category": "",
+        "name": "Change the Beat: Sound Los Angeles — Conference & Club Night",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Sound",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15-25",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594112"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sound%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Sound%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-ab92ed",
+        "eid": "nightshift-after-hours-11fd",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556605"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-recollect-underground-38c6f5",
+        "eid": "recollect-underground-b5c7",
+        "track": "music",
+        "category": "",
+        "name": "Recollect Underground",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/recollect-underground-556579",
+          "https://ra.co/events/2595772"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/701aed5a5b10cc6d1ab1604d2d5d9e063006dfe0.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shredy",
+            "instagram": null
+          },
+          {
+            "name": "Stephen Red",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-the-rescues-w-special-guest-ga-687442",
+        "eid": "the-rescues-w-special-gu-bb63",
+        "track": "music",
+        "category": "",
+        "name": "The Rescues w special guest Garrison Starr",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Masonic Lodge at Hollywood Forever",
+        "address": "5970 Santa Monica Blvd, Los Angeles, CA 90038",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://hollywoodforever.com/events/",
+          "https://hollywoodforever.com/event/the-rescues-w-special-guest-garrison-starr/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=5970%20Santa%20Monica%20Blvd%2C%20Los%20Angeles%2C%20CA%2090038",
+          "apple": "https://maps.apple.com/?q=5970%20Santa%20Monica%20Blvd%2C%20Los%20Angeles%2C%20CA%2090038"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-beat-cinema-with-daedelus-fa10b5",
+        "eid": "beat-cinema-with-daedelu-3a8a",
+        "track": "music",
+        "category": "",
+        "name": "BEAT CINEMA with Daedelus",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Hello Stranger",
+        "address": "320 East 2nd Street Los Angeles, CA 90012",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594448"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012",
+          "apple": "https://maps.apple.com/?q=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/64a6cba5ff5095de1690f53400f2e8a8bdcc974d.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Daedelus",
+            "instagram": null
+          },
+          {
+            "name": "wave Groove",
+            "instagram": null
+          },
+          {
+            "name": "m_boogs",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-deli-haus-33-imported-goods-wi-a80502",
+        "eid": "deli-haus-33-imported-go-9c4c",
+        "track": "music",
+        "category": "",
+        "name": "Deli haus 33: Imported Goods with Fabri Es, nee.ko and Jahnsen",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Bar Franca",
+        "address": "438 S Main St, Los Angeles, CA 90013",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595711"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=438%20S%20Main%20St%2C%20Los%20Angeles%2C%20CA%2090013",
+          "apple": "https://maps.apple.com/?q=438%20S%20Main%20St%2C%20Los%20Angeles%2C%20CA%2090013"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/aff585aea801b0978a5962fadf85e1bf3bd7e2d5.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Fabri Es",
+            "instagram": null
+          },
+          {
+            "name": "nee.ko",
+            "instagram": null
+          },
+          {
+            "name": "Jahnsen",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-lyfekane-arktique-prescripshin-20efc3",
+        "eid": "lyfekane-arktique-prescr-9f32",
+        "track": "music",
+        "category": "",
+        "name": "Lyfekane, Arktique, Prescripshin",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "Corona",
+        "venue": "TBA (Corona)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "hardstyle, hard dance",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/rush-x-los-perros-presentslyfekane?t=ig"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Corona",
+          "apple": "https://maps.apple.com/?q=Corona"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/lyfekane-arktique-prescr-9f32.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-267fd4",
+        "eid": "nightshift-after-hours-1cbf",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556606"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/nightshift-after-hours-1cbf.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-panic-room-feat-shane-thomas-r-2c198e",
+        "eid": "panic-room-feat-shane-th-8ba3",
+        "track": "music",
+        "category": "",
+        "name": "Panic Room feat. Shane Thomas, Rob Aquino & Noah Selene",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "23:59",
+        "start": "23:59",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA - Silverlake",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "40",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595656"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/884ca84e8a36bfcb9b20b349fb9a35566ff7eaab.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shane Thomas",
+            "instagram": null
+          },
+          {
+            "name": "Rob Aquino",
+            "instagram": null
+          },
+          {
+            "name": "Noah Selene",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-speakheavy-c528a2",
+        "eid": "speakheavy-52e3",
+        "track": "music",
+        "category": "",
+        "name": "Speakheavy",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "dubstep, bass music, riddim, drum and bass, uk garage",
+        "tags": [],
+        "sources": [
+          "https://www.secrettunnel.app/event/6af8db45cb143c2dee639f3a"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dl43b1u9d34q5.cloudfront.net/events/6af8db45cb143c2dee639f3a/cover-1795375177767.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-technocolor-f912e4",
+        "eid": "technocolor-1b48",
+        "track": "music",
+        "category": "",
+        "name": "TECHNOCOLOR",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Akbar",
+        "address": "4356 Sunset Blvd, Los Angeles, CA 90029",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596368"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4356%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029",
+          "apple": "https://maps.apple.com/?q=4356%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/4dc8195d1f9b788bb814735e86d20d628fea6499.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-the-becoming-490688",
+        "eid": "the-becoming-d965",
+        "track": "music",
+        "category": "",
+        "name": "The Becoming",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "30.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594046"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/8992d6d8c6b4732e2b209b6d283cff07799293fe.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Marques Wyatt",
+            "instagram": null
+          },
+          {
+            "name": "ANAHITA",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-gps-annual-holiday-thank-you-p-171608",
+        "eid": "gps-annual-holiday-thank-4c40",
+        "track": "music",
+        "category": "",
+        "name": "GPS Annual Holiday Thank You Party!: Alex Acosta, The GPS Dancers",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Vermont Hollywood",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/gps-annual-holiday-thank-you-party-alex-acosta-556572"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Vermont%20Hollywood%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=The%20Vermont%20Hollywood%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/gps-annual-holiday-thank-4c40.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-holidazed-costume-party-a77425",
+        "eid": "holidazed-costume-party-cfd4",
+        "track": "music",
+        "category": "",
+        "name": "Holidazed Costume Party",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA (DTLA/Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "house, tech house, disco house",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/intersect-presents-holidazed-costume-party"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/holidazed-costume-party-cfd4.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-integrate-3ba2bb",
+        "eid": "integrate-2137",
+        "track": "music",
+        "category": "",
+        "name": "Integrate",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Library Bar Dtla",
+        "address": "630 W 6th St, Los Angeles, CA 90017",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595194"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=630%20W%206th%20St%2C%20Los%20Angeles%2C%20CA%2090017",
+          "apple": "https://maps.apple.com/?q=630%20W%206th%20St%2C%20Los%20Angeles%2C%20CA%2090017"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/fb4e567f927156b78e88bf11b3ea752cffe9f1c5.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Aali Rehman",
+            "instagram": null
+          },
+          {
+            "name": "Emil Toledo",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-47862b",
+        "eid": "nightshift-after-hours-b268",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556607"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/nightshift-after-hours-b268.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-secret-service-lbc-winter-form-58743c",
+        "eid": "secret-service-lbc-winte-4be5",
+        "track": "music",
+        "category": "",
+        "name": "Secret Service Lbc Winter Formal",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Long Beach",
+        "venue": "TBA (Long Beach)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "house",
+        "tags": [],
+        "sources": [
+          "https://shotgun.live/en/events/3rdwinterformallbc?uhandle=salvadorl979&utm_campaign=share_event&utm_term=salvadorl979"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Long%20Beach",
+          "apple": "https://maps.apple.com/?q=Long%20Beach"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/secret-service-lbc-winte-4be5.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-smd-massimiliano-pagliara-mira-a3b771",
+        "eid": "smd-massimiliano-pagliar-f36c",
+        "track": "music",
+        "category": "",
+        "name": "SMD - Massimiliano Pagliara & Miracles",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "20-40",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593023"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/1eca0869bfaa5c1efd991eb36450c9e82f156e71.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Massimiliano Pagliara",
+            "instagram": null
+          },
+          {
+            "name": "Miracles",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-nightshift-after-hours-547443",
+        "eid": "nightshift-after-hours-2805",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "129 E 3rd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-556608"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -4994,7 +6164,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "10:00 AM",
-        "start": null,
+        "start": "10:00",
         "end": null,
         "area": "Marina del Rey",
         "venue": "Los Angeles",
@@ -5087,7 +6257,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "10:00 AM",
-        "start": null,
+        "start": "10:00",
         "end": null,
         "area": "Los Angeles",
         "venue": "TBA",
@@ -5132,7 +6302,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "07:30",
-        "start": null,
+        "start": "07:30",
         "end": null,
         "area": "Los Angeles",
         "venue": "Griffith Park",
@@ -5222,7 +6392,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "7:00 AM",
-        "start": null,
+        "start": "07:00",
         "end": null,
         "area": "Canoga Park",
         "venue": "L.A. River Bike Path (Canoga Park)",
@@ -5691,7 +6861,7 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "07:30",
-        "start": null,
+        "start": "07:30",
         "end": null,
         "area": "Santa Monica",
         "venue": "Palisades Park",
@@ -5946,8 +7116,8 @@
         "time": "7:30 AM",
         "start": "07:30",
         "end": null,
-        "area": "Van Nuys",
-        "venue": "Woodley Park, Lake Balboa",
+        "area": "Los Angeles",
+        "venue": "Los Angeles",
         "address": "Woodley Park, Lake Balboa, Van Nuys, CA",
         "why": "A festive, low-key Saturday-morning race with a medal and snacks, and group discounts for three or more people.",
         "summary": "A holiday-themed 5K, 10K, 15K and half marathon at Woodley Park in Lake Balboa, open to runners and walkers of every level. Every entry gets a custom finisher medal, goodie bag and free race photos.",
@@ -5977,7 +7147,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/holiday-fun-5k-10k-15k-h-993b.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -5991,8 +7161,8 @@
         "day": "Sat",
         "date": "2026-12-12",
         "time": "7:30 AM & 10:30 AM waves",
-        "start": null,
-        "end": null,
+        "start": "07:30",
+        "end": "10:30",
         "area": "Santa Monica",
         "venue": "Santa Monica",
         "address": "",
@@ -6037,7 +7207,7 @@
         "start": "07:00",
         "end": null,
         "area": "Santa Monica",
-        "venue": "Tongva Park",
+        "venue": "Santa Monica",
         "address": "1615 Ocean Ave, Santa Monica, CA 90401",
         "why": "Low-pressure holiday run with a toy drive, and an easy 5K option for casual joggers.",
         "summary": "Festive 5K, 10K and half-marathon along the Santa Monica beach path, starting at Tongva Park. Bring an unwrapped new toy for the toy drive.",
@@ -6071,6 +7241,223 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-speed-dating-for-singles-who-l-a592bb",
+        "eid": "speed-dating-for-singles-d3be",
+        "track": "sports",
+        "category": "",
+        "name": "Speed Dating for Singles Who Love Fitness, Hiking & Outdoors (Ages 26-40)",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Happy Rabbit Bar and Lounge, 5248 Van Nuys Blvd, Sherman Oaks, CA 91401, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/losangelesfunevents/events/317560538/",
+          "https://www.meetup.com/making-new-friends-santa-monica-los-angeles-social-fun/events/317560960/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Happy%20Rabbit%20Bar%20and%20Lounge%2C%205248%20Van%20Nuys%20Blvd%2C%20Sherman%20Oaks%2C%20CA%2091401%2C%20USA%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Happy%20Rabbit%20Bar%20and%20Lounge%2C%205248%20Van%20Nuys%20Blvd%2C%20Sherman%20Oaks%2C%20CA%2091401%2C%20USA%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/speed-dating-for-singles-d3be.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-wednesday-pickleball-a86c64",
+        "eid": "wednesday-pickleball-bb0e",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday Pickleball",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317630367/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-game-lovers-and-breakfast-7ca4f4",
+        "eid": "game-lovers-and-breakfas-7d08",
+        "track": "sports",
+        "category": "",
+        "name": "Game lovers & and breakfast",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Mercado La Paloma, 3655 S Grand Ave",
+        "address": "3655 S Grand Ave, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/happy-hour-backpacking/events/317606928/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3655%20S%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=3655%20S%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537321297/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-2026-dec-hollywood-sign-the-ba-831a3d",
+        "eid": "2026-dec-hollywood-sign-439b",
+        "track": "sports",
+        "category": "",
+        "name": "2026-Dec: Hollywood Sign/the Bat Cave-Worm-Full Moon at Sunset/Level 2/2+",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Bronson Caves and Hollywood Sign, 3200 Canyon Dr, West side of Griffith Park",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/hikingoc/events/308396222/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bronson%20Caves%20and%20Hollywood%20Sign%2C%203200%20Canyon%20Dr%2C%20West%20side%20of%20Griffith%20Park%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Bronson%20Caves%20and%20Hollywood%20Sign%2C%203200%20Canyon%20Dr%2C%20West%20side%20of%20Griffith%20Park%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-cypress-park-to-the-la-river-5-cee712",
+        "eid": "cypress-park-to-the-la-r-7983",
+        "track": "sports",
+        "category": "",
+        "name": "Cypress Park to the LA River 5K + Coffee",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317551720/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-pkla-tba-f6cd9a",
+        "eid": "pkla-tba-5a26",
+        "track": "sports",
+        "category": "",
+        "name": "PKLA ~ TBA",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/parkourla/events/317554916/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
