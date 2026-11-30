@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "tracks": {
     "music": [
       {
@@ -2163,7 +2163,7 @@
         "name": "Eris Talent x Searchlight Pictures: Winter Wonderland Holiday Party",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "18:00-22:00",
+        "time": "19:00-02:00",
         "start": "18:00",
         "end": "22:00",
         "area": "Los Angeles",
@@ -2172,14 +2172,15 @@
         "why": "For a festive evening at a hotel pop-up with seasonal vibes.",
         "summary": "A winter holiday party presented by Eris Talent and Searchlight Pictures at Hotel Ziggy on December 5, 2026, starting at 7:00 PM.",
         "promoter": "",
-        "price": "$25",
+        "price": "20",
         "tags": [
           "holiday",
           "party",
           "indoor"
         ],
         "sources": [
-          "https://ra.co/events/2577766"
+          "https://ra.co/events/2577766",
+          "https://ra.co/events/2588932"
         ],
         "tickets": [
           "https://ra.co/events/2577766"
@@ -3145,7 +3146,7 @@
         "start": "18:00",
         "end": "21:30",
         "area": "Los Angeles",
-        "venue": "El Cid - Los Angeles, CA",
+        "venue": "El Cid",
         "address": "4212 W. Sunset Blvd, Los Angeles, CA",
         "why": "To see live music at a classic Los Angeles venue.",
         "summary": "A live show at El Cid in Los Angeles on December 3, 2026 billed as \"Boy 2000, Lamorn\".",
@@ -4173,7 +4174,11 @@
         ],
         "sources": [
           "https://www.bluenotejazz.com/la/shows/?list_view",
-          "https://www.bluenotejazz.com/la/tm-event/bttrfly/"
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/bttrfly/",
+            "hidden": true
+          },
+          "https://www.bluenotejazz.com/los-angeles/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -7005,7 +7010,7 @@
         "name": "Lau Noah x Adam Neely",
         "day": "Wed",
         "date": "2026-12-02",
-        "time": "7:00 PM & 9:30 PM (doors 5:00 / 9:00)",
+        "time": "7:00 PM & 9:30 PM",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -7027,7 +7032,8 @@
         ],
         "sources": [
           "https://www.bluenotejazz.com/la/shows/?list_view",
-          "https://www.bluenotejazz.com/la/tm-event/lau-noah-x-adam-neely-of-sungazer/"
+          "https://www.bluenotejazz.com/la/tm-event/lau-noah-x-adam-neely-of-sungazer/",
+          "https://www.bluenotejazz.com/los-angeles/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -7688,7 +7694,8 @@
         ],
         "sources": [
           "https://www.bluenotejazz.com/la/shows/?list_view",
-          "https://www.bluenotejazz.com/la/tm-event/inayah-3/"
+          "https://www.bluenotejazz.com/la/tm-event/inayah-3/",
+          "https://www.bluenotejazz.com/los-angeles/shows/"
         ],
         "tickets": [
           "https://www.ticketweb.com/event/inayah-blue-note-los-angeles-tickets/14312504?pl=bluenotela"
@@ -8832,6 +8839,190 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-clinic-wednesdays-ca498a",
+        "eid": "clinic-wednesdays-b8c6",
+        "track": "music",
+        "category": "",
+        "name": "Clinic Wednesdays",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Jungle Hollywood",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/clinic-wednesdays-556543"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jungle%20Hollywood",
+          "apple": "https://maps.apple.com/?q=Jungle%20Hollywood"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-yasiin-bey-the-ecstatic-152aea",
+        "eid": "yasiin-bey-the-ecstatic-771c",
+        "track": "music",
+        "category": "",
+        "name": "yasiin bey: The Ecstatic",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "11:30 PM",
+        "start": "23:30",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/los-angeles/shows/",
+          "https://www.bluenotejazz.com/la/tm-event/yasiin-bey-the-ecstatic/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-psytrance-night-6209c3",
+        "eid": "psytrance-night-cab0",
+        "track": "music",
+        "category": "",
+        "name": "Psytrance Night",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "22:00-05:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Community Berlin",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "30",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596097"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Community%20Berlin",
+          "apple": "https://maps.apple.com/?q=Community%20Berlin"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-free-rsvp-sunday-dubstep-after-2dce18",
+        "eid": "free-rsvp-sunday-dubstep-e687",
+        "track": "music",
+        "category": "",
+        "name": "Free RSVP! Sunday Dubstep Afters!",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Los Angeles (Warehouse)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/dub-afters-richard-tha-3rd-552293"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles%20%28Warehouse%29",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles%20%28Warehouse%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-isaiah-rashad-cc2793",
+        "eid": "isaiah-rashad-0f22",
+        "track": "music",
+        "category": "",
+        "name": "Isaiah Rashad",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "7:00 PM & 9:30 PM",
+        "start": "19:00",
+        "end": "21:30",
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/los-angeles/shows/",
+          "https://www.bluenotejazz.com/la/tm-event/isaiah-rashad/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -10035,7 +10226,7 @@
         "day": "Sat",
         "date": "2026-12-05",
         "time": "8:00 AM",
-        "start": null,
+        "start": "08:00",
         "end": null,
         "area": "South Pasadena",
         "venue": "South Pasadena",
