@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-30",
   "tracks": {
     "music": [
       {
@@ -19,7 +19,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Lower Haight",
+        "area": "SF",
         "venue": "The Independent",
         "address": "628 Divisadero Street, San Francisco, CA 94117",
         "why": "A rare club-sized chance to see a Mo' Wax-era trip-hop institution up close.",
@@ -35,7 +35,8 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/11/30/unkle-tickets",
-          "https://dothebay.com/events/2026/11/30"
+          "https://dothebay.com/events/2026/11/30",
+          "https://www.ticketweb.com/event/unkle-the-independent-tickets/14322434"
         ],
         "tickets": [],
         "maps": {
@@ -45,8 +46,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/unkle-52be.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/unkle-cae5.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -439,7 +440,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:30",
-        "area": "SoMa",
+        "area": "SF",
         "venue": "F8 1192 Folsom",
         "address": "1192 Folsom St, San Francisco, CA 94103",
         "why": "A low-key midweek dance night in SoMa with a cheap cover, so it suits anyone who wants a late set without a weekend crowd.",
@@ -455,7 +456,10 @@
           "soma"
         ],
         "sources": [
-          "https://ra.co/events/2464775"
+          {
+            "url": "https://ra.co/events/2464775",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2464775"
@@ -524,7 +528,7 @@
         "name": "Emancipator",
         "day": "Thu",
         "date": "2026-12-03",
-        "time": "21:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "21:00",
         "area": "SF",
@@ -548,7 +552,10 @@
             "url": "https://19hz.info/eventlisting_BayArea.php",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/emancipator-shrimpnose-525293"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/emancipator-shrimpnose-525293",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -558,8 +565,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/emancipator-17dd.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/emancipator-f72d.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -795,7 +802,7 @@
         "start": "20:00",
         "end": null,
         "area": "SoMa",
-        "venue": "The Warfield",
+        "venue": "The Regency Ballroom",
         "address": "982 Market St, San Francisco, CA 94102",
         "why": "A seated-or-standing night at one of SF's classic theaters, open to all ages.",
         "summary": "Roa performs a live set blending Latin trap, reggaeton, and contemporary R&B, pairing smooth vocals and rhythmic production with emotionally driven songwriting and an energetic stage presence.",
@@ -809,8 +816,12 @@
           "the-warfield"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/3/roa-tickets",
-          "https://www.axs.com/events/1573659/roa-tickets"
+          {
+            "url": "https://dothebay.com/events/2026/12/3/roa-tickets",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1573659/roa-tickets",
+          "https://dothebay.com/events/2026/12/3/roa-tickets-0zmmvm6"
         ],
         "tickets": [
           "https://www.axs.com/events/1573659/roa-tickets"
@@ -822,8 +833,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/roa-22fc.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/roa-3be4.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -887,7 +898,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": "02:00",
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "Monarch",
         "address": "101 6th St, San Francisco, California (CA) 94103",
         "why": "For a late-night Ultraspirit Tour club appearance.",
@@ -1024,7 +1035,7 @@
         "name": "Endzeit x SQUISH x Hydraphex",
         "day": "Fri",
         "date": "2026-12-04",
-        "time": "22:00-06:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "06:00",
         "area": "SF",
@@ -1041,7 +1052,10 @@
           "party"
         ],
         "sources": [
-          "https://ra.co/events/2571040"
+          {
+            "url": "https://ra.co/events/2571040",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2571040"
@@ -1275,7 +1289,7 @@
         "name": "Solardo",
         "day": "Fri",
         "date": "2026-12-04",
-        "time": "22:00-04:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "SF",
@@ -1284,7 +1298,7 @@
         "why": "For high-energy DJ sets and non-stop dancefloor action.",
         "summary": "Manchester duo Solardo play Halcyon in San Francisco on December 4, 2026, with K Sweet and Ramsey supporting. Listings describe the night as delivering a heavy dose of dancefloor mayhem.",
         "promoter": "",
-        "price": "$17",
+        "price": "20",
         "tags": [
           "electronic",
           "dj",
@@ -1300,7 +1314,10 @@
             "hidden": true
           },
           "https://dothebay.com/events/2026/12/4/solardo-tickets",
-          "https://edmtrain.com/tours/solardo-7066"
+          {
+            "url": "https://edmtrain.com/tours/solardo-7066",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://link.dice.fm/H7c9765a8a21?pid=d6c08999",
@@ -1376,7 +1393,7 @@
         "name": "Tara Yummy",
         "day": "Fri",
         "date": "2026-12-04",
-        "time": "22:00-02:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "SF",
@@ -1385,7 +1402,7 @@
         "why": "A creator-turned-DJ headlining her own Mindset party with surprise guests.",
         "summary": "YouTube creator–turned–DJ Tara Yummy brings her Mindset series for a one-night DJ showcase with Zetra and friends, promising club-focused sets and surprise guests.",
         "promoter": "",
-        "price": "$20-30",
+        "price": "20-30",
         "tags": [
           "nightlife",
           "club",
@@ -1395,7 +1412,10 @@
         "sources": [
           "https://1015.com/calendar/",
           "https://dothebay.com/events/2026/12/4/tara-yummy-tickets",
-          "https://ra.co/events/2552111",
+          {
+            "url": "https://ra.co/events/2552111",
+            "hidden": true
+          },
           {
             "url": "https://edmtrain.com/san-francisco-ca/tara-yummy-zetra-538973",
             "hidden": true
@@ -1470,7 +1490,7 @@
         "name": "Awen (Live)",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "21:30-02:00",
+        "time": "21:30",
         "start": "21:30",
         "end": "02:00",
         "area": "SF",
@@ -1479,7 +1499,7 @@
         "why": "A rare live-club electronic set.",
         "summary": "Awen performs a live set with support from Elegie.",
         "promoter": "",
-        "price": "$18.92-50.55",
+        "price": "17",
         "tags": [
           "live",
           "nightclub",
@@ -1491,7 +1511,10 @@
             "url": "https://wl.eventim.us/event/awen/706795?afflky=AudioSF&nts_trk=1bb6e67a-b285-4f4e-a912-299ed27425cb",
             "hidden": true
           },
-          "https://edmtrain.com/tours/awen-87600"
+          {
+            "url": "https://edmtrain.com/tours/awen-87600",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2552267"
@@ -1517,7 +1540,7 @@
         "name": "Cameron Jack",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "22:00-04:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "SF",
@@ -1526,7 +1549,7 @@
         "why": "For deep, emotive house and techno in a club setting.",
         "summary": "Cameron Jack makes his U.S. debut at Halcyon, delivering his signature deep and emotive house and techno, with NILE and B LUKE supporting. The night promises seamless mixing aimed at a dancefloor-ready crowd.",
         "promoter": "",
-        "price": "$12",
+        "price": "20",
         "tags": [
           "house",
           "techno",
@@ -1784,7 +1807,7 @@
         "name": "FRYTM presents: SAGMO (Maccabi House)",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "22:00-03:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "SF",
@@ -1896,7 +1919,7 @@
         "name": "Hector Moralez and friends presents 'A Tribe Called Vibe'",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -1941,10 +1964,10 @@
         "name": "it's murph",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "19:00",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Civic Center",
+        "area": "SF",
         "venue": "Bill Graham Civic Auditorium",
         "address": "99 Grove Street, San Francisco, CA 94102",
         "why": "A big-room tech house night at one of SF's landmark venues, open to 18+.",
@@ -1968,7 +1991,10 @@
             "url": "https://19hz.info/eventlisting_BayArea.php",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/its-murph-tobiahs-528047"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/its-murph-tobiahs-528047",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2058,7 +2084,8 @@
             "url": "https://19hz.info/eventlisting_BayArea.php",
             "hidden": true
           },
-          "https://ra.co/events/2586809"
+          "https://ra.co/events/2586809",
+          "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-lee-foss-546216"
         ],
         "tickets": [
           "https://ra.co/events/2586809"
@@ -2266,7 +2293,7 @@
         "name": "Opulent Temple & Mioli Music's 4th Annual Holiday Party",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "21:30-03:00",
+        "time": "21:30",
         "start": "21:30",
         "end": "03:00",
         "area": "SF",
@@ -2485,7 +2512,7 @@
         "name": "Studio de Laune: Regularfantasy & Max Sprauer",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -2494,7 +2521,7 @@
         "why": "A cross-Atlantic mix of lush rave atmospheres and deep, techy DJ record-bag sets backed by strong local support.",
         "summary": "A dancefloor-focused bill pairing lush, Vancouver-inspired rave textures with deep, techy record-bag sets, supported by local selectors who move from soulful house classics to deep minimal rollers; a Fault Radio resident opens and sets the tone. Expect deep grooves and a community-minded, dancefloor pull throughout the night.",
         "promoter": "",
-        "price": "$23",
+        "price": "20",
         "tags": [
           "dj",
           "electronic",
@@ -2720,7 +2747,7 @@
         "name": "Alex Wann - Day Party Rooftop",
         "day": "Sun",
         "date": "2026-12-06",
-        "time": "13:00-18:00",
+        "time": "13:00",
         "start": "13:00",
         "end": "18:00",
         "area": "SF",
@@ -2729,7 +2756,7 @@
         "why": "Soak up rooftop views and daytime dancing in a lively party setting.",
         "summary": "A daytime rooftop party headlined by Alex Wann, presented on the Hotel VIA rooftop with panoramic 360-degree city views. The rooftop will be covered with a clear tent for winter weather, and the event offers GA and VIP options.",
         "promoter": "",
-        "price": "$24-37",
+        "price": "22.00",
         "tags": [
           "outdoor",
           "daytime",
@@ -2745,7 +2772,10 @@
             "url": "https://ra.co/events/2577567",
             "hidden": true
           },
-          "https://edmtrain.com/tours/alex-wann-69971"
+          {
+            "url": "https://edmtrain.com/tours/alex-wann-69971",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2577567"
@@ -3013,7 +3043,10 @@
           "all-ages"
         ],
         "sources": [
-          "https://sf.funcheap.com/sfs-free-dft-monthly-block-party-downtown-first-thursdays-2026-11/",
+          {
+            "url": "https://sf.funcheap.com/sfs-free-dft-monthly-block-party-downtown-first-thursdays-2026-11/",
+            "hidden": true
+          },
           {
             "url": "https://sf.funcheap.com/2026/12/03/",
             "hidden": true
@@ -3219,7 +3252,7 @@
         "name": "Interzone - Krampus Party",
         "day": "Tue",
         "date": "2026-12-01",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -3228,7 +3261,7 @@
         "why": "Annual Krampus-themed edition that foregrounds horns, leather/PVC and an aggressive dark-electronic vibe.",
         "summary": "Interzone’s Krampus party is a dark, dancefloor-focused club night mixing darkwave, EBM, post-punk, industrial and deathrock into hypnotic sets. The event leans into a horned, leather/PVC and cyber‑goth aesthetic with aggrotech and classic industrial flavors.",
         "promoter": "",
-        "price": "Free",
+        "price": "$5",
         "tags": [
           "dj",
           "nightclub",
@@ -3239,7 +3272,8 @@
           {
             "url": "https://ra.co/events/2585505",
             "hidden": true
-          }
+          },
+          "https://edmtrain.com/san-francisco-ca/interzone-krampus-party-hex-embrace-553483"
         ],
         "tickets": [
           "https://ra.co/events/2585505"
@@ -3251,8 +3285,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/interzone-krampus-party-eb14.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/interzone-krampus-party-ca89.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -3396,7 +3430,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "North Beach",
+        "area": "San Francisco",
         "venue": "Bimbo's 365 Club",
         "address": "",
         "why": "For close family harmonies and soulful R&B in an intimate, historic venue.",
@@ -3434,7 +3468,7 @@
         "name": "CONNECT X WIP PRESENTS: HARD HOLIDAY",
         "day": "Thu",
         "date": "2026-12-03",
-        "time": "21:00-02:30",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:30",
         "area": "SF",
@@ -3443,7 +3477,7 @@
         "why": "A rare all‑local lineup of eleven hard‑techno regulars sharing one room for a community‑driven holiday blowout.",
         "summary": "A hard‑techno blowout featuring eleven San Francisco hard‑techno regulars taking over F8 for a high‑energy holiday night built on chaos and community.",
         "promoter": "",
-        "price": "$0-15",
+        "price": "0-15",
         "tags": [
           "dj",
           "21+",
@@ -3696,7 +3730,7 @@
         "time": "10pm",
         "start": "22:00",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Monarch SF",
         "address": "101 6th St, San Francisco, CA 94103",
         "why": "A rare Bay Area date on boy 2000's Ultraspirit Tour, with Lamorn and *teeth on the bill.",
@@ -4674,7 +4708,7 @@
         "name": "The Benthouse Records x Run it Back present Bent for the Holidays",
         "day": "Wed",
         "date": "2026-12-02",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -4683,7 +4717,7 @@
         "why": "Two-room format delivering distinct tech-house/techno and house floors.",
         "summary": "Run It Back and Benthouse Records host a holiday dance party with a star‑studded lineup spinning tech-house, techno and house across two rooms; expect a champagne hour and two full bars.",
         "promoter": "",
-        "price": "$0-15",
+        "price": "0-15",
         "tags": [
           "tech-house",
           "techno",
@@ -4692,7 +4726,10 @@
           "holiday"
         ],
         "sources": [
-          "https://ra.co/events/2590381"
+          {
+            "url": "https://ra.co/events/2590381",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2590381"
@@ -4718,7 +4755,7 @@
         "name": "40split & EK",
         "day": "Thu",
         "date": "2026-12-03",
-        "time": "21:00-01:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "01:00",
         "area": "SF",
@@ -4727,7 +4764,7 @@
         "why": "A compact two-act bill that spotlights both performers in one slot.",
         "summary": "A focused, technical electronic dance night at The LookOut where 40split delivers a craft-driven DJ set that emphasizes sonic development and rhythmic precision, with EK also on the bill.",
         "promoter": "",
-        "price": "Free",
+        "price": "0",
         "tags": [
           "nightlife",
           "late-night",
@@ -4746,11 +4783,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/40split-ek-8644.jpg",
+        "image": "https://images.ra.co/a350c13f49783f503efad77689f41841058cb0f4.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "40split",
+            "instagram": null
+          },
+          {
+            "name": "ek:)",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-11-30-music-digital-frequency-1hexx-elepha-dea0f9",
@@ -4805,7 +4852,7 @@
         "name": "Local 500 & Public Works present: Function 500 with Pulse Finder",
         "day": "Thu",
         "date": "2026-12-03",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -4822,7 +4869,11 @@
           "vinyl"
         ],
         "sources": [
-          "https://ra.co/events/2587588"
+          {
+            "url": "https://ra.co/events/2587588",
+            "hidden": true
+          },
+          "https://dothebay.com/events/2026/12/3/local-500-public-works-present-function-500-w-pulse-finder-tickets"
         ],
         "tickets": [
           "https://ra.co/events/2587588"
@@ -4848,10 +4899,10 @@
         "name": "Sonic Solstice",
         "day": "Thu",
         "date": "2026-12-03",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "SF",
         "venue": "Monarch",
         "address": "101 6th Street, San Francisco, CA 94103, United States",
         "why": "A stacked bill of local beat selectors delivering a continuous house–techno–disco flow.",
@@ -4866,7 +4917,11 @@
           "nightclub"
         ],
         "sources": [
-          "https://ra.co/events/2590325"
+          {
+            "url": "https://ra.co/events/2590325",
+            "hidden": true
+          },
+          "https://edmtrain.com/san-francisco-ca/sonic-solstice-555141"
         ],
         "tickets": [
           "https://ra.co/events/2590325"
@@ -4879,7 +4934,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/sonic-solstice-da94.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -5135,7 +5190,10 @@
           "inclusive"
         ],
         "sources": [
-          "https://ra.co/events/2586780"
+          {
+            "url": "https://ra.co/events/2586780",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2586780"
@@ -5247,7 +5305,7 @@
         "name": "BodyHeat Fundraiser feat. Infinite Jess, foor, lo.control",
         "day": "Sat",
         "date": "2026-12-05",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "SF",
@@ -5681,6 +5739,1349 @@
         "popularity": 0,
         "enriched": 2,
         "active": true
+      },
+      {
+        "id": "2026-11-30-music-a-john-waters-xmas-da39c1",
+        "eid": "a-john-waters-xmas-c4b9",
+        "track": "music",
+        "category": "",
+        "name": "A John Waters Xmas",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/11/30/a-john-waters-xmas-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-hilary-hahn-trio-17369e",
+        "eid": "hilary-hahn-trio-01b1",
+        "track": "music",
+        "category": "",
+        "name": "Hilary Hahn Trio",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-julio-torres-eb42f0",
+        "eid": "julio-torres-091d",
+        "track": "music",
+        "category": "",
+        "name": "Julio Torres",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Castro",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/11/30/julio-torres-something-new-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Castro",
+          "apple": "https://maps.apple.com/?q=The%20Castro"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-radiohead-ok-computer-envelop-d82d5f",
+        "eid": "radiohead-ok-computer-en-6d1a",
+        "track": "music",
+        "category": "",
+        "name": "Radiohead - OK Computer (Envelop immersive listening)",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/events/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-video-games-703c32",
+        "eid": "video-games-e771",
+        "track": "music",
+        "category": "",
+        "name": "Video Games",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "DNA Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/11/30/video-games-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-cocteau-twins-heaven-or-las-ve-087a18",
+        "eid": "cocteau-twins-heaven-or-20e8",
+        "track": "music",
+        "category": "",
+        "name": "Cocteau Twins - Heaven or Las Vegas (Envelop)",
+        "day": "Tue",
+        "date": "2026-12-01",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/cocteau-twins-heaven-or-las-vegas-listen-envelop-sf-7pm-tickets-2005213303971?utm_source=themidway&utm_medium=venuewebsite"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-head-games-trivia-night-5f6356",
+        "eid": "head-games-trivia-night-5f55",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-j-dilla-donuts-envelop-68dc1c",
+        "eid": "j-dilla-donuts-envelop-8464",
+        "track": "music",
+        "category": "",
+        "name": "J Dilla - Donuts (Envelop)",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/j-dilla-donuts-listen-envelop-sf-7pm-tickets-2005245123143?utm_source=themidway&utm_medium=venuewebsite"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-leftfield-holiday-soiree-broke-f22df2",
+        "eid": "leftfield-holiday-soiree-62ae",
+        "track": "music",
+        "category": "",
+        "name": "Leftfield Holiday Soiree: Broke Leg, Day Astro, Jaag, nofi, DJ Panderer, PRISKILLA, pxlwlkr",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Underground",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "8",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2592305",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underground",
+          "apple": "https://maps.apple.com/?q=Underground"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-n808-amprs-nd-velvet-pistol-a425d6",
+        "eid": "n808-amprs-nd-velvet-pis-c61b",
+        "track": "music",
+        "category": "",
+        "name": "n808, AMPRS&ND, Velvet Pistol",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "F8",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/n808-amprs-and-nd-555537"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8",
+          "apple": "https://maps.apple.com/?q=F8"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-pink-martini-w-the-sf-symphony-85f797",
+        "eid": "pink-martini-w-the-sf-sy-896d",
+        "track": "music",
+        "category": "",
+        "name": "Pink Martini w/ the SF Symphony",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/2/pink-martini-with-the-sf-symphony-tickets",
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-climax-w-dj-freshie-all-night-9158ac",
+        "eid": "climax-w-dj-freshie-all-06a8",
+        "track": "music",
+        "category": "",
+        "name": "Climax w/ DJ Freshie All Night",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Aunt Charlie's Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2593327",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Aunt%20Charlie%27s%20Lounge",
+          "apple": "https://maps.apple.com/?q=Aunt%20Charlie%27s%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-house-music-thursday-15c2de",
+        "eid": "house-music-thursday-6edc",
+        "track": "music",
+        "category": "",
+        "name": "House Music Thursday",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Sea Star",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595721"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Sea%20Star",
+          "apple": "https://maps.apple.com/?q=The%20Sea%20Star"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-marvin-gaye-what-s-going-on-se-a19106",
+        "eid": "marvin-gaye-what-s-going-d2c1",
+        "track": "music",
+        "category": "",
+        "name": "Marvin Gaye - What's Going On + Selected Works (Envelop)",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/marvin-gaye-whats-going-on-selected-works-envelop-sf-7-pm-tickets-2005370246390?utm_source=themidway&utm_medium=venuewebsite"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-snaq-suanni-justjovani-ca810b",
+        "eid": "snaq-suanni-justjovani-1795",
+        "track": "music",
+        "category": "",
+        "name": "SNAQ, Suanni, JustJovani",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "F8",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/snaq-suanni-556535"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8",
+          "apple": "https://maps.apple.com/?q=F8"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-undertow-monkey-puzzle-xtcemi-1d913e",
+        "eid": "undertow-monkey-puzzle-x-5d41",
+        "track": "music",
+        "category": "",
+        "name": "Undertow: Monkey Puzzle, Xtcemi, Moonpie, Quiet Pack, T Wang",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Underground",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/brain.algae/p/DgDnRQvm1Iu/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underground",
+          "apple": "https://maps.apple.com/?q=Underground"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-dark-sparkle-goodbye-2026-e6d4cc",
+        "eid": "dark-sparkle-goodbye-202-3dab",
+        "track": "music",
+        "category": "",
+        "name": "Dark Sparkle: Goodbye 2026!",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "",
+        "venue": "DNA Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.dnalounge.com/calendar/2026/12-04d.html"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-dj-knives-club-71r-dj-collecti-9d77ce",
+        "eid": "dj-knives-club-71r-dj-co-ecb6",
+        "track": "music",
+        "category": "",
+        "name": "DJ Knives + Club 71R DJ Collective",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Hawthorn",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/hawthorn-feat-dj-knives-club-71r-dj-collective-tickets-2005217463412"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hawthorn",
+          "apple": "https://maps.apple.com/?q=Hawthorn"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-handel-messiah-51788b",
+        "eid": "handel-messiah-1fa3",
+        "track": "music",
+        "category": "",
+        "name": "Handel Messiah",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/handel-messiah-1fa3.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-jamie-xx-in-colour-envelop-imm-bb190d",
+        "eid": "jamie-xx-in-colour-envel-2cac",
+        "track": "music",
+        "category": "",
+        "name": "Jamie xx - In Colour (Envelop immersive dancing)",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "14:30",
+        "start": "14:30",
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/events/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-lower-haight-social-club-at-pe-fe1177",
+        "eid": "lower-haight-social-club-7ab9",
+        "track": "music",
+        "category": "",
+        "name": "Lower Haight Social Club at Peacock Lounge (SF)",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Peacock Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/haight-social-club-peacock-lounge-sf/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Peacock%20Lounge",
+          "apple": "https://maps.apple.com/?q=Peacock%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-petal-d04281",
+        "eid": "petal-d34e",
+        "track": "music",
+        "category": "",
+        "name": "Petal",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA - Check Ticket Link!",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595770"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-philharmonia-baroque-orchestra-3a14e9",
+        "eid": "philharmonia-baroque-orc-cbb8",
+        "track": "music",
+        "category": "",
+        "name": "Philharmonia Baroque Orchestra & Chorale: “Baroque Brilliance” Live (SF)",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Herbst Theatre",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/philharmonia-baroque-orchestra-chorale-baroque-brilliance-live-dec-35/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Herbst%20Theatre",
+          "apple": "https://maps.apple.com/?q=Herbst%20Theatre"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-saints-scissors-estrella-queer-ba6048",
+        "eid": "saints-scissors-estrella-8e4a",
+        "track": "music",
+        "category": "",
+        "name": "Saints & Scissors: Estrella, Queermom, Lythsetty, Estellita, Bunnybexxx",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Stud",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/peace._.treaty/p/Df02YJuuApZ/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Stud",
+          "apple": "https://maps.apple.com/?q=The%20Stud"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-vila-sf-f85d83",
+        "eid": "vila-sf-2480",
+        "track": "music",
+        "category": "",
+        "name": "VILA SF",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Midway - Gods & Monsters",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.tixr.com/groups/midwaysf/events/vila-sf-216040"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%20-%20Gods%20%26%20Monsters",
+          "apple": "https://maps.apple.com/?q=The%20Midway%20-%20Gods%20%26%20Monsters"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-candyland-rave-a1f327",
+        "eid": "candyland-rave-2a4b",
+        "track": "music",
+        "category": "",
+        "name": "Candyland Rave",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "",
+        "venue": "DNA Lounge",
+        "address": "375 Eleventh Street, San Francisco, CA 94103, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$18",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596058"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/025b1cf435576d013e8b05fd8c1428e4b8f1570b.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Flapjack",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-give-until-gone-for-one-simple-c3f691",
+        "eid": "give-until-gone-for-one-a213",
+        "track": "music",
+        "category": "",
+        "name": "Give Until Gone for One Simple Wish: TVB, Rickstar, Ben Rubin, Spreki, Myrdok, Driddlle",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Shotskiªs Alpine Lodge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.onesimplewish.org/giving/giveuntilgone"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Shotski%C2%AAs%20Alpine%20Lodge",
+          "apple": "https://maps.apple.com/?q=Shotski%C2%AAs%20Alpine%20Lodge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/give-until-gone-for-one-a213.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-handel-messiah-6a4121",
+        "eid": "handel-messiah-7df2",
+        "track": "music",
+        "category": "",
+        "name": "Handel Messiah",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/handel-messiah-7df2.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-hawthorn-feat-special-guest-bo-a8c981",
+        "eid": "hawthorn-feat-special-gu-8f94",
+        "track": "music",
+        "category": "",
+        "name": "Hawthorn Feat. Special Guest + Bonaparte Lounge DJ Collective",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Hawthorn",
+        "address": "46 Geary St, San Francisco, CA 94108",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free-$324.02",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/hawthorn-feat-special-guest-bonaparte-lounge-dj-collective-tickets-2005217493502"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108",
+          "apple": "https://maps.apple.com/?q=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198473027%2F106679522699%2F1%2Foriginal.20261122-063503?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=941ace5fdd5dac0f0639da838d54e4a0",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-in-the-garden-joel-conway-trev-c74c0a",
+        "eid": "in-the-garden-joel-conwa-bc47",
+        "track": "music",
+        "category": "",
+        "name": "In The Garden: Joel Conway, Trev Campbell, Nitro Jen, Camillionaire, Jamal",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Mabuhay Gardens",
+        "address": "443 Broadway, San Francisco, CA 94133",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://partiful.com/e/BsAgnb7gZraoqjZxEDgz"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=443%20Broadway%2C%20San%20Francisco%2C%20CA%2094133",
+          "apple": "https://maps.apple.com/?q=443%20Broadway%2C%20San%20Francisco%2C%20CA%2094133"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://partiful.imgix.net/external/user/TI9iZsgopp2cset4RiqQ/AOIQezPuIGSGM65WlIf66?w=1000&h=1295&fit=clip",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-love-supreme-presents-skin-con-4bf9b3",
+        "eid": "love-supreme-presents-sk-4a48",
+        "track": "music",
+        "category": "",
+        "name": "Love Supreme presents 'Skin Contact'",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "",
+        "venue": "Arcana",
+        "address": "2512 Mission St, San Francisco",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593404"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2512%20Mission%20St%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=2512%20Mission%20St%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Travie Bobbito",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-majitope-4-hour-bday-set-e23a9b",
+        "eid": "majitope-4-hour-bday-set-f344",
+        "track": "music",
+        "category": "",
+        "name": "Majitope 4 Hour Bday Set",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "Vinyl Dreams",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/majitope_music/p/DgLpCdNS851/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Vinyl%20Dreams",
+          "apple": "https://maps.apple.com/?q=Vinyl%20Dreams"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/majitope-4-hour-bday-set-f344.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-tommy-fleece-reserv-f42b65",
+        "eid": "tommy-fleece-reserv-03ef",
+        "track": "music",
+        "category": "",
+        "name": "Tommy Fleece + Reserv",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Brick & Mortar Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketweb.com/event/tommy-fleece-reserv-brick-and-mortar-music-hall-tickets/14307074?REFERRAL_ID=twfb"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Brick%20%26%20Mortar%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Brick%20%26%20Mortar%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-11-30/tommy-fleece-reserv-03ef.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-deck-the-hall-holiday-concert-0a63a3",
+        "eid": "deck-the-hall-holiday-co-13a4",
+        "track": "music",
+        "category": "",
+        "name": "Deck the Hall Holiday Concert",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "15:30",
+        "start": "15:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-holiday-brass-72282d",
+        "eid": "holiday-brass-0cab",
+        "track": "music",
+        "category": "",
+        "name": "Holiday Brass",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-sindustry-sundays-w-will-be-an-a8289c",
+        "eid": "sindustry-sundays-w-will-8246",
+        "track": "music",
+        "category": "",
+        "name": "Sindustry Sundays w/ Will Be and Jeff Straw",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Butter",
+        "address": "354 11th St, San Francisco, CA, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://partiful.com/e/Xtp4JO0vZ7heqFSvFpwR",
+          "https://ra.co/events/2593222"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=354%2011th%20St%2C%20San%20Francisco%2C%20CA%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=354%2011th%20St%2C%20San%20Francisco%2C%20CA%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/daec23224327030ed01b3ec74cd73aac189cf646.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jeff Straw",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
@@ -5778,7 +7179,7 @@
         "start": "18:00",
         "end": "20:00",
         "area": "San Francisco",
-        "venue": "Martin Luther King Pool, 5701 3rd St",
+        "venue": "Martin Luther King Pool, 5701 3rd St (At Carroll Ave, near Candlestick Park)",
         "address": "5701 3rd St (At Carroll Ave, near Candlestick Park), San Francisco, CA",
         "why": "Try a low-contact, fast-paced aquatic team sport with coaching and gear provided.",
         "summary": "A beginners' underwater hockey session at Martin Luther King Pool where trained coaches teach the rules and play; first game free and equipment is available if needed. The event is coed and open to all ages, swimmers encouraged to attend.",
@@ -5791,7 +7192,10 @@
           "pool"
         ],
         "sources": [
-          "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317300945/"
+          {
+            "url": "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317300945/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -6207,7 +7611,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Mission Bay",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "For live pro basketball and the arena atmosphere.",
@@ -6755,6 +8159,189 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-mission-5k-fun-run-1cce6c",
+        "eid": "mission-5k-fun-run-82ff",
+        "track": "sports",
+        "category": "",
+        "name": "Mission 5k fun run!",
+        "day": "Mon",
+        "date": "2026-11-30",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "",
+        "venue": "Fort Point Valencia",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/missionfunruns/events/316671597/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fort%20Point%20Valencia",
+          "apple": "https://maps.apple.com/?q=Fort%20Point%20Valencia"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-picklefun-in-san-francisco-98b2c9",
+        "eid": "picklefun-in-san-francis-67fd",
+        "track": "sports",
+        "category": "",
+        "name": "PickleFun in San Francisco 🥒🎾🎉🎉",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "10:30",
+        "start": "10:30",
+        "end": null,
+        "area": "",
+        "venue": "Buena Vista Park - North West Entrance, Buena Vista &, Haight St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/baypickleball/events/317608210/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Buena%20Vista%20Park%20-%20North%20West%20Entrance%2C%20Buena%20Vista%20%26%2C%20Haight%20St",
+          "apple": "https://maps.apple.com/?q=Buena%20Vista%20Park%20-%20North%20West%20Entrance%2C%20Buena%20Vista%20%26%2C%20Haight%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-49-hills-challenge-3-victorian-1b4966",
+        "eid": "49-hills-challenge-3-vic-90b9",
+        "track": "sports",
+        "category": "",
+        "name": "49 Hills Challenge #3 — Victorian Heights, Golden Gate Park & Hidden Stairways",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "12:00",
+        "start": "12:00",
+        "end": null,
+        "area": "",
+        "venue": "Meeting Location: Alamo Square, Alamo Square",
+        "address": "Alamo Square, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-urban-explorers/events/317563110/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Alamo%20Square%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Alamo%20Square%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537284059/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-the-hunger-games-13k-adventure-bf7233",
+        "eid": "the-hunger-games-13k-adv-472f",
+        "track": "sports",
+        "category": "",
+        "name": "The Hunger Games 13k Adventure Quest",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "08:00",
+        "start": "08:00",
+        "end": null,
+        "area": "",
+        "venue": "SF",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/atheon/events/317561775/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=SF",
+          "apple": "https://maps.apple.com/?q=SF"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-mission-peak-loop-trail-hiking-683095",
+        "eid": "mission-peak-loop-trail-eef6",
+        "track": "sports",
+        "category": "",
+        "name": "Mission Peak Loop Trail Hiking",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "Safeway, 2020 Market St, San Francisco, CA 94114, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.meetup.com/sunday-hike-san-francisco/events/317425699/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Safeway%2C%202020%20Market%20St%2C%20San%20Francisco%2C%20CA%2094114%2C%20USA",
+          "apple": "https://maps.apple.com/?q=Safeway%2C%202020%20Market%20St%2C%20San%20Francisco%2C%20CA%2094114%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
