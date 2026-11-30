@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-30",
   "tracks": {
     "music": [
       {
@@ -437,7 +437,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "North Beach",
+        "area": "San Francisco",
         "venue": "Bimbo's 365 Club",
         "address": "",
         "why": "An intimate, confessional-pop night in one of SF's classic North Beach theaters.",
@@ -645,11 +645,11 @@
         "name": "Makeout Reef, Lovers Peak",
         "day": "Tue",
         "date": "2026-12-08",
-        "time": "19:30",
+        "time": "20:30",
         "start": "19:30",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A pairing of gritty, California‑styled indie with cinematic, post‑punk‑tinged live energy.",
         "summary": "Makeout Reef brings a gritty, California‑inflected indie/alternative sound that blends dirty, early‑2000s NYC‑style guitar riffs, ’90s alt influences and moody, coming‑of‑age lyricism. Lovers Peak leans on post‑punk revival, dreamy indie rock and early‑80s new wave for cinematic, lively live performances.",
@@ -661,7 +661,10 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/8/makeout-reef-lovers-peak-tickets",
-          "https://www.bottomofthehill.com/calendar.html"
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1459,7 +1462,7 @@
         "start": "20:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "Experience Bay Area hip-hop up close in an intimate live-music club.",
         "summary": "Andre Nickatina plays Bottom Of The Hill in San Francisco on December 11, 2026 at 8:00 PM.",
@@ -1471,7 +1474,11 @@
           "club"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/11/andre-nickatina-tickets"
+          "https://dothebay.com/events/2026/12/11/andre-nickatina-tickets",
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1482,7 +1489,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/andre-nickatina-7026.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -2438,7 +2445,10 @@
         ],
         "sources": [
           "https://edmtrain.com/tours/daniel-bell-4485",
-          "https://ra.co/events/2584473"
+          {
+            "url": "https://ra.co/events/2584473",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2584473"
@@ -2732,11 +2742,11 @@
         "name": "Hot Lunch, Drunk Horse, Hightower",
         "day": "Sat",
         "date": "2026-12-12",
-        "time": "20:00",
+        "time": "20:30",
         "start": "20:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "Builds from guitar-driven openers into a loud, wah-fuzz skate-punk finale.",
         "summary": "A three-band bill featuring Hightower's guitar-driven rock, Drunk Horse's hip-moving, groove-forward Oakland rock, and Hot Lunch's loud, weird punk'n'roll — a brown-acid skate-rock sound laced with wah-fuzz proto-metal.",
@@ -2747,7 +2757,11 @@
           "bands"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/12/hot-lunch-drunk-horse-hightower-tickets"
+          "https://dothebay.com/events/2026/12/12/hot-lunch-drunk-horse-hightower-tickets",
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2919,7 +2933,10 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/12/majorcrrush-tickets",
-          "https://ra.co/events/2578753",
+          {
+            "url": "https://ra.co/events/2578753",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/majorcrrush-550964"
         ],
         "tickets": [
@@ -3424,11 +3441,21 @@
           "live"
         ],
         "sources": [
-          "https://www.tixr.com/groups/midwaysf/events/svdden-death-203560",
-          "https://edmtrain.com/san-francisco-ca/svdden-death-samplifire-529769",
+          {
+            "url": "https://www.tixr.com/groups/midwaysf/events/svdden-death-203560",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/svdden-death-samplifire-529769",
+            "hidden": true
+          },
           "https://ra.co/events/2579945",
           {
             "url": "https://www.tixr.com/groups/midwaysf/events/palette-presents-neon-christmas-212189",
+            "hidden": true
+          },
+          {
+            "url": "https://themidwaysf.com/events",
             "hidden": true
           }
         ],
@@ -3498,7 +3525,14 @@
             "url": "https://www.halcyonsf.com/",
             "hidden": true
           },
-          "https://ra.co/events/2571291"
+          {
+            "url": "https://ra.co/events/2571291",
+            "hidden": true
+          },
+          {
+            "url": "https://www.halcyon-sf.com/",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/yoqgaa-t78-12th-dec-halcyon-sf-san-francisco-tickets",
@@ -3534,7 +3568,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Castro",
+        "area": "San Francisco",
         "venue": "The Castro",
         "address": "",
         "why": "A focus on tight three-part harmonies born from viral stairwell recordings distinguishes this vocal-driven set.",
@@ -3560,7 +3594,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/tiny-habits-8000.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -3669,7 +3703,7 @@
         "start": "20:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A festive, dance-focused holiday bill that blends pop, rock and indie.",
         "summary": "A holiday-themed “Merry Mex-mas” dance show featuring El Vez & the Centuries alongside Rip Room and Sid Presley, serving up a mix of pop, rock and indie meant for dancing.",
@@ -3682,7 +3716,11 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/13/el-vez-the-centuries-rip-room-tickets",
-          "https://www.bottomofthehill.com/20261213.html"
+          "https://www.bottomofthehill.com/20261213.html",
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3692,7 +3730,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/el-vez-the-centuries-rip-7c41.jpg",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/el-vez-the-centuries-rip-1d32.jpg",
         "image_generated": true,
         "popularity": 0,
         "enriched": 2,
@@ -3955,7 +3993,8 @@
           "concert"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/13/matt-hansen-tickets"
+          "https://dothebay.com/events/2026/12/13/matt-hansen-tickets",
+          "https://wl.seetickets.us/event/matt-hansen/692696?afflky=GreatAmericanMusicHall"
         ],
         "tickets": [
           "https://wl.seetickets.us/event/matt-hansen/692696?afflky=GreatAmericanMusicHall"
@@ -4031,7 +4070,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Western Addition",
+        "area": "San Francisco",
         "venue": "The Independent",
         "address": "",
         "why": "A 35th‑anniversary celebration highlighting the band’s career-spanning, guitar-heavy shoegaze/alt‑rock sound.",
@@ -4256,7 +4295,10 @@
           "all-ages"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/7/whitechapel-chelsea-grinthe-acacia-strainnetherwalker-tickets"
+          {
+            "url": "https://dothebay.com/events/2026/12/7/whitechapel-chelsea-grinthe-acacia-strainnetherwalker-tickets",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -4325,7 +4367,7 @@
         "start": "19:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A direct pairing of hooky emo songwriting with fuzz-drenched, wall-of-guitar alt rock.",
         "summary": "Mom Jeans brings their \"sad bangers\"—earnest, hooky emo tunes to sing along to—while Happy Diving supplies wall-of-guitar, fuzzy alt-rock.",
@@ -4410,7 +4452,7 @@
         "start": "19:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom Of The Hill",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A two-act pairing that matches singalong emo anthems with dense, fuzz-driven indie rock.",
         "summary": "Mom Jeans serve up emo-leaning “sad bangers” built for crooning along, while Happy Diving follows with a wall-of-guitar, fuzzy indie-rock onslaught.",
@@ -4451,7 +4493,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Public Works",
         "address": "",
         "why": "Blends burlesque, circus and audience-judged rap/slam battles into one chaotic holiday spectacle.",
@@ -4520,11 +4562,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/babe-3814.jpg",
+        "image": "https://images.ra.co/b8e9451a827564c9fdbc1b2b94b21b46041185cd.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Untoppable",
+            "instagram": null
+          },
+          {
+            "name": "ZZ (4)",
+            "instagram": null
+          },
+          {
+            "name": "DJ Trevs",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-club-music-s-dot-ecto-miles-co-b60ec0",
@@ -4543,7 +4599,7 @@
         "why": "All-club-music format with continuous DJ sets throughout the night.",
         "summary": "Club Music at Underground showcases S.Dot with local support from Ecto, Miles Cobb and Two Seven — DJs spinning club-focused electronic and dance sets all night long.",
         "promoter": "",
-        "price": "$10",
+        "price": "10",
         "tags": [
           "dj",
           "electronic",
@@ -4566,11 +4622,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/club-music-s-dot-ecto-mi-cc9f.jpg",
+        "image": "https://images.ra.co/6176acf486b43697ef0961bbcfee284ac05182dc.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "SDOT MUSIC",
+            "instagram": null
+          },
+          {
+            "name": "ECTO (SF)",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-heated-rivalry-rave-e1e891",
@@ -4713,7 +4779,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/underground-sessions-buk-653a.jpg",
+        "image": "https://partiful.imgix.net/external/user/pNTzNIDcewVhlAQVpxAkwlDop0P2/YfF9kXmlhV3aE0HqFPAnU?w=1000&h=1546&fit=clip",
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
@@ -4820,7 +4886,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Monterey",
+        "area": "San Francisco",
         "venue": "Golden State Theatre",
         "address": "",
         "why": "An unhurried, communal set that puts perfectly matched dual vocals front and center.",
@@ -4844,7 +4910,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/lucius-1d68.jpg",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/lucius-4001.jpg",
         "image_generated": true,
         "popularity": 0,
         "enriched": 2,
@@ -4892,7 +4958,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "nina sol",
+            "instagram": null
+          },
+          {
+            "name": "Charles Hawthorne",
+            "instagram": null
+          },
+          {
+            "name": "FINISHHER",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-pura-saturdays-49fa42",
@@ -5156,6 +5236,768 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-interzone-darkwave-rococo-nigh-4cfe66",
+        "eid": "interzone-darkwave-rococ-3a49",
+        "track": "music",
+        "category": "",
+        "name": "INTERZONE: Darkwave & ROCOCO Night",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596199"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-welcome-trans-friends-saudade-15a5a7",
+        "eid": "welcome-trans-friends-sa-5dc2",
+        "track": "music",
+        "category": "",
+        "name": "Welcome Trans Friends: Saudade, Lo Control",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The STUD",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/lo.control/p/DgJc7WGyaoJ/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20STUD%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20STUD%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-a-drag-queen-christmas-aa78fb",
+        "eid": "a-drag-queen-christmas-d79d",
+        "track": "music",
+        "category": "",
+        "name": "A Drag Queen Christmas",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Channel 24",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/9/a-drag-queen-christmas-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Channel%2024%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Channel%2024%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-david-harness-ghenji-giovanni-3bc6c4",
+        "eid": "david-harness-ghenji-gio-d834",
+        "track": "music",
+        "category": "",
+        "name": "David Harness, Ghenji, Giovanni Sainz",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/strut_sf_/p/DgIva36hQAO/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-strut-sf-and-f8-present-david-54d02a",
+        "eid": "strut-sf-and-f8-present-5769",
+        "track": "music",
+        "category": "",
+        "name": "Strut SF and F8 present David Harness",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593752"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-tradworms-spring-trio-fugitive-32e7ba",
+        "eid": "tradworms-spring-trio-fu-03db",
+        "track": "music",
+        "category": "",
+        "name": "Tradworms, Spring Trio, Fugitive Gods, mit Darm",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Peacock Lounge",
+        "address": "552 Haight Street",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.facebook.com/events/1563893432164837/",
+          "https://ra.co/events/2592223"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=552%20Haight%20Street",
+          "apple": "https://maps.apple.com/?q=552%20Haight%20Street"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/5f662c1700a6155736ad3cbe71ef618fa72d4684.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-apache-goma-b2b-joseph-mitchel-9549f3",
+        "eid": "apache-goma-b2b-joseph-m-e818",
+        "track": "music",
+        "category": "",
+        "name": "Apache,, Goma b2b Joseph Mitchelle, Ben Rubin b2b Nightwing",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Madarae",
+        "address": "46 Minna St, San Francisco, CA 94105, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/f/fcdb4?t=19hz",
+          "https://ra.co/events/2592141"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/70dfc0ecc4a05f7efd38f224948fbc8453b9c457.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Apache",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-bad-bunny-night-7a9138",
+        "eid": "bad-bunny-night-8403",
+        "track": "music",
+        "category": "",
+        "name": "Bad Bunny Night",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "DNA Lounge",
+        "address": "375 Eleventh Street, San Francisco, CA 94103, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596059"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=375%20Eleventh%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/e7115bd061730b024b3a330eba632e8f45afe60f.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-breaks-n-bass-vol-3-b8ee0b",
+        "eid": "breaks-n-bass-vol-3-d805",
+        "track": "music",
+        "category": "",
+        "name": "Breaks 'n Bass Vol 3",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Club Waziema",
+        "address": "543 Divisadero St, San Francisco, CA 94117",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "8",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596422"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=543%20Divisadero%20St%2C%20San%20Francisco%2C%20CA%2094117",
+          "apple": "https://maps.apple.com/?q=543%20Divisadero%20St%2C%20San%20Francisco%2C%20CA%2094117"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-dr-seuss-s-how-the-grinch-stol-1dd470",
+        "eid": "dr-seuss-s-how-the-grinc-fbbf",
+        "track": "music",
+        "category": "",
+        "name": "Dr. Seuss's How the Grinch Stole Christmas—Film with Live Orchestra",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/dr-seuss-s-how-the-grinc-fbbf.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-dykeabolical-61c84f",
+        "eid": "dykeabolical-c2dc",
+        "track": "music",
+        "category": "",
+        "name": "DYKEABOLICAL",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "There/There",
+        "address": "468 25th Street, Oakland, CA 94612, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$5",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2595891"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=468%2025th%20Street%2C%20Oakland%2C%20CA%2094612%2C%20USA",
+          "apple": "https://maps.apple.com/?q=468%2025th%20Street%2C%20Oakland%2C%20CA%2094612%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/2d895887406bcb5e39748539251d9ab0231bc69d.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "BOYPRINCESS",
+            "instagram": null
+          },
+          {
+            "name": "DJ Ari B",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-cleopard2000-fauna-dogtooth-ca-772d3c",
+        "eid": "cleopard2000-fauna-dogto-dab1",
+        "track": "music",
+        "category": "",
+        "name": "Cleopard2000, Fauna, Dogtooth, Caspii, Ela Mental",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Basement",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2585408",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Basement%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Basement%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/cleopard2000-fauna-dogto-dab1.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-dr-seuss-s-how-the-grinch-stol-997557",
+        "eid": "dr-seuss-s-how-the-grinc-a6ac",
+        "track": "music",
+        "category": "",
+        "name": "Dr. Seuss's How the Grinch Stole Christmas—Film with Live Orchestra",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/dr-seuss-s-how-the-grinc-a6ac.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-intro-to-music-production-with-0dad38",
+        "eid": "intro-to-music-productio-6208",
+        "track": "music",
+        "category": "",
+        "name": "Intro to Music Production with Tripleset",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "15:30",
+        "start": "15:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "IO Music Academy SF",
+        "address": "430 Main Street, San Francisco, CA 91405, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2580635"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=430%20Main%20Street%2C%20San%20Francisco%2C%20CA%2091405%2C%20USA",
+          "apple": "https://maps.apple.com/?q=430%20Main%20Street%2C%20San%20Francisco%2C%20CA%2091405%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/dd129e70034fd5c9d1b3fafd55cace9b7f4d6ce3.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tripleset",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-nightcore-before-christmas-9ar-6a7275",
+        "eid": "nightcore-before-christm-a3ea",
+        "track": "music",
+        "category": "",
+        "name": "Nightcore Before Christmas: 9aradox, Czadokan, Mandi Darkling, Tigress, Luromi, Gentle Sobriety",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/nightcore-before-christmas"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-out-of-office-kowta-path2-reia-9f2232",
+        "eid": "out-of-office-kowta-path-8a4f",
+        "track": "music",
+        "category": "",
+        "name": "Out Of Office: Kowta, Path2, Reia, Out Of Spoons, iggy",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Danzhaus",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/thematicent/p/Df72RLXSx2J/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Danzhaus%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Danzhaus%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-prime-naughty-or-nice-1911f0",
+        "eid": "prime-naughty-or-nice-e279",
+        "track": "music",
+        "category": "",
+        "name": "PRIME - Naughty or Nice!",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Club Six",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/d/ca--san-francisco/events/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Club%20Six%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Club%20Six%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-a-merry-achi-christmas-62a2cc",
+        "eid": "a-merry-achi-christmas-9620",
+        "track": "music",
+        "category": "",
+        "name": "A Merry-Achi Christmas",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-akriza-df9b23",
+        "eid": "akriza-c8be",
+        "track": "music",
+        "category": "",
+        "name": "Akriza",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "San Francisco",
+        "venue": "554 Fillmore St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/tours/akriza-24270"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=554%20Fillmore%20St%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=554%20Fillmore%20St%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-peter-and-the-wolf-5575d2",
+        "eid": "peter-and-the-wolf-2cb2",
+        "track": "music",
+        "category": "",
+        "name": "Peter and the Wolf",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Davies Symphony Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfsymphony.org/Calendar",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Davies%20Symphony%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Davies%20Symphony%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -5955,6 +6797,150 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-sf-glow-c483f7",
+        "eid": "sf-glow-35f9",
+        "track": "sports",
+        "category": "",
+        "name": "SF Glow",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "17:30",
+        "start": "17:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Ferry Building",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/the-sweeps-hiking-group/events/317582278/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Ferry%20Building%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Ferry%20Building%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-5th-annual-sf-holiday-lights-r-702c76",
+        "eid": "5th-annual-sf-holiday-li-a5a6",
+        "track": "sports",
+        "category": "",
+        "name": "5th Annual SF Holiday Lights Ride! ˜10 miles (Ride #124)",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "17:15",
+        "start": "17:15",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "SF Civic Center Plaza",
+        "address": "100 Larkin Street, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/eastbay-bike-and-music/events/317624802/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=100%20Larkin%20Street%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=100%20Larkin%20Street%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537343208/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-the-dune-10k-adventure-quest-7ec478",
+        "eid": "the-dune-10k-adventure-q-614e",
+        "track": "sports",
+        "category": "",
+        "name": "The Dune 10k Adventure Quest",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "08:00",
+        "start": "08:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "SF",
+        "address": "Ocean Beach, San Francisco, CA, USA, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/atheon/events/317600638/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Ocean%20Beach%2C%20San%20Francisco%2C%20CA%2C%20USA%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Ocean%20Beach%2C%20San%20Francisco%2C%20CA%2C%20USA%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537315868/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-sundays-pick-up-soccer-in-mari-21af75",
+        "eid": "sundays-pick-up-soccer-i-d541",
+        "track": "sports",
+        "category": "",
+        "name": "Sundays Pick-Up Soccer in Marina Green",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Marina Green",
+        "address": "San Francisco, CA 94123, USA, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/meetup-group-ghfhwufc/events/317555734/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%2C%20CA%2094123%2C%20USA%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=San%20Francisco%2C%20CA%2094123%2C%20USA%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/536327267/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
