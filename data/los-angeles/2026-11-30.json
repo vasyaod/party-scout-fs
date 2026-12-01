@@ -9572,21 +9572,26 @@
         "id": "2026-11-30-music-twin-shadow-the-birthdays-wynn-5086da",
         "eid": "twin-shadow-the-birthday-19a3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Twin Shadow, The Birthdays, Wynne Bennett (DJ)",
         "day": "Thu",
         "date": "2026-12-03",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "Highland Park",
         "venue": "104 N. Ave 56 (Los Angeles)",
         "address": "",
-        "why": "",
+        "why": "A mixed live-and-DJ bill blending synth-driven indie pop with dance-friendly DJ selections.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$39",
+        "tags": [
+          "indie",
+          "synth-pop",
+          "dj",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
@@ -9602,37 +9607,46 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/twin-shadow-the-birthday-19a3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-11-30-music-au-ra-5cf1e1",
         "eid": "au-ra-3f29",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Au/Ra",
         "day": "Fri",
         "date": "2026-12-04",
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "West Hollywood",
         "venue": "The Roxy Theatre (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare chance to catch an international pop act in a classic 500-capacity Sunset Strip room instead of an arena.",
+        "summary": "Au/Ra, the London-born singer behind the dark-pop hit \"Panic Attack\", plays an intimate 9pm headline show at The Roxy on the Sunset Strip.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30+",
+        "tags": [
+          "live",
+          "ticketed",
+          "indoor",
+          "live-music",
+          "pop",
+          "concert",
+          "sunset-strip"
+        ],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           },
-          "https://www.axs.com/events/1455598/au-ra-tickets?cid=afffboea"
+          "https://www.axs.com/events/1455598/au-ra-tickets?cid=afffboea",
+          "https://app.discotech.me/events/38209502-aura-at-the-roxy-theatre"
         ],
         "tickets": [],
         "maps": {
@@ -9642,17 +9656,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/au-ra-3f29.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-11-30-music-grabbitz-360-mammoth-park-prep-e10184",
         "eid": "grabbitz-360-mammoth-par-3c79",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Grabbitz 360 Mammoth Park Preparty",
         "day": "Fri",
         "date": "2026-12-04",
@@ -9662,11 +9676,17 @@
         "area": "Los Angeles",
         "venue": "Exchange (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Grabbitz’s rare singer‑producer, in‑the‑round 360° bass performance.",
+        "summary": "A preparty built around Grabbitz’s 360° set — heavy bass music that blends his haunting, singer‑songwriter vocals and multi‑instrumental arrangements with aggressive electronic drops, marrying alternative‑rock influences and dubstep‑era production.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10–$70",
+        "tags": [
+          "bass",
+          "electronic",
+          "dj",
+          "live",
+          "vocals"
+        ],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
@@ -9676,7 +9696,9 @@
           "https://edmtrain.com/los-angeles-ca",
           "https://edmtrain.com/tours/grabbitz-1560"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/exchangela/events/grabbitz-360-mammoth-park-preparty-215748"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Exchange%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=Exchange%20%28Los%20Angeles%29"
@@ -9687,7 +9709,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/grabbitz-360-mammoth-par-3c79.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -12189,18 +12211,20 @@
         "time": "16:00",
         "start": "16:00",
         "end": "20:00",
-        "area": "Los Angeles",
+        "area": "Los Feliz",
         "venue": "Griffith-Riverside Park, 3401 Riverside Dr",
         "address": "3401 Riverside Dr, Los Angeles, CA",
-        "why": "Organizers balance teams for steady, competitive 6x6 evening games on a lighted outdoor court.",
-        "summary": "Casual Thursday evening pickup volleyball on a lighted outdoor field near the Los Feliz entrance to Griffith Park; the host runs 2 nets and balances teams, aiming for 6x6 play (sometimes 5x5 or 4x4) and generally steering less-experienced players toward weekend sessions.",
+        "why": "Casual drop-in games outdoors by the park, right after work.",
+        "summary": "Weeknight pickup volleyball from 4 to 8 PM at the new NoHo Volleyball spot across from Griffith Park's Los Feliz entrance.",
         "promoter": "NoHo Volleyball",
-        "price": "",
+        "price": "Free",
         "tags": [
           "volleyball",
           "outdoor",
           "pickup",
-          "sports"
+          "sports",
+          "outdoors",
+          "Griffith Park"
         ],
         "sources": [
           "https://www.meetup.com/nohovolleyball/events/317633581/"
@@ -12223,21 +12247,26 @@
         "id": "2026-11-30-sports-urban-stair-hike-in-eagle-rock-d38442",
         "eid": "urban-stair-hike-in-eagl-0c53",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Urban Stair Hike in Eagle Rock/Pasadena, Level: Moderate+",
         "day": "Thu",
         "date": "2026-12-03",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "Los Angeles",
+        "end": "20:00",
+        "area": "Eagle Rock",
         "venue": "The Habit Burger Grill, 7307 N Figueroa St",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "7307 N Figueroa St, Los Angeles, CA",
+        "why": "Combines a vigorous stair workout with socializing to meet new people.",
+        "summary": "A community urban stair hike — a group workout and social walk for meeting new people while tackling city stairways in the upscale San Rafael area of Pasadena.",
         "promoter": "Los Angeles Hiking Group",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "fitness",
+          "outdoor",
+          "walking",
+          "social"
+        ],
         "sources": [
           "https://www.meetup.com/los-angeles-hiking-group/events/317609793/"
         ],
@@ -12249,31 +12278,38 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/urban-stair-hike-in-eagl-0c53.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-11-30-sports-friday-pickleball-social-5fa21d",
         "eid": "friday-pickleball-social-8383",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Friday Pickleball + Social",
         "day": "Fri",
         "date": "2026-12-04",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "Los Angeles",
+        "end": "21:00",
+        "area": "Westwood",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
+        "why": "An easy, social Friday-night way to play pickleball and meet people on the Westside.",
+        "summary": "Open-play pickleball on dedicated courts at Westwood Tennis Courts, 7–9 PM, hosted by Dinks & Drinks Pickleball Club. All skill levels welcome.",
         "promoter": "Dinks & Drinks Pickleball Club ®",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "sports",
+          "outdoor",
+          "social",
+          "community",
+          "pickleball",
+          "westwood"
+        ],
         "sources": [
           "https://www.meetup.com/dinksanddrinksclub/events/317620675/"
         ],
@@ -12285,10 +12321,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/friday-pickleball-social-8383.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
