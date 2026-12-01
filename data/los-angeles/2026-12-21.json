@@ -990,19 +990,24 @@
         "date": "2026-12-27",
         "time": "8:00 PM",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "The Redwood Bar And Grill",
         "address": "316 W. 2nd Street, Los Angeles, CA  90012",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$10",
-        "tags": [],
+        "tags": [
+          "nightlife",
+          "bar"
+        ],
         "sources": [
           "https://ra.co/events/2596491"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2596491"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%20W.%202nd%20Street%2C%20Los%20Angeles%2C%20CA%20%2090012",
           "apple": "https://maps.apple.com/?q=316%20W.%202nd%20Street%2C%20Los%20Angeles%2C%20CA%20%2090012"
@@ -1013,28 +1018,34 @@
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-21/compra-y-venta-9080.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-21-music-cory-henry-presents-the-gospel-e81d8d",
         "eid": "cory-henry-presents-the-1abc",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Cory Henry Presents: The Gospel Brunch Experience",
         "day": "Sun",
         "date": "2026-12-27",
         "time": "11:30 AM",
         "start": "11:30",
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Brunch-style gospel format that spotlights keyboard-driven funk and soulful worship energy.",
+        "summary": "A brunch-format live show led by Grammy-winning keyboardist Cory Henry that blends gospel, funk and soul, showcasing his virtuosic keyboard work and spirited, soulful performances.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "gospel",
+          "brunch",
+          "funk",
+          "soul",
+          "live"
+        ],
         "sources": [
           "https://www.bluenotejazz.com/la/tm-event/cory-henry-presents-the-gospel-brunch-experience-8/"
         ],
@@ -1049,7 +1060,7 @@
         "image": "https://i.ticketweb.com/i/00/13/12/99/24_Original.jpg?v=4",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
