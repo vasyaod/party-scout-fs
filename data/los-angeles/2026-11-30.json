@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "tracks": {
     "music": [
       {
@@ -599,7 +599,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Roza Terenzi"
+          },
+          {
+            "name": "Dj Warning"
+          },
+          {
+            "name": "James Axon"
+          },
+          {
+            "name": "OZA"
+          }
+        ]
       },
       {
         "id": "2026-11-30-music-valentino-khan-48b79a",
@@ -990,6 +1004,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2578827",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -1503,7 +1521,11 @@
           "dance"
         ],
         "sources": [
-          "https://ra.co/events/2576226"
+          "https://ra.co/events/2576226",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2576226"
@@ -1797,7 +1819,11 @@
         ],
         "sources": [
           "https://tickets.dubmeeting.com/events/dubsirenhifi/2509214",
-          "https://ra.co/events/2575803"
+          "https://ra.co/events/2575803",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2575803"
@@ -2031,7 +2057,11 @@
           "late-night"
         ],
         "sources": [
-          "https://ra.co/events/2577565"
+          "https://ra.co/events/2577565",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2577565"
@@ -2515,7 +2545,7 @@
         "why": "To connect with music-industry peers and learn about promotion opportunities.",
         "summary": "RA UNLOCKED Promoters x 6AM Group (free promoter program) takes place at Agora Records on December 5, 2026, starting at 11:00.",
         "promoter": "",
-        "price": "Free",
+        "price": "0",
         "tags": [
           "free",
           "industry",
@@ -3002,7 +3032,7 @@
         "why": "For an all-night downtown dance party and late hours.",
         "summary": "bodyshop is a late-night event on December 4, 2026, scheduled for 11:00 PM–6:00 AM in DTLA with the venue listed as TBA.",
         "promoter": "",
-        "price": "$35-50",
+        "price": "50",
         "tags": [
           "nightclub",
           "dj",
@@ -3011,6 +3041,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2583128",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -3162,7 +3196,11 @@
           "https://app.discotech.me/events/38270453-minty-boi-presents-boy2000-in-los-angeles-at-el-cid",
           "https://edmtrain.com/tours/boy-2000-118971",
           "https://edmtrain.com/los-angeles-ca",
-          "https://dice.fm/event/3obp2g-minty-boi-presents-boy2000-with-lamorn-3rd-dec-el-cid-los-angeles-tickets"
+          "https://dice.fm/event/3obp2g-minty-boi-presents-boy2000-with-lamorn-3rd-dec-el-cid-los-angeles-tickets",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://link.dice.fm/hbebee44f864?pid=e021de49"
@@ -3635,7 +3673,7 @@
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "Catch One",
-        "address": "",
+        "address": "4067 Pico Blvd, Los Angeles, CA 90019",
         "why": "A furry-themed, genre-mixing rave platform that spotlights hard-dance, breakcore and hyperpop-influenced sets.",
         "summary": "Ravefurrest is a touring, furry-focused hard-dance rave series that brings high-energy sets across hardcore, hard techno, breakcore and hyperpop-leaning dance styles, with an emphasis on costume-driven community and intense dancefloor energy.",
         "promoter": "",
@@ -3650,7 +3688,11 @@
         "sources": [
           "https://edmtrain.com/los-angeles-ca/ravefurrest-x-impact-los-angeles-553463",
           "https://edmtrain.com/los-angeles-ca",
-          "https://dice.fm/event/693xo7-ravefurrest-x-impact-los-angeles-5th-dec-catch-one-los-angeles-tickets?lng=en-US"
+          "https://dice.fm/event/693xo7-ravefurrest-x-impact-los-angeles-5th-dec-catch-one-los-angeles-tickets?lng=en-US",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3683,7 +3725,7 @@
         "why": "A rare triple LA debut pairing a Dutch experimental techno force with Earthdog's rising NYC minimal/dubby sound.",
         "summary": "Canary Sound Werk and Earthdog Records bring Woody92, djfix, and jek for a triple LA debut, with Woody92 delivering otherworldly, texture-engulfing, psychoactive techno and djfix and jek offering minimal, dubby, progressive, trancey and tech-leaning DJ/production sets designed for non-stop dancing. The exact venue will be revealed closer to the date.",
         "promoter": "",
-        "price": "$15 / 25 / 30 / 35",
+        "price": "15 / 25 / 30 / 35",
         "tags": [
           "techno",
           "minimal",
@@ -3693,7 +3735,14 @@
           "experimental"
         ],
         "sources": [
-          "https://ra.co/events/2586932"
+          {
+            "url": "https://ra.co/events/2586932",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2586932"
@@ -3742,7 +3791,7 @@
         "why": "A celebrated NYC party launching its first West Coast edition with four DJs making their debut on the night’s roster.",
         "summary": "The New York monthly party heads west for its Los Angeles debut with an all‑star four‑DJ takeover—HEIDI LAWDEN, MEZ MONTY and NED & JEREMY (of NPR)—delivering dancefloor-focused sets in an elevated, club-style space with an inclusive, late-running vibe.",
         "promoter": "",
-        "price": "$35",
+        "price": "35",
         "tags": [
           "dj",
           "dance",
@@ -3750,7 +3799,14 @@
           "inclusive"
         ],
         "sources": [
-          "https://ra.co/events/2586542"
+          {
+            "url": "https://ra.co/events/2586542",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2586542"
@@ -3795,7 +3851,7 @@
         "why": "Collector‑curated classic house played over an audiophile (Klipsch‑focused) sound setup for an intimate, home‑style dance experience.",
         "summary": "Wayne headlines another edition of the Home Party, drawing on New York’s early house dance scene and a collection of classic house records for a carefully curated, dance‑forward set. Local selectors Stacy Christine, Aiden Ramos and Dimples provide warm, hi‑fi DJ sets aimed at creating an intimate, transcendent house‑party atmosphere.",
         "promoter": "",
-        "price": "$15",
+        "price": "15",
         "tags": [
           "house",
           "dj",
@@ -3803,7 +3859,14 @@
           "intimate"
         ],
         "sources": [
-          "https://ra.co/events/2587891"
+          {
+            "url": "https://ra.co/events/2587891",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2587891"
@@ -3895,7 +3958,7 @@
         "why": "Pairs a tea-house atmosphere with a DJ-led ambient-to-techno progression.",
         "summary": "A tea-house night that shifts from ambient into driving techno, with the sound system building its way up while loose-leaf tea is served at the bar; the room stays intimate enough to sit and chat or to get up and dance. Lineups are posted to the promoter’s Instagram the day of.",
         "promoter": "",
-        "price": "Free",
+        "price": "0",
         "tags": [
           "techno",
           "dj",
@@ -3907,6 +3970,10 @@
           "https://ra.co/events/2588888",
           {
             "url": "https://buteaden.com/techno?utm_source=19hz",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -4072,11 +4139,11 @@
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "TBA - FALCON NORTH LONG BEACH",
-        "address": "",
+        "address": "2020 East Artesia Boulevard, Long Beach, CA 90805",
         "why": "A holiday-themed party that pairs festive glam with mischievous, heavy‑beat dancefloor energy.",
         "summary": "BÜFF returns to Long Beach for a holiday edition that leans into low lights, heavy beats and festive red/glitter looks, with music from the Perry Twins. The exact Long Beach venue will be revealed closer to the date.",
         "promoter": "",
-        "price": "$15",
+        "price": "15",
         "tags": [
           "dj",
           "dance",
@@ -4084,7 +4151,12 @@
           "late-night"
         ],
         "sources": [
-          "https://ra.co/events/2589038"
+          "https://ra.co/events/2589038",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.eventbrite.com/e/buff-party-long-beach-naughty-list-edition-tickets-2004503622294"
         ],
         "tickets": [
           "https://ra.co/events/2589038"
@@ -8362,7 +8434,11 @@
         ],
         "sources": [
           "https://shotgun.live/en/events/naughty-or-nice-dec-4th",
-          "https://ra.co/events/2575803"
+          "https://ra.co/events/2575803",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2575803"
@@ -8543,7 +8619,14 @@
           "inclusive"
         ],
         "sources": [
-          "https://ra.co/events/2591054"
+          {
+            "url": "https://ra.co/events/2591054",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2591054"
@@ -8592,7 +8675,7 @@
         "why": "A continuous five-hour set devoted to underground Black club music.",
         "summary": "The Hands On Your Hips crew—Sjayy, Justin Rose, and Victoria Moura—present five hours of uninterrupted underground Black club music; the exact DTLA location will be emailed to ticket holders closer to the night.",
         "promoter": "",
-        "price": "$15-20",
+        "price": "15-20",
         "tags": [
           "black-club",
           "dj",
@@ -8600,7 +8683,14 @@
           "late-night"
         ],
         "sources": [
-          "https://ra.co/events/2590677"
+          {
+            "url": "https://ra.co/events/2590677",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2590677"
@@ -8696,7 +8786,11 @@
           "dance"
         ],
         "sources": [
-          "https://www.instagram.com/twilightelcentro/p/Df5ZEQ-S9C0/"
+          "https://www.instagram.com/twilightelcentro/p/Df5ZEQ-S9C0/",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -8737,7 +8831,11 @@
           "dj"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/sexbeat-santa-ana-tickets-2004982059312"
+          "https://www.eventbrite.com/e/sexbeat-santa-ana-tickets-2004982059312",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/sexbeat-santa-ana-tickets-2004982059312"
@@ -8780,7 +8878,11 @@
           "dj"
         ],
         "sources": [
-          "https://www.instagram.com/sylknet/reel/Df0QZXvy33o/"
+          "https://www.instagram.com/sylknet/reel/Df0QZXvy33o/",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -9065,6 +9167,1295 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-be2fb2",
+        "eid": "nightshift-after-hours-163a",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Tue",
+        "date": "2026-12-01",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591126"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Lexington%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Lexington%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-ovrkast-still-striking-tour-700b25",
+        "eid": "ovrkast-still-striking-t-9711",
+        "track": "music",
+        "category": "",
+        "name": "Ovrkast - Still Striking Tour",
+        "day": "Tue",
+        "date": "2026-12-01",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Echo (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.ticketmaster.com/ovrkast-still-striking-tour-los-angeles-california-12-01-2026/event/09006537ED085900"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Echo%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-bcff27",
+        "eid": "nightshift-after-hours-b0e3",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591127"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Lexington%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Lexington%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-ritual-9306f4",
+        "eid": "ritual-500a",
+        "track": "music",
+        "category": "",
+        "name": "RITUAL",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "23:00-06:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596108"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Wh1ch House?"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-unkle-kyle-ng-of-brain-dead-he-aae232",
+        "eid": "unkle-kyle-ng-of-brain-d-acb9",
+        "track": "music",
+        "category": "",
+        "name": "Unkle, Kyle NG (of Brain Dead), Heidi Lawden and Love Fingers",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Lodge Room (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.lodgeroomhlp.com/shows/unkle-presents-unkle-sounds-north-america-tour-2026/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Lodge%20Room%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Lodge%20Room%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-befores-at-honey-s-562316",
+        "eid": "befores-at-honey-s-d87c",
+        "track": "music",
+        "category": "",
+        "name": "BEFORES at HONEY's",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Honey's at Star Love",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593309"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Honey%27s%20at%20Star%20Love",
+          "apple": "https://maps.apple.com/?q=Honey%27s%20at%20Star%20Love"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "LITANY"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-kingpins-dj-rave-god-dj-swerve-8a7772",
+        "eid": "kingpins-dj-rave-god-dj-2168",
+        "track": "music",
+        "category": "",
+        "name": "Kingpins, DJ Rave God, DJ Swerve, DJ Chlophonic, DJ Kimix",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "Los Globos (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "20-35$",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2592187"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Globos%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Los%20Globos%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Swerve"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-72bff1",
+        "eid": "nightshift-after-hours-386d",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591128"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Lexington%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Lexington%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-twin-shadow-the-birthdays-wynn-5086da",
+        "eid": "twin-shadow-the-birthday-19a3",
+        "track": "music",
+        "category": "",
+        "name": "Twin Shadow, The Birthdays, Wynne Bennett (DJ)",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "104 N. Ave 56 (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.lodgeroomhlp.com/shows/twin-shadow/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=104%20N.%20Ave%2056%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=104%20N.%20Ave%2056%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-au-ra-5cf1e1",
+        "eid": "au-ra-3f29",
+        "track": "music",
+        "category": "",
+        "name": "Au/Ra",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "9pm",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Roxy Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1455598/au-ra-tickets?cid=afffboea"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Roxy%20Theatre%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Roxy%20Theatre%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-grabbitz-360-mammoth-park-prep-e10184",
+        "eid": "grabbitz-360-mammoth-par-3c79",
+        "track": "music",
+        "category": "",
+        "name": "Grabbitz 360 Mammoth Park Preparty",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "10pm-3am",
+        "start": "22:00",
+        "end": "03:00",
+        "area": "",
+        "venue": "Exchange (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.tixr.com/groups/exchangela/events/grabbitz-360-mammoth-park-preparty-215748",
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/tours/grabbitz-1560"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Exchange%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Exchange%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/grabbitz-360-mammoth-par-3c79.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-grace-bones-presents-house-of-3de92a",
+        "eid": "grace-bones-presents-hou-b74c",
+        "track": "music",
+        "category": "",
+        "name": "Grace Bones presents House of Chic",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "16:00-17:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "TBA -  Select Fm London",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594377"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "GraceBones"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-the-hellp-08b610",
+        "eid": "the-hellp-eddf",
+        "track": "music",
+        "category": "",
+        "name": "The Hellp",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "8pm",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Fonda Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1504717/the-hellp-3rd-show-added-tickets?cid=afffboea"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fonda%20Theatre%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Fonda%20Theatre%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-kandi-crusher-f6ef2b",
+        "eid": "kandi-crusher-23c2",
+        "track": "music",
+        "category": "",
+        "name": "Kandi Crusher",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "22:00-05:00",
+        "start": "22:00",
+        "end": "05:00",
+        "area": "Los Angeles",
+        "venue": "TBA - LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "20",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2589010"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/kandi-crusher-23c2.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Enable Secret"
+          },
+          {
+            "name": "BL4ZE"
+          },
+          {
+            "name": "T3KNO"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-la-noche-de-loteria-tribal-y-c-f55a1a",
+        "eid": "la-noche-de-loteria-trib-07cb",
+        "track": "music",
+        "category": "",
+        "name": "La Noche De Loteria: Tribal Y Cumbia Rave",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "9pm-1am",
+        "start": "21:00",
+        "end": "01:00",
+        "area": "",
+        "venue": "Flyway (Pomona)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.instagram.com/p/DgBPz_9yPHm/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Flyway%20%28Pomona%29",
+          "apple": "https://maps.apple.com/?q=Flyway%20%28Pomona%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-6dacc0",
+        "eid": "nightshift-after-hours-233c",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "129 E. 3rd St, Los Angeles, Ca, 90013",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591129"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013",
+          "apple": "https://maps.apple.com/?q=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/54cf6a2431b1af34f238c70d2d0e9a395fa0a640.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-silk-road-secret-agents-discot-5b40c7",
+        "eid": "silk-road-secret-agents-1202",
+        "track": "music",
+        "category": "",
+        "name": "Silk Road Secret Agents: Discotchari & Naya Beat",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Airliner",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594173"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
+          "apple": "https://maps.apple.com/?q=The%20Airliner"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Discotchari"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-book-of-love-4927aa",
+        "eid": "book-of-love-7880",
+        "track": "music",
+        "category": "",
+        "name": "Book Of Love",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Teragram Ballroom (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.ticketmaster.com/book-of-love-los-angeles-california-12-05-2026/event/09006482E035DEED"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Teragram%20Ballroom%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Teragram%20Ballroom%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/book-of-love-7880.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-halo-x-mas-party-funday-house-a15d6b",
+        "eid": "halo-x-mas-party-funday-7368",
+        "track": "music",
+        "category": "",
+        "name": "Halo X Mas Party Funday House Sessions: Sebastian Sol, Erratik, Gamboa, Triple X, Ariel Rae b2b Diana V",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "9pm-2:30am",
+        "start": "21:00",
+        "end": "02:30",
+        "area": "",
+        "venue": "350 North Garey Avenue (Pomona)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://shotgun.live/en/events/halo-x-mas-party-funday-house-sessions"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=350%20North%20Garey%20Avenue%20%28Pomona%29",
+          "apple": "https://maps.apple.com/?q=350%20North%20Garey%20Avenue%20%28Pomona%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/halo-x-mas-party-funday-7368.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-the-hellp-216ee0",
+        "eid": "the-hellp-f049",
+        "track": "music",
+        "category": "",
+        "name": "The Hellp",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "8pm",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Fonda Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1497771/the-hellp-2nd-show-added-tickets?cid=afffboea"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fonda%20Theatre%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Fonda%20Theatre%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/the-hellp-f049.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-f54a88",
+        "eid": "nightshift-after-hours-d04d",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "129 E. 3rd St, Los Angeles, Ca, 90013",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591130"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013",
+          "apple": "https://maps.apple.com/?q=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/cf3568244e90e8c954138efb000809d4c1a74019.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-no-squares-80b6c5",
+        "eid": "no-squares-0855",
+        "track": "music",
+        "category": "",
+        "name": "NO SQUARES",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "23:00-03:30",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2593173"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "UNITYCHECK"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-psychedelic-underground-5f86a7",
+        "eid": "psychedelic-underground-ef25",
+        "track": "music",
+        "category": "",
+        "name": "Psychedelic Underground",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "10pm-6am",
+        "start": "22:00",
+        "end": "06:00",
+        "area": "",
+        "venue": "Community Berlin (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://partiful.com/e/KEdPsAcKXZLIptABPrG9"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Community%20Berlin%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Community%20Berlin%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/psychedelic-underground-ef25.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-rite-of-the-oracle-featuring-z-ae1014",
+        "eid": "rite-of-the-oracle-featu-b7f9",
+        "track": "music",
+        "category": "",
+        "name": "Rite Of The Oracle Featuring Zola Jesus / Fierra Ex Machina / Nailah Hunter",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The United Theater on Broadway (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/uk/events/1621551/rite-of-the-oracle-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20United%20Theater%20on%20Broadway%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20United%20Theater%20on%20Broadway%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/rite-of-the-oracle-featu-b7f9.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-thundercat-distracted-af-tour-a7ce73",
+        "eid": "thundercat-distracted-af-eb99",
+        "track": "music",
+        "category": "",
+        "name": "Thundercat: Distracted Af Tour",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "7pm",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Hollywood Palladium (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.ticketmaster.com/thundercat-distracted-af-tour-hollywood-california-12-05-2026/event/090064E88ABF42B0"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Hollywood%20Palladium%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Hollywood%20Palladium%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/thundercat-distracted-af-eb99.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-winter-wonderland-holiday-part-449c42",
+        "eid": "winter-wonderland-holida-abc4",
+        "track": "music",
+        "category": "",
+        "name": "Winter Wonderland Holiday Party: Allie M, Chad Aroo, Francesca Cloud, L3XI",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "7pm-2am",
+        "start": "19:00",
+        "end": "02:00",
+        "area": "",
+        "venue": "Hotel Ziggy (West Hollywood/Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hotel%20Ziggy%20%28West%20Hollywood/Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Hotel%20Ziggy%20%28West%20Hollywood/Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/winter-wonderland-holida-abc4.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-the-hellp-c463c1",
+        "eid": "the-hellp-2651",
+        "track": "music",
+        "category": "",
+        "name": "The Hellp",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "8pm",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Fonda Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1497645/the-hellp-tickets?cid=afffboea"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fonda%20Theatre%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Fonda%20Theatre%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-jesus-raved-yasmeen-buss-in-bo-84d8d5",
+        "eid": "jesus-raved-yasmeen-buss-2252",
+        "track": "music",
+        "category": "",
+        "name": "Jesus Raved: yasmeen, buss in boots",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "8pm-10pm",
+        "start": "20:00",
+        "end": "22:00",
+        "area": "",
+        "venue": "TBA Glassell Park (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$5",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2593533"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/6bed4d5da94f0e0433f7d586b430fa9b668cc88c.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-nightshift-after-hours-1e0bb8",
+        "eid": "nightshift-after-hours-76c5",
+        "track": "music",
+        "category": "",
+        "name": "Nightshift After Hours",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "",
+        "venue": "The Lexington (Los Angeles)",
+        "address": "129 E. 3rd St, Los Angeles, Ca, 90013",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://ra.co/events/2591131"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013",
+          "apple": "https://maps.apple.com/?q=129%20E.%203rd%20St%2C%20Los%20Angeles%2C%20Ca%2C%2090013"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/ad275defddaa80a8367e9372a09b8e8f6b638997.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-roa-398713",
+        "eid": "roa-ef0c",
+        "track": "music",
+        "category": "",
+        "name": "Roa",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "8pm",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "The Novo (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Novo%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Novo%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-music-sunday-sessions-la-vinyl-only-d7464d",
+        "eid": "sunday-sessions-la-vinyl-eb06",
+        "track": "music",
+        "category": "",
+        "name": "Sunday Sessions LA (Vinyl Only) Open Air",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "17:00-23:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Apotheke",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0-35",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596218"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Apotheke",
+          "apple": "https://maps.apple.com/?q=Apotheke"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Louiv"
+          },
+          {
+            "name": "Combover"
+          }
+        ]
+      },
+      {
+        "id": "2026-11-30-music-too-many-strikers-290e37",
+        "eid": "too-many-strikers-54b3",
+        "track": "music",
+        "category": "",
+        "name": "Too Many Strikers",
+        "day": "Sun",
+        "date": "2026-12-06",
+        "time": "8pm",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "The Roxy Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://www.axs.com/events/1670309/too-many-strikers-tickets?cid=afffboea"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Roxy%20Theatre%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Roxy%20Theatre%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -9084,7 +10475,7 @@
         "address": "",
         "why": "Get an evening outdoor workout and meet fellow hikers across a range of abilities.",
         "summary": "Tuesday evening conditioning hikes in Griffith Park start at 7:00 PM from the Merry Go Round Lot Two; simultaneous leader-led routes cover levels 1–6, last about two hours, and typically draw 30–60 people. Newcomers should arrive early to sign a waiver (pink waiver card issued if needed) and bring water and appropriate footwear.",
-        "promoter": "",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "hiking",
@@ -9127,7 +10518,7 @@
         "address": "",
         "why": "For a free, leveled evening trail workout led by experienced leaders.",
         "summary": "Guided evening hikes in Griffith Park starting at 7pm with simultaneous groups across difficulty levels (1–6); hikes last about two hours and are led by trained leaders. Newcomers should arrive early to sign the required waiver and obtain a pink waiver card valid through the end of 2026.",
-        "promoter": "",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "free",
@@ -9423,7 +10814,7 @@
         "address": "6333 W 3rd St, Los Angeles, CA 90036, Los Angeles, Ca",
         "why": "To meet local people and learn or play pickleball in a low-pressure, social setting.",
         "summary": "A relaxed, beginner-friendly pickleball and mingling mixer for players of all skill levels, featuring rotating partners and on-hand guides for newcomers. First-time attendees receive a free gift, and the group typically heads to a nearby spot for post-game food and drinks; exact court locations are shared with confirmed participants.",
-        "promoter": "",
+        "promoter": "LA Societal \"City of Angels\" \"Mix & Mingle!!\"",
         "price": "Free",
         "tags": [
           "sports",
@@ -9592,7 +10983,7 @@
         "address": "123 Astronaut Ellison S Onizuka Street,, Los Angeles, CA",
         "why": "To join a fast-paced, social night skate through DTLA.",
         "summary": "A weekly group skate meeting Tuesdays at 8:08pm at 2nd/San Pedro that covers about 10 miles through Downtown Los Angeles; the ride is not for beginners and regularly draws 30–50+ participants.",
-        "promoter": "",
+        "promoter": "Southern California Urban Inline/Roller Skating",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -9634,7 +11025,7 @@
         "address": "11866 La Grange Ave, Los Angeles, CA",
         "why": "Meet other queer climbers and try indoor climbing with free rentals and a discounted day pass.",
         "summary": "All-levels queer climbing meetup at Rockreation Los Angeles Sport Climbing Center on Dec 1 at 7:00 PM. Free for gym members, $15 day pass for non-members, and rentals are free for attendees.",
-        "promoter": "",
+        "promoter": "Queer Crush Climbing (LA)",
         "price": "Free",
         "tags": [
           "climbing",
@@ -9805,7 +11196,7 @@
         "address": "4400 Mount Vernon Dr Los Angeles CA 90043,, Los Angeles, CA",
         "why": "For an easy post-dinner workout in a safe, well-lit outdoor setting.",
         "summary": "A well-lit, informal evening group walk/run/jog along a 2.7-mile route at Mount Vernon Parkway near 4400 Mount Vernon Dr; the meetup keeps to a small crowd for a low-impact post-dinner stroll.",
-        "promoter": "",
+        "promoter": "Walk 4 Purpose",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -9889,7 +11280,7 @@
         "address": "",
         "why": "Get regular social game time and meet new players across skill levels with easy app-based sign-up.",
         "summary": "Co-ed pickup soccer at Playa Vista for players 18 and older, organized via the Pezo Pickup Soccer app. Games accommodate all skill levels and run in various formats (5v5, 8v8, 11v11).",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [
           "sports",
@@ -9931,7 +11322,7 @@
         "address": "12775 W Millennium Suite 4-140A, Los Angeles, CA",
         "why": "To meet and climb with other LGBTQ+ people in a welcoming, all-levels bouldering session with gear provided.",
         "summary": "An all-level queer climbing meetup (bouldering only) at Sender One Playa Vista on Dec 3 at 7:00 PM. Free for Sender One gym members; non-members can buy a $24 day pass and rentals are free for attendees.",
-        "promoter": "",
+        "promoter": "Queer Crush Climbing (LA)",
         "price": "Free",
         "tags": [
           "queer",
@@ -10107,7 +11498,7 @@
         "address": "12702 W. Bluff Creek Dr.   90094, Los Angeles, CA",
         "why": "To play competitive co‑ed pickup soccer on a maintained turf field with goalies.",
         "summary": "Weekly Saturday pickup soccer at Playa Vista Bluff Creek Soccer Field; co-ed, intermediate-to-advanced level on a new turf field with big goals and goalies. First-timer discount and package deals apply; fees cover field rental and must be paid to hold an RSVP (fees rise $1/day after 11:59pm), and no slide tackles, rough play, or arguing are allowed.",
-        "promoter": "",
+        "promoter": "Best Turf Pickup Big Goals, Goalies every Saturday & Sunday",
         "price": "Free",
         "tags": [
           "sports",
@@ -10149,7 +11540,7 @@
         "address": "12702 W. Bluff Creek Dr.   90094, Los Angeles, CA",
         "why": "For organized, competitive pickup on turf with goalies and regular rotations.",
         "summary": "Weekly Saturday pickup soccer at Playa Vista Bluff Creek Soccer Field, a co‑ed intermediate-to-advanced game on a new turf field with big goals and goalies. Organizers collect fees to cover field rental and require payment to hold RSVPs; no slide tackles or rough play allowed.",
-        "promoter": "",
+        "promoter": "Westside Soccer Best Pickup Big Goals, Goalies- Sat & Sun",
         "price": "Free",
         "tags": [
           "soccer",
@@ -10191,7 +11582,7 @@
         "address": "700 Exposition Park Dr, Los Angeles, CA",
         "why": "Casual outdoor soccer in mixed teams across skill levels — great for exercise and meeting other players.",
         "summary": "Co‑ed pickup soccer games at Exposition Park organized through the Pezo Pickup Soccer app; formats listed include 5v5, 8v8, and 11v11 with sessions across mornings, afternoons and nights for advanced to beginner players. All players must be 18 or older and should reserve a roster spot in the Pezo app.",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [
           "soccer",
@@ -10233,7 +11624,7 @@
         "address": "4395 S Leimert Blvd, Los Angeles, CA",
         "why": "Join a welcoming community ride that accommodates different fitness levels and visits less-traveled routes.",
         "summary": "A recurring group ride that meets the first Saturday morning at Leimert Plaza Park for rides of varying difficulty, exploring roads and trails across the Los Angeles area.",
-        "promoter": "",
+        "promoter": "ShannonRawls™ events",
         "price": "Free",
         "tags": [
           "cycling",
@@ -10323,7 +11714,7 @@
         "address": "1206 Cypress Avenue, Los Angeles, CA",
         "why": "Casual neighborhood run that finishes with coffee and conversation.",
         "summary": "A relaxed, social 5K out-and-back that follows neighborhood streets to the LA River path (turnaround near Spoke Coffee), run at an easy ~9–10 minute-per-mile pace and followed by optional coffee and bagels.",
-        "promoter": "",
+        "promoter": "Cypress Park / Mt. Washington Run Club",
         "price": "Free",
         "tags": [
           "running",
@@ -10365,7 +11756,7 @@
         "address": "",
         "why": "Structured, progressive training emphasizing technique and flow for all levels.",
         "summary": "",
-        "promoter": "",
+        "promoter": "PKLA -~- Parkour Los Angeles",
         "price": "Free",
         "tags": [
           "fitness",
@@ -10511,9 +11902,225 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/elysian-park-in-a-minute-e835.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-runyon-canyon-conditioning-wor-df498f",
+        "eid": "runyon-canyon-conditioni-5d81",
+        "track": "sports",
+        "category": "",
+        "name": "Runyon Canyon Conditioning Workout hike",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "Runyon Canyon North Entrance, 7317 Mulholland Drive",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Los Angeles Hiking Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317619883/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Runyon%20Canyon%20North%20Entrance%2C%207317%20Mulholland%20Drive",
+          "apple": "https://maps.apple.com/?q=Runyon%20Canyon%20North%20Entrance%2C%207317%20Mulholland%20Drive"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-wednesday-pickleball-dc191f",
+        "eid": "wednesday-pickleball-1c60",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday Pickleball",
+        "day": "Wed",
+        "date": "2026-12-02",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317602712/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd",
+          "apple": "https://maps.apple.com/?q=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-thursday-evening-new-location-10e1c2",
+        "eid": "thursday-evening-new-loc-8288",
+        "track": "sports",
+        "category": "",
+        "name": "Thursday evening, new location.   3401 Riverside Dr, LA",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "Griffith-Riverside Park, 3401 Riverside Dr",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "NoHo Volleyball",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/nohovolleyball/events/317633581/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Griffith-Riverside%20Park%2C%203401%20Riverside%20Dr",
+          "apple": "https://maps.apple.com/?q=Griffith-Riverside%20Park%2C%203401%20Riverside%20Dr"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-urban-stair-hike-in-eagle-rock-d38442",
+        "eid": "urban-stair-hike-in-eagl-0c53",
+        "track": "sports",
+        "category": "",
+        "name": "Urban Stair Hike in Eagle Rock/Pasadena, Level: Moderate+",
+        "day": "Thu",
+        "date": "2026-12-03",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "The Habit Burger Grill, 7307 N Figueroa St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Los Angeles Hiking Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317609793/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Habit%20Burger%20Grill%2C%207307%20N%20Figueroa%20St",
+          "apple": "https://maps.apple.com/?q=The%20Habit%20Burger%20Grill%2C%207307%20N%20Figueroa%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-friday-pickleball-social-5fa21d",
+        "eid": "friday-pickleball-social-8383",
+        "track": "sports",
+        "category": "",
+        "name": "Friday Pickleball + Social",
+        "day": "Fri",
+        "date": "2026-12-04",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317620675/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd",
+          "apple": "https://maps.apple.com/?q=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-11-30-sports-perfect-weather-hike-in-griffi-2028ce",
+        "eid": "perfect-weather-hike-in-03b9",
+        "track": "sports",
+        "category": "",
+        "name": "Perfect Weather Hike in Griffith Park! ☀️🙋🏻‍♀️ 🙋 🙋🏽‍♂️",
+        "day": "Sat",
+        "date": "2026-12-05",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "End of Griffith Park Blvd at Shannon Rd and Cadman Dr, 3610 Griffith Park Blvd,",
+        "address": "3610 Griffith Park Blvd, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Los Angeles Hiking Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317635479/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3610%20Griffith%20Park%20Blvd%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=3610%20Griffith%20Park%20Blvd%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/522358249/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]

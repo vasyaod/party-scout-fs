@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "tracks": {
     "music": [
       {
@@ -71,7 +71,7 @@
         "why": "A label-anniversary party from one of tech house's biggest imprints, in Framework's new warehouse-style indoor venue.",
         "summary": "Chris Lake's Black Book Records marks its 10th anniversary with a tech house night at Reframe Studios, part of Framework's re:frame season.",
         "promoter": "Framework",
-        "price": "$56+",
+        "price": "tech house",
         "tags": [
           "tech house",
           "label night",
@@ -79,8 +79,19 @@
           "21+"
         ],
         "sources": [
-          "https://dice.fm/event/6dg8nb-black-book-records-presents-untitled-10th-dec-reframe-studios-indoors-los-angeles-tickets",
-          "https://edmtrain.com/los-angeles-ca/black-book-records-539154"
+          {
+            "url": "https://dice.fm/event/6dg8nb-black-book-records-presents-untitled-10th-dec-reframe-studios-indoors-los-angeles-tickets",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/black-book-records-539154",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [
           "https://dice.fm/event/6dg8nb-black-book-records-presents-untitled-10th-dec-reframe-studios-indoors-los-angeles-tickets"
@@ -92,7 +103,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://party-scout.app/img/gen/black-book-records-untit-0d14.jpg",
+        "image": "https://dice-media.imgix.net/attachments/2026-11-09/9fa24bb3-2f95-4c0e-ba10-6d5d39d61cd5.jpg?rect=0%2C216%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -158,15 +169,26 @@
         "why": "A rare chance to catch two Brazilian house selectors on one bill in a proper club room.",
         "summary": "Greg 99 and Pedroz, two Brazilian house DJs, play Sound Nightclub on Friday night, 10pm to 2:30am.",
         "promoter": "",
-        "price": "$31",
+        "price": "afro house, latin house",
         "tags": [
           "house",
           "techno",
           "club"
         ],
         "sources": [
-          "https://dice.fm/event/69cc2c9885e0990001d1ad97",
-          "https://edmtrain.com/los-angeles-ca/greg-99-pedroz-533421"
+          {
+            "url": "https://dice.fm/event/69cc2c9885e0990001d1ad97",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/greg-99-pedroz-533421",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [],
         "maps": {
@@ -237,14 +259,18 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$40-50+",
+        "price": "drum and bass, jungle",
         "tags": [],
         "sources": [
           {
             "url": "https://ra.co/events/2536179",
             "hidden": true
           },
-          "https://edmtrain.com/los-angeles-ca/incognito-x-metalheadz-goldie-uk-537474"
+          "https://edmtrain.com/los-angeles-ca/incognito-x-metalheadz-goldie-uk-537474",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2536179"
@@ -256,11 +282,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://party-scout.app/img/gen/metalheadz-goldie-photek-8ead.jpg",
+        "image": "https://images.ra.co/45a3b26332d62eb49397a37e67773f146e9e634b.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Goldie",
+            "instagram": null
+          },
+          {
+            "name": "Photek",
+            "instagram": null
+          },
+          {
+            "name": "DRS",
+            "instagram": null
+          },
+          {
+            "name": "Diverge",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-virtual-riot-blanke-far-from-h-e5ae66",
@@ -279,19 +323,25 @@
         "why": "Virtual Riot is one of dubstep's biggest names, and the Palladium is a good room for a full-production bass show.",
         "summary": "Bassrush presents Virtual Riot and Blanke on the Far From Home Tour at the Hollywood Palladium. Expect a night of heavy dubstep and bass music.",
         "promoter": "Bassrush",
-        "price": "$26-100+",
+        "price": "dubstep, glitch-hop, electro house",
         "tags": [
           "dubstep",
           "bass",
           "bassrush"
         ],
         "sources": [
-          "https://19hz.info/eventlisting_LosAngeles.php",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
           {
             "url": "https://edmtrain.com/los-angeles-ca/far-from-home-tour-virtual-riot-515363",
             "hidden": true
           },
-          "https://www.ticketmaster.com/bassrush-presents-virtual-riot-blanke-far-hollywood-california-12-11-2026/event/090064D6B46E7E1D",
+          {
+            "url": "https://www.ticketmaster.com/bassrush-presents-virtual-riot-blanke-far-hollywood-california-12-11-2026/event/090064D6B46E7E1D",
+            "hidden": true
+          },
           "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [
@@ -304,8 +354,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/virtual-riot-blanke-far-5f52.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -327,7 +377,7 @@
         "why": "A rare solo night from a globally booked melodic house duo, in a dedicated indoor venue for Framework's winter season.",
         "summary": "Bedouin, the Tamer Malki and Rami Abousabe duo behind the Pacha Ibiza SAGA nights, play a solo night during Framework's re:frame Season 2 at Reframe Studios.",
         "promoter": "Framework",
-        "price": "$68+",
+        "price": "progressive house, tech house, deep house",
         "tags": [
           "melodic house",
           "techno",
@@ -336,10 +386,20 @@
           "DJ duo"
         ],
         "sources": [
-          "https://19hz.info/eventlisting_LosAngeles.php",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
           "https://thisisframework.com/bedouin",
-          "https://dice.fm/event/v3lm7d-bedouin-presents-saga-12th-dec-reframe-studios-indoors-los-angeles-tickets",
-          "https://edmtrain.com/tours/bedouin-1480"
+          {
+            "url": "https://dice.fm/event/v3lm7d-bedouin-presents-saga-12th-dec-reframe-studios-indoors-los-angeles-tickets",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/tours/bedouin-1480",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [],
         "maps": {
@@ -367,7 +427,7 @@
         "start": "22:00",
         "end": "05:00",
         "area": "Los Angeles",
-        "venue": "TBA (Los Angeles)",
+        "venue": "Los Angeles (Los Angeles)",
         "address": "",
         "why": "",
         "summary": "",
@@ -379,7 +439,14 @@
             "url": "https://ra.co/events/2474812",
             "hidden": true
           },
-          "https://edmtrain.com/los-angeles-ca/into-the-woods-presents-dusky-518280"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/into-the-woods-presents-dusky-518280",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2474812"
@@ -395,7 +462,12 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dusky"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-i-love-dnb-kings-of-the-roller-451b55",
@@ -417,8 +489,19 @@
         "price": "35",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2524625",
-          "https://posh.vip/e/i-love-dnb-kings-of-the-rollers-turno"
+          {
+            "url": "https://ra.co/events/2524625",
+            "hidden": true
+          },
+          {
+            "url": "https://posh.vip/e/i-love-dnb-kings-of-the-rollers-turno",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/i-love-dnb-kings-of-the-rollers-536432",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2524625"
@@ -475,7 +558,7 @@
         "why": "The tour finale for one of house music's biggest names, in a stadium rather than a club — a one-night-only closer.",
         "summary": "John Summit closes his North American CTRL ESCAPE tour with his biggest headline show yet, at the LA Memorial Coliseum.",
         "promoter": "Live Nation / Insomniac",
-        "price": "$166-309",
+        "price": "tech house",
         "tags": [
           "house",
           "tech house",
@@ -488,8 +571,16 @@
             "url": "https://edmtrain.com/los-angeles-ca/ctrl-escape-arena-tour-john-summit-528715",
             "hidden": true
           },
-          "https://www.ticketmaster.com/event/0A0064FFC2CDF6B7",
-          "https://edmtrain.com/los-angeles-ca"
+          {
+            "url": "https://www.ticketmaster.com/event/0A0064FFC2CDF6B7",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/ctrl-escape-tour-john-summit-528715",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -499,8 +590,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://party-scout.app/img/gen/john-summit-ctrl-escape-bbae.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/john-summit-ctrl-escape-bbae.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -522,7 +613,7 @@
         "why": "Said The Sky's uplifting melodic sets are a draw for fans of Illenium-style dance music in Orange County.",
         "summary": "Said The Sky headlines Time Nightclub in Costa Mesa for a Saturday night of melodic, emotional electronic music. Doors 10PM, 21+.",
         "promoter": "",
-        "price": "$28+",
+        "price": "future bass, trap, pop EDM",
         "tags": [
           "edm",
           "melodic",
@@ -530,7 +621,8 @@
         ],
         "sources": [
           "https://timenightclub.com/event/said-the-sky-concerts-near-me-orange-county-edm-concerts-live-music-tonight-2026-december-12-near-me/",
-          "https://www.tixr.com/groups/timenightclub/events/said-the-sky-208261"
+          "https://www.tixr.com/groups/timenightclub/events/said-the-sky-208261",
+          "https://edmtrain.com/los-angeles-ca/said-the-sky-539275"
         ],
         "tickets": [
           "https://timenightclub.com/event/said-the-sky-concerts-near-me-orange-county-edm-concerts-live-music-tonight-2026-december-12-near-me/"
@@ -542,8 +634,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://party-scout.app/img/gen/said-the-sky-adc9.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/said-the-sky-f55e.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -666,7 +758,14 @@
           "beginner"
         ],
         "sources": [
-          "https://ra.co/events/2580630"
+          {
+            "url": "https://ra.co/events/2580630",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2580630"
@@ -738,13 +837,13 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Sound Nightclub (Los Angeles)",
         "address": "",
         "why": "For high-energy electronic DJ sets and late-night dancing.",
         "summary": "Club night at Sound Nightclub in Los Angeles on 2026-12-10 at 22:00 featuring sets by Maxinne, Sydney Blu and Dani Ashley.",
         "promoter": "",
-        "price": "$17",
+        "price": "tech house",
         "tags": [
           "dj",
           "electronic",
@@ -752,8 +851,19 @@
           "nightclub"
         ],
         "sources": [
-          "https://laylo.com/changethebeat/CTBLA",
-          "https://edmtrain.com/los-angeles-ca/change-the-beat-maxinne-551194"
+          {
+            "url": "https://laylo.com/changethebeat/CTBLA",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/change-the-beat-maxinne-551194",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [],
         "maps": {
@@ -764,7 +874,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/change-the-beat-maxinne-6ffd.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -786,7 +896,7 @@
         "why": "To dance to DJ sets while supporting a community arts nonprofit.",
         "summary": "A dance night at Kitsch Bar in Costa Mesa on December 10, 2026 at 9:00 PM; tickets are listed at $10–$20 and the event is organized by Community Arts & Festivals, with DJ signup available for future nights.",
         "promoter": "",
-        "price": "$10–$20",
+        "price": "future house, bass house, EDM",
         "tags": [
           "dj",
           "dance",
@@ -805,7 +915,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/dance-electric-17e9.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -914,13 +1024,13 @@
         "time": "20:30",
         "start": "20:30",
         "end": null,
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "The Regent Theater (Los Angeles)",
         "address": "",
         "why": "A midweek live show at a classic DTLA room with an easy price point.",
         "summary": "Full Crate plays The Regent Theater in downtown LA on Thursday night, doors for a 20:30 start. Tickets run about $19-28.",
         "promoter": "",
-        "price": "$19-28",
+        "price": "r&b, hip-hop, uk garage, global club",
         "tags": [
           "live",
           "concert",
@@ -928,8 +1038,23 @@
           "thursday"
         ],
         "sources": [
-          "https://www.ticketmaster.com/event/0900653DE60F2EFF",
-          "https://edmtrain.com/tours/full-crate-44374"
+          {
+            "url": "https://www.ticketmaster.com/event/0900653DE60F2EFF",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/tours/full-crate-44374",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/full-crate-542643",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [],
         "maps": {
@@ -939,8 +1064,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/full-crate-7b2e.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1004,7 +1129,7 @@
         "why": "Aneezy headlines a Protocol night with two support DJs, built for heavy rhythms and a full-energy dance floor.",
         "summary": "Protocol presents Aneezy with support from Ojjisin and Karlim at Warehouse 323, a night of high-energy bass music in LA.",
         "promoter": "Protocol",
-        "price": "$11+",
+        "price": "hard dance, harsdtyle, hard techno",
         "tags": [
           "live",
           "dj",
@@ -1015,7 +1140,14 @@
           "late-night"
         ],
         "sources": [
-          "https://posh.vip/e/protocol-presents-aneezy"
+          {
+            "url": "https://posh.vip/e/protocol-presents-aneezy",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1026,7 +1158,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/aneezy-ojjisin-karlim-6d71.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true,
@@ -1090,14 +1222,21 @@
         "why": "For a late-night, sci-fi–inspired themed party in a classic Hollywood bar.",
         "summary": "An event titled \"Blade Runner 2026\" at Boardner's By La Belle in Hollywood on December 11, 2026, starting at 10:00 PM.",
         "promoter": "",
-        "price": "$18.91-29.57",
+        "price": "synthwave, darkwave, industrial, EBM, new wave, techno",
         "tags": [
           "themed",
           "nightclub",
           "21+"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/blade-runner-2026-club-decades-tickets-1993630875616"
+          {
+            "url": "https://www.eventbrite.com/e/blade-runner-2026-club-decades-tickets-1993630875616",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/blade-runner-2026-club-decades-tickets-1993630875616"
@@ -1109,7 +1248,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/blade-runner-2026-club-d-04e0.jpg",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188719739%2F137015436972%2F1%2Foriginal.20260713-004516?w=940&auto=format%2Ccompress&q=75&sharp=10&s=e78f6a58d0bdf7eb6e989b6c07714120",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1132,7 +1271,7 @@
         "why": "For high-energy, club-focused DJ sets and late-night dancing.",
         "summary": "A DJ night at Matriarch in Los Angeles on December 11, 2026 at 21:00 featuring Christopher Lawrence, Vangar, DJ Ai, and Technician.",
         "promoter": "",
-        "price": "free w/rsvp b4 10pm / $15+",
+        "price": "trance, techno",
         "tags": [
           "dj",
           "trance",
@@ -1140,7 +1279,14 @@
           "dance"
         ],
         "sources": [
-          "https://posh.vip/e/bear-cave-events-x-tranceformity-present-christopher-lawrence"
+          {
+            "url": "https://posh.vip/e/bear-cave-events-x-tranceformity-present-christopher-lawrence",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1151,7 +1297,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/christopher-lawrence-van-75d0.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1173,7 +1319,7 @@
         "why": "Go for an immersive, high-energy electronic dance night with live DJ sets and a themed afterparty vibe.",
         "summary": "A Cyberpunk 2077–themed DJ dance night at 1720 on December 11 at 8:00 PM, featuring live performances by Rezodrone (aka The Cartesian Duellists), Garrett Gloom, DGMA, and Circle.",
         "promoter": "",
-        "price": "$15.45",
+        "price": "synthwave, dubstep, pop EDM",
         "tags": [
           "dj",
           "live",
@@ -1182,7 +1328,14 @@
           "themed"
         ],
         "sources": [
-          "https://dice.fm/event/6abc33b6e26fe50001b6cc29"
+          {
+            "url": "https://dice.fm/event/6abc33b6e26fe50001b6cc29",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/6abc33b6e26fe50001b6cc29"
@@ -1194,7 +1347,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/cyberpunk-2077-resist-an-fb39.jpg",
+        "image": "https://dice-media.imgix.net/attachments/2026-09-29/069bb211-5915-49db-8a3c-e5e3cd98c765.jpg?rect=0%2C600%2C3000%2C1800",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1265,7 +1418,7 @@
         "why": "A dance-floor night in Orange County with a headliner booked by the Loco Disco crew, tickets from $11.",
         "summary": "Loco Disco presents Dillon Nathaniel at Community Lounge in Costa Mesa, a Friday night of disco and house from 9 PM to 2 AM.",
         "promoter": "",
-        "price": "$11-23",
+        "price": "house",
         "tags": [
           "live",
           "indoor",
@@ -1287,8 +1440,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/dillon-nathaniel-a65c.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1310,7 +1463,7 @@
         "why": "For late-night, dancefloor-focused DJ sets by internationally touring headliners.",
         "summary": "Adam Beyer, Dreya V, and Marco Faraone are booked at Reframe Studios Indoors in Los Angeles on 2026-12-11; the event starts at 22:00.",
         "promoter": "",
-        "price": "$68+",
+        "price": "techno",
         "tags": [
           "dj",
           "techno",
@@ -1318,10 +1471,17 @@
           "indoor"
         ],
         "sources": [
-          "https://dice.fm/event/mxyk5l-drumcode-la-11th-dec-reframe-studios-indoors-los-angeles-tickets",
+          {
+            "url": "https://dice.fm/event/mxyk5l-drumcode-la-11th-dec-reframe-studios-indoors-los-angeles-tickets",
+            "hidden": true
+          },
           "https://edmtrain.com/tours/marco-faraone-3737",
           "https://edmtrain.com/los-angeles-ca/marco-faraone-541253",
-          "https://edmtrain.com/los-angeles-ca"
+          "https://edmtrain.com/los-angeles-ca",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/mxyk5l-drumcode-la-11th-dec-reframe-studios-indoors-los-angeles-tickets"
@@ -1333,7 +1493,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/drumcode-adam-beyer-drey-21f6.jpg",
+        "image": "https://dice-media.imgix.net/attachments/2026-09-21/075449cc-568b-44a5-a73e-aff8c5cff762.jpg?rect=0%2C233%2C1164%2C698",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1356,7 +1516,7 @@
         "why": "For an energetic late-night dance floor with a community-focused arts crowd.",
         "summary": "Late-night dance event at Los Globos on December 11 starting at 10:00 PM; tickets $15–$30. Community Arts & Festivals and EMX are involved and DJs can sign up for future events.",
         "promoter": "",
-        "price": "$15–$30",
+        "price": "house, tech house, EDM",
         "tags": [
           "dj",
           "dance",
@@ -1364,7 +1524,14 @@
           "nightlife"
         ],
         "sources": [
-          "https://eventsta.com/event/losglobos121126?promo=CAF&fbclid=IwY2xjawVdrEhleHRuA2FlbQIxMABwZG9mAWJyaWQRMXNkcU4wZURma2dINXUzaUpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfd9YVs-TN5Fpo5w0piBeYbfLac8bqxlyZllWOBhSLa6m6rifPj3irJoZHFao_aem_ot6X_FufRZ44Lroe0ufvjA"
+          {
+            "url": "https://eventsta.com/event/losglobos121126?promo=CAF&fbclid=IwY2xjawVdrEhleHRuA2FlbQIxMABwZG9mAWJyaWQRMXNkcU4wZURma2dINXUzaUpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfd9YVs-TN5Fpo5w0piBeYbfLac8bqxlyZllWOBhSLa6m6rifPj3irJoZHFao_aem_ot6X_FufRZ44Lroe0ufvjA",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1374,7 +1541,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/electric-ave-85bb.jpg",
+        "image": "https://eventsta.com/api/v1/public/images/10080d211e1d5b15/064f51c7-9d7e-421e-baf3-beee9dc6b7d9_LosGlobos092824_230.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1446,15 +1613,25 @@
         "why": "To catch a late-night electronic DJ set.",
         "summary": "Berlin-based DJ and producer Oliver Koletzki performs at ORIGIN in Los Angeles on December 11, 2026 at 22:00.",
         "promoter": "",
-        "price": "$35+",
+        "price": "progressive house, breaks, deep house",
         "tags": [
           "dj",
           "electronic",
           "club"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/origin-presents-oliver-koletzki-tickets-2004052220138",
-          "https://ra.co/events/2575507"
+          {
+            "url": "https://www.eventbrite.com/e/origin-presents-oliver-koletzki-tickets-2004052220138",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2575507",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/origin-presents-oliver-koletzki-tickets-2004052220138",
@@ -1496,7 +1673,7 @@
         "why": "For a late-night dance party in a downtown club.",
         "summary": "A late-night club event at District 7 in DTLA on December 11, 2026, featuring Karsten Sollors, C:3, Dustn, and Toad, starting at 10:00 PM.",
         "promoter": "",
-        "price": "$35 b4 11 / $29-63",
+        "price": "tech house, jackin house",
         "tags": [
           "dj",
           "electronic",
@@ -1506,6 +1683,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2554992",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -1520,10 +1701,27 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/putivuelta-karsten-sollo-9a54.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Karsten Sollors"
+          },
+          {
+            "name": "C:3"
+          },
+          {
+            "name": "dustn"
+          },
+          {
+            "name": "TOAD (LA)"
+          },
+          {
+            "name": "Shane Thomas"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-re-frame-drumcode-852923",
@@ -1587,14 +1785,15 @@
         "why": "For a high-energy, bass-forward dance night in Orange County.",
         "summary": "SampliFire and Warlord headline a heavy night of bass at The Circle OC in Huntington Beach on Friday, December 11.",
         "promoter": "",
-        "price": "$20.05-30.71",
+        "price": "dubstep",
         "tags": [
           "bass",
           "dj",
           "electronic"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/orange-county-samplifire-w-warlord-the-circle-oc-18-tickets-2003663536575"
+          "https://www.eventbrite.com/e/orange-county-samplifire-w-warlord-the-circle-oc-18-tickets-2003663536575",
+          "https://edmtrain.com/los-angeles-ca/samplifire-warlord-546469"
         ],
         "tickets": [
           "https://www.eventbrite.com/e/orange-county-samplifire-w-warlord-the-circle-oc-18-tickets-2003663536575"
@@ -1606,7 +1805,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/samplifire-w-warlord-5e89.jpg",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196189066%2F159033129452%2F1%2Foriginal.20261020-141618?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=708a3a690c8b2d5cb81fb1060dec7e46",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1707,13 +1906,13 @@
         "time": "22:00",
         "start": "22:00",
         "end": "03:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "Exchange LA (Los Angeles)",
         "address": "",
         "why": "A rare hardstyle night in DTLA, at one of the city's best sound-system rooms.",
         "summary": "Hardstyle DJ Yosuf takes over Exchange LA in downtown for a late Friday night of heavy kicks and big-room energy. 21+, doors at 10 PM.",
         "promoter": "",
-        "price": "$15-75",
+        "price": "hardstyle",
         "tags": [
           "dj",
           "nightclub",
@@ -1722,13 +1921,24 @@
           "edm"
         ],
         "sources": [
-          "https://www.tixr.com/groups/exchangela/events/yosuf-210306",
+          {
+            "url": "https://www.tixr.com/groups/exchangela/events/yosuf-210306",
+            "hidden": true
+          },
           {
             "url": "https://edmtrain.com/tours/yosuf-45876",
             "hidden": true
           },
           "https://exchangela.com/event/yosuf-hardstyle-dj-music-concert-show-tonight-tomorrow-2026-december-11-best-night-club-near-me-los-angeles/",
-          "https://edmtrain.com/los-angeles-ca/yosuf-543654"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/yosuf-543654",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [
           "https://www.tixr.com/groups/exchangela/events/yosuf-210306"
@@ -1741,7 +1951,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/yosuf-2789.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1774,6 +1984,10 @@
           {
             "url": "https://ra.co/events/2572091",
             "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
           }
         ],
         "tickets": [
@@ -1787,10 +2001,27 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/a-club-called-rhonda-w-a-87db.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Arlo Parks"
+          },
+          {
+            "name": "KNOXDOTMP3"
+          },
+          {
+            "name": "PUFFIE"
+          },
+          {
+            "name": "Shaun Ross"
+          },
+          {
+            "name": "Zach Witness"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-awen-4b79b4",
@@ -1809,7 +2040,7 @@
         "why": "For a late-night, 21+ club night with potential door tickets and table service.",
         "summary": "21+ event at The Spotlight in Los Angeles on December 12, 2026 at 22:00. Limited tickets may be available at the door subject to capacity; a dress code applies and table reservations are available via email.",
         "promoter": "",
-        "price": "$25",
+        "price": "tech house, afro house",
         "tags": [
           "21+",
           "nightclub",
@@ -1818,7 +2049,18 @@
           "late-night"
         ],
         "sources": [
-          "https://dice.fm/event/q2375p-awen-hybrid-set-11th-dec-the-spotlight-los-angeles-tickets"
+          {
+            "url": "https://dice.fm/event/q2375p-awen-hybrid-set-11th-dec-the-spotlight-los-angeles-tickets",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/tours/awen-87600",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/q2375p-awen-hybrid-set-11th-dec-the-spotlight-los-angeles-tickets"
@@ -1943,7 +2185,7 @@
         "why": "For a late-night, bass-heavy DJ lineup and a dance-oriented crowd.",
         "summary": "Bass Freq is a bass-focused DJ night in Los Angeles on 2026-12-12 starting at 21:00, with the artists listed in the event title; venue TBA.",
         "promoter": "",
-        "price": "dubstep, bass music, drum and bass",
+        "price": "20+",
         "tags": [
           "bass",
           "dj",
@@ -1951,7 +2193,10 @@
           "21+"
         ],
         "sources": [
-          "https://www.instagram.com/hagiophoria/p/DfV5gXDGh6V/",
+          {
+            "url": "https://www.instagram.com/hagiophoria/p/DfV5gXDGh6V/",
+            "hidden": true
+          },
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
@@ -1969,8 +2214,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/delish-strwbrry-rusk-syl-e951.jpg",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/bass-freq-runner-delish-668f.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1992,7 +2237,7 @@
         "why": "For a dark, high-energy night of goth, industrial and techno dance music.",
         "summary": "A goth, techno and industrial club night returning to Los Angeles at 1720 on December 12, 2026, starting at 21:00.",
         "promoter": "",
-        "price": "$27.81",
+        "price": "goth, industrial, techno",
         "tags": [
           "goth",
           "techno",
@@ -2001,7 +2246,14 @@
           "club"
         ],
         "sources": [
-          "https://dice.fm/event/6add7d423d073200014c5dcd"
+          {
+            "url": "https://dice.fm/event/6add7d423d073200014c5dcd",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/6add7d423d073200014c5dcd"
@@ -2036,7 +2288,7 @@
         "why": "For a late-night dose of danceable, groove-focused DJ sets in central Los Angeles.",
         "summary": "A late-night DJ night on 2026-12-12 at 23:00 in DTLA featuring Maher Daniel, Federico Daiup, Ian & Gilberto; venue TBA.",
         "promoter": "",
-        "price": "$25",
+        "price": "progressive house, tech house",
         "tags": [
           "dj",
           "dance",
@@ -2047,6 +2299,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2576579",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -2061,10 +2317,24 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/certified-groovers-maher-77c8.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Maher Daniel"
+          },
+          {
+            "name": "Federico Daiup"
+          },
+          {
+            "name": "Ian Llorens"
+          },
+          {
+            "name": "Gilbert0"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-cyberattack-d6d779",
@@ -2090,8 +2360,18 @@
           "late-night"
         ],
         "sources": [
-          "https://www.instagram.com/p/DexOMiVAQkU/?img_index=1",
-          "https://edmtrain.com/los-angeles-ca/clubfreakz-presents-cyberattack-551249"
+          {
+            "url": "https://www.instagram.com/p/DexOMiVAQkU/?img_index=1",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/clubfreakz-presents-cyberattack-551249",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2132,7 +2412,10 @@
           "late-night"
         ],
         "sources": [
-          "https://ra.co/events/2583537"
+          {
+            "url": "https://ra.co/events/2583537",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2583537"
@@ -2181,7 +2464,7 @@
         "why": "Pick this if you want a holiday-season bass night in Orange County with a four-act local lineup and a 2 AM finish.",
         "summary": "A winter-themed late-night bass and electronic show at The Circle OC in Huntington Beach, with Chant, Levtation, Tree Haus and Meirlin on the bill.",
         "promoter": "",
-        "price": "$7-22",
+        "price": "house, big room techno, trap, dubstep, bass music",
         "tags": [
           "dj",
           "party",
@@ -2203,7 +2486,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/epic-winter-wonderland-w-fdfa.jpg",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/epic-winter-wonderland-w-b238.jpg",
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
@@ -2226,7 +2509,7 @@
         "why": "For a late-night club experience at Sound Nightclub.",
         "summary": "Gudfella is scheduled at Sound Nightclub in Los Angeles on 2026-12-12, starting at 22:00. For table reservations email reservations@soundnightclub.com; for ticketing questions use the dice.fm help form.",
         "promoter": "",
-        "price": "$24.93",
+        "price": "house",
         "tags": [
           "dj",
           "club",
@@ -2234,8 +2517,23 @@
           "late-night"
         ],
         "sources": [
-          "https://dice.fm/event/v35mbl-gudfella-12th-dec-sound-nightclub-los-angeles-tickets",
-          "https://edmtrain.com/tours/gudfella-28487"
+          {
+            "url": "https://dice.fm/event/v35mbl-gudfella-12th-dec-sound-nightclub-los-angeles-tickets",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/tours/gudfella-28487",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/gudfella-545205",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [
           "https://dice.fm/event/v35mbl-gudfella-12th-dec-sound-nightclub-los-angeles-tickets"
@@ -2270,7 +2568,7 @@
         "why": "Hear a varied DJ/artist lineup while supporting SPIN's fundraising.",
         "summary": "A holiday benefit at Jungle Hollywood on December 12, 2026 at 2:00 PM featuring Mark Grant, Colette, Patricio, Thee-O, Joel Demarzo, DJ Dazy, Cory Wells, Shawni, Regina Love, and Funky Al; all profits will be donated to SPIN.",
         "promoter": "",
-        "price": "$10-25",
+        "price": "house, disco",
         "tags": [
           "dj",
           "charity",
@@ -2278,8 +2576,15 @@
           "indoor"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/holiday-house-toy-drive-and-fundraiser-tickets-2003835845957",
-          "https://ra.co/events/2574906"
+          {
+            "url": "https://www.eventbrite.com/e/holiday-house-toy-drive-and-fundraiser-tickets-2003835845957",
+            "hidden": true
+          },
+          "https://ra.co/events/2574906",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/holiday-house-toy-drive-and-fundraiser-tickets-2003835845957",
@@ -2475,7 +2780,7 @@
         "start": "23:59",
         "end": "05:00",
         "area": "Los Angeles",
-        "venue": "TBA (DTLA/Los Angeles)",
+        "venue": "TBA - Downtown Los Angeles",
         "address": "",
         "why": "For an immersive, late-night electronic dance-floor experience with extended b2b DJ sets.",
         "summary": "An all-night back-to-back DJ night with Axel Boman b2b Superpitcher on December 12, 2026 in DTLA; venue TBA, doors listed at 23:59.",
@@ -2491,6 +2796,10 @@
           {
             "url": "https://ra.co/events/2581127",
             "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
           }
         ],
         "tickets": [
@@ -2504,10 +2813,21 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/midnight-lovers-axel-bom-d2b8.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Axel Boman"
+          },
+          {
+            "name": "Superpitcher"
+          },
+          {
+            "name": "Pachanga Boys"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-no-big-deal-thee-mike-b-scott-924cf3",
@@ -2537,6 +2857,10 @@
           {
             "url": "https://ra.co/events/2577747",
             "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
           }
         ],
         "tickets": [
@@ -2550,10 +2874,18 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/no-big-deal-thee-mike-b-45f4.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Thee Mike B"
+          },
+          {
+            "name": "Scott Tillett"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-paradisco-5385e8",
@@ -2572,7 +2904,7 @@
         "why": "For late-night dancing at a central Los Angeles nightclub.",
         "summary": "Paradisco takes place on 2026-12-12 at Kiss Kiss Bang Bang (3531 Wilshire Blvd, Los Angeles), starting at 22:00.",
         "promoter": "",
-        "price": "0",
+        "price": "Free",
         "tags": [
           "dance",
           "nightclub",
@@ -2582,6 +2914,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2549301",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -2596,7 +2932,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/paradisco-3be3.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -2613,12 +2949,12 @@
         "start": "22:00",
         "end": null,
         "area": "Los Angeles",
-        "venue": "Exchange (Los Angeles)",
+        "venue": "Exchange LA (Los Angeles)",
         "address": "",
         "why": "For a late-night dance party with heavy reggaeton beats in a big downtown club.",
         "summary": "A reggaeton-themed party at Exchange in Los Angeles on 2026-12-12, starting at 22:00.",
         "promoter": "",
-        "price": "free w/rsvp b4 11pm / $15",
+        "price": "reggaeton, latin EDM",
         "tags": [
           "reggaeton",
           "nightclub",
@@ -2627,8 +2963,19 @@
           "21+"
         ],
         "sources": [
-          "https://www.ticketweb.com/event/id/14428504",
-          "https://edmtrain.com/los-angeles-ca/reggaeton-rave-550903"
+          {
+            "url": "https://www.ticketweb.com/event/id/14428504",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/reggaeton-rave-550903",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [],
         "maps": {
@@ -2710,7 +3057,7 @@
         "why": "Rare U.S. debuts from two European schranz acts, in a scene that rarely gets them.",
         "summary": "Techtronik's Schranz Till I Die brings hard, driving schranz techno to Los Angeles, with Summit and Ryx both making their U.S. debuts alongside Miss Capri and Srry Laloh. 21+, late-night.",
         "promoter": "Techtronik",
-        "price": "$30+",
+        "price": "hard techno, schranz",
         "tags": [
           "techno",
           "schranz",
@@ -2720,7 +3067,14 @@
           "21+"
         ],
         "sources": [
-          "https://posh.vip/e/schranz-til-death?t=tt"
+          {
+            "url": "https://posh.vip/e/schranz-til-death?t=tt",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2731,7 +3085,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/schranz-till-i-die-ryx-s-829e.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true,
@@ -2765,6 +3119,10 @@
           {
             "url": "https://ra.co/events/2539289",
             "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
           }
         ],
         "tickets": [
@@ -2778,10 +3136,18 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/shelter-2-year-anniversa-ff91.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "AMORAL"
+          },
+          {
+            "name": "Mari Sakurai"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-t4t-combat-rave-altmasc-bhaoun-60684a",
@@ -2800,7 +3166,7 @@
         "why": "To catch a multi-act downtown party with several performers.",
         "summary": "T4T Combat Rave takes place 2026-12-12 in DTLA at a TBA venue, starting at 19:00, and lists Altmasc, Bhaounceout, Lore: The World, and Vilena in the event title.",
         "promoter": "",
-        "price": "$28.75-40.25",
+        "price": "trance, techno, breaks",
         "tags": [
           "dj",
           "live"
@@ -2808,6 +3174,10 @@
         "sources": [
           {
             "url": "https://ra.co/events/2562773",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
             "hidden": true
           }
         ],
@@ -2922,11 +3292,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/vanta-viora-presents-anj-199f.jpg",
+        "image": "https://images.ra.co/371594968e449d61df5715b8aef52d70b959b64f.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "OK Sterling",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-chrome-sparks-5e4f7b",
@@ -3030,7 +3406,7 @@
         "why": "A rare dedicated jungle night from one of the US scene's longest-running brands, for fans of break-heavy, bass-driven dancefloors.",
         "summary": "Konkrete Jungle L.A. teams up with Subform Junglists for a Sunday-night jungle and drum & bass session in Los Angeles, running 9 PM to 2:30 AM.",
         "promoter": "",
-        "price": "",
+        "price": "drum and bass, jungle",
         "tags": [
           "jungle",
           "drum-and-bass",
@@ -3040,7 +3416,14 @@
           "late-night"
         ],
         "sources": [
-          "https://www.instagram.com/p/DfOFHudg41D/"
+          {
+            "url": "https://www.instagram.com/p/DfOFHudg41D/",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3050,8 +3433,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/konkrete-jungle-l-a-x-su-0e43.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -3912,7 +4295,7 @@
         "name": "Chanté Moore",
         "day": "Tue",
         "date": "2026-12-08",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -3960,7 +4343,7 @@
         "name": "Katalyst The Holiday Throwdown!",
         "day": "Wed",
         "date": "2026-12-09",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -4149,7 +4532,7 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Thu",
         "date": "2026-12-10",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -4280,7 +4663,7 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Fri",
         "date": "2026-12-11",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -4499,7 +4882,7 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Sat",
         "date": "2026-12-12",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -4547,7 +4930,7 @@
         "name": "Robert Glasper: Holiday Residency",
         "day": "Sun",
         "date": "2026-12-13",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -4639,10 +5022,10 @@
         "name": "Isaiah Rashad",
         "day": "Mon",
         "date": "2026-12-07",
-        "time": "19:30",
+        "time": "19:00",
         "start": "19:30",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A rare full‑band set highlighting his genre‑blurring musical evolution.",
@@ -4671,7 +5054,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/isaiah-rashad-1bc6.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -4840,7 +5223,8 @@
           "dj"
         ],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca"
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/tours/larry-heard-mr-fingers-19955"
         ],
         "tickets": [],
         "maps": {
@@ -4997,7 +5381,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": "02:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "The Redwood Bar And Grill",
         "address": "316 W. 2nd Street, Los Angeles, CA  90012",
         "why": "A cheap midweek live-music night at a longtime downtown dive bar.",
@@ -5235,7 +5619,7 @@
         "time": "18:30",
         "start": "18:30",
         "end": "21:30",
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "The Masonic Lodge at Hollywood Forever",
         "address": "5970 Santa Monica Blvd, Los Angeles, CA 90038",
         "why": "",
@@ -5861,7 +6245,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "Long Beach",
+        "area": "Los Angeles",
         "venue": "TBA (Long Beach)",
         "address": "",
         "why": "The winter-formal dress-up theme gives the party a festive, elevated spin on a classic dance night.",
@@ -5989,6 +6373,262 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-07-music-ragerville-rager-kid-cudi-dj-s-fd755e",
+        "eid": "ragerville-rager-kid-cud-0ed7",
+        "track": "music",
+        "category": "",
+        "name": "RAGERVILLE: RAGER (Kid Cudi DJ Set), Special Guests",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Reframe Studios",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/ragerville-rager-kid-cudi-dj-set-555846"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Reframe%20Studios%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Reframe%20Studios%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-bajo-w-jeremy-sole-captain-pla-a8e61e",
+        "eid": "bajo-w-jeremy-sole-capta-89f0",
+        "track": "music",
+        "category": "",
+        "name": "BAJO w. Jeremy Sole & Captain Planet",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Airliner",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2586662"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036",
+          "apple": "https://maps.apple.com/?q=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/1ac9345bfabf3dc9008b0411f2f7e026c7a07254.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jeremy Sole"
+          },
+          {
+            "name": "Captain Planet"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-castles-and-queens-x-photogeni-558aed",
+        "eid": "castles-and-queens-x-pho-4714",
+        "track": "music",
+        "category": "",
+        "name": "Castles and Queens x Photogenics Models: Winter Wonderland Holiday Party",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Hotel Ziggy",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596502"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hotel%20Ziggy%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Hotel%20Ziggy%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-csw-loidis-b2b-lis-dalton-all-bfeebe",
+        "eid": "csw-loidis-b2b-lis-dalto-287f",
+        "track": "music",
+        "category": "",
+        "name": "CSW - Loidis b2b Lis Dalton All Night",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA - Downtown",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15 / 25 / 30 / 35",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2588049"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/bcbfbf72ba5baa54e1e50dc65c66a3d5c4ed1efc.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Loidis",
+            "instagram": null
+          },
+          {
+            "name": "Lis Dalton",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-vice-divinity-b78095",
+        "eid": "vice-divinity-75cf",
+        "track": "music",
+        "category": "",
+        "name": "VICE / Divinity",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "50",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2588041"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/08dd137b56beca85675c76f12faf81cb44372115.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "AVA (4)",
+            "instagram": null
+          },
+          {
+            "name": "Eva Myra May",
+            "instagram": null
+          },
+          {
+            "name": "EthicalDrvgs",
+            "instagram": null
+          },
+          {
+            "name": "Noah Selene",
+            "instagram": null
+          },
+          {
+            "name": "SUCCUBUS",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-sunday-sessions-la-vinyl-only-08f2b4",
+        "eid": "sunday-sessions-la-vinyl-012d",
+        "track": "music",
+        "category": "",
+        "name": "Sunday Sessions LA (Vinyl Only) Open Air",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2597300"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -6008,7 +6648,7 @@
         "address": "",
         "why": "Get an evening workout on graded trails and connect with other hikers.",
         "summary": "Free evening conditioning hikes meet Tuesdays at 7:00 PM at Merry Go Round Lot Two in Griffith Park; hikes last about two hours, are led by trained leaders, and cover a range of levels (1–6) with usually 30–60 participants. Newcomers should arrive early (about 6:40 PM) to sign the required participation waiver and receive a pink waiver card valid through the end of 2026.",
-        "promoter": "",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "hiking",
@@ -6028,7 +6668,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/sierra-club-griffith-par-781b.jpg",
+        "image": "https://secure.meetupstatic.com/photos/event/e/9/3/highres_531243731.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -6050,7 +6690,7 @@
         "address": "1854 Stoner Ave., Los Angeles, CA",
         "why": "Get organized evening game time on a maintained field with convenient on-site parking.",
         "summary": "A women's soccer meetup at the southeast grassy area of Stoner Park (corner of Stoner Ave and Missouri Ave) starting at 7:15 PM; there is a parking lot on Missouri Ave.",
-        "promoter": "",
+        "promoter": "West LA Women's Pick Up Soccer, All levels",
         "price": "Free",
         "tags": [
           "soccer",
@@ -6069,7 +6709,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/tuesday-womens-soccer-st-6bdf.jpg",
+        "image": "https://secure.meetupstatic.com/photos/event/6/0/d/a/highres_532104794.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -6091,7 +6731,7 @@
         "address": "",
         "why": "For a guided evening workout on varied trails and a chance to meet local hikers.",
         "summary": "Free evening hikes meet at Merry Go Round Lot Two in Griffith Park at 7:00pm, offering simultaneous, leader-led routes across a range of difficulty levels (roughly level 1–6) and lasting about two hours; events typically draw 30–60 people. Newcomers should arrive early (~6:40pm) to sign the required waiver (pink waiver card valid through end of 2026), stick to level 1–3 if new, and bring water and a light jacket.",
-        "promoter": "",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -6111,7 +6751,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/sierra-club-griffith-par-4075.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -6132,7 +6772,7 @@
         "address": "6333 W 3rd St, Los Angeles, CA 90036, Los Angeles, Ca",
         "why": "To meet local people in a low-pressure sports setting and join post-game socials.",
         "summary": "A relaxed, beginner-friendly pickleball and mingling mixer that rotates partners and courts, offers basic guidance for newcomers, and includes a free gift for first-time attendees. Matches are casual with post-game socials at nearby spots, and specific playing locations are shared with confirmed participants.",
-        "promoter": "",
+        "promoter": "LA Societal \"City of Angels\" \"Mix & Mingle!!\"",
         "price": "Free",
         "tags": [
           "pickleball",
@@ -6215,7 +6855,7 @@
         "address": "Merry Go Round Lot One, Los Angeles, CA 90027, USA, Los Angeles, CA",
         "why": "Get a moderate morning workout while exploring scenic, fern-lined trails in Griffith Park.",
         "summary": "A 3.6-mile Beacon Hill / Fern Canyon loop with 669 ft elevation gain, rated Level #2 (moderate); meet at Merry Go Round Lot One in Griffith Park at 9:30 AM on December 12, 2026.",
-        "promoter": "",
+        "promoter": "SoCal Pride Hikes",
         "price": "Free",
         "tags": [
           "hike",
@@ -6257,7 +6897,7 @@
         "address": "Merry Go Round Lot Two, LOS ANGELES, CA",
         "why": "Get a free afternoon workout with varied trails and scenic park views.",
         "summary": "A free, moderately strenuous ~2-hour, ~4-mile hike in Griffith Park starting at 3:30 p.m. from the Merry Go Round Lot Two, with steep ascents/descents on single-track trails; bring water and sturdy hiking shoes.",
-        "promoter": "",
+        "promoter": "Los Angeles Hiking Group",
         "price": "Free",
         "tags": [
           "hiking",
@@ -6275,7 +6915,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/explore-griffith-park-9110.jpg",
+        "image": "https://secure.meetupstatic.com/photos/event/1/0/0/1/highres_525424097.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -6297,8 +6937,8 @@
         "address": "4800 Crystal Springs Dr, Los Angeles, CA",
         "why": "Get outside with your dog, pick up training tips, and meet other local dog owners.",
         "summary": "A relaxed Saturday morning, dog-friendly hike at Griffith Park on December 12 at 10:00, led by Lisa from Tully’s Training; bring water and a sturdy (non-retractable) leash. Admission is $18.",
-        "promoter": "",
-        "price": "$18",
+        "promoter": "Tully's Training Adventure Club Los Angeles",
+        "price": "Free",
         "tags": [
           "outdoor",
           "dogs",
@@ -6317,7 +6957,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/saturday-morning-hike-at-baa8.jpg",
+        "image": "https://secure.meetupstatic.com/photos/event/1/5/7/7/highres_531005495.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -6652,8 +7292,8 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "Santa Monica",
-        "venue": "TBA",
+        "area": "Los Angeles",
+        "venue": "Santa Monica",
         "address": "",
         "why": "A family-friendly holiday run along the Venice boardwalk that ends in a post-race party.",
         "summary": "Festive 5K, 10K and Youth Run through Santa Monica and Venice, with a long stretch along the Venice Beach boardwalk and a holiday bash with treats and festive drinks at the finish.",
@@ -6669,7 +7309,10 @@
           "running"
         ],
         "sources": [
-          "https://www.runguides.com/event/29883/santa-monica-venice-christmas-run",
+          {
+            "url": "https://www.runguides.com/event/29883/santa-monica-venice-christmas-run",
+            "hidden": true
+          },
           "https://www.runningintheusa.com/race/list/los%20angeles-ca/december"
         ],
         "tickets": [],
@@ -7030,7 +7673,7 @@
         "time": "8am–1:30pm",
         "start": "08:00",
         "end": "13:30",
-        "area": "Hermosa Beach",
+        "area": "Los Angeles",
         "venue": "Hermosa Beach",
         "address": "930 Ocean Front Walk, Santa Monica, CA 90403, USA, Santa Monica, CA",
         "why": "Drop-in format that blends skill-building drills with informal small-sided games.",
@@ -7057,7 +7700,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/santa-stroll-c239.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -7373,7 +8016,7 @@
         "time": "7:30 AM & 10:30 AM waves",
         "start": "07:30",
         "end": "10:30",
-        "area": "Santa Monica",
+        "area": "Los Angeles",
         "venue": "Santa Monica",
         "address": "",
         "why": "Multi-distance charity run raising funds and awareness for breast cancer.",
@@ -7416,7 +8059,7 @@
         "time": "7:00 AM",
         "start": "07:00",
         "end": null,
-        "area": "Santa Monica",
+        "area": "Los Angeles",
         "venue": "Santa Monica",
         "address": "1615 Ocean Ave, Santa Monica, CA 90401",
         "why": "Low-pressure holiday run with a toy drive, and an easy 5K option for casual joggers.",
@@ -7591,7 +8234,7 @@
         "time": "09:00",
         "start": "09:00",
         "end": "13:00",
-        "area": "Griffith Park",
+        "area": "Los Angeles",
         "venue": "Bronson Caves and Hollywood Sign, 3200 Canyon Dr, West side of Griffith Park",
         "address": "3200 Canyon Dr, West side of Griffith Park, Los Angeles, CA",
         "why": "A seasonal hike that takes you into Bronson Caves, an iconic film-location Bat Cave.",
@@ -7632,7 +8275,7 @@
         "time": "07:00",
         "start": "07:00",
         "end": "08:30",
-        "area": "Cypress Park",
+        "area": "Los Angeles",
         "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
         "address": "1206 Cypress Avenue, Los Angeles, CA",
         "why": "A free, no-pressure Sunday-morning run through Northeast LA that ends with coffee and new running friends.",
@@ -7708,6 +8351,114 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-mens-thursday-night-hike-and-r-6def86",
+        "eid": "mens-thursday-night-hike-fcc7",
+        "track": "sports",
+        "category": "",
+        "name": "Mens Thursday Night Hike And Reflection Group",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Griffith Park Parking Lot #2, 4730 Crystal Springs Drive",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/mens-night-hike-reflection-group/events/317649311/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Griffith%20Park%20Parking%20Lot%20%232%2C%204730%20Crystal%20Springs%20Drive%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Griffith%20Park%20Parking%20Lot%20%232%2C%204730%20Crystal%20Springs%20Drive%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-carb-loaders-holiday-gelato-ru-616db6",
+        "eid": "carb-loaders-holiday-gel-c26d",
+        "track": "sports",
+        "category": "",
+        "name": "Carb Loaders Holiday Gelato Run",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Bacio di Latte | Montana Ave",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/carb-loaders-holiday-gelato-run-registration-2004836500943"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bacio%20di%20Latte%20%7C%20Montana%20Ave%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Bacio%20di%20Latte%20%7C%20Montana%20Ave%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-yopro-hikes-holiday-celebratio-8867c6",
+        "eid": "yopro-hikes-holiday-cele-e904",
+        "track": "sports",
+        "category": "",
+        "name": "YoPro Hikes Holiday Celebration & White Elephant",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "13:00",
+        "start": "13:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "110 East 22nd Street, 110 E 22nd St, San Pedro, CA 90731, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Young Professionals Hiking Group of SoCal (YoPro Hikes)",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/yoprohikes/events/317352007/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=110%20East%2022nd%20Street%2C%20110%20E%2022nd%20St%2C%20San%20Pedro%2C%20CA%2090731%2C%20USA%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=110%20East%2022nd%20Street%2C%20110%20E%2022nd%20St%2C%20San%20Pedro%2C%20CA%2090731%2C%20USA%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-07/yopro-hikes-holiday-cele-59d2.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
