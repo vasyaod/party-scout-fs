@@ -10431,21 +10431,28 @@
         "id": "2026-11-30-music-the-hellp-c463c1",
         "eid": "the-hellp-2651",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Hellp",
         "day": "Sun",
         "date": "2026-12-06",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "Hollywood",
         "venue": "Fonda Theatre (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A big-room Hollywood night out at a classic LA theatre, with a full evening show.",
+        "summary": "The Hellp plays the Fonda Theatre in Hollywood on Sunday, December 6, with doors and music starting at 8 PM. Tickets run $50–$71 through AXS.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$50–$71",
+        "tags": [
+          "live",
+          "ticketed",
+          "indoor",
+          "live music",
+          "Hollywood",
+          "Fonda Theatre"
+        ],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
@@ -10464,7 +10471,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10665,21 +10672,26 @@
         "id": "2026-11-30-music-too-many-strikers-290e37",
         "eid": "too-many-strikers-54b3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Too Many Strikers",
         "day": "Sun",
         "date": "2026-12-06",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "West Hollywood",
         "venue": "The Roxy Theatre (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "An intimate performance in a small, classic rock-club setting.",
+        "summary": "Too Many Strikers perform a live set at the Roxy, a 500-capacity club on the Sunset Strip, presented as an intimate, all-ages show.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35",
+        "tags": [
+          "live",
+          "all-ages",
+          "club",
+          "concert"
+        ],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
@@ -10698,7 +10710,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10794,25 +10806,37 @@
         "id": "2026-11-30-music-winter-sessions-f5db2d",
         "eid": "winter-sessions-af49",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "WINTER SESSIONS",
         "day": "Sun",
         "date": "2026-12-06",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "Los Angeles",
+        "end": "22:00",
+        "area": "DTLA",
         "venue": "Level 8 DTLA",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "1254 S Figueroa St, Los Angeles, CA 90015",
+        "why": "Golden-hour rooftop dancing with Tom Envy, Nate Goss, Tamara Lanza and Patience, wrapped in a winter wonderland.",
+        "summary": "A snow-themed rooftop party at LEVEL8 in the Moxy Hotel: igloos, holiday cocktails and downtown views from 5 to 10 PM.",
+        "promoter": "Maccastorna Society",
         "price": "",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "rooftop",
+          "dance",
+          "cocktails",
+          "dj",
+          "house",
+          "day party",
+          "DTLA",
+          "winter"
+        ],
         "sources": [
           "https://ra.co/events/2597348"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2597348"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Level%208%20DTLA%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Level%208%20DTLA%2C%20Los%20Angeles"
@@ -10820,11 +10844,12 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-11-30/winter-sessions-af49.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": []
       }
     ],
     "sports": [
