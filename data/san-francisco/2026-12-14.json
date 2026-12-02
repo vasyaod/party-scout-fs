@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "tracks": {
     "music": [
       {
@@ -2803,7 +2803,10 @@
           "soma"
         ],
         "sources": [
-          "https://ra.co/events/2586782"
+          {
+            "url": "https://ra.co/events/2586782",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2586782"
@@ -2815,11 +2818,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/program-audio-tyrel-will-5a1f.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tyrel Williams"
+          },
+          {
+            "name": "Five"
+          },
+          {
+            "name": "Vin Sol"
+          },
+          {
+            "name": "HEAVENLY ARCH"
+          },
+          {
+            "name": "sfcowboy"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-pura-saturdays-37800c",
@@ -4178,6 +4198,207 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-14-music-interzone-darkwave-winter-fair-8b42e6",
+        "eid": "interzone-darkwave-winte-01e2",
+        "track": "music",
+        "category": "",
+        "name": "INTERZONE: Darkwave & Winter Fairy Night",
+        "day": "Tue",
+        "date": "2026-12-15",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "F8 1192 Folsom",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "5",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2596200"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/38f66310c86956e999af6569c9e5337fbdf616a2.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ERINYES"
+          },
+          {
+            "name": "Byter"
+          },
+          {
+            "name": "Hex Embrace"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-fatluck-2-3d5e62",
+        "eid": "fatluck-2-7c91",
+        "track": "music",
+        "category": "",
+        "name": "FatLuck 2",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00-03:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "F8 1192 Folsom",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15 - $20",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2592098"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/539e99d8cc1ade7e4d69164ad83e5b6c81d7923a.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Fat Frog"
+          },
+          {
+            "name": "satandoll"
+          },
+          {
+            "name": "AG (1)"
+          },
+          {
+            "name": "M27 (1)"
+          },
+          {
+            "name": "SOBA"
+          },
+          {
+            "name": "Keishaboy"
+          },
+          {
+            "name": "dj 5spice"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-second-skin-milli-meng-andylan-a6a894",
+        "eid": "second-skin-milli-meng-a-1970",
+        "track": "music",
+        "category": "",
+        "name": "Second Skin: Milli Meng, Andyland, Femme Jatale + more",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00-02:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Monarch",
+        "address": "101 6th Street, San Francisco, CA 94103, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2594156"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/c0e59d45b89eacebeeff679f12f317b766520251.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Milli Meng"
+          },
+          {
+            "name": "Andyland"
+          },
+          {
+            "name": "Femme Jatale"
+          },
+          {
+            "name": "Lil Bebe Cyborg"
+          },
+          {
+            "name": "AandrickK"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-gene-farris-madarae-san-franci-294561",
+        "eid": "gene-farris-madarae-san-1c9e",
+        "track": "music",
+        "category": "",
+        "name": "Gene Farris - Madarae San Francisco",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "21:00-03:00",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Madarae San Francisco",
+        "address": "46 Minna St, San Francisco, CA 94105, United States",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2592196",
+          "https://posh.vip/f/fcf45?t=19hz"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20United%20States",
+          "apple": "https://maps.apple.com/?q=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20United%20States"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/bb2ac891729da709f9d5999d4143c15023a0efd4.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gene Farris"
+          }
+        ]
       }
     ],
     "sports": [
