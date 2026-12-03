@@ -79,12 +79,20 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    the flyer when you can (most reliable); otherwise `generate.py` derives them from
    `time` (`derive_times`). `null`/omitted is fine when there's genuinely no time.
 2b. **Optional DJ lineup.** Events may carry a **`lineup`** — an array of
-   `{name, instagram}` objects, one per DJ/artist on the flyer. `name` is the
+   `{name, instagram, role?, set_time?}` objects, **one per act as billed, in
+   billing order** (`A b2b B` or a bracketed group is **one** entry). `name` is the
    artist as printed; `instagram` is the **handle only** (username, no `@`, no URL —
    the site builds `instagram.com/<handle>`), or **`null`** when a handle can't be
-   confirmed. **Optional** — omit or use `[]` when there's no lineup (venue nights,
-   runs, etc.). When adding an event, parse the DJ list from the flyer/caption and
-   look up each handle (IG search); **never guess a wrong handle** — `null` if unsure.
+   confirmed. Two **optional** keys, set **only when the listing says so** — never
+   inferred: **`role`** — `"headliner"` | `"support"`; **`set_time`** — the act's
+   printed start as 24h **`"HH:MM"`** (an RA bill line `22:00 - 23:30 Galexy` →
+   `"22:00"`). **Never** an entry for TBA, "special guests", "and more", residents,
+   the venue or the promoter. **Optional** — omit or use `[]` when there's no lineup
+   (venue nights, runs, etc.). When adding an event, parse the DJ list from the
+   flyer/caption and look up each handle (IG search); **never guess a wrong handle**
+   — `null` if unsure. **Merge:** lineups union **by name** (order kept, new acts
+   appended); an act already on the card **gains** a missing `instagram` / `role` /
+   `set_time` from a later source, but a value it already has is **never replaced**.
    Backfill existing events gradually; nothing breaks when it's absent.
 2c. **Optional promoter.** Events may carry a **`promoter`** — a string naming the
    organizer / promoter / production brand behind the event, as it presents itself
