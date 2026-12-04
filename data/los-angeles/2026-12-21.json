@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "tracks": {
     "music": [
       {
@@ -97,7 +97,12 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "No Sleep"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-niia-259cff",
@@ -184,7 +189,12 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Pio Gabriel"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-jane-monheit-the-merriest-a-sw-3fb004",
@@ -242,7 +252,7 @@
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
-        "venue": "Exchange LA (Los Angeles)",
+        "venue": "Exchange LA",
         "address": "",
         "why": "A hardstyle pioneer bringing a full‑throttle, old‑school‑to‑new‑school hard dance set.",
         "summary": "One of hard dance’s pioneers, DJ Isaac delivers a high-energy hardstyle set built around pounding kicks, fast tempos and festival-ready peaks.",
@@ -263,7 +273,8 @@
             "url": "https://edmtrain.com/tours/dj-isaac-4117",
             "hidden": true
           },
-          "https://edmtrain.com/los-angeles-ca"
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/dj-isaac-546815"
         ],
         "tickets": [
           "https://www.tixr.com/groups/exchangela/events/dj-isaac-211902"
@@ -364,11 +375,11 @@
         "lineup": [
           {
             "name": "Kana Hishiya",
-            "instagram": null
+            "instagram": "kanahishiya"
           },
           {
             "name": "Hot Take",
-            "instagram": null
+            "instagram": "hot.take_"
           }
         ]
       },
@@ -389,7 +400,7 @@
         "why": "A holiday-themed underground techno party with glitched-out installations and a nearly all-human dancefloor.",
         "summary": "Tkristmas is the crew’s annual holiday gathering — an indoor/outdoor night of underground electronic music, leaning into techno and breaks with heavy low-end, raw melodic sequences, glitched holiday visuals and a dancefloor that’s 99% human; the exact DTLA location is revealed closer to the date.",
         "promoter": "",
-        "price": "free w/rsvp b4 10pm / $20",
+        "price": "$20",
         "tags": [
           "techno",
           "electronic",
@@ -454,7 +465,8 @@
           },
           "https://edmtrain.com/tours/dj-anime-17068",
           "https://wl.eventim.us/event/ANIME-Los-Angeles-CA/710695",
-          "https://edmtrain.com/los-angeles-ca"
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/dj-anime-551079"
         ],
         "tickets": [],
         "maps": {
@@ -523,11 +535,11 @@
         "lineup": [
           {
             "name": "Black Box",
-            "instagram": null
+            "instagram": "blackboxmusicnow"
           },
           {
             "name": "Sesli",
-            "instagram": null
+            "instagram": "djsesli"
           }
         ]
       },
@@ -587,11 +599,11 @@
         "name": "Night Trip Holiday Party: J.Worra, Will Clarke, Brandon, Kaysin",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "10:00 PM",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
-        "venue": "Academy LA",
+        "venue": "Academy Nightclub (Los Angeles)",
         "address": "6021 Hollywood Blvd.  Los Angeles, CA 90028, USA",
         "why": "A signature overdrive-style headliner set that cranks up the Night Trip energy.",
         "summary": "Described as pushing Night Trip season \"into overdrive,\" this edition centers on a high‑energy DJ set that amps up the series' late‑night dance vibe.",
@@ -611,7 +623,10 @@
             "url": "https://ra.co/events/2582020",
             "hidden": true
           },
-          "https://edmtrain.com/los-angeles-ca/night-trip-j-worra-551766",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/night-trip-j-worra-551766",
+            "hidden": true
+          },
           "https://edmtrain.com/los-angeles-ca"
         ],
         "tickets": [
@@ -774,23 +789,23 @@
         "lineup": [
           {
             "name": "Boris",
-            "instagram": null
+            "instagram": "borisdolinski"
           },
           {
             "name": "Asphodèle",
-            "instagram": null
+            "instagram": "asphodele___"
           },
           {
             "name": "James Axon",
-            "instagram": null
+            "instagram": "james_axon_"
           },
           {
             "name": "Kitty Logic",
-            "instagram": null
+            "instagram": "kitty.logic"
           },
           {
             "name": "masato",
-            "instagram": null
+            "instagram": "djmasato_"
           }
         ]
       },
@@ -806,7 +821,7 @@
         "start": "22:00",
         "end": "02:00",
         "area": "Hollywood",
-        "venue": "Avalon Hollywood (Los Angeles)",
+        "venue": "Avalon Hollywood",
         "address": "",
         "why": "A headliner-led EDM set anchoring the holiday-week club schedule.",
         "summary": "Trivecta headlines an EDM-focused dance night, delivering high-energy electronic sets designed to keep the crowd on the floor.",
@@ -827,7 +842,8 @@
             "url": "https://edmtrain.com/tours/trivecta-10606",
             "hidden": true
           },
-          "https://edmtrain.com/los-angeles-ca"
+          "https://edmtrain.com/los-angeles-ca",
+          "https://edmtrain.com/los-angeles-ca/trivecta-550822"
         ],
         "tickets": [
           "https://www.tixr.com/groups/avalonhollywood/events/trivecta-213589"
@@ -1063,7 +1079,12 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Compra Y Venta"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-cory-henry-presents-the-gospel-e81d8d",
@@ -1163,7 +1184,7 @@
         "time": "23:00",
         "start": "23:00",
         "end": "06:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "2100 E 14th St (Los Angeles)",
         "address": "",
         "why": "A midweek, all-night DTLA warehouse session with a strict no-phones, no-photos house code, for people who want to actually dance.",
@@ -1180,7 +1201,8 @@
           "21+"
         ],
         "sources": [
-          "https://posh.vip/e/wednesday-ritual-2026-12-24-11-0"
+          "https://posh.vip/e/wednesday-ritual-2026-12-24-11-0",
+          "https://posh.vip/e/wednesday-ritual-2026-12-10-11-0"
         ],
         "tickets": [],
         "maps": {
@@ -1222,7 +1244,11 @@
           "toy-drive"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/clinic-ugly-sweater-xmas-party-tickets-2005046196147"
+          "https://www.eventbrite.com/e/clinic-ugly-sweater-xmas-party-tickets-2005046196147",
+          {
+            "url": "https://shotgun.live/en/events/naughty-or-nice-dec-4th",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/clinic-ugly-sweater-xmas-party-tickets-2005046196147"
@@ -1529,8 +1555,14 @@
           "pickup"
         ],
         "sources": [
-          "https://www.meetup.com/playa-vista-pickup/events/317622315/",
-          "https://www.meetup.com/playa-vista-soccer-pickup/events/317622349/"
+          {
+            "url": "https://www.meetup.com/playa-vista-pickup/events/317622315/",
+            "hidden": true
+          },
+          {
+            "url": "https://www.meetup.com/playa-vista-soccer-pickup/events/317622349/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1980,6 +2012,186 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-co-ed-pickup-soccer-los-angele-e2bc0a",
+        "eid": "co-ed-pickup-soccer-los-6918",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (Pico-Union Futsal)",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "18:45",
+        "start": "18:45",
+        "end": null,
+        "area": "",
+        "venue": "Torrance, 22400 Halldale Ave",
+        "address": "22400 Halldale Ave, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317682271/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=22400%20Halldale%20Ave%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=22400%20Halldale%20Ave%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/507971689/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-adult-4-v-4-indoor-co-ed-pick-c6a4dd",
+        "eid": "adult-4-v-4-indoor-co-ed-9164",
+        "track": "sports",
+        "category": "",
+        "name": "Adult 4 v 4 indoor Co-ed pick up",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Evolve Project LA, 1921 Blake Avenue",
+        "address": "1921 Blake Avenue, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-pick-up-soccer-meetup/events/317698518/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1921%20Blake%20Avenue%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1921%20Blake%20Avenue%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/495091995/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-wednesday-night-lights-5c38b8",
+        "eid": "wednesday-night-lights-9a57",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday night lights.",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Mount Vernon Parkway, 4400 Mount Vernon Dr",
+        "address": "4400 Mount Vernon Dr Los Angeles CA 90043, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/walk-4-purpose/events/317696936/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4400%20Mount%20Vernon%20Dr%20Los%20Angeles%20CA%2090043%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=4400%20Mount%20Vernon%20Dr%20Los%20Angeles%20CA%2090043%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/514265207/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-wednesday-pickleball-9e89de",
+        "eid": "wednesday-pickleball-323e",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday Pickleball",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317697631/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537280793/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-new-year-s-run-5k-10k-13-1-los-3dbb9a",
+        "eid": "new-year-s-run-5k-10k-13-78fc",
+        "track": "sports",
+        "category": "",
+        "name": "New Year's Run 5K/10K/13.1 Los Angeles",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "07:30",
+        "start": "07:30",
+        "end": null,
+        "area": "",
+        "venue": "Palisades Park (Santa Monica)",
+        "address": "Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.endurancegrid.com/race/new-years-run-5k10k131-los-angeles-ca-207785"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270821-1768499994.8115-0.bPAsSA.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
