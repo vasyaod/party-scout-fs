@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "tracks": {
     "music": [
       {
@@ -400,7 +400,7 @@
         "why": "A holiday-themed underground techno party with glitched-out installations and a nearly all-human dancefloor.",
         "summary": "Tkristmas is the crew’s annual holiday gathering — an indoor/outdoor night of underground electronic music, leaning into techno and breaks with heavy low-end, raw melodic sequences, glitched holiday visuals and a dancefloor that’s 99% human; the exact DTLA location is revealed closer to the date.",
         "promoter": "",
-        "price": "$20",
+        "price": "free w/rsvp b4 10pm / $20",
         "tags": [
           "techno",
           "electronic",
@@ -955,7 +955,7 @@
         "name": "Happy Hardcore x Hardstyle - Chowdur's Bday Rave",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "9PM",
+        "time": "21:00",
         "start": "21:00",
         "end": null,
         "area": "Hollywood",
@@ -973,7 +973,10 @@
           "dance"
         ],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca/happy-hardcore-x-hardstyle-chowdurs-bday-rave-555543",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/happy-hardcore-x-hardstyle-chowdurs-bday-rave-555543",
+            "hidden": true
+          },
           "https://www.instagram.com/kandi_kaos/p/Df5YZfekvGa/"
         ],
         "tickets": [],
@@ -1094,7 +1097,7 @@
         "name": "Cory Henry Presents: The Gospel Brunch Experience",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "11:30",
+        "time": "13:30",
         "start": "11:30",
         "end": null,
         "area": "Hollywood",
@@ -1264,6 +1267,42 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-maurice-mobetta-brown-mobetta-00ff91",
+        "eid": "maurice-mobetta-brown-mo-9568",
+        "track": "music",
+        "category": "",
+        "name": "Maurice Mobetta Brown – Mobetta Holiday Party",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotejazz.com/la/tm-event/maurice-mobetta-brown-mobetta-holiday-party/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://i.ticketweb.com/i/00/13/68/53/73_Original.jpg?v=3",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -1472,7 +1511,10 @@
           "daytime"
         ],
         "sources": [
-          "https://www.meetup.com/meetup-group-axugemky/events/316423170/"
+          {
+            "url": "https://www.meetup.com/meetup-group-axugemky/events/316423170/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2226,6 +2268,78 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-co-ed-pickup-soccer-los-angele-2838f1",
+        "eid": "co-ed-pickup-soccer-los-3918",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (North Hollywood)",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "North Hollywood",
+        "address": "Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/pezo-pickup-soccer-central-losangeles/events/317711061/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/518573573/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-co-ed-pickup-soccer-los-angele-a1a411",
+        "eid": "co-ed-pickup-soccer-los-926f",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (Playa Vista)",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "18:15",
+        "start": "18:15",
+        "end": null,
+        "area": "",
+        "venue": "Playa Vista",
+        "address": "Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317710516/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/507971689/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
