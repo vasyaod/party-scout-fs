@@ -6619,13 +6619,13 @@
         "id": "2026-12-07-music-frost-children-dj-d65a70",
         "eid": "frost-children-dj-9f32",
         "track": "music",
-        "category": "Concert",
+        "category": "Nightclub",
         "name": "Frost Children (DJ)",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "1015 Folsom",
         "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
@@ -6651,7 +6651,9 @@
           "https://dothebay.com/events/2026/12/8/frost-children-tickets",
           "https://edmtrain.com/tours/frost-children-38078"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2588013"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=1015%20Folsom%2C%20San%20Francisco"
@@ -6662,7 +6664,7 @@
         "image": "https://images.ra.co/85680d8465d8f753715a8246a30496ec73325695.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6687,14 +6689,19 @@
         "time": "7:00PM",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "O'Reilly's Pub",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Pub trivia in a classic Irish-pub setting with a cozy fireplace and Guinness on tap.",
+        "summary": "Head Games runs a weekly pub trivia night in O’Reilly’s lively Haight-Ashbury Irish-pub setting — a cozy, friendly atmosphere where players tackle rounds of trivia over pints by the fireplace.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "trivia",
+          "pub",
+          "games",
+          "weekly"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
@@ -6709,31 +6716,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/head-games-trivia-night-4c8b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-karaoke-tuesday-at-neck-of-the-51c775",
         "eid": "karaoke-tuesday-at-neck-8764",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Karaoke Tuesday at Neck of the Woods",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "9:00PM",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Inner Richmond",
         "venue": "Neck of the Woods",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "Free. Doors 8 PM, singing from 9 PM.",
-        "tags": [],
+        "tags": [
+          "karaoke",
+          "sing-along",
+          "bar"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/weekly/tue/karaoke-tuesday-at-neck-of-the-woods-tickets",
@@ -6751,32 +6762,39 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-void-tuesdays-a71725",
         "eid": "void-tuesdays-78e6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Void Tuesdays",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "F8 1192 Folsom",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "F8's signature warehouse energy and cosmic visuals set the party apart.",
+        "summary": "A weekly Tuesday dance night at F8 hosted by Oïwa, serving unrelenting house and techno grooves with warehouse energy and cosmic visuals that keep the floor moving.",
         "promoter": "",
         "price": "5",
-        "tags": [],
+        "tags": [
+          "house",
+          "techno",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://ra.co/events/2601115"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2601115"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
@@ -6784,10 +6802,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/void-tuesdays-78e6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6808,15 +6826,21 @@
         "date": "2026-12-09",
         "time": "16:30",
         "start": "16:30",
-        "end": null,
+        "end": "22:00",
         "area": "San Francisco",
         "venue": "Underdogs Cantina",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "128 King St., San Francisco, CA",
+        "why": "$1 wings all night at a big sports-bar setup with arcade games.",
+        "summary": "A weekly Wing Wednesday at Underdogs Cantina offering $1 wings from 4:30pm to close, plus an early happy hour; the venue doubles as a large sports bar with 25+ TVs and arcade games.",
         "promoter": "",
         "price": "FREE*",
-        "tags": [],
+        "tags": [
+          "food",
+          "happy hour",
+          "cheap",
+          "sports",
+          "arcade"
+        ],
         "sources": [
           "https://sf.funcheap.com/1-wing-wednesdays-at-underdogs-cantina-soma-76/"
         ],
@@ -6828,10 +6852,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/1-wing-wednesdays-at-und-a278.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9349,21 +9373,26 @@
         "id": "2026-12-07-sports-safeway-holiday-ice-rink-822cc6",
         "eid": "safeway-holiday-ice-rink-ffd7",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Safeway Holiday Ice Rink",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "11:00AM",
         "start": "11:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Union Square",
         "venue": "Union Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Standout themed sessions and free weekend lessons make it more than just public skate time.",
+        "summary": "A seasonal outdoor ice rink offering hour-long skating sessions (run every 90 minutes) with skate rental included; family-friendly programming features special themed skates such as Drag On Ice, Silent Skate and Polar Bear Skate, plus free weekend lessons and other holiday festivities.",
         "promoter": "",
         "price": "$17-$35, All Ages",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "family",
+          "holiday",
+          "ice-skating"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
@@ -9381,7 +9410,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
