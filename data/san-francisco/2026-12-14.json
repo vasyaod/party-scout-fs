@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-07",
   "tracks": {
     "music": [
       {
@@ -16,8 +16,8 @@
         "name": "An Evening with podcast host & co-creator Phoebe Judge",
         "day": "Mon",
         "date": "2026-12-14",
-        "time": "",
-        "start": null,
+        "time": "19:00",
+        "start": "19:00",
         "end": null,
         "area": "North Beach",
         "venue": "Bimbo's 365 Club",
@@ -480,11 +480,11 @@
         "name": "The Velvet Teen, Shutups, Pocket Full of Crumbs",
         "day": "Tue",
         "date": "2026-12-15",
-        "time": "20:00",
+        "time": "19:00",
         "start": "20:00",
         "end": null,
         "area": "Mission",
-        "venue": "Bottom of the Hill",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "Preview the bands' tracks online ahead of the show.",
         "summary": "A three-band bill headlined by The Velvet Teen with support from Shutups and Pocket Full of Crumbs; Sounds Like Tonight offers previews of the lineup online.",
@@ -700,11 +700,11 @@
         "name": "Sugar Candy Mountain, The Breathing Room, Marika Christine",
         "day": "Wed",
         "date": "2026-12-16",
-        "time": "20:00",
+        "time": "19:30",
         "start": "19:30",
         "end": "20:00",
         "area": "Lower Potrero",
-        "venue": "Bottom of the Hill",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "A warm, hazy midweek rock show in one of SF's best small clubs.",
         "summary": "Psychedelic-pop duo Sugar Candy Mountain headline Bottom Of The Hill with The Breathing Room and Marika Christine. 21+.",
@@ -834,7 +834,7 @@
         "name": "Christopher Owens",
         "day": "Thu",
         "date": "2026-12-17",
-        "time": "7:30PM",
+        "time": "19:30",
         "start": "20:00",
         "end": null,
         "area": "Potrero Hill",
@@ -851,7 +851,8 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/17/christopher-owens-tickets",
-          "https://www.bottomofthehill.com/20261217.html"
+          "https://www.bottomofthehill.com/20261217.html",
+          "https://www.bottomofthehill.com/calendar.html"
         ],
         "tickets": [],
         "maps": {
@@ -965,7 +966,7 @@
         "why": "A dance-focused EDM/live crossover set that mixes live performance energy with purpose-driven visuals and production.",
         "summary": "The Polish Ambassador delivers an inventive, genre-blending live-electronic set — equal parts beatsmith, producer and dance-floor general — built from funky, melodic productions, playful sound design and high-energy, cinematic textures. Founder of Jumpsuit Records, his performances pair crowd-ready EDM elements with live-show dynamics and an eco-minded, purpose-driven spirit.",
         "promoter": "",
-        "price": "$45",
+        "price": "$44.83",
         "tags": [
           "electronic",
           "live",
@@ -995,7 +996,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Polish Ambassador"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-victoria-monet-e68abf",
@@ -1055,7 +1061,7 @@
         "why": "The hour-by-hour “Battle of the Decades” format swaps eras (and drink deals) every hour.",
         "summary": "A weekly DJ party where a live DJ spins decade-themed sets — each hour spotlights a different decade — spread across two rooms and an outdoor patio, with the music paired to a progressing happy-hour drink menu.",
         "promoter": "",
-        "price": "Free",
+        "price": "FREE*",
         "tags": [
           "dj",
           "live",
@@ -1074,7 +1080,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/1-drink-fridays-battle-o-592f.jpg",
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2013/01/battle-e1633451739789.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1110,7 +1116,8 @@
             "url": "https://tixr.com/e/211417",
             "hidden": true
           },
-          "https://ra.co/events/2587731"
+          "https://ra.co/events/2587731",
+          "https://www.tixr.com/groups/midwaysf/events/3ballmty-211417"
         ],
         "tickets": [
           "https://tixr.com/e/211417",
@@ -1127,7 +1134,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "3BallMTY"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-afterlife-c289e1",
@@ -1306,7 +1318,18 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Beverly Chills"
+          },
+          {
+            "name": "Tony OMFG"
+          },
+          {
+            "name": "Frankie Peatt"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-cristoph-almas-b2b-pathfynder-1f2c9a",
@@ -1422,7 +1445,7 @@
         "why": "A live-to-film presentation with the composer conducting the score alongside the on-screen picture.",
         "summary": "The San Francisco Symphony performs John Debney’s score live to a high-definition screening of the holiday film, with Debney conducting the orchestra in sync with the movie.",
         "promoter": "",
-        "price": "$50",
+        "price": "$49.5*",
         "tags": [
           "classical",
           "film",
@@ -1440,7 +1463,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/elf-live-in-concert-with-ea90.jpg",
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2026/11/352250-26_Dig_FunCheap_Elf-Mockup_1200x1200-1.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1463,7 +1486,7 @@
         "why": "A Beatport-topping, heavily streamed producer known for crossover melodic-house/techno sets.",
         "summary": "GENESI is an Italian producer who blends underground house, melodic elements and techno into an eclectic, crossover-friendly club sound, crafting melodic-house and techno sets that marry soaring melodies with dancefloor grooves.",
         "promoter": "",
-        "price": "20-30",
+        "price": "$22.25-38",
         "tags": [
           "melodic-house",
           "techno",
@@ -1476,7 +1499,11 @@
             "url": "https://ra.co/events/2579275",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/genesi-550077"
+          "https://edmtrain.com/san-francisco-ca/genesi-550077",
+          {
+            "url": "https://1015.com/calendar",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.tixr.com/groups/1015/events/genesi-213379",
@@ -1497,7 +1524,7 @@
         "lineup": [
           {
             "name": "GENESI",
-            "instagram": null
+            "instagram": "genesiofc"
           }
         ]
       },
@@ -1650,16 +1677,16 @@
         "name": "Namito",
         "day": "Fri",
         "date": "2026-12-18",
-        "time": "",
-        "start": null,
+        "time": "22:00",
+        "start": "22:00",
         "end": null,
         "area": "SoMa",
         "venue": "Madarae SF",
-        "address": "",
+        "address": "46 Minna Street, San Francisco, CA 94105",
         "why": "A cross-cultural blend of Tehran-inflected melodies and Berlin-honed deep/Afro house.",
         "summary": "Namito brings a dancefloor-focused DJ set of deep house and Afro house threaded with Persian melodies, drawing on his Berlin club background and Tehran-rooted records for a melodic, club-facing vibe.",
         "promoter": "",
-        "price": "",
+        "price": "$39.19-1335.68",
         "tags": [
           "dj",
           "deep house",
@@ -1669,7 +1696,8 @@
         ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/namito-555133",
-          "https://edmtrain.com/tours/namito-60712"
+          "https://edmtrain.com/tours/namito-60712",
+          "https://www.eventbrite.com/e/beatport-best-seller-dj-namito-germany-mili-at-madarae-tickets-2005108207625"
         ],
         "tickets": [],
         "maps": {
@@ -1683,7 +1711,13 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Namito",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-no-bias-oak-city-slums-b2b-bor-caa902",
@@ -1740,11 +1774,11 @@
           },
           {
             "name": "Yuca Frita",
-            "instagram": null
+            "instagram": "yuca.frita"
           },
           {
             "name": "KIMOSABE",
-            "instagram": null
+            "instagram": "korokesama"
           }
         ]
       },
@@ -1878,7 +1912,33 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ CZ"
+          },
+          {
+            "name": "Jordan"
+          },
+          {
+            "name": "FKA Shaper"
+          },
+          {
+            "name": "Héloïse",
+            "instagram": "helo.gry"
+          },
+          {
+            "name": "Bjørn",
+            "instagram": "bjorntr1000"
+          },
+          {
+            "name": "Peter Clarke"
+          },
+          {
+            "name": "480P (US)",
+            "instagram": "480productions"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-ravers-of-harmony-paradox-x-co-be86a3",
@@ -1938,7 +1998,7 @@
         "why": "An open-to-close, multi-hour celebration marking two decades of the Sol Selectas imprint.",
         "summary": "SABO plays an open-to-close six-hour set celebrating 20 years of his Sol Selectas label, blending deep house, tropical bass, dub, disco and reggae into a moombahton-rooted, festival-ready DJ journey.",
         "promoter": "",
-        "price": "$16.57-60.24",
+        "price": "From $16.57",
         "tags": [
           "dj",
           "deep house",
@@ -1952,7 +2012,10 @@
             "url": "https://www.eventbrite.com/e/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-tickets-2004692586491",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/sabo-551985",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/sabo-551985",
+            "hidden": true
+          },
           "https://ra.co/events/2586773",
           "https://ra.co/events/2593253"
         ],
@@ -1975,7 +2038,7 @@
         "lineup": [
           {
             "name": "Sabo",
-            "instagram": null
+            "instagram": "djsabonyc"
           }
         ]
       },
@@ -2298,7 +2361,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Avenues Crew"
+          },
+          {
+            "name": "Groover Thompson"
+          },
+          {
+            "name": "Luke T"
+          },
+          {
+            "name": "Cbird"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-circuit-papi-isis-muretech-ccbb04",
@@ -2405,7 +2482,7 @@
         "why": "The film’s composer, John Debney, conducts the score live to picture.",
         "summary": "A high-definition screening of the film with the San Francisco Symphony performing John Debney’s score live, conducted by the composer and synced to the picture for a cinematic, orchestral holiday experience.",
         "promoter": "",
-        "price": "$54",
+        "price": "$54.5*",
         "tags": [
           "classical",
           "film",
@@ -2424,7 +2501,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/elf-live-in-concert-with-3923.jpg",
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2026/11/352250-26_Dig_FunCheap_Elf-Mockup_1200x1200-1.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2571,7 +2648,7 @@
         "lineup": [
           {
             "name": "Giolì & Assia",
-            "instagram": null
+            "instagram": "gioliandassia"
           }
         ]
       },
@@ -2600,7 +2677,10 @@
           "21+"
         ],
         "sources": [
-          "https://ra.co/events/2587639",
+          {
+            "url": "https://ra.co/events/2587639",
+            "hidden": true
+          },
           "https://tixr.com/e/209177",
           "https://edmtrain.com/san-francisco-ca/hedex-540875"
         ],
@@ -2687,7 +2767,7 @@
         "why": "Proceeds support Music Connects Foundation’s music education programs.",
         "summary": "Moulton Music’s holiday party brings a special DJ lineup — Harlum Muziq (David Harness & Chris Lum) with Homero Espinosa b2b John Glass — for a dancefloor-focused, community-minded night. The event is a fundraiser benefiting Music Connects Foundation to support music education and opportunities through music.",
         "promoter": "",
-        "price": "25",
+        "price": "$29+",
         "tags": [
           "dj",
           "benefit",
@@ -2695,7 +2775,10 @@
           "21+"
         ],
         "sources": [
-          "https://ra.co/events/2588938"
+          {
+            "url": "https://ra.co/events/2588938",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2588938"
@@ -2723,11 +2806,11 @@
           },
           {
             "name": "Homero Espinosa",
-            "instagram": null
+            "instagram": "homeroespinosa"
           },
           {
             "name": "John Glass",
-            "instagram": null
+            "instagram": "djjohnglass"
           }
         ]
       },
@@ -2796,7 +2879,7 @@
         "why": "A SoMa club night from a promoter that holds NOTAFLOF tickets for people who can't afford entry.",
         "summary": "Program Audio's late-night club event at F8 on Folsom, 10pm to 4am, with the lineup still to be announced.",
         "promoter": "",
-        "price": "",
+        "price": "$10 b4 11 / $15 b4 12 / $22",
         "tags": [
           "nightclub",
           "dj",
@@ -2840,10 +2923,18 @@
             "name": "Vin Sol"
           },
           {
-            "name": "HEAVENLY ARCH"
+            "name": "HEAVENLY ARCH",
+            "instagram": "heavenly___arch"
           },
           {
-            "name": "sfcowboy"
+            "name": "sfcowboy",
+            "instagram": "sfcowboy_"
+          },
+          {
+            "name": "DATAMOSH3R"
+          },
+          {
+            "name": "delusional"
           }
         ]
       },
@@ -3006,7 +3097,7 @@
         "why": "A mix of code-driven audiovisual immersion paired with lush, journey-style bass sets.",
         "summary": "Supertask and Goopsteppa deliver an immersive, bass-forward electronic night — Supertask blends hip‑hop roots with analog and digital sound design and code‑informed production to create sentient, mind‑bending soundscapes and visuals, while Goopsteppa crafts lush, genre‑blurring bass journeys through dreamy textures.",
         "promoter": "",
-        "price": "28",
+        "price": "$20+",
         "tags": [
           "electronic",
           "bass",
@@ -3021,7 +3112,10 @@
             "url": "https://www.eventbrite.com/e/supertask-goopsteppa-presented-by-public-works-bicycle-day-tickets-2003991662007",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/supertask-goopsteppa-549920"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/supertask-goopsteppa-549920",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2571062",
@@ -3042,7 +3136,10 @@
         "lineup": [
           {
             "name": "Supertask",
-            "instagram": null
+            "instagram": "supertask"
+          },
+          {
+            "name": "Goopsteppa"
           }
         ]
       },
@@ -3063,7 +3160,7 @@
         "why": "A stop on the Shape The Future North America tour.",
         "summary": "Part of the Shape The Future North America tour, the bill features Takuya Nakamura with support from RP Boo.",
         "promoter": "",
-        "price": "$42–$54",
+        "price": "$42-54",
         "tags": [
           "dj",
           "tour",
@@ -3078,7 +3175,11 @@
           "https://dothebay.com/events/2026/12/19/takuya-nakamura-tickets",
           "https://edmtrain.com/san-francisco-ca/takuya-nakamura-537518",
           "https://ra.co/events/2532668",
-          "https://www.axs.com/events/1601808/takuya-nakamura-tickets"
+          "https://www.axs.com/events/1601808/takuya-nakamura-tickets",
+          {
+            "url": "https://www.theregencyballroom.com/shows",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2532668"
@@ -3171,7 +3272,7 @@
         "why": "Features three traditional Latin hymns, a mix of historic international carols, and a communal sing‑along.",
         "summary": "Conductor Jerome Lenk leads the choir and a chamber orchestra through a program that begins with three traditional Latin hymns and moves through centuries‑old and international Christmas carols, with opportunities for the audience to join in singing popular carols.",
         "promoter": "",
-        "price": "$23",
+        "price": "$23*",
         "tags": [
           "choral",
           "classical",
@@ -3304,7 +3405,7 @@
         "why": "The film’s orchestral score is performed live in sync with the screening.",
         "summary": "The San Francisco Symphony performs John Debney’s score live to the film Elf, with the composer conducting as the movie plays in high-definition on the big screen.",
         "promoter": "",
-        "price": "$54",
+        "price": "$54.5*",
         "tags": [
           "classical",
           "film",
@@ -3423,6 +3524,12 @@
           {
             "name": "Monkey Safari",
             "instagram": null
+          },
+          {
+            "name": "Marcello Dellaccio"
+          },
+          {
+            "name": "Dim The Sky"
           }
         ]
       },
@@ -3434,11 +3541,11 @@
         "name": "Just Friends, Carpool Tunnel, Bones Shredder",
         "day": "Sun",
         "date": "2026-12-20",
-        "time": "19:30",
+        "time": "18:30",
         "start": "18:30",
         "end": "19:30",
         "area": "Lower Potrero Hill",
-        "venue": "Bottom of the Hill",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "Part of the original owners' weeklong farewell after 35 years — their final bow celebrating the venue's history.",
         "summary": "A celebratory evening featuring Just Friends, Carpool Tunnel, and Bones Shredder, presented as part of the original owners' weeklong farewell to honor the bands, fans, and community that built the club.",
@@ -3606,7 +3713,7 @@
         "why": "Hear a favorite album in surround sound, with the music placed around you instead of in front of you.",
         "summary": "A seated album listening session of Björk's Vespertine played through Envelop's 32-speaker spatial audio system inside The Midway.",
         "promoter": "",
-        "price": "",
+        "price": "$27.13",
         "tags": [
           "immersive",
           "listening",
@@ -3620,7 +3727,12 @@
           {
             "url": "https://themidwaysf.com/",
             "hidden": true
-          }
+          },
+          {
+            "url": "https://www.eventbrite.com/e/bjork-vespertine-listen-envelop-sf-7pm-tickets-2005014940661?utm_source=themidway&utm_medium=venuewebsite",
+            "hidden": true
+          },
+          "https://www.eventbrite.com/e/bjork-vespertine-listen-envelop-sf-7pm-tickets-2005014940661"
         ],
         "tickets": [],
         "maps": {
@@ -3665,7 +3777,8 @@
           {
             "url": "https://themidwaysf.com/",
             "hidden": true
-          }
+          },
+          "https://www.eventbrite.com/e/frank-ocean-blonde-listen-envelop-sf-7pm-tickets-2005457225547?utm_source=themidway&utm_medium=venuewebsite"
         ],
         "tickets": [],
         "maps": {
@@ -3780,7 +3893,7 @@
         "why": "",
         "summary": "A year‑end edition featuring a local all‑stars DJ lineup — Dj Vortex, Angela Ruins, Caller Unknown, Li Saiman and Dyatron Industries — promising party‑ready sets and a foggy dance‑floor, friends-and-family vibe.",
         "promoter": "",
-        "price": "$5–$10",
+        "price": "$5-10",
         "tags": [
           "dj",
           "dance",
@@ -3789,7 +3902,10 @@
           "local"
         ],
         "sources": [
-          "https://ra.co/events/2593134"
+          {
+            "url": "https://ra.co/events/2593134",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2593134"
@@ -3805,7 +3921,24 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dj Vortex"
+          },
+          {
+            "name": "Angela Ruins"
+          },
+          {
+            "name": "Li Saiman"
+          },
+          {
+            "name": "Dyatron Industries"
+          },
+          {
+            "name": "Caller Unknown"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-envelop-holiday-benefit-972f98",
@@ -3892,7 +4025,24 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Starr Noir"
+          },
+          {
+            "name": "HotGothGF"
+          },
+          {
+            "name": "Plastic Disease"
+          },
+          {
+            "name": "Byter"
+          },
+          {
+            "name": "Michael Leathers"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-crystal-city-club-fa6b6a",
@@ -3911,7 +4061,7 @@
         "why": "A festive, retro‑anime‑tinged city‑pop and future‑funk dance night.",
         "summary": "A holiday-themed party playing future funk, city pop and synth-pop all night with a retro‑anime aesthetic and upbeat, festive vibes. Santa hats and ugly sweaters are explicitly invited as part of the fun, emphasizing the seasonal dress-up energy.",
         "promoter": "",
-        "price": "0",
+        "price": "free",
         "tags": [
           "future-funk",
           "city-pop",
@@ -3920,7 +4070,10 @@
           "dj"
         ],
         "sources": [
-          "https://ra.co/events/2596416"
+          {
+            "url": "https://ra.co/events/2596416",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596416"
@@ -3936,7 +4089,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Anomoya"
+          },
+          {
+            "name": "DJ Psycosis"
+          },
+          {
+            "name": "N3kkun"
+          },
+          {
+            "name": "Uni Yasmin"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-the-mother-hips-annual-holiday-58d610",
@@ -4085,7 +4252,7 @@
         "name": "! O X I D E ! w/ Zero, Mad Max, Gizmo, Purple, Maka",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "10pm-3:30am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:30",
         "area": "SF",
@@ -4094,7 +4261,7 @@
         "why": "Late-night DJ showcase with multiple selectors delivering high-energy, dancefloor-focused sets.",
         "summary": "",
         "promoter": "",
-        "price": "$15–$25",
+        "price": "$15-25",
         "tags": [
           "dj",
           "electronic",
@@ -4148,7 +4315,8 @@
             "url": "https://themidwaysf.com/",
             "hidden": true
           },
-          "https://www.envelop.us/event/ESF20261220-keith-jarrett-the-koln-concert-listen"
+          "https://www.envelop.us/event/ESF20261220-keith-jarrett-the-koln-concert-listen",
+          "https://www.eventbrite.com/e/keith-jarrett-the-koln-concert-listen-envelop-sf-230pm-tickets-2005496814960?utm_source=themidway&utm_medium=venuewebsite"
         ],
         "tickets": [],
         "maps": {
@@ -4223,7 +4391,7 @@
         "why": "Rotating guests and themed/dress-up nights alongside steady resident DJs keep each edition fresh.",
         "summary": "A weekly dark-music night that brings the Bay Area scene together for DJs spinning darkwave, CyberGoth, post-punk, goth, synthpop, EBM, industrial and coldwave; resident DJs Hex Embrace and Byter are joined by guest DJs, themed events and occasional dress-up nights for a different experience each week.",
         "promoter": "",
-        "price": "5",
+        "price": "free b4 10 / $5",
         "tags": [
           "darkwave",
           "goth",
@@ -4232,8 +4400,14 @@
           "industrial"
         ],
         "sources": [
-          "https://ra.co/events/2596200",
-          "https://edmtrain.com/san-francisco-ca/interzone-darkwave-and-winter-fairy-night-erinyes-556995"
+          {
+            "url": "https://ra.co/events/2596200",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/interzone-darkwave-and-winter-fairy-night-erinyes-556995",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596200"
@@ -4255,10 +4429,12 @@
             "name": "ERINYES"
           },
           {
-            "name": "Byter"
+            "name": "Byter",
+            "instagram": "nos4ratu"
           },
           {
-            "name": "Hex Embrace"
+            "name": "Hex Embrace",
+            "instagram": "dj_hexembrace"
           }
         ]
       },
@@ -4308,7 +4484,8 @@
         "active": true,
         "lineup": [
           {
-            "name": "DJ Fat Frog"
+            "name": "DJ Fat Frog",
+            "instagram": "dj.fat.frog"
           },
           {
             "name": "satandoll"
@@ -4320,13 +4497,30 @@
             "name": "M27 (1)"
           },
           {
-            "name": "SOBA"
+            "name": "SOBA",
+            "instagram": "_sobaworldwide_"
           },
           {
             "name": "Keishaboy"
           },
           {
-            "name": "dj 5spice"
+            "name": "dj 5spice",
+            "instagram": "staygoldleeway"
+          },
+          {
+            "name": "AG",
+            "instagram": "ashlleygill"
+          },
+          {
+            "name": "M27",
+            "instagram": "m27underground"
+          },
+          {
+            "name": "Keishaboy (KB2000)",
+            "instagram": "djkeishaboy"
+          },
+          {
+            "name": "Chelsea"
           }
         ]
       },
@@ -4347,7 +4541,7 @@
         "why": "A queer-friendly, high-energy techno night at one of SF's best club sound systems.",
         "summary": "Second Skin takes over Monarch with Milli Meng, Andyland and Femme Jatale for a night of hot, sweaty techno until 2am. A trans list is available via DM to @asecondskin on Instagram.",
         "promoter": "",
-        "price": "",
+        "price": "$6 b4 10 / $11.50",
         "tags": [
           "techno",
           "dj",
@@ -4359,7 +4553,11 @@
         ],
         "sources": [
           "https://ra.co/events/2594156",
-          "https://edmtrain.com/san-francisco-ca/second-skin-557308"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/second-skin-557308",
+            "hidden": true
+          },
+          "https://www.eventbrite.com/e/2005669750214"
         ],
         "tickets": [
           "https://ra.co/events/2594156"
@@ -4378,13 +4576,16 @@
         "active": true,
         "lineup": [
           {
-            "name": "Milli Meng"
+            "name": "Milli Meng",
+            "instagram": "millimeng"
           },
           {
-            "name": "Andyland"
+            "name": "Andyland",
+            "instagram": "4ndyland"
           },
           {
-            "name": "Femme Jatale"
+            "name": "Femme Jatale",
+            "instagram": "femme.jatale"
           },
           {
             "name": "Lil Bebe Cyborg"
@@ -4420,7 +4621,10 @@
         ],
         "sources": [
           "https://ra.co/events/2592196",
-          "https://posh.vip/f/fcf45?t=19hz",
+          {
+            "url": "https://posh.vip/f/fcf45?t=19hz",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-gene-farris-555596"
         ],
         "tickets": [
@@ -4440,7 +4644,8 @@
         "active": true,
         "lineup": [
           {
-            "name": "Gene Farris"
+            "name": "Gene Farris",
+            "instagram": "genefarris"
           }
         ]
       },
@@ -4546,7 +4751,7 @@
         "why": "Multi-room format with rooms hosted by rotating collectives and resident DJs.",
         "summary": "A two-room, DJ-led club night from Strut SF and F8 that pairs a main dancefloor of resident and guest DJs with a second room hosted by rotating collectives and resident crews.",
         "promoter": "",
-        "price": "$10",
+        "price": "10",
         "tags": [
           "dj",
           "dance",
@@ -4555,7 +4760,8 @@
           "residents"
         ],
         "sources": [
-          "https://ra.co/events/2598835"
+          "https://ra.co/events/2598835",
+          "https://edmtrain.com/san-francisco-ca/dj-m3-558183"
         ],
         "tickets": [
           "https://ra.co/events/2598835"
@@ -4571,7 +4777,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ M3",
+            "instagram": "djm3sf"
+          },
+          {
+            "name": "LEDET",
+            "instagram": "ledepic"
+          },
+          {
+            "name": "J Key",
+            "instagram": "groovewell_"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-unsilent-night-sf-s-boombox-xm-e298fd",
@@ -4585,7 +4805,7 @@
         "start": "18:00",
         "end": "19:00",
         "area": "Marina",
-        "venue": "Marina",
+        "venue": "The Marina",
         "address": "1801 Green Street, San Francisco, CA",
         "why": "The audience itself becomes the amplified ensemble, synchronizing four separate tracks into a moving soundscape.",
         "summary": "A participatory sound artwork by composer Phil Kline in which participants carry boomboxes or portable speakers and each plays one of four tracks (via MP3 or app) simultaneously, creating an ethereal, layered electronic soundscape as the group walks a route through the city.",
@@ -4623,16 +4843,16 @@
         "name": "Bump!",
         "day": "Thu",
         "date": "2026-12-17",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
         "area": "SoMa",
         "venue": "Monarch SF",
-        "address": "",
+        "address": "101 6th Street, San Francisco, CA 94103, United States",
         "why": "A dedicated showcase of pure-house styles spanning deep, groovy, funky and disco flavors.",
         "summary": "A celebration of house in its purest forms — deep, groovy, funky, dirty and disco-tinged sets crafted for the dance floor. The night emphasizes energetic, inclusive, dance-focused DJ selections that lean into classic and club-forward house sounds.",
         "promoter": "",
-        "price": "",
+        "price": "$5",
         "tags": [
           "house",
           "dj",
@@ -4640,7 +4860,9 @@
           "late-night"
         ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/bump-557492"
+          "https://edmtrain.com/san-francisco-ca/bump-557492",
+          "https://www.eventbrite.com/e/2005714634464",
+          "https://ra.co/events/2601113"
         ],
         "tickets": [],
         "maps": {
@@ -4650,11 +4872,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://images.ra.co/eed7c25cdb87ffd014da4b265b0284b0294731a7.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "blake sol"
+          },
+          {
+            "name": "Huffy"
+          },
+          {
+            "name": "1.800.LEEM"
+          },
+          {
+            "name": "mariiigold"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-cut-to-the-feels-funky-formal-006a7d",
@@ -4673,7 +4909,7 @@
         "why": "Proceeds and donations support Each Step Home and multiple charitable causes.",
         "summary": "An end-of-year funk celebration of live and DJ performances designed for dressing up, dancing to heavy basslines, and celebrating Cut to the Feels’ year of benefit nights. The evening raises funds and donations — with proceeds going to Each Step Home and other charities — and is dedicated to children and families in ICE detention.",
         "promoter": "",
-        "price": "$20",
+        "price": "$23-28.75",
         "tags": [
           "funk",
           "live",
@@ -4683,7 +4919,10 @@
           "dress-up"
         ],
         "sources": [
-          "https://ra.co/events/2597462"
+          {
+            "url": "https://ra.co/events/2597462",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2597462"
@@ -4699,7 +4938,24 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Zeeva",
+            "instagram": "zeeva_music"
+          },
+          {
+            "name": "SONRISA",
+            "instagram": "sonrisa_vibe"
+          },
+          {
+            "name": "Decibel",
+            "instagram": "decibel._"
+          },
+          {
+            "name": "Rose Crelli on violin <3"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-holiday-gaiety-529d42",
@@ -4799,7 +5055,7 @@
         "start": "18:30",
         "end": "20:00",
         "area": "Mission",
-        "venue": "Mission",
+        "venue": "The Mission",
         "address": "Dolores St., and 19th St., San Francisco, CA",
         "why": "The audience supplies and synchronizes the playback—everyone’s boombox becomes part of the piece.",
         "summary": "A participatory sound artwork by composer Phil Kline in which attendees each play one of four prerecorded tracks on boomboxes or portable speakers and walk a roughly hour-long procession, the overlapping parts forming an ethereal electronic soundscape.",
@@ -4965,7 +5221,10 @@
           },
           {
             "name": "DJ JUANNY",
-            "instagram": null
+            "instagram": "dj_juanny"
+          },
+          {
+            "name": "Javi"
           }
         ]
       },
@@ -5030,7 +5289,7 @@
         "why": "All‑vinyl formats across two rooms on a Meyer Sound rig.",
         "summary": "An all‑vinyl holiday soirée across two rooms featuring local favorites Mike Bee and Mr. Matias, with support from Dasha and devcloud and a B2B set from tWIND & Infinity Jr; the night will run on Meyer Sound.",
         "promoter": "",
-        "price": "15.00",
+        "price": "$11.25-16.85",
         "tags": [
           "dj",
           "vinyl",
@@ -5038,7 +5297,10 @@
           "sound-system"
         ],
         "sources": [
-          "https://ra.co/events/2597564"
+          {
+            "url": "https://ra.co/events/2597564",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2597564"
@@ -5058,11 +5320,23 @@
         "lineup": [
           {
             "name": "Dasha",
-            "instagram": null
+            "instagram": "dasha.music_"
           },
           {
             "name": "Mike Bee",
             "instagram": null
+          },
+          {
+            "name": "Devcloud"
+          },
+          {
+            "name": "Twind"
+          },
+          {
+            "name": "Infinity jr"
+          },
+          {
+            "name": "Mr. Matias"
           }
         ]
       },
@@ -5146,6 +5420,737 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-hexx-mas-melting-girl-starr-no-b50ed8",
+        "eid": "hexx-mas-melting-girl-st-be3b",
+        "track": "music",
+        "category": "",
+        "name": "Hexx-Mas: Melting Girl, Starr Noir",
+        "day": "Wed",
+        "date": "2026-12-16",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Cat Club (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10-20",
+        "tags": [],
+        "sources": [
+          "https://www.facebook.com/events/1839418200634452/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cat%20Club%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=Cat%20Club%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-tame-impala-currents-e2c9b6",
+        "eid": "tame-impala-currents-4e13",
+        "track": "music",
+        "category": "",
+        "name": "Tame Impala - Currents",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/tame-impala-currents-listen-envelop-sf-7pm-tickets-2005947536079?utm_source=themidway&utm_medium=venuewebsite"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-winter-wayward-land-d6bae3",
+        "eid": "winter-wayward-land-29a3",
+        "track": "music",
+        "category": "",
+        "name": "Winter Wayward Land",
+        "day": "Thu",
+        "date": "2026-12-17",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2602633"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Moisés"
+          },
+          {
+            "name": "OGAN"
+          },
+          {
+            "name": "Friedländer",
+            "instagram": "briface3"
+          },
+          {
+            "name": "Yaz",
+            "instagram": "yazmanian_devil"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-jingle-balls-out-ball-holiday-e6cfcd",
+        "eid": "jingle-balls-out-ball-ho-6bca",
+        "track": "music",
+        "category": "",
+        "name": "Jingle Balls Out Ball: Holiday Drag Party + Fundraiser (The Stud)",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Stud",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/jingle-balls-ball-holiday-drag-party-fundraiser-stud/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Stud",
+          "apple": "https://maps.apple.com/?q=The%20Stud"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-kromatic-lucci-friends-dde6b1",
+        "eid": "kromatic-lucci-friends-2a55",
+        "track": "music",
+        "category": "",
+        "name": "Kromatic + Lucci & Friends",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Hawthorn (San Francisco)",
+        "address": "46 Geary St, San Francisco, CA 94108",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $15",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/hawthorn-feat-kromatic-lucci-friends-tickets-2005675882556"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108",
+          "apple": "https://maps.apple.com/?q=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198967530%2F106679522699%2F1%2Foriginal.20261201-055726?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C72%2C1800%2C900&s=1dd2ce03bd8a305909e36943c60c21a8",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-reckoning-miss-crafty-snaq-bab-005f44",
+        "eid": "reckoning-miss-crafty-sn-8d2e",
+        "track": "music",
+        "category": "",
+        "name": "Reckoning: Miss Crafty, Snaq, Baba MC b2b Isa, Toxic Outlaw, Scorpio",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Buzzworks (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10 pre",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/reckoning"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Buzzworks%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=Buzzworks%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-rhonda-drama-club-sleight-of-h-1b149c",
+        "eid": "rhonda-drama-club-sleigh-6dd1",
+        "track": "music",
+        "category": "",
+        "name": "Rhonda: Drama (Club) | Sleight of Hands | VROK | MPHD | Beverly Chills",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Great Northern",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $25.55",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/rhonda-drama-club-sleight-of-hands-vrok-mphd-beverly-chills-tickets-2004400076586"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Great%20Northern",
+          "apple": "https://maps.apple.com/?q=The%20Great%20Northern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-tea-listen-connect-live-ambien-bcf0cf",
+        "eid": "tea-listen-connect-live-34d3",
+        "track": "music",
+        "category": "",
+        "name": "tea: listen: connect*  Live ambient music",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Time Being Tea",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601834"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Time%20Being%20Tea",
+          "apple": "https://maps.apple.com/?q=Time%20Being%20Tea"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "llloyd (US)",
+            "instagram": "staymellows"
+          },
+          {
+            "name": "Christopher Foor",
+            "instagram": "foorfoorfoorfoor"
+          },
+          {
+            "name": "Muon",
+            "instagram": "marcmuon"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-all-vinyl-early-evening-leftfi-d7f7be",
+        "eid": "all-vinyl-early-evening-8743",
+        "track": "music",
+        "category": "",
+        "name": "All Vinyl Early Evening Leftfield Eclectic Rhythms with Joe Ramirez + Phatt Cig",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Enterprise Brewing Co.",
+        "address": "1150 Howard Street San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601867"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1150%20Howard%20Street%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1150%20Howard%20Street%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/f74e77d623135390cd68ea4740ee3b4ece2a7066.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joe Ramirez"
+          },
+          {
+            "name": "Phutt Cig"
+          },
+          {
+            "name": "Host - Tristes Tropiques"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-brew-house-coffee-party-b1926a",
+        "eid": "brew-house-coffee-party-bfcf",
+        "track": "music",
+        "category": "",
+        "name": "Brew & House Coffee Party",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "",
+        "venue": "Palm House (San Francisco)",
+        "address": "2032 Union St, San Francisco, CA 94123",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15-20",
+        "tags": [],
+        "sources": [
+          "https://avenueticket.com/event/brew-house-coffee-party-christmas-edition-san-francisco"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2032%20Union%20St%2C%20San%20Francisco%2C%20CA%2094123",
+          "apple": "https://maps.apple.com/?q=2032%20Union%20St%2C%20San%20Francisco%2C%20CA%2094123"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cdn.avenueticket.com/cdn-cgi/imagedelivery/QyUjKzvDuIHX-dgpIsqcsA/avenue-production-bucket/event-flyers/b64ef671-e0c0-4e28-b93f-18966dc99e3f-1795703659497/public",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-fringe-the-indie-music-video-d-f27bd1",
+        "eid": "fringe-the-indie-music-v-3680",
+        "track": "music",
+        "category": "",
+        "name": "Fringe, The Indie Music Video Dance Party",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Madrone Art Bar (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free b4 9:30pm / $10",
+        "tags": [],
+        "sources": [
+          "https://www.facebook.com/events/1855506802309894/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Madrone%20Art%20Bar%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=Madrone%20Art%20Bar%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-manarchy-the-last-lapdance-at-60ac7e",
+        "eid": "manarchy-the-last-lapdan-a084",
+        "track": "music",
+        "category": "",
+        "name": "Manarchy: The Last Lapdance at Oasis",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Oasis",
+        "address": "298 11th St, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$30",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/manarchy-lapdance-oasis/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=298%2011th%20St%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=298%2011th%20St%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2026/11/manarchy_instagram_20261117_220935_0000.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-matt-meyer-mojo-velvet-crown-d-31fe08",
+        "eid": "matt-meyer-mojo-velvet-c-9d20",
+        "track": "music",
+        "category": "",
+        "name": "Matt Meyer & Mojo + Velvet Crown DJ Collective",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Hawthorn (San Francisco)",
+        "address": "46 Geary St, San Francisco, CA 94108",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $15",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/hawthorn-feat-matt-meyer-mojo-velvet-crown-dj-collective-tickets-2005675922676"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108",
+          "apple": "https://maps.apple.com/?q=46%20Geary%20St%2C%20San%20Francisco%2C%20CA%2094108"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198967642%2F106679522699%2F1%2Foriginal.20261201-060213?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C150%2C1800%2C900&s=118ceb9cb60f5bbd44867a6d0e10ab00",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-record-release-party-ufo-x-mop-efa043",
+        "eid": "record-release-party-ufo-0b82",
+        "track": "music",
+        "category": "",
+        "name": "Record Release Party: UFO! x Mophono, Soeneido, Mike Bee, Citizen Ten, Saiman Li, DJPJ",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Space 1970 (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/mophono/p/DgbIoYaPkaK/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Space%201970%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=Space%201970%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-shapes-vol-4-mouthfeel-489d4d",
+        "eid": "shapes-vol-4-mouthfeel-cb0e",
+        "track": "music",
+        "category": "",
+        "name": "Shapes vol. 4: Mouthfeel",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "142 10th St",
+        "address": "142 10th St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "26.75",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/shapes-vol-4-mouthfeel-558314",
+          "https://ra.co/events/2601119"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=142%2010th%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=142%2010th%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/84eb87a80988632826023206ee1ad5532fdc875f.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mouthfeel"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-14-music-wttd-001-leftpocket-cube-clutc-52cad1",
+        "eid": "wttd-001-leftpocket-cube-3bc7",
+        "track": "music",
+        "category": "",
+        "name": "Wttd.001: Leftpocket, Cube Clutch, Yumo b2b Halo, Lemontek, Slwspeed",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Club Waziema (San Francisco)",
+        "address": "543 Divisadero St, San Francisco, CA 94117",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "21+",
+        "tags": [],
+        "sources": [
+          "https://partiful.com/e/ypdVp0nprwL5rVPUbMaY"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=543%20Divisadero%20St%2C%20San%20Francisco%2C%20CA%2094117",
+          "apple": "https://maps.apple.com/?q=543%20Divisadero%20St%2C%20San%20Francisco%2C%20CA%2094117"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://partiful.imgix.net/external/user/OMN1GImaPnM7hQFPDoVk4x8S3An1/LUh2MMhOpxa8u6AIF5ZwJ?w=1000&h=1250&fit=clip",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-gloria-a-holiday-celebration-w-be96cc",
+        "eid": "gloria-a-holiday-celebra-640b",
+        "track": "music",
+        "category": "",
+        "name": "Gloria! A Holiday Celebration with the San Francisco Boys Chorus",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "Calvary Presbyterian Church",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $29.34",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/gloria-a-holiday-celebration-with-the-san-francisco-boys-chorus-tickets-2001888188461"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Calvary%20Presbyterian%20Church",
+          "apple": "https://maps.apple.com/?q=Calvary%20Presbyterian%20Church"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-mutual-aid-drive-woodzey-adam-bdd0f8",
+        "eid": "mutual-aid-drive-woodzey-3517",
+        "track": "music",
+        "category": "",
+        "name": "Mutual Aid Drive: Woodzey, Adam Kraft, Stiff, moth, Javi, DJ Caro",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "125 Quint St (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/lil.saratonin/p/Dgazf87SVpD/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=125%20Quint%20St%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=125%20Quint%20St%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-music-techno-sauna-maya-west-dmtw-le-7dbe4b",
+        "eid": "techno-sauna-maya-west-d-0ca7",
+        "track": "music",
+        "category": "",
+        "name": "Techno Sauna: Maya West, Dmtw, Levnikov",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "15:00",
+        "start": "15:00",
+        "end": null,
+        "area": "",
+        "venue": "The Longe (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$65+",
+        "tags": [],
+        "sources": [
+          "https://minitickets.com/event/technosauna2026-12"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Longe%20%28San%20Francisco%29",
+          "apple": "https://maps.apple.com/?q=The%20Longe%20%28San%20Francisco%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ],
@@ -5250,7 +6255,7 @@
         "why": "Adults-only hours let you use all the jump zones without kids around.",
         "summary": "An 18+ takeover of the trampoline park that gives adults full access to 70+ trampolines and every jump zone (The Matrix, Dodgeball Colosseum, Training Ground and The Court), accompanied by upbeat music, lounge space, and beer, wine and snacks available for purchase.",
         "promoter": "",
-        "price": "$20",
+        "price": "$20*",
         "tags": [
           "trampoline",
           "active",
@@ -5259,7 +6264,10 @@
           "music"
         ],
         "sources": [
-          "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-69/"
+          {
+            "url": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-69/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -5618,7 +6626,7 @@
         "name": "Invisalign Bay Area Women's Classic: Cal vs. Nebraska & Stanford vs. Ohio State",
         "day": "Sun",
         "date": "2026-12-20",
-        "time": "2:00PM",
+        "time": "14:00",
         "start": "15:00",
         "end": null,
         "area": "Mission Bay",
@@ -5923,7 +6931,7 @@
         "start": "09:30",
         "end": "11:30",
         "area": "Marina",
-        "venue": "Murphy Windmill, San Francisco, CA 94121, USA",
+        "venue": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129, USA",
         "address": "San Francisco, CA 94121, USA, San Francisco, CA",
         "why": "Combines an easy-paced group run with founder-focused networking.",
         "summary": "Founders Running Club brings founders, investors, operators and creators together for easy, weekly group runs focused on casual networking. The vibe is relaxed and comfortable for attendees of all paces.",
@@ -5936,7 +6944,10 @@
           "startup"
         ],
         "sources": [
-          "https://www.meetup.com/founders-running-club/events/317631674/"
+          {
+            "url": "https://www.meetup.com/founders-running-club/events/317631674/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -6216,6 +7227,150 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-banff-film-fest-rerun-a627c7",
+        "eid": "banff-film-fest-rerun-c1f2",
+        "track": "sports",
+        "category": "",
+        "name": "Banff Film Fest (rerun)",
+        "day": "Mon",
+        "date": "2026-12-14",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Palace ofFine Arts Theater, 3301 Lyon Street",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/pacific-pipe-ropes/events/317383178/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Palace%20ofFine%20Arts%20Theater%2C%203301%20Lyon%20Street",
+          "apple": "https://maps.apple.com/?q=Palace%20ofFine%20Arts%20Theater%2C%203301%20Lyon%20Street"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-20-30s-speed-friending-annual-309d54",
+        "eid": "20-30s-speed-friending-a-53aa",
+        "track": "sports",
+        "category": "",
+        "name": "20 & 30s Speed Friending: Annual Union Square Ice Skating + New Friends!",
+        "day": "Fri",
+        "date": "2026-12-18",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Union Square, Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/gist-irl/events/317318189/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20Union%20Square",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20Union%20Square"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-singles-walk-hike-san-francisc-bff4eb",
+        "eid": "singles-walk-hike-san-fr-4159",
+        "track": "sports",
+        "category": "",
+        "name": "Singles Walk/Hike (San Francisco)",
+        "day": "Sat",
+        "date": "2026-12-19",
+        "time": "08:30",
+        "start": "08:30",
+        "end": null,
+        "area": "",
+        "venue": "Strawberry Hill, Golden Gate Park, 7684 CA-1, San Francisco, CA 94118, USA",
+        "address": "Golden Gate Park, 7684 CA-1, San Francisco, CA 94118, USA, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/mountain-view-together-date-or-friends/events/317698667/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Park%2C%207684%20CA-1%2C%20San%20Francisco%2C%20CA%2094118%2C%20USA%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Golden%20Gate%20Park%2C%207684%20CA-1%2C%20San%20Francisco%2C%20CA%2094118%2C%20USA%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/537417629/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-14-sports-sf-s-free-sundays-at-the-beach-3f59b9",
+        "eid": "sf-s-free-sundays-at-the-8b8c",
+        "track": "sports",
+        "category": "",
+        "name": "SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)",
+        "day": "Sun",
+        "date": "2026-12-20",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "Great Highway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-41/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20Highway",
+          "apple": "https://maps.apple.com/?q=Great%20Highway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
