@@ -1913,7 +1913,10 @@
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://edmtrain.com/tours/lady-faith-964"
         ],
@@ -1928,14 +1931,14 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-timmy-trumpet-f24b2f",
         "eid": "timmy-trumpet-4308",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Timmy Trumpet",
         "day": "Sat",
         "date": "2027-01-02",
@@ -1945,11 +1948,18 @@
         "area": "Los Angeles",
         "venue": "Exchange LA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A synesthetic, big-room/bounce party that emphasizes immersive, high‑energy DJ performances.",
+        "summary": "A high-energy electronic dance night built around synesthetic rhythms and big-room/bounce sounds, presented as an immersive, sensory-focused party and sanctuary of sonic unity. The format centers on floor-filling DJ sets and festival-style, dancefloor-oriented production.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "house",
+          "dance",
+          "dj",
+          "club",
+          "bounce"
+        ],
         "sources": [
           "https://edmtrain.com/tours/timmy-trumpet-2011"
         ],
@@ -1964,7 +1974,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2246,14 +2256,14 @@
         "id": "2026-12-28-music-sapian-731a8b",
         "eid": "sapian-3db2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Sapian",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Hollywood",
         "venue": "The Spotlight (Los Angeles)",
         "address": "",
         "why": "",
@@ -2273,7 +2283,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/nyl528-spotlight-new-years-weekend-pass-31st-dec-the-spotlight-los-angeles-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Spotlight%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=The%20Spotlight%20%28Los%20Angeles%29"
@@ -2284,7 +2296,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -2418,21 +2430,26 @@
         "id": "2026-12-28-sports-explore-griffith-park-b93f55",
         "eid": "explore-griffith-park-51dd",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Explore Griffith Park",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "15:30",
         "start": "15:30",
-        "end": null,
-        "area": "Los Angeles",
+        "end": "17:30",
+        "area": "Griffith Park",
         "venue": "Griffith Park Merry Go Round Lot 2",
         "address": "Merry Go Round Lot Two, LOS ANGELES, CA",
-        "why": "",
-        "summary": "",
+        "why": "Fast-paced, rotating routes that cover different parts of the park and reward hikers with strong views.",
+        "summary": "A moderately strenuous, volunteer-led group hike that explores varied Griffith Park trails over roughly two hours and about four miles, with steep ascents and descents on single-track paths and frequent scenic viewpoints for photos.",
         "promoter": "Los Angeles Hiking Group",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "hiking",
+          "outdoor",
+          "group",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/los-angeles-hiking-group/events/316617077/"
         ],
@@ -2447,28 +2464,33 @@
         "image": "https://secure-content.meetupstatic.com/images/classic-events/525424097/676x676.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-roadrunners-group-ride-l-a-1st-abf7b9",
         "eid": "roadrunners-group-ride-l-067b",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "RoadRunners group ride, L.A. (1st Saturday)",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "08:00",
         "start": "08:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "Leimert Plaza Park",
         "address": "4395 S Leimert Blvd, Los Angeles, CA",
-        "why": "",
+        "why": "Community-led social rides that welcome cyclists of varying abilities.",
         "summary": "",
         "promoter": "ShannonRawls™ events",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "cycling",
+          "outdoor",
+          "community",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/shannonrawls/events/317717976/"
         ],
@@ -2483,7 +2505,7 @@
         "image": "https://secure-content.meetupstatic.com/images/classic-events/535556598/676x676.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
