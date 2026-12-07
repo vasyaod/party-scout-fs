@@ -1942,16 +1942,16 @@
         "name": "Timmy Trumpet",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
+        "time": "10:00 PM",
+        "start": "22:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "DTLA",
         "venue": "Exchange LA",
         "address": "",
         "why": "A synesthetic, big-room/bounce party that emphasizes immersive, high‑energy DJ performances.",
         "summary": "A high-energy electronic dance night built around synesthetic rhythms and big-room/bounce sounds, presented as an immersive, sensory-focused party and sanctuary of sonic unity. The format centers on floor-filling DJ sets and festival-style, dancefloor-oriented production.",
         "promoter": "",
-        "price": "",
+        "price": "From $51",
         "tags": [
           "electronic",
           "house",
@@ -1961,7 +1961,8 @@
           "bounce"
         ],
         "sources": [
-          "https://edmtrain.com/tours/timmy-trumpet-2011"
+          "https://edmtrain.com/tours/timmy-trumpet-2011",
+          "https://app.discotech.me/events/38300550-timmy-trumpet-at-exchange-la"
         ],
         "tickets": [],
         "maps": {
@@ -1971,11 +1972,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/timmy-trumpet-4308.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Timmy Trumpet",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-svdden-death-d73439",
@@ -2512,23 +2520,33 @@
         "id": "2026-12-28-sports-griffith-park-resolution-run-97db43",
         "eid": "griffith-park-resolution-f49e",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Griffith Park Resolution Run",
         "day": "Sun",
         "date": "2027-01-03",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "Los Angeles",
+        "time": "2–6pm",
+        "start": "14:00",
+        "end": "18:00",
+        "area": "Griffith Park",
         "venue": "Griffith Park",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "Park Rd., Los Angeles, CA",
+        "why": "A fresh-air way to start the year with a few hundred runners on LA's biggest trail park.",
+        "summary": "Ray Endurance Events' New Year trail race in Griffith Park with 5K, 15K and half-marathon distances plus relay options.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$39–$115",
+        "tags": [
+          "running",
+          "race",
+          "outdoor",
+          "relay",
+          "trail",
+          "new-year",
+          "outdoors"
+        ],
         "sources": [
-          "https://www.runguides.com/event/22027/griffith-park-resolution-run"
+          "https://www.runguides.com/event/22027/griffith-park-resolution-run",
+          "https://www.meetup.com/house-beats-in-the-park/events/316263458/",
+          "https://www.endurancegrid.com/race/griffith-park-resolution-run-los-angeles-ca-165675"
         ],
         "tickets": [],
         "maps": {
@@ -2538,10 +2556,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/griffith-park-resolution-f49e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]

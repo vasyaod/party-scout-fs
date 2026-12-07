@@ -2086,7 +2086,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "DNA Lounge",
         "address": "",
         "why": "",
@@ -2119,23 +2119,37 @@
         "id": "2026-12-28-music-first-offense-delinquent-new-y-367e03",
         "eid": "first-offense-delinquent-68c6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "FIRST OFFENSE - DELINQUENT NEW YEARS",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "San Francisco",
+        "time": "10pm–3am",
+        "start": "22:00",
+        "end": "03:00",
+        "area": "SoMa",
         "venue": "Club Six",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A dark, dancey New Year hangover alternative: a full goth/industrial lineup on January 1 for those who skip the countdown crowds.",
+        "summary": "First Offense rings in the new year at Club Six with a goth, industrial and darkwave bill headlined by The Purge, with Angel Cannon, Gothparade, Chilman Gun and Koga.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$35",
+        "tags": [
+          "techno",
+          "hardstyle",
+          "hard-techno",
+          "dj",
+          "21+",
+          "goth",
+          "industrial",
+          "darkwave",
+          "new-years"
+        ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/first-offense-delinquent-new-years-the-purge-556926"
+          "https://edmtrain.com/san-francisco-ca/first-offense-delinquent-new-years-the-purge-556926",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2148,35 +2162,65 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Purge",
+            "instagram": null
+          },
+          {
+            "name": "Angel Cannon",
+            "instagram": null
+          },
+          {
+            "name": "Gothparade",
+            "instagram": null
+          },
+          {
+            "name": "Chilman Gun",
+            "instagram": null
+          },
+          {
+            "name": "Koga",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-illenium-09f1fd",
         "eid": "illenium-d07e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Illenium",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Civic Center",
         "venue": "Bill Graham Civic Auditorium",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A GRAMMY‑nominated, multi‑platinum headliner known for cathartic, arena-ready melodic-bass anthems.",
+        "summary": "An emotionally charged electronic performance built around melodic bass and anthemic production, aiming to turn personal struggle into catharsis and communal connection through intense yet intimate songwriting.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "melodic-bass",
+          "dj",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://edmtrain.com/tours/illenium-2320",
             "hidden": true
-          }
+          },
+          "https://www.livenation.com/event/G5vYZ_KUqZNDV/illenium-18"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.livenation.com/event/G5vYZ_KUqZNDV/illenium-18"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bill%20Graham%20Civic%20Auditorium%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Bill%20Graham%20Civic%20Auditorium%2C%20San%20Francisco"
@@ -2184,35 +2228,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/illenium-d07e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-it-s-a-new-day-boc-2027-block-0936ac",
         "eid": "it-s-a-new-day-boc-2027-8302",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "It's A New DAY + BOC 2027 Block Party & Sunset Sound System After Party",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "04:00",
         "start": "04:00",
-        "end": null,
+        "end": "21:00",
         "area": "San Francisco",
         "venue": "The Great Northern",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "119 Utah St, San Francisco, CA 94103",
+        "why": "Turns the block party into a late-night, international DJ showcase.",
+        "summary": "A Sunset Sound System afterparty that carries the block party into the night with a diverse mix of international talent and Sunset favorites delivering dancefloor-focused DJ sets; full lineup details are still to be announced.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.eventbrite.com/e/its-a-new-day-boc-2027-block-party-sunset-sound-system-after-party-tickets-1997327862403"
+        "price": "$43–$3800",
+        "tags": [
+          "dj",
+          "house",
+          "afterparty",
+          "dance",
+          "new years"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.eventbrite.com/e/its-a-new-day-boc-2027-block-party-sunset-sound-system-after-party-tickets-1997327862403",
+          "https://ra.co/events/2599383"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/its-a-new-day-boc-2027-block-party-sunset-sound-system-after-party-tickets-1997327862403",
+          "https://ra.co/events/2599383"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Great%20Northern%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Great%20Northern%2C%20San%20Francisco"
@@ -2220,31 +2274,46 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/it-s-a-new-day-boc-2027-8302.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Galen",
+            "instagram": "galensunset"
+          },
+          {
+            "name": "Solar",
+            "instagram": "allthewildeyes"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-lord-huron-46d757",
         "eid": "lord-huron-e889",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Lord Huron",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "Channel 24",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A widescreen, arena-scaled live sound and production shaped by their recent album cycle.",
+        "summary": "Ben Schneider’s project-turned-full band performs expansive, cinematic, guitar-driven songs drawn from their catalogue, spanning early albums like Lonesome Dreams and Strange Trails through recent material such as The Cosmic Selector Vol. 1.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie",
+          "folk",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/1/lord-huron-tickets"
         ],
@@ -2256,31 +2325,37 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/lord-huron-e889.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-new-year-s-day-sf-s-1st-sunris-ee2ddb",
         "eid": "new-year-s-day-sf-s-1st-07ef",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "New Year’s Day: SF’s 1st Sunrise Street Festival 2027 (SoMa)",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "06:00",
         "start": "06:00",
-        "end": null,
+        "end": "20:00",
         "area": "San Francisco",
         "venue": "San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "365 11th St, San Francisco, CA 94103",
+        "why": "First-of-its-kind sunrise street festival assembling 100+ DJs across multiple stages in a free, all-day block-party format.",
+        "summary": "An all-day open-air sunrise street fair and block party on 11th Street featuring 100+ DJs across eight stages, hosted across participating clubs and outdoor stages with food trucks and local vendors.",
         "promoter": "",
         "price": "0",
-        "tags": [],
+        "tags": [
+          "dj",
+          "outdoor",
+          "free",
+          "street-fair",
+          "dance"
+        ],
         "sources": [
           "https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2027-soma/",
           "https://dothebay.com/events/2027/1/1/new-year-s-day-sunrise-street-festival-2027-tickets",
@@ -2290,7 +2365,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2593280"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco%2C%20San%20Francisco"
@@ -2298,10 +2375,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-day-sf-s-1st-07ef.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2785,21 +2862,27 @@
         "id": "2026-12-28-sports-polar-bear-skate-e744b2",
         "eid": "polar-bear-skate-f2c3",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Polar Bear Skate",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "14:30",
         "start": "14:30",
-        "end": null,
+        "end": "15:30",
         "area": "San Francisco",
         "venue": "Safeway Holiday Ice Rink, Union Square",
-        "address": "",
+        "address": "Geary and Powell, San Francisco, CA",
         "why": "",
-        "summary": "",
+        "summary": "A seasonal themed session at the Union Square outdoor ice rink: Polar Bear Skate is one of the rink’s special nights in the holiday series, part of a rotating slate of themed evenings where skaters glide beneath the holiday lights.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "ice-skating",
+          "outdoor",
+          "free",
+          "holiday",
+          "themed"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/1/polar-bear-skate-at-the-safeway-holiday-ice-rink-in-union-square-tickets",
           "https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/"
@@ -2812,10 +2895,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/polar-bear-skate-f2c3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
