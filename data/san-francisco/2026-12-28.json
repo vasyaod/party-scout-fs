@@ -1106,7 +1106,7 @@
         "time": "17:00",
         "start": "17:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Dogpatch",
         "venue": "Pier 80 Warehouse",
         "address": "",
         "why": "Genre-blending, bilingual set that shifts from intimate ballads to full-on dance grooves.",
@@ -1131,35 +1131,55 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/kali-uchis-nye-c421.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kali Uchis",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Tokischa",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-local-500-sf-presents-nye-at-a-6f4265",
         "eid": "local-500-sf-presents-ny-2943",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Local 500 [SF] presents: NYE at Apero Club",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Apéro Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "402 Ingalls St unit #29, Santa Cruz, CA 95060",
+        "why": "Seasoned selectors delivering journey-style disco-to-boogie sets.",
+        "summary": "Local 500 [SF] crew — AGROPOL, Pap., and DJ Panderer — take listeners on a sonic journey through disco, boogie and eclectic dance music.",
         "promoter": "",
         "price": "20",
-        "tags": [],
+        "tags": [
+          "disco",
+          "boogie",
+          "dance",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2591052"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2591052"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Ap%C3%A9ro%20Club%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Ap%C3%A9ro%20Club%2C%20San%20Francisco"
@@ -1170,7 +1190,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1191,21 +1211,27 @@
         "id": "2026-12-28-music-mostly-cloudy-nye-madam-x-x3bu-c06fa2",
         "eid": "mostly-cloudy-nye-madam-c3d8",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Mostly Cloudy NYE: Madam X, x3butterfly, flotussin + more",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "Monarch",
-        "address": "",
-        "why": "",
+        "address": "101 6th Street, San Francisco, CA 94103, United States",
+        "why": "It features an explicitly all‑femme bill.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$22.60 b4 10 / $40-62.20",
+        "tags": [
+          "dj",
+          "electronic",
+          "party",
+          "female",
+          "nye"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2539051",
@@ -1216,7 +1242,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2539051"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Monarch%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Monarch%2C%20San%20Francisco"
@@ -1224,10 +1252,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/mostly-cloudy-nye-madam-c3d8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1273,7 +1301,7 @@
         "id": "2026-12-28-music-new-year-s-eve-2027-party-putt-db4ca6",
         "eid": "new-year-s-eve-2027-part-25fc",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "New Year’s Eve 2027 Party: “Puttin’ on the Glitz” Union Square (Hotel Nikko)",
         "day": "Thu",
         "date": "2026-12-31",
@@ -1282,12 +1310,19 @@
         "end": null,
         "area": "San Francisco",
         "venue": "San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "222 Mason St. San Francisco, CA",
+        "why": "A multi‑ballroom, genre-spanning NYE with a live dinner show and Rat Pack revue.",
+        "summary": "A glamorous black‑tie New Year’s Eve celebration with multiple ballrooms offering live entertainment and DJs across genres — Top 40, Salsa, R&B, Jazz, Swing and a Rat Pack revue — plus a multi-course sit‑down dinner and a live dinner show, with guests free to stroll from room to room.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$150",
+        "tags": [
+          "live",
+          "dj",
+          "salsa",
+          "jazz",
+          "swing",
+          "rnb"
+        ],
         "sources": [
           "https://sf.funcheap.com/union-square-years-eve-2027-party-hotel-nikko/"
         ],
@@ -1299,17 +1334,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-eve-2027-part-25fc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-new-year-s-eve-with-tainted-lo-be51e0",
         "eid": "new-year-s-eve-with-tain-93e5",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "New Year's Eve with Tainted Love",
         "day": "Thu",
         "date": "2026-12-31",
@@ -1318,16 +1353,26 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Bimbo's 365 Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
+        "why": "The event follows a trademark three-stage progression—Funk & Soul → Disco → House—that builds energy into the new year.",
+        "summary": "DJ Lillyfield delivers a four-on-the-floor house set that carries the crowd past midnight, following the night’s usual arc from warm funk & soul into disco before settling into house. The format is a continuous DJ journey designed to keep the floor moving through the countdown and into the first hour of the new year.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2026/12/31/new-year-s-eve-with-tainted-love-tickets"
+        "price": "$15",
+        "tags": [
+          "house",
+          "disco",
+          "funk",
+          "soul",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/31/new-year-s-eve-with-tainted-love-tickets",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/oakland-nye-2024-2025/"
+        ],
+        "tickets": [
+          "https://ra.co/events/2600972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bimbo%27s%20365%20Club%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Bimbo%27s%20365%20Club%2C%20San%20Francisco"
@@ -1335,11 +1380,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-eve-with-tain-93e5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-new-years-eve-2027-let-s-go-di-a47ca1",
