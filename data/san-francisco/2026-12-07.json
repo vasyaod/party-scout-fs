@@ -8348,21 +8348,28 @@
         "id": "2026-12-07-music-the-box-shop-s-holidaze-market-e7dae9",
         "eid": "the-box-shop-s-holidaze-48ed",
         "track": "music",
-        "category": "",
+        "category": "Market",
         "name": "The Box Shop’s Holidaze Market & Light Up The Night Party (SF)",
         "day": "Sun",
         "date": "2026-12-13",
         "time": "16:00",
         "start": "16:00",
-        "end": null,
+        "end": "22:00",
         "area": "San Francisco",
         "venue": "The Box Shop",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "951 Hudson Street, San Francisco, CA",
+        "why": "Combines a light installation and fire garden with hands-on holiday crafts and live blacksmithing.",
+        "summary": "A hybrid holiday market and party featuring artist vendors, festive lights from Entwined, a poofing Fire Garden, DJ Ron Ison spinning tunes, a live blacksmithing demo by Maxon Zorro, and an art table led by Hallie McConlogue for making custom decorations. The event moves from family-friendly browsing and hands-on crafts into evening dancing, shopping and rooftop hangs across the shop and balconies.",
         "promoter": "",
         "price": "FREE*",
-        "tags": [],
+        "tags": [
+          "holiday",
+          "market",
+          "family",
+          "dj",
+          "art",
+          "lights"
+        ],
         "sources": [
           "https://sf.funcheap.com/box-shops-holidaze-market-light-night-party-sf/"
         ],
@@ -8374,10 +8381,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/the-box-shop-s-holidaze-48ed.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8496,25 +8503,34 @@
         "id": "2026-12-07-music-sindustry-sundays-with-kina-an-e6fe3c",
         "eid": "sindustry-sundays-with-k-498e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Sindustry Sundays with .KINA and Jeff Straw",
         "day": "Sun",
         "date": "2026-12-13",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Butter",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "354 11th St, San Francisco, CA, United States",
+        "why": "Resident Jeff Straw blends DJ sets with live saxophone for a distinctive, live-instrument house vibe.",
+        "summary": "A weekly house-music night led by resident DJ and saxophonist Jeff Straw with a rotating guest; this edition features .KINA, a San Francisco–based DJ from Azerbaijan who plays indie dance, progressive house and melodic and minimal techno.",
         "promoter": "",
         "price": "$0",
-        "tags": [],
+        "tags": [
+          "house",
+          "indie-dance",
+          "progressive-house",
+          "melodic-techno",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://ra.co/events/2598836"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2598836"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Butter%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Butter%2C%20San%20Francisco"
@@ -8522,10 +8538,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/sindustry-sundays-with-k-498e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10185,21 +10201,28 @@
         "id": "2026-12-07-sports-safeway-holiday-ice-rink-c887e4",
         "eid": "safeway-holiday-ice-rink-5aef",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Safeway Holiday Ice Rink",
         "day": "Sun",
         "date": "2026-12-13",
         "time": "11:00AM",
         "start": "11:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Union Square",
         "venue": "Union Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A classic San Francisco holiday outing: skate beneath the downtown tree and shop lights, easy to pair with a Union Square stroll.",
+        "summary": "Open-air holiday ice skating rink in the middle of Union Square, with skating sessions starting at 11:00AM.",
         "promoter": "",
         "price": "$17-$35, All Ages",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "family",
+          "ice-skating",
+          "holiday",
+          "seasonal",
+          "union-square"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
@@ -10217,7 +10240,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
