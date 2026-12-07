@@ -246,21 +246,29 @@
         "id": "2026-12-28-music-rl-grime-54ff2f",
         "eid": "rl-grime-311e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "RL Grime",
         "day": "Wed",
         "date": "2026-12-30",
-        "time": "",
-        "start": null,
+        "time": "22:00",
+        "start": "22:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "1015 Folsom",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A marquee bass headliner in a SoMa club room, a few days before New Year.",
+        "summary": "RL Grime brings his bass-heavy trap and dubstep sound to 1015 Folsom for a late-December night.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "bass",
+          "dj",
+          "live",
+          "trap",
+          "edm",
+          "21+"
+        ],
         "sources": [
           "https://edmtrain.com/tours/rl-grime-509"
         ],
@@ -275,30 +283,36 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-shannon-shaw-tino-drima-d4030d",
         "eid": "shannon-shaw-tino-drima-b4ec",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Shannon Shaw, Tino Drima",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Potrero Hill",
         "venue": "Bottom of the Hill",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A year‑end closing performance from a prominent local soul-rock artist.",
+        "summary": "Soulful local powerhouse Shannon Shaw closes out the year, joined on the bill by Tino Drima, promising a soulful, high‑energy live set.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$100",
+        "tags": [
+          "soul",
+          "rock",
+          "live",
+          "local"
+        ],
         "sources": [
-          "https://dothebay.com/events/2026/12/30/shannon-shaw-tino-drima-tickets"
+          "https://dothebay.com/events/2026/12/30/shannon-shaw-tino-drima-tickets",
+          "https://www.bottomofthehill.com/20261230.html"
         ],
         "tickets": [],
         "maps": {
@@ -308,17 +322,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/shannon-shaw-tino-drima-b4ec.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shannon Shaw",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Tino Drima",
+            "instagram": "tinodrima",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-thievery-corporation-5a1bb5",
         "eid": "thievery-corporation-4f87",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Thievery Corporation",
         "day": "Wed",
         "date": "2026-12-30",
@@ -331,8 +357,11 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$99.95",
+        "tags": [
+          "live",
+          "band"
+        ],
         "sources": [
           "https://dothebay.com/events/2026/12/30/thievery-corporation-tickets",
           {
@@ -351,8 +380,15 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Thievery Corporation",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-3rd-annual-a-very-purple-nye-w-de7641",
@@ -2348,21 +2384,33 @@
         "id": "2026-12-28-sports-sf-underwater-hockey-beginners-c1735f",
         "eid": "sf-underwater-hockey-beg-bbf9",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "SF Underwater Hockey Beginners Game",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "20:00",
+        "area": "Bayview",
         "venue": "Martin Luther King Pool",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "5701 3rd St (At Carroll Ave, near Candlestick Park), San Francisco, CA",
+        "why": "A one-of-a-kind way to spend a winter evening: learn a game played on the pool floor, with coaches teaching you and no experience needed.",
+        "summary": "Coached beginner session of underwater hockey at Martin Luther King Pool, open to all ages and coed. Your first game is free.",
         "promoter": "Northern California Underwater Hockey Meetup Group",
-        "price": "",
-        "tags": [],
+        "price": "First game free",
+        "tags": [
+          "sports",
+          "aquatic",
+          "beginner-friendly",
+          "coed",
+          "free",
+          "sport",
+          "coached",
+          "beginner",
+          "beginners",
+          "all-ages",
+          "swimming"
+        ],
         "sources": [
           "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317300956/"
         ],
@@ -2374,10 +2422,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/sf-underwater-hockey-beg-bbf9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
