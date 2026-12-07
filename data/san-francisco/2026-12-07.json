@@ -7250,21 +7250,28 @@
         "id": "2026-12-07-music-sam-quealy-c8d75c",
         "eid": "sam-quealy-a0ee",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sam Quealy",
         "day": "Thu",
         "date": "2026-12-10",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Mission",
         "venue": "Brick & Mortar Music Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A mid-week live-music night at one of SF's go-to small rooms for touring and local acts.",
+        "summary": "Sam Quealy plays a Thursday night show at Brick & Mortar Music Hall, doors-to-show listing at 8:00 PM, tickets from $34.",
         "promoter": "",
         "price": "$34",
-        "tags": [],
+        "tags": [
+          "electropop",
+          "live",
+          "all-ages",
+          "live music",
+          "concert",
+          "Brick & Mortar"
+        ],
         "sources": [
           "https://www.ticketweb.com/event/sam-quealy-brick-and-mortar-music-hall-tickets/14260854?REFERRAL_ID=twfb"
         ],
@@ -7279,14 +7286,14 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-dance-fridays-salsa-bachata-la-b9254c",
         "eid": "dance-fridays-salsa-bach-27fe",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dance Fridays: Salsa, Bachata & Latin Dance Party",
         "day": "Fri",
         "date": "2026-12-11",
@@ -7296,11 +7303,17 @@
         "area": "San Francisco",
         "venue": "Space 550",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Beginners get structured lessons before multi-room social dancing with specialist Latin DJs.",
+        "summary": "A weekly salsa and bachata dance night offering beginner-friendly lessons followed by multi-room social dancing to DJs spinning salsa, bachata and reggaeton; welcoming to dancers of all levels and no partner required.",
         "promoter": "",
         "price": "$15 online, $25 at the door. 21+. Free parking, full bar. No partner needed.",
-        "tags": [],
+        "tags": [
+          "salsa",
+          "bachata",
+          "latin",
+          "dj",
+          "lessons"
+        ],
         "sources": [
           "https://dothebay.com/events/weekly/fri/dance-fridays-salsa-bachata-latin-dance-party-tickets"
         ],
@@ -7312,10 +7325,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/dance-fridays-salsa-bach-27fe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7332,11 +7345,16 @@
         "area": "San Francisco",
         "venue": "O'Reilly's Pub",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Locally run pub trivia with an independent, community-driven vibe.",
+        "summary": "A weekly pub trivia quiz — an independently run, bar-hosted trivia night that fits into San Francisco’s sprawling, largely independent trivia scene.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "trivia",
+          "pub",
+          "weekly",
+          "interactive"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
@@ -7354,7 +7372,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9655,7 +9673,7 @@
         "time": "11:00AM",
         "start": "11:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Union Square",
         "venue": "Union Square",
         "address": "Geary and Powell, San Francisco, CA",
         "why": "Rotating themed nights (Drag on Ice, silent disco, ’80s parties) turn skating into a festive, performance-driven experience.",
@@ -9684,11 +9702,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/safeway-holiday-ice-rink-b3d5.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Majestichris",
+            "instagram": null
+          },
+          {
+            "name": "Magic Matt",
+            "instagram": null
+          },
+          {
+            "name": "DJ Von",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-sports-safeway-holiday-ice-rink-1fc67b",
