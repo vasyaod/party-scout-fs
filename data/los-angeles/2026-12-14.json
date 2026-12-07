@@ -4493,35 +4493,65 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-14/after-hours-v5-make-it-b-f706.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Make It Bump",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Nes b2b Redacted",
+            "instagram": null
+          },
+          {
+            "name": "Dee b2b Tee",
+            "instagram": null
+          },
+          {
+            "name": "555Bradley",
+            "instagram": null
+          },
+          {
+            "name": "Open Aux",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-dialogue-presents-alci-anthea-81f481",
         "eid": "dialogue-presents-alci-a-94bc",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dialogue presents: Alci, Anthea, Halo Varga & Hazy",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "23:00",
         "start": "23:00",
-        "end": null,
+        "end": "06:00",
         "area": "Los Angeles",
         "venue": "TBA - DTLA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare pairing of turntablism-informed and adventurous house/techno selectors.",
+        "summary": "Dialogue closes out the year with a rare chance to cut loose alongside two forward-thinking selectors: Alci brings a turntablism-rooted sensibility — intricate percussion and nuanced minimal house — while Anthea offers an adventurous selection that moves between house, techno and electro. Resident Halo Varga and local standout Hazy round out the program; location details will be sent to ticket holders.",
         "promoter": "",
         "price": "$15-40",
-        "tags": [],
+        "tags": [
+          "house",
+          "techno",
+          "electro",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2594364"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2594364"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Los%20Angeles"
@@ -4532,7 +4562,7 @@
         "image": "https://images.ra.co/fd5ca1d964eed28cb2a46c05627e619fdd38ee66.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4555,25 +4585,33 @@
         "id": "2026-12-14-music-dopamine-a-feel-good-house-dis-a1f446",
         "eid": "dopamine-a-feel-good-hou-8c19",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dopamine: A Feel Good House & Disco Party",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "El Cid (Los Angeles)",
         "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
-        "why": "",
-        "summary": "",
+        "why": "A dancefloor-focused, feel‑good house and disco program that leans on big-name dance influences for nonstop energy.",
+        "summary": "Feel-good house, disco and everything in between — expect deep grooves, warm energy, and a crowd that just wants to dance, whether on the floor or posted up on the patio; the night draws on tunes in the vein of Purple Disco Machine, Fred Again, Peggy Gou, Channel Tres and more.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "free w/rsvp b4 10pm / $14",
+        "tags": [
+          "house",
+          "disco",
+          "dance",
+          "dj",
+          "free"
+        ],
         "sources": [
           "https://dice.fm/event/6ab6bbd289d9ed00012c3e33"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6ab6bbd289d9ed00012c3e33"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029",
           "apple": "https://maps.apple.com/?q=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029"
@@ -4584,28 +4622,33 @@
         "image": "https://dice-media.imgix.net/attachments/2026-09-11/0d6210af-0f89-417b-8c99-33f4bf3f6421.jpg?rect=0%2C365%2C1122%2C673",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-14-music-funtcase-76bae6",
         "eid": "funtcase-c92c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Funtcase",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "Huntington Beach",
         "venue": "The Circle OC (Huntington Beach)",
         "address": "8901 Warner Ave., Huntington Beach, CA 92647",
-        "why": "",
-        "summary": "",
+        "why": "A full-throttle, DPMO-style dubstep showcase focused on heavy, aggressive bass.",
+        "summary": "Dubstep OG FuntCase headlines a DPMO-style, heavy-bass dubstep night with support from SweetTooth, promising aggressive, high-energy sets built for a nasty, rowdy dancefloor.",
         "promoter": "",
         "price": "$18.08-28.75",
-        "tags": [],
+        "tags": [
+          "dubstep",
+          "bass",
+          "dj",
+          "club"
+        ],
         "sources": [
           "https://wl.eventim.us/event/FUNTCASE-Huntington-Beach-CA/710914?afflky=SteveVerdugo"
         ],
@@ -4620,7 +4663,7 @@
         "image": "https://cdn.vor.us/event/710914/imagesquare/f0fdd29c54ac41ee94c4aefa730fafd6.image!jpeg.928460.jpg.SQUAREcopy.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4637,25 +4680,33 @@
         "id": "2026-12-14-music-higher-grooves-rooftop-party-2ef0a4",
         "eid": "higher-grooves-rooftop-p-6dd5",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Higher Grooves Rooftop Party",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
+        "end": "23:00",
         "area": "Los Angeles",
         "venue": "The Broken Shaker Los Angeles",
         "address": "416 W 8th St., Los Angeles, CA 90014, USA",
-        "why": "",
-        "summary": "",
+        "why": "Skyline-facing rooftop setting that pairs relaxed lounge spaces with all-night house-led DJ sets.",
+        "summary": "An open-air rooftop party focused on elevated listening, house grooves and deep electronic vibes; Andy Oro and No Pressure will be spinning all night against skyline views with cozy corners to lounge.",
         "promoter": "",
         "price": "0",
-        "tags": [],
+        "tags": [
+          "house",
+          "deep-house",
+          "electronic",
+          "dj",
+          "rooftop"
+        ],
         "sources": [
           "https://ra.co/events/2602093"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2602093"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=416%20W%208th%20St.%2C%20Los%20Angeles%2C%20CA%2090014%2C%20USA",
           "apple": "https://maps.apple.com/?q=416%20W%208th%20St.%2C%20Los%20Angeles%2C%20CA%2090014%2C%20USA"
@@ -4666,7 +4717,7 @@
         "image": "https://images.ra.co/7c552d96e968035a72261b7b0f11c98682bcf71b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4682,25 +4733,33 @@
         "id": "2026-12-14-music-puro-amor-b01c7d",
         "eid": "puro-amor-ac88",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Puro Amor",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "23:59",
         "start": "23:59",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "TBA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Secret-location takeover with raw, irreverent party energy.",
+        "summary": "A late-night takeover billed as Puro Amor centered on loud, dance-floor-forward DJ sets and a chaotic, anything-goes vibe — come dance until “the evidence becomes inconclusive.” The exact location will be revealed closer to the date.",
         "promoter": "",
         "price": "20",
-        "tags": [],
+        "tags": [
+          "dj",
+          "late-night",
+          "party",
+          "secret-location",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2601666"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2601666"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Los%20Angeles"
@@ -4711,7 +4770,7 @@
         "image": "https://images.ra.co/83559ad94f33f0a96769c159fa3d0767eb2a3437.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4720,6 +4779,10 @@
           {
             "name": "LA)",
             "instagram": "Digitaljunior"
+          },
+          {
+            "name": "Juniör (Sunny Side Up, LA)",
+            "instagram": "Digitaljunior"
           }
         ]
       },
@@ -4727,25 +4790,34 @@
         "id": "2026-12-14-music-rieko-feat-emilia-turner-dj-ol-e22276",
         "eid": "rieko-feat-emilia-turner-e75c",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "RIEKO feat. Emilía Turner / DJ Olive Kimoto",
         "day": "Sat",
         "date": "2026-12-19",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
+        "end": "21:00",
         "area": "Los Angeles",
         "venue": "The Philosophical Research Society",
         "address": "3910 Los Feliz Blvd, Los Angeles, CA 90027",
-        "why": "",
-        "summary": "",
+        "why": "A ritual audio-visual world-building performance that pairs a guided-meditation/automatic-writing workshop with a live improvisational score.",
+        "summary": "RIEKO, a Japanese-born U.K.-based ritual artist and composer, performs material from her 2026 EP Zakuro and 2023 debut Regenesis, blending avant-classical instrumentation, heavy-metal guitar, roaring vocals and whispered incantations with left-field club production. The evening opens with RIEKO’s SEANCES guided-meditation and automatic-writing workshop accompanied by a live improvisational score from RIEKO on orchestral guitar with Emilía Turner on synth, followed by DJ sets from Olive Kimoto’s ethereal, experimental dreampop.",
         "promoter": "",
         "price": "$20",
-        "tags": [],
+        "tags": [
+          "experimental",
+          "avant-classical",
+          "ritual",
+          "live",
+          "dj",
+          "workshop"
+        ],
         "sources": [
           "https://ra.co/events/2598787"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2598787"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3910%20Los%20Feliz%20Blvd%2C%20Los%20Angeles%2C%20CA%2090027",
           "apple": "https://maps.apple.com/?q=3910%20Los%20Feliz%20Blvd%2C%20Los%20Angeles%2C%20CA%2090027"
@@ -4756,7 +4828,7 @@
         "image": "https://images.ra.co/b1e3b9fa3507853eb8af3a73fc8b9d92288a7a9e.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
