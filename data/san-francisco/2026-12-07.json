@@ -6431,21 +6431,27 @@
         "id": "2026-12-07-music-so-house-your-evening-so-far-5676d9",
         "eid": "so-house-your-evening-so-ba16",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "So HOUSE Your Evening So Far?",
         "day": "Mon",
         "date": "2026-12-07",
         "time": "10:00PM",
         "start": "22:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Mission",
         "venue": "The Valencia Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Community-driven weekly house night that prioritizes dancing and social connection.",
+        "summary": "A weekly house and electronic-music night focused on community, dancing and making connections, featuring DJs spinning house, deep house, tech house and related electronic styles.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "dj",
+          "electronic",
+          "deep-house",
+          "free"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/weekly/mon/so-house-your-evening-so-far-tickets",
@@ -6460,31 +6466,59 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/so-house-your-evening-so-ba16.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alexx Gold",
+            "instagram": "alexxgoldmusic"
+          },
+          {
+            "name": "Chuy Glasses",
+            "instagram": "chuyglasses"
+          },
+          {
+            "name": "Sir Slushalot",
+            "instagram": "sirslushalot"
+          },
+          {
+            "name": "Candee Beats",
+            "instagram": "candeebeats"
+          },
+          {
+            "name": "DJ Shakthe",
+            "instagram": "djshakthe"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-1-margaritas-disco-taco-tuesda-934327",
         "eid": "1-margaritas-disco-taco-708f",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
+        "end": "22:00",
         "area": "San Francisco",
         "venue": "Underdogs Cantina",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "128 King St., San Francisco, CA",
+        "why": "Dollar margaritas during the early happy‑hour window and disco vibes make it a budget‑friendly weeknight party.",
+        "summary": "A disco‑themed Taco Tuesday serving tacos and dancefloor vibes, with $1 margaritas during an early happy‑hour window (7:30–8:00pm), plus happy‑hour pricing all night and no cover.",
         "promoter": "",
         "price": "FREE*",
-        "tags": [],
+        "tags": [
+          "disco",
+          "tacos",
+          "cocktails",
+          "happy-hour",
+          "free"
+        ],
         "sources": [
           "https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-126/"
         ],
@@ -6496,35 +6530,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/1-margaritas-disco-taco-708f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-aunt-charlie-s-angels-1ac255",
         "eid": "aunt-charlie-s-angels-327c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Aunt Charlie's Angels",
         "day": "Tue",
         "date": "2026-12-08",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "01:00",
+        "area": "Tenderloin",
         "venue": "Aunt Charlie's Lounge",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "133 Turk St, San Francisco, CA 94102, United States",
+        "why": "Curated by High Fantasy veteran Myles Cooper, it combines dance-floor DJs with a compact drag showcase of veterans and newcomers.",
+        "summary": "A dance-and-drag club night created by Myles Cooper (of High Fantasy) with Maria Silk and Britney Smearz, pairing DJ-led dance sets with a small late drag show that spotlights performers from legends and icons to baby queens and train‑wrecks.",
         "promoter": "",
         "price": "5",
-        "tags": [],
+        "tags": [
+          "dance",
+          "drag",
+          "dj",
+          "queer",
+          "late-night"
+        ],
         "sources": [
           "https://ra.co/events/2599024"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2599024"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Aunt%20Charlie%27s%20Lounge%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Aunt%20Charlie%27s%20Lounge%2C%20San%20Francisco"
@@ -6535,7 +6577,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9230,11 +9272,11 @@
         "end": "20:30",
         "area": "San Francisco",
         "venue": "The Sycamore to the Willows",
-        "address": "2140 Mission St, San Francisco, CA 94110, USA, San Francisco, CA",
+        "address": "2140 Mission St, San Francisco, CA 94110",
         "why": "Point-to-point route instead of a loop.",
         "summary": "A point-to-point fun run that starts at the Sycamore and finishes near the Willows; the meetup spot is currently closed, so organizers note the venue status while keeping the point-to-point format.",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [
           "outdoor",
           "running",
@@ -9262,7 +9304,7 @@
         "id": "2026-12-07-sports-safeway-holiday-ice-rink-ed34b3",
         "eid": "safeway-holiday-ice-rink-6335",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Safeway Holiday Ice Rink",
         "day": "Mon",
         "date": "2026-12-07",
@@ -9272,16 +9314,22 @@
         "area": "San Francisco",
         "venue": "Union Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Themed programmed sessions and free lessons make it a festive, family-focused skating season.",
+        "summary": "A seasonal outdoor ice rink offering hour‑long skating sessions (sessions start every 90 minutes) with skate rental included. The season features themed special events like Drag On Ice, Silent Skate and Polar Bear Skate, plus free weekend lessons and other family-friendly festivities.",
         "promoter": "",
         "price": "$17-$35, All Ages",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "holiday",
+          "family",
+          "skating"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
             "hidden": true
-          }
+          },
+          "https://www.visitunionsquaresf.com/holidays-in-union-square"
         ],
         "tickets": [],
         "maps": {
@@ -9291,10 +9339,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/safeway-holiday-ice-rink-6335.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
