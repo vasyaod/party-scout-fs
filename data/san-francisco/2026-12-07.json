@@ -7345,15 +7345,17 @@
         "area": "San Francisco",
         "venue": "O'Reilly's Pub",
         "address": "",
-        "why": "Locally run pub trivia with an independent, community-driven vibe.",
-        "summary": "A weekly pub trivia quiz — an independently run, bar-hosted trivia night that fits into San Francisco’s sprawling, largely independent trivia scene.",
+        "why": "A free, easygoing night out: gather a team, grab a pint and play for bragging rights.",
+        "summary": "Head Games hosts a free trivia night at O'Reilly's Pub in San Francisco, with teams competing over rounds of quiz questions.",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [
           "trivia",
           "pub",
           "weekly",
-          "interactive"
+          "interactive",
+          "free",
+          "nightlife"
         ],
         "sources": [
           {
@@ -7379,25 +7381,33 @@
         "id": "2026-12-07-music-k-razor-bonaparte-house-collec-ce9515",
         "eid": "k-razor-bonaparte-house-e6d4",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "K-Razor + Bonaparte House Collective",
         "day": "Fri",
         "date": "2026-12-11",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Hawthorn",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "46 Geary St, San Francisco, CA 94108",
+        "why": "Genre-spanning DJ party that bridges hip-hop and club house for a varied dancefloor.",
+        "summary": "K-Razor and the Bonaparte House Collective bring a DJ-driven set blending hip-hop, top-40, house, tech-house and EDM for a high-energy, dancefloor-focused party.",
         "promoter": "",
         "price": "free w/rsvp b4 11pm / $15",
-        "tags": [],
+        "tags": [
+          "dj",
+          "hip-hop",
+          "house",
+          "tech-house",
+          "edm"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/hawthorn-feat-k-razor-bonaparte-house-collective-tickets-2005673590701"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/hawthorn-feat-k-razor-bonaparte-house-collective-tickets-2005673590701"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hawthorn%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Hawthorn%2C%20San%20Francisco"
@@ -7405,31 +7415,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/k-razor-bonaparte-house-e6d4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-nyx-late-night-clubbing-100-aae6ae",
         "eid": "nyx-late-night-clubbing-c992",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "NYX - Late Night Clubbing #100",
         "day": "Fri",
         "date": "2026-12-11",
         "time": "02:00",
         "start": "02:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "TBA",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "dance",
+          "late-night",
+          "club"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/nyx-late-night-clubbing-100-friday-w-surprise-guest-467552"
         ],
@@ -7444,28 +7459,35 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-twas-the-night-fairyland-s-21-c9db3c",
         "eid": "twas-the-night-fairyland-7bfa",
         "track": "music",
-        "category": "",
+        "category": "Market",
         "name": "Twas the Night: Fairyland’s 21+ Musical Night Market (Oakland)",
         "day": "Fri",
         "date": "2026-12-11",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
+        "end": "22:00",
         "area": "San Francisco",
         "venue": "Children's Fairyland",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "699 Bellevue Ave, Oakland, CA",
+        "why": "A grownups-only storybook-park holiday market with live Afro‑Caribbean soul/funk and a live DJ.",
+        "summary": "A grownups-only (21+) winter evening that transforms the park into a festive open-air holiday market with seasonal cocktails, local vendors and live music — featuring DJ Kream spinning and a live headlining set from The Futurelics bringing Afro‑Caribbean soul and funk. Expect dancing under holiday lights, local eats and artisan gifts in a moonlit storybook-park setting.",
         "promoter": "",
         "price": "$28*",
-        "tags": [],
+        "tags": [
+          "21+",
+          "live",
+          "dj",
+          "market",
+          "holiday",
+          "outdoor"
+        ],
         "sources": [
           "https://sf.funcheap.com/twas-night-fairylands-21-musical-night-market-oakland/"
         ],
@@ -7477,10 +7499,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/twas-the-night-fairyland-7bfa.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9726,21 +9748,28 @@
         "id": "2026-12-07-sports-safeway-holiday-ice-rink-1fc67b",
         "eid": "safeway-holiday-ice-rink-bdef",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Safeway Holiday Ice Rink",
         "day": "Fri",
         "date": "2026-12-11",
         "time": "11:00AM",
         "start": "11:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Union Square",
         "venue": "Union Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Themed specialty sessions — from ’80s DJ nights to Drag On Ice — turn the rink into a festive, performative experience.",
+        "summary": "Outdoor holiday-season public ice skating with festive programming and special events. Expect themed sessions such as ’80s Flashback Fridays with DJs, Drag On Ice, Silent Skate and Polar Bear Skate.",
         "promoter": "",
         "price": "$17-$35, All Ages",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "holiday",
+          "ice-skating",
+          "family",
+          "dj",
+          "skating"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
@@ -9758,7 +9787,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
