@@ -8288,26 +8288,35 @@
         "id": "2026-12-07-music-winter-warehouse-edmunchies-b2-3c7fa7",
         "eid": "winter-warehouse-edmunch-f609",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Winter Warehouse: Edmunchies B2B Shuimei, MINNA, Powderpuffs, Theus",
         "day": "Sat",
         "date": "2026-12-12",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "The Foundry",
         "address": "1425 Folsom St, San Francisco, CA 94103",
-        "why": "",
-        "summary": "",
+        "why": "Santacon‑weekend energy — local DJs keep the party moving with nonstop high‑energy sets.",
+        "summary": "A Santacon‑weekend warehouse rave featuring local DJs delivering high‑energy, dancefloor‑focused electronic sets and festive, nonstop dancing.",
         "promoter": "",
         "price": "26",
-        "tags": [],
+        "tags": [
+          "rave",
+          "electronic",
+          "dj",
+          "warehouse",
+          "21+"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/supper-club-presents-winter-warehouse-tickets-2004981146582",
           "https://ra.co/events/2597357"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/supper-club-presents-winter-warehouse-tickets-2004981146582",
+          "https://ra.co/events/2597357"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1425%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1425%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -8318,7 +8327,7 @@
         "image": "https://images.ra.co/295672d68db46ade655c83492e8c7dca1213e398.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -8375,21 +8384,26 @@
         "id": "2026-12-07-music-head-games-trivia-night-c0d14d",
         "eid": "head-games-trivia-night-d4a9",
         "track": "music",
-        "category": "",
+        "category": "Nightlife",
         "name": "Head Games TRIVIA NIGHT",
         "day": "Sun",
         "date": "2026-12-13",
         "time": "7:00PM",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "O'Reilly's Pub",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Cozy, fireplace-lit Irish-pub atmosphere gives the trivia a warm, social feel.",
+        "summary": "A Head Games pub trivia night hosted in O’Reilly’s cozy, traditional Irish-pub setting, offering a friendly, social atmosphere. Trivia runs rain or shine, with play held inside or outside depending on the weather.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "trivia",
+          "pub",
+          "indoor-outdoor",
+          "social"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
@@ -8407,32 +8421,40 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-07-music-hear-there-x-the-mudd-show-ped-554f4a",
         "eid": "hear-there-x-the-mudd-sh-6600",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Hear + There x The MUDD Show: Pedro Borlado, Daizz, jayah, Moorhaus, renai + special guest",
         "day": "Sun",
         "date": "2026-12-13",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
+        "end": "20:00",
         "area": "San Francisco",
         "venue": "Arcana",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2512 Mission St, San Francisco",
+        "why": "Intimate recorded-session format that pairs live sonic sets with immersive visual collaborations.",
+        "summary": "A collaboration with Berlin-based media platform The MUDD Show, this intimate recording session showcases sonic and visual art via a stacked lineup of underground US talent, with lush flora, natural lighting and a top-tier wine selection setting a relaxed, gallery-like vibe.",
         "promoter": "",
         "price": "10",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "dj",
+          "live",
+          "visual-art",
+          "intimate"
+        ],
         "sources": [
           "https://ra.co/events/2600848"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600848"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Arcana%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Arcana%2C%20San%20Francisco"
@@ -8440,10 +8462,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/hear-there-x-the-mudd-sh-6600.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10121,7 +10143,7 @@
         "id": "2026-12-07-sports-learn-to-skate-c3c596",
         "eid": "learn-to-skate-0f52",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Learn to Skate",
         "day": "Sun",
         "date": "2026-12-13",
@@ -10131,11 +10153,17 @@
         "area": "San Francisco",
         "venue": "The Safeway Holiday Ice Rink in Union Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Instructor-led beginner lessons awarded via a lottery to broaden access.",
+        "summary": "A beginner-focused Learn to Skate program that invites people with little to no experience to receive instruction from professional skate instructors; free lessons are allocated by a random lottery so more people have a chance at one session.",
         "promoter": "",
         "price": "Free w/ registration, All ages",
-        "tags": [],
+        "tags": [
+          "free",
+          "family",
+          "outdoor",
+          "skating",
+          "holiday"
+        ],
         "sources": [
           "https://dothebay.com/events/weekly/sun/learn-to-skate-at-the-safeway-holiday-ice-rink-in-union-square-presented-by-kaiser-permanente-tickets"
         ],
@@ -10147,10 +10175,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/learn-to-skate-0f52.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

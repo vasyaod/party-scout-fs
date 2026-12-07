@@ -6333,23 +6333,34 @@
         "id": "2026-12-14-music-techno-sauna-maya-west-dmtw-le-7dbe4b",
         "eid": "techno-sauna-maya-west-d-0ca7",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Techno Sauna: Maya West, Dmtw, Levnikov",
         "day": "Sun",
         "date": "2026-12-20",
         "time": "15:00",
         "start": "15:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "SoMa",
         "venue": "The Longe (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "An intimate afternoon techno session for about 100 people, with a movement-led, sober-friendly feel.",
+        "summary": "A limited-capacity conscious daytime rave: ecstatic dance, then Maya West, DMTW live and Levnikov, with a tea ceremony and body painting.",
         "promoter": "",
         "price": "$65+",
-        "tags": [],
+        "tags": [
+          "techno",
+          "melodic-techno",
+          "dj",
+          "live",
+          "ecstatic-dance",
+          "daytime",
+          "intimate"
+        ],
         "sources": [
-          "https://minitickets.com/event/technosauna2026-12"
+          {
+            "url": "https://minitickets.com/event/technosauna2026-12",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -6359,11 +6370,30 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/techno-sauna-maya-west-d-0ca7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Maya West",
+            "instagram": null,
+            "role": "support",
+            "set_time": "17:00"
+          },
+          {
+            "name": "DMTW ft. Maya West",
+            "instagram": null,
+            "set_time": "18:00"
+          },
+          {
+            "name": "Levnikov",
+            "instagram": null,
+            "role": "headliner",
+            "set_time": "19:30"
+          }
+        ]
       }
     ],
     "sports": [
@@ -7578,21 +7608,27 @@
         "id": "2026-12-14-sports-sf-s-free-sundays-at-the-beach-3f59b9",
         "eid": "sf-s-free-sundays-at-the-8b8c",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)",
         "day": "Sun",
         "date": "2026-12-20",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "SF",
         "venue": "Great Highway",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "Judah and Great Highway, San Francisco, CA",
+        "why": "Grant-funded, year-long community series that pairs outdoor Tai Chi with free post-class coffee.",
+        "summary": "A free, beginner-friendly Tai Chi session that welcomes both newcomers and experienced students as part of the Sundays at the Beach program; coffee is provided afterward by Java Beach.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "wellness",
+          "beginner-friendly",
+          "community"
+        ],
         "sources": [
           "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-41/"
         ],
@@ -7604,10 +7640,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/sf-s-free-sundays-at-the-8b8c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
