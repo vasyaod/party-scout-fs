@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "tracks": {
     "music": [
       {
@@ -511,51 +511,6 @@
         "active": true
       },
       {
-        "id": "2026-12-07-music-frost-children-1bdff9",
-        "eid": "frost-children-78c1",
-        "track": "music",
-        "category": "Concert",
-        "name": "Frost Children",
-        "day": "Tue",
-        "date": "2026-12-08",
-        "time": "19:00",
-        "start": "19:00",
-        "end": null,
-        "area": "Castro",
-        "venue": "The Castro",
-        "address": "",
-        "why": "A high-energy, genre-blending electronic-pop live set driven by the duo's tight sibling chemistry.",
-        "summary": "Frost Children is the NYC sibling project of Lulu and Angel Prost, making bold, genre-blurring electronic pop that draws on golden-age EDM, dubstep and festival-ready dance sounds. Their work pairs glossy, cathartic production with tight sibling chemistry, producing high-energy, dance-focused performances.",
-        "promoter": "",
-        "price": "",
-        "tags": [
-          "live",
-          "concert"
-        ],
-        "sources": [
-          {
-            "url": "https://1015.com/events/frost-children-9f2baf80-90a/",
-            "hidden": true
-          },
-          "https://dothebay.com/events/2026/12/8/frost-children-dj-tickets",
-          "https://dothebay.com/events/2026/12/8/frost-children-tickets",
-          "https://edmtrain.com/tours/frost-children-38078"
-        ],
-        "tickets": [],
-        "maps": {
-          "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%2C%20San%20Francisco",
-          "apple": "https://maps.apple.com/?q=1015%20Folsom%2C%20San%20Francisco"
-        },
-        "coords": null,
-        "coords_precise": false,
-        "ra": {},
-        "image": "",
-        "image_generated": false,
-        "popularity": 0,
-        "enriched": 2,
-        "active": true
-      },
-      {
         "id": "2026-12-07-music-harbour-c512cf",
         "eid": "harbour-8d30",
         "track": "music",
@@ -614,14 +569,15 @@
         "why": "A visceral, moshpit‑ready hybrid of jungle, drum‑and‑bass and breakcore in an intense, close‑quarters format.",
         "summary": "Kumo 99 delivers visceral, high‑energy dance music that blends jungle and drum‑and‑bass breaks with breakcore and a punk, moshpit‑ready aesthetic.",
         "promoter": "",
-        "price": "$27.58",
+        "price": "$34",
         "tags": [
           "music",
           "live",
           "indoor"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/8/kumo-99-tickets"
+          "https://dothebay.com/events/2026/12/8/kumo-99-tickets",
+          "https://www.ticketweb.com/event/kumo-99-brick-and-mortar-music-hall-tickets/14341324?REFERRAL_ID=twfb"
         ],
         "tickets": [],
         "maps": {
@@ -1448,7 +1404,26 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DRAMA (CLUB)"
+          },
+          {
+            "name": "Sleight of Hands"
+          },
+          {
+            "name": "vRok",
+            "instagram": "VRokInTheHouse"
+          },
+          {
+            "name": "MPHD"
+          },
+          {
+            "name": "Beverly Chills",
+            "instagram": "beverlychills_"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-andre-nickatina-c3c267",
@@ -2016,7 +1991,27 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Cira",
+            "instagram": "dj_cira"
+          },
+          {
+            "name": "Evbot",
+            "instagram": "djevbot"
+          },
+          {
+            "name": "Amatric",
+            "instagram": "amatricdj"
+          },
+          {
+            "name": "Lord of the Rats"
+          },
+          {
+            "name": "Planet Synth Collective"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-snakepit-live-w-viperactive-93e2e5",
@@ -2046,7 +2041,10 @@
           "https://edmtrain.com/san-francisco-ca/mach8-presents-snakepit-live-with-viperactive-viperactive-547487",
           "https://1015.com/events/viperactive-109fc092-b32/",
           "https://ra.co/events/2577551",
-          "https://dothebay.com/events/2026/12/11/viperactive-snakepit-live-tickets"
+          {
+            "url": "https://dothebay.com/events/2026/12/11/viperactive-snakepit-live-tickets",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2577551"
@@ -2062,7 +2060,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Viperactive"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-soul-of-hex-1f4f52",
@@ -2089,9 +2092,15 @@
           "dance"
         ],
         "sources": [
-          "https://www.tixr.com/groups/publicsf/events/soul-of-hex-presented-by-public-works-course-correction-214212",
+          {
+            "url": "https://www.tixr.com/groups/publicsf/events/soul-of-hex-presented-by-public-works-course-correction-214212",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/soul-of-hex-carson-kroll-552046",
-          "https://ra.co/events/2581039"
+          {
+            "url": "https://ra.co/events/2581039",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.tixr.com/groups/publicsf/events/soul-of-hex-presented-by-public-works-course-correction-214212",
@@ -2112,7 +2121,19 @@
         "lineup": [
           {
             "name": "Soul Of Hex",
-            "instagram": null
+            "instagram": "soulofhex"
+          },
+          {
+            "name": "Louiv"
+          },
+          {
+            "name": "Carson Kroll"
+          },
+          {
+            "name": "Harry Culhane"
+          },
+          {
+            "name": "Good Son"
           }
         ]
       },
@@ -2143,7 +2164,11 @@
         ],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/svdden-death-888-garage-212812",
-          "https://edmtrain.com/tours/svdden-death-7694"
+          "https://edmtrain.com/tours/svdden-death-7694",
+          {
+            "url": "https://www.themidwaysf.com/",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/svdden-death-888-garage-212812"
@@ -2339,7 +2364,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Temple SF",
         "address": "",
         "why": "A fully immersive 360° production where sound, lighting and live-triggered special effects put the crowd around the action.",
@@ -2418,7 +2443,19 @@
         "popularity": 0,
         "enriched": 2,
         "active": true,
-        "lineup": []
+        "lineup": [
+          {
+            "name": "Lis Dalton"
+          },
+          {
+            "name": "Yumi",
+            "instagram": "notyumiko1000"
+          },
+          {
+            "name": "llloyd (US)",
+            "instagram": "staymellows"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-daniel-bell-5cf7db",
@@ -2520,23 +2557,29 @@
         "lineup": [
           {
             "name": "SAGMO",
-            "instagram": null
+            "instagram": "sagmo__"
           },
           {
             "name": "Vann Essa",
-            "instagram": null
+            "instagram": "i.vann_essa"
           },
           {
             "name": "HAPKI",
-            "instagram": null
+            "instagram": "hapki.alex"
           },
           {
             "name": "MONĪ",
-            "instagram": null
+            "instagram": "youngmoni"
           },
           {
             "name": "Kohbain",
             "instagram": null
+          },
+          {
+            "name": "DARCO"
+          },
+          {
+            "name": "JOAO"
           }
         ]
       },
@@ -2676,7 +2719,7 @@
           },
           {
             "name": "Volvox",
-            "instagram": null
+            "instagram": "djvolvox"
           },
           {
             "name": "Lindsey Herbert",
@@ -2688,7 +2731,13 @@
           },
           {
             "name": "Vorspier",
-            "instagram": null
+            "instagram": "vorspier"
+          },
+          {
+            "name": "Cell Injection (Truncate + Drumcell)"
+          },
+          {
+            "name": "Lindsey Herbert b2b Max Gardner"
           }
         ]
       },
@@ -2915,7 +2964,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "03:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Monarch",
         "address": "101 6th Street, San Francisco, CA 94103, United States",
         "why": "A kandi-kid, PLUR-flavored night of indietronica and electroEVERYTHING at one of SoMa's best sound systems.",
@@ -2953,7 +3002,29 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "reale"
+          },
+          {
+            "name": "Rent Boy"
+          },
+          {
+            "name": "mach5"
+          },
+          {
+            "name": "Beverly Chills",
+            "instagram": "beverlychills_"
+          },
+          {
+            "name": "swagbaby"
+          },
+          {
+            "name": "1ycia",
+            "instagram": "1yciaa"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-marten-lou-marie-posa-2b89ec",
@@ -3034,10 +3105,19 @@
           "club"
         ],
         "sources": [
-          "https://www.tixr.com/groups/publicsf/events/metalheadz-goldie-photek-presented-by-stamina-public-works-206157",
-          "https://dothebay.com/events/2026/12/12/metalheadz-goldie-photek-presented-by-stamina-public-works-tickets",
+          {
+            "url": "https://www.tixr.com/groups/publicsf/events/metalheadz-goldie-photek-presented-by-stamina-public-works-206157",
+            "hidden": true
+          },
+          {
+            "url": "https://dothebay.com/events/2026/12/12/metalheadz-goldie-photek-presented-by-stamina-public-works-tickets",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca/metalheadz-goldie-uk-537544",
-          "https://ra.co/events/2569936"
+          {
+            "url": "https://ra.co/events/2569936",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.tixr.com/groups/publicsf/events/metalheadz-goldie-photek-presented-by-stamina-public-works-206157",
@@ -3067,6 +3147,9 @@
           {
             "name": "DRS",
             "instagram": null
+          },
+          {
+            "name": "Jamal"
           }
         ]
       },
@@ -3428,7 +3511,7 @@
         "start": "21:00",
         "end": "02:00",
         "area": "San Francisco",
-        "venue": "The Midway (San Francisco)",
+        "venue": "Ride at The Midway",
         "address": "900 Marin Street, San Francisco, CA 94124",
         "why": "For a high-energy, bass-heavy live electronic set in a large warehouse venue.",
         "summary": "Palette closes out the year with a neon-themed, genre-fluid holiday rave featuring a laser show by New Nostalgia, a live VJ set from Mark Johns, blacklight body & face painting, free holiday treats, and open-format DJ sets from JLITTLE, Dollarhide, Decibel and Chrissy Please.",
@@ -3449,13 +3532,20 @@
             "url": "https://edmtrain.com/san-francisco-ca/svdden-death-samplifire-529769",
             "hidden": true
           },
-          "https://ra.co/events/2579945",
+          {
+            "url": "https://ra.co/events/2579945",
+            "hidden": true
+          },
           {
             "url": "https://www.tixr.com/groups/midwaysf/events/palette-presents-neon-christmas-212189",
             "hidden": true
           },
           {
             "url": "https://themidwaysf.com/events",
+            "hidden": true
+          },
+          {
+            "url": "https://www.themidwaysf.com/",
             "hidden": true
           }
         ],
@@ -3483,11 +3573,14 @@
           },
           {
             "name": "Decibel",
-            "instagram": null
+            "instagram": "decibel._"
           },
           {
             "name": "Chrissy Please",
-            "instagram": null
+            "instagram": "chriddyp"
+          },
+          {
+            "name": "Dollarhide"
           }
         ]
       },
@@ -3553,7 +3646,7 @@
         "lineup": [
           {
             "name": "T78",
-            "instagram": null
+            "instagram": "t78official"
           }
         ]
       },
@@ -3616,7 +3709,7 @@
         "why": "A returning Berlin underground stalwart and label co‑founder brings decades of club experience to the decks.",
         "summary": "An underground dance music night pairing Berlin fixture CLOVIS — a Club der Visionäere resident and Understory co‑founder known for nuanced, discerning selections that move between hypnotic rhythms, infectious grooves and house/minimal/techno — with SF producer/DJ natebytheway, who mixes late‑90s/00s tech‑house influence with wonky, experimental flourishes and community‑focused event work.",
         "promoter": "",
-        "price": "15.00",
+        "price": "$11.25",
         "tags": [
           "dj",
           "electronic",
@@ -3643,10 +3736,19 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/werd-x-arcana-presents-c-653b.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Clovis",
+            "instagram": "clovis_understory"
+          },
+          {
+            "name": "natebytheway"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-con-funk-shun-2fa92e",
@@ -3856,7 +3958,8 @@
           "secret-location"
         ],
         "sources": [
-          "https://posh.vip/e/nyx-late-night-clubbing-101-saturday-w-surprise-guest"
+          "https://posh.vip/e/nyx-late-night-clubbing-101-saturday-w-surprise-guest",
+          "https://edmtrain.com/san-francisco-ca/nyx-late-night-clubbing-101-saturday-w-surprise-guest-467553"
         ],
         "tickets": [],
         "maps": {
@@ -3898,7 +4001,10 @@
           "dance"
         ],
         "sources": [
-          "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-283/"
+          {
+            "url": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-283/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -4167,7 +4273,12 @@
           "experimental"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/brian-eno-ambient-1-music-for-airports-listen-envelop-sf-7pm-tickets-2005122060058?utm_source=themidway&utm_medium=venuewebsite"
+          "https://www.eventbrite.com/e/brian-eno-ambient-1-music-for-airports-listen-envelop-sf-7pm-tickets-2005122060058?utm_source=themidway&utm_medium=venuewebsite",
+          {
+            "url": "https://www.eventbrite.com/e/brian-eno-ambient-1-music-for-airports-listen-envelop-sf-7pm-tickets-2005122060058",
+            "hidden": true
+          },
+          "https://www.eventbrite.com/e/brian-eno-ambient-1-music-for-airports-listen-envelop-sf-9pm-tickets-2005122062064"
         ],
         "tickets": [
           "https://www.eventbrite.com/e/brian-eno-ambient-1-music-for-airports-listen-envelop-sf-7pm-tickets-2005122060058?utm_source=themidway&utm_medium=venuewebsite"
@@ -4424,7 +4535,10 @@
           "drinks"
         ],
         "sources": [
-          "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-10/"
+          {
+            "url": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-10/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -4541,7 +4655,7 @@
         "why": "Prioritizes queer community with a vinyl-forward, intimate dancefloor.",
         "summary": "A cozy, queer-focused semi-regular party built around DJ sets and turntables — typically vinyl-forward — creating an intimate, community-minded dancefloor for weird and welcoming crowds.",
         "promoter": "",
-        "price": "$10",
+        "price": "$10 notaflof",
         "tags": [
           "dj",
           "vinyl",
@@ -4550,7 +4664,10 @@
           "house"
         ],
         "sources": [
-          "https://ra.co/events/2586794"
+          {
+            "url": "https://ra.co/events/2586794",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2586794"
@@ -4570,7 +4687,7 @@
         "lineup": [
           {
             "name": "Untoppable",
-            "instagram": null
+            "instagram": "un.toppable"
           },
           {
             "name": "ZZ (4)",
@@ -4578,7 +4695,11 @@
           },
           {
             "name": "DJ Trevs",
-            "instagram": null
+            "instagram": "djtrevs"
+          },
+          {
+            "name": "ZZ",
+            "instagram": "zzktzz"
           }
         ]
       },
@@ -4599,7 +4720,7 @@
         "why": "All-club-music format with continuous DJ sets throughout the night.",
         "summary": "Club Music at Underground showcases S.Dot with local support from Ecto, Miles Cobb and Two Seven — DJs spinning club-focused electronic and dance sets all night long.",
         "promoter": "",
-        "price": "10",
+        "price": "$10 pre",
         "tags": [
           "dj",
           "electronic",
@@ -4630,11 +4751,11 @@
         "lineup": [
           {
             "name": "SDOT MUSIC",
-            "instagram": null
+            "instagram": "s.dotmusic"
           },
           {
             "name": "ECTO (SF)",
-            "instagram": null
+            "instagram": "ecto.fm"
           }
         ]
       },
@@ -4649,7 +4770,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "QBar",
         "address": "",
         "why": "Centers queer intimacy and consent as the night’s core theme, with romance-forward performances and aesthetics.",
@@ -4710,7 +4831,10 @@
             "url": "https://www.ra.com",
             "hidden": true
           },
-          "https://ra.co/events/2586513"
+          {
+            "url": "https://ra.co/events/2586513",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.ra.com",
@@ -4735,11 +4859,26 @@
           },
           {
             "name": "Miss Crafty",
-            "instagram": null
+            "instagram": "_misscrafty"
           },
           {
             "name": "SNAQ",
-            "instagram": null
+            "instagram": "snaq_official"
+          },
+          {
+            "name": "Viciios"
+          },
+          {
+            "name": "Ruckus"
+          },
+          {
+            "name": "Kryptonik"
+          },
+          {
+            "name": "Rco"
+          },
+          {
+            "name": "4choko B2B Navii"
           }
         ]
       },
@@ -4769,7 +4908,8 @@
           "free"
         ],
         "sources": [
-          "https://partiful.com/e/XuvlDMk9mxHNkFP9wyy6"
+          "https://partiful.com/e/XuvlDMk9mxHNkFP9wyy6",
+          "https://partiful.com/e/XuvlDMk9mxHNkFP9wyy6?"
         ],
         "tickets": [],
         "maps": {
@@ -4802,7 +4942,7 @@
         "why": "Features two international selectors making rare local debuts.",
         "summary": "Direct to Earth celebrates 13 years with a warehouse-style, all-night techno rave — big sound, bespoke lighting and top-tier production — highlighted by a rare duo performance from Cell Injection (Truncate + Drumcell) alongside DTE crew sets. The exact secret San Francisco warehouse location will be revealed closer to the date.",
         "promoter": "",
-        "price": "$35–$50",
+        "price": "$35-50",
         "tags": [
           "dj",
           "dance",
@@ -4827,7 +4967,7 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-07/cell-injection-truncate-67f0.jpg",
-        "image_generated": false,
+        "image_generated": true,
         "popularity": 0,
         "enriched": 2,
         "active": true
@@ -4849,7 +4989,7 @@
         "why": "Free-entry club night spotlighting dancefloor-focused techno and tech-house.",
         "summary": "Lovefingers and Chungtech spin club-focused sets of techno, tech-house and house.",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [
           "techno",
           "tech-house",
@@ -4962,7 +5102,7 @@
         "lineup": [
           {
             "name": "nina sol",
-            "instagram": null
+            "instagram": "djninasol"
           },
           {
             "name": "Charles Hawthorne",
@@ -5033,7 +5173,7 @@
         "why": "DIY indiepoptronica format that pairs live acts with genre‑bending DJs.",
         "summary": "",
         "promoter": "",
-        "price": "$5.64-25.55",
+        "price": "$5.64-32",
         "tags": [
           "indietronica",
           "electropop",
@@ -5060,7 +5200,29 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 2,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "swagbaby",
+            "instagram": null
+          },
+          {
+            "name": "1ycia",
+            "instagram": null
+          },
+          {
+            "name": "reale",
+            "instagram": null
+          },
+          {
+            "name": "mach5",
+            "instagram": null
+          },
+          {
+            "name": "Beverly Chills",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-santa-con-x-rated-mario-e-mark-9f5cf2",
@@ -5079,7 +5241,7 @@
         "why": "An adult-focused, holiday costume party with an intentionally raucous, X-rated twist.",
         "summary": "An X-rated, Santa-themed holiday party featuring Mario E and Mark G, promising a raucous, festive atmosphere and playful costume energy.",
         "promoter": "",
-        "price": "$13.11-856.68",
+        "price": "free w/rsvp b4 10:30pm students / $13+",
         "tags": [
           "holiday",
           "costume",
@@ -5255,7 +5417,7 @@
         "why": "A Rococo Punk–themed Glitter Ball that pairs darkwave DJ rooms with tarot readings and a haunted-hair raffle.",
         "summary": "An immersive Darkwave night blending goth, industrial, EBM and post‑punk across multiple DJ rooms with rotating guest DJs and vinyl sets. The event leans into a Rococo Punk/Winter Formal vibe—ruffles, glitter and powdered wigs—alongside tarot readings and a midnight haunted-hair raffle.",
         "promoter": "",
-        "price": "$5",
+        "price": "free b4 10 / $5",
         "tags": [
           "darkwave",
           "goth",
@@ -5264,7 +5426,10 @@
           "themed"
         ],
         "sources": [
-          "https://ra.co/events/2596199"
+          {
+            "url": "https://ra.co/events/2596199",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596199"
@@ -5280,7 +5445,20 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "CarnieRobber"
+          },
+          {
+            "name": "Byter",
+            "instagram": "nos4ratu"
+          },
+          {
+            "name": "Hex Embrace",
+            "instagram": "dj_hexembrace"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-welcome-trans-friends-saudade-15a5a7",
@@ -5293,7 +5471,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": "00:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "The STUD",
         "address": "",
         "why": "All‑vinyl showcase of trans DJs for a Pride-special edition.",
@@ -5377,7 +5555,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "F8 1192 Folsom",
         "address": "",
         "why": "A focused DJ showcase that mixes techno and house styles across the set times.",
@@ -5425,7 +5603,7 @@
         "why": "Features a set from a veteran house-music stalwart in the main room.",
         "summary": "A club night built around David Harness — a long-running house-music pillar — with him delivering a dancefloor-focused house set while a second room hosts its own DJs and programming.",
         "promoter": "",
-        "price": "$10",
+        "price": "10",
         "tags": [
           "house",
           "dj",
@@ -5449,7 +5627,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "David Harness"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-tradworms-spring-trio-fugitive-32e7ba",
@@ -5493,7 +5676,21 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tradworms"
+          },
+          {
+            "name": "Spring Trio"
+          },
+          {
+            "name": "Fugitive Gods"
+          },
+          {
+            "name": "mit Darm"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-apache-goma-b2b-joseph-mitchel-9549f3",
@@ -5521,7 +5718,10 @@
         ],
         "sources": [
           "https://posh.vip/f/fcdb4?t=19hz",
-          "https://ra.co/events/2592141"
+          {
+            "url": "https://ra.co/events/2592141",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2592141"
@@ -5541,7 +5741,7 @@
         "lineup": [
           {
             "name": "Apache",
-            "instagram": null
+            "instagram": "apache_ofc"
           }
         ]
       },
@@ -5570,7 +5770,8 @@
           "dance"
         ],
         "sources": [
-          "https://ra.co/events/2596059"
+          "https://ra.co/events/2596059",
+          "https://www.dnalounge.com/calendar/2026/12-11.html"
         ],
         "tickets": [
           "https://ra.co/events/2596059"
@@ -5586,7 +5787,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "OtebNSolrac"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-breaks-n-bass-vol-3-b8ee0b",
@@ -5599,13 +5805,13 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Club Waziema",
         "address": "543 Divisadero St, San Francisco, CA 94117",
         "why": "Last event of the year for a crowd that wants jungle, footwork and UKG in one room.",
         "summary": "The year-end edition of Breaks 'n Bass at Club Waziema, a night of left-field dance music spanning jungle/DnB, footwork, UKG and global club sounds.",
         "promoter": "",
-        "price": "8",
+        "price": "$8",
         "tags": [
           "jungle",
           "dnb",
@@ -5615,7 +5821,10 @@
           "club"
         ],
         "sources": [
-          "https://ra.co/events/2596422"
+          {
+            "url": "https://ra.co/events/2596422",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596422"
@@ -5631,7 +5840,27 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mother of Pearl"
+          },
+          {
+            "name": "tekmuje"
+          },
+          {
+            "name": "T Wang b2b Quiet Pack"
+          },
+          {
+            "name": "strwbby"
+          },
+          {
+            "name": "MyKA"
+          },
+          {
+            "name": "cba [vis]"
+          }
+        ]
       },
       {
         "id": "2026-12-07-music-dr-seuss-s-how-the-grinch-stol-1dd470",
@@ -5727,7 +5956,13 @@
           },
           {
             "name": "DJ Ari B",
-            "instagram": null
+            "instagram": "dj.ari.b"
+          },
+          {
+            "name": "GO1M"
+          },
+          {
+            "name": "ZAALIMAA"
           }
         ]
       },
@@ -5837,7 +6072,7 @@
         "why": "A hands-on intro taught by a touring UK‑garage producer and DJ with club and festival experience.",
         "summary": "Tripleset (producer/DJ Daniel Longworth) leads a beginner-friendly workshop that walks through Ableton Live fundamentals, composing drum beats and musical parts, recording instruments and vocals, and what a finished song looks like inside the DAW. The session also covers creative workflow, unlocking emotion in productions, and practical advice on getting started with equipment and software.",
         "promoter": "",
-        "price": "0",
+        "price": "free",
         "tags": [
           "workshop",
           "production",
@@ -5846,7 +6081,10 @@
           "uk-garage"
         ],
         "sources": [
-          "https://ra.co/events/2580635"
+          {
+            "url": "https://ra.co/events/2580635",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2580635"
@@ -5866,7 +6104,7 @@
         "lineup": [
           {
             "name": "Tripleset",
-            "instagram": null
+            "instagram": "triplesetsound"
           }
         ]
       },
@@ -5881,13 +6119,13 @@
         "time": "21:00",
         "start": "21:00",
         "end": "03:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "TBA",
         "address": "",
         "why": "A rare nightcore-heavy holiday rave with a spooky-cute Jack Skellington theme and a secret venue reveal.",
         "summary": "Darkling Diva x Tiigress throw a Nightmare Before Christmas–themed nightcore and hyperpop rave at a secret SF location, 18+, 9pm to late. Six acts on the bill.",
         "promoter": "",
-        "price": "$15–$20",
+        "price": "$15-20",
         "tags": [
           "nightcore",
           "dj",
@@ -5925,7 +6163,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Danzhaus",
         "address": "",
         "why": "Pick this for a full night of dubstep and melodic bass in one room. Five acts are on the bill, and it's 21+.",
@@ -6028,7 +6266,7 @@
         "why": "An annual holiday showcase from the acclaimed Mariachi Sol de México led by José Hernández, blending Mexican and U.S. carols with festive, symphonic flair.",
         "summary": "Mariachi Sol de México de José Hernández delivers an annual musical tribute to Mexico's Christmas traditions, performing holiday favorites from both Mexico and the United States in a vibrant, multicultural program.",
         "promoter": "",
-        "price": "",
+        "price": "$45*",
         "tags": [
           "mariachi",
           "holiday",
@@ -6039,7 +6277,8 @@
           {
             "url": "https://www.sfsymphony.org/Calendar",
             "hidden": true
-          }
+          },
+          "https://sf.funcheap.com/a-festive-tradition-returns-a-merry-achi-christmas-sf-symphony/"
         ],
         "tickets": [],
         "maps": {
@@ -6063,16 +6302,16 @@
         "name": "Akriza",
         "day": "Sun",
         "date": "2026-12-13",
-        "time": "",
-        "start": null,
+        "time": "10:00",
+        "start": "10:00",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "554 Fillmore St",
         "address": "",
         "why": "A feminine approach to bass that foregrounds melody and organic textures.",
         "summary": "Bass-forward electronic music that blends melodic, nature-inspired textures with a heavy low end, presenting a feminine take on bass-driven sound.",
         "promoter": "",
-        "price": "",
+        "price": "$30-50",
         "tags": [
           "electronic",
           "bass",
@@ -6080,7 +6319,8 @@
           "melodic"
         ],
         "sources": [
-          "https://edmtrain.com/tours/akriza-24270"
+          "https://edmtrain.com/tours/akriza-24270",
+          "https://www.eventbrite.com/e/movement-ecstatic-dance-sf-akriza-registration-2005230509433"
         ],
         "tickets": [],
         "maps": {
@@ -6141,6 +6381,1818 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-341f4a",
+        "eid": "head-games-trivia-night-fd8a",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-so-house-your-evening-so-far-5676d9",
+        "eid": "so-house-your-evening-so-ba16",
+        "track": "music",
+        "category": "",
+        "name": "So HOUSE Your Evening So Far?",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "10:00PM",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Valencia Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/mon/so-house-your-evening-so-far-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-1-margaritas-disco-taco-tuesda-934327",
+        "eid": "1-margaritas-disco-taco-708f",
+        "track": "music",
+        "category": "",
+        "name": "$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Underdogs Cantina",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-126/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underdogs%20Cantina%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Underdogs%20Cantina%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-aunt-charlie-s-angels-1ac255",
+        "eid": "aunt-charlie-s-angels-327c",
+        "track": "music",
+        "category": "",
+        "name": "Aunt Charlie's Angels",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Aunt Charlie's Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "5",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2599024"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Aunt%20Charlie%27s%20Lounge%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Aunt%20Charlie%27s%20Lounge%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Myles Cooper"
+          },
+          {
+            "name": "Maria Silk"
+          },
+          {
+            "name": "Florida Man"
+          },
+          {
+            "name": "Britney Smearz"
+          },
+          {
+            "name": "Bruce Jenner"
+          },
+          {
+            "name": "Chris Fea"
+          },
+          {
+            "name": "Zaddya"
+          },
+          {
+            "name": "Daemon di Luxuria"
+          },
+          {
+            "name": "Carla Gay"
+          },
+          {
+            "name": "Willow Wilderness Hour"
+          },
+          {
+            "name": "Olivia Hart"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-frost-children-dj-d65a70",
+        "eid": "frost-children-dj-9f32",
+        "track": "music",
+        "category": "Concert",
+        "name": "Frost Children (DJ)",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "1015 Folsom",
+        "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
+        "why": "A high-energy, genre-blending electronic-pop live set driven by the duo's tight sibling chemistry.",
+        "summary": "Frost Children is the NYC sibling project of Lulu and Angel Prost, making bold, genre-blurring electronic pop that draws on golden-age EDM, dubstep and festival-ready dance sounds. Their work pairs glossy, cathartic production with tight sibling chemistry, producing high-energy, dance-focused performances.",
+        "promoter": "",
+        "price": "$88+",
+        "tags": [
+          "live",
+          "concert"
+        ],
+        "sources": [
+          "https://ra.co/events/2588013",
+          {
+            "url": "https://1015.com/events/frost-children-9f2baf80-90a/",
+            "hidden": true
+          },
+          "https://dothebay.com/events/2026/12/8/frost-children-dj-tickets",
+          {
+            "url": "https://www.axs.com/events/1678550/afterlife-afterparty-frost-children-dj-tickets",
+            "hidden": true
+          },
+          "https://dothebay.com/events/2026/12/8/frost-children-tickets",
+          "https://edmtrain.com/tours/frost-children-38078"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=1015%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/85680d8465d8f753715a8246a30496ec73325695.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Frost Children"
+          },
+          {
+            "name": "SYZY"
+          },
+          {
+            "name": "POOKA"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-ab0e3c",
+        "eid": "head-games-trivia-night-4c8b",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-karaoke-tuesday-at-neck-of-the-51c775",
+        "eid": "karaoke-tuesday-at-neck-8764",
+        "track": "music",
+        "category": "",
+        "name": "Karaoke Tuesday at Neck of the Woods",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "9:00PM",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Neck of the Woods",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free. Doors 8 PM, singing from 9 PM.",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/tue/karaoke-tuesday-at-neck-of-the-woods-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Neck%20of%20the%20Woods%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Neck%20of%20the%20Woods%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-void-tuesdays-a71725",
+        "eid": "void-tuesdays-78e6",
+        "track": "music",
+        "category": "",
+        "name": "Void Tuesdays",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "5",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601115"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mode Leeloo"
+          },
+          {
+            "name": "Freddy Peaches"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-1-wing-wednesdays-at-underdogs-d53c96",
+        "eid": "1-wing-wednesdays-at-und-a278",
+        "track": "music",
+        "category": "",
+        "name": "$1 Wing Wednesdays at Underdogs Cantina (SoMa)",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "16:30",
+        "start": "16:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Underdogs Cantina",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/1-wing-wednesdays-at-underdogs-cantina-soma-76/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underdogs%20Cantina%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Underdogs%20Cantina%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-d9cc03",
+        "eid": "head-games-trivia-night-235e",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-italo-frisco-6604f0",
+        "eid": "italo-frisco-e8df",
+        "track": "music",
+        "category": "",
+        "name": "Italo Frisco",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Madrone Art Bar",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601242"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Madrone%20Art%20Bar%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Madrone%20Art%20Bar%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mo\"ski & Nino Msk",
+            "instagram": "ninomsk"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-tom-axe-no-fi-afc56f",
+        "eid": "tom-axe-no-fi-bb96",
+        "track": "music",
+        "category": "",
+        "name": "Tom Axe, No-Fi",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Cat Club",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10-20",
+        "tags": [],
+        "sources": [
+          "https://www.facebook.com/events/2767319150371264/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cat%20Club%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Cat%20Club%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-afro-thursdays-holiday-edition-c1dac9",
+        "eid": "afro-thursdays-holiday-e-4da6",
+        "track": "music",
+        "category": "",
+        "name": "Afro Thursdays Holiday Edition",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601117"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mode Leeloo"
+          },
+          {
+            "name": "Navii"
+          },
+          {
+            "name": "GOMA"
+          },
+          {
+            "name": "Camillionaire",
+            "instagram": "thecamillionaire"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-bi-coastal-good-question-orquf-71671d",
+        "eid": "bi-coastal-good-question-9639",
+        "track": "music",
+        "category": "",
+        "name": "Bi-Coastal: Good Question + Orqufdea",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Arcana",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2597451",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Arcana%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Arcana%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "orquídea"
+          },
+          {
+            "name": "Good Question"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-cole-valley-nights-holiday-nig-072d13",
+        "eid": "cole-valley-nights-holid-68cc",
+        "track": "music",
+        "category": "",
+        "name": "Cole Valley Nights: Holiday Nights Street Fair",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Cole & Parnassus",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/cole-valley-nights-holiday-nights-street-fair/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cole%20%26%20Parnassus%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Cole%20%26%20Parnassus%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-947870",
+        "eid": "head-games-trivia-night-c5d6",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-house-music-thursday-dj-lillyf-b09aa6",
+        "eid": "house-music-thursday-dj-2c5d",
+        "track": "music",
+        "category": "",
+        "name": "House Music Thursday - DJ Lillyfield",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Sea Star",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/p/DezuWi5hGa8/",
+          "https://ra.co/events/2600953"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Sea%20Star%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Sea%20Star%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-sam-quealy-c8d75c",
+        "eid": "sam-quealy-a0ee",
+        "track": "music",
+        "category": "",
+        "name": "Sam Quealy",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Brick & Mortar Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$34",
+        "tags": [],
+        "sources": [
+          "https://www.ticketweb.com/event/sam-quealy-brick-and-mortar-music-hall-tickets/14260854?REFERRAL_ID=twfb"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Brick%20%26%20Mortar%20Music%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Brick%20%26%20Mortar%20Music%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-dance-fridays-salsa-bachata-la-b9254c",
+        "eid": "dance-fridays-salsa-bach-27fe",
+        "track": "music",
+        "category": "",
+        "name": "Dance Fridays: Salsa, Bachata & Latin Dance Party",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "7:45PM",
+        "start": "19:45",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Space 550",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15 online, $25 at the door. 21+. Free parking, full bar. No partner needed.",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/weekly/fri/dance-fridays-salsa-bachata-latin-dance-party-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Space%20550%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Space%20550%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-f6c752",
+        "eid": "head-games-trivia-night-0dc5",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-k-razor-bonaparte-house-collec-ce9515",
+        "eid": "k-razor-bonaparte-house-e6d4",
+        "track": "music",
+        "category": "",
+        "name": "K-Razor + Bonaparte House Collective",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Hawthorn",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $15",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/hawthorn-feat-k-razor-bonaparte-house-collective-tickets-2005673590701"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hawthorn%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Hawthorn%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-nyx-late-night-clubbing-100-aae6ae",
+        "eid": "nyx-late-night-clubbing-c992",
+        "track": "music",
+        "category": "",
+        "name": "NYX - Late Night Clubbing #100",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "02:00",
+        "start": "02:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/nyx-late-night-clubbing-100-friday-w-surprise-guest-467552"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-twas-the-night-fairyland-s-21-c9db3c",
+        "eid": "twas-the-night-fairyland-7bfa",
+        "track": "music",
+        "category": "",
+        "name": "Twas the Night: Fairyland’s 21+ Musical Night Market (Oakland)",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Children's Fairyland",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$28*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/twas-night-fairylands-21-musical-night-market-oakland/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Children%27s%20Fairyland%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Children%27s%20Fairyland%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-underground-sessions-unofficia-e5a1ef",
+        "eid": "underground-sessions-uno-3d53",
+        "track": "music",
+        "category": "",
+        "name": "Underground Sessions (unofficial SVDDEN DEATH 888 Garage pre-party)",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Music City SF",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Music%20City%20SF%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Music%20City%20SF%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-vinylissimo-nino-msk-lead-tedd-07aa0d",
+        "eid": "vinylissimo-nino-msk-lea-ecb6",
+        "track": "music",
+        "category": "",
+        "name": "Vinylissimo :Nino Msk & Lead Teddy",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Make-Out Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2597548",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Make-Out%20Room%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Make-Out%20Room%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nino Msk & Lead Teddy",
+            "instagram": "ninomsk"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-cleopard2000-pres-by-bounce-sf-111d86",
+        "eid": "cleopard2000-pres-by-bou-6b95",
+        "track": "music",
+        "category": "",
+        "name": "Cleopard2000 pres. by Bounce SF & Perfect Dark",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "XeX",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "25",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2585408",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=XeX%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=XeX%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Cleopard2000",
+            "instagram": "cleopard2000"
+          },
+          {
+            "name": "dogtooth b2b FAUNA"
+          },
+          {
+            "name": "ELA MENTAL b2b CASPII"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-dark-light-light-dark-c9e0ee",
+        "eid": "dark-light-light-dark-f024",
+        "track": "music",
+        "category": "",
+        "name": "Dark Light // Light Dark",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Ramen Shop",
+        "address": "5812 College Ave, Oakland, CA 94618",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10 - $20",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2598538"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=5812%20College%20Ave%2C%20Oakland%2C%20CA%2094618",
+          "apple": "https://maps.apple.com/?q=5812%20College%20Ave%2C%20Oakland%2C%20CA%2094618"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/e6a788c50883f9e46c260cbd8b9b0a38b8a501f5.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SONRISA",
+            "instagram": "sonrisa_vibe"
+          },
+          {
+            "name": "itscodeswitch"
+          },
+          {
+            "name": "ARWN"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-free-2026-holiday-artist-fair-39e1d4",
+        "eid": "free-2026-holiday-artist-bb2e",
+        "track": "music",
+        "category": "",
+        "name": "Free 2026 Holiday Artist Fair: Original Art + Gifts (SF)",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "12:00",
+        "start": "12:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Root Division",
+        "address": "1131 Mission St., SF, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/free-2026-holiday-artist-fair-original-art-gifts-sf/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1131%20Mission%20St.%2C%20SF%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1131%20Mission%20St.%2C%20SF%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2026/11/Root-Division-Artist-Fair-2026-Social-1080-x-1350-2.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-golden-gate-park-singing-in-th-e298f7",
+        "eid": "golden-gate-park-singing-2707",
+        "track": "music",
+        "category": "",
+        "name": "Golden Gate Park “Singing in the Park” Community Party (SF)",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "10:30",
+        "start": "10:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Mothers Meadow (Golden Gate Park)",
+        "address": "501 MLK Jr Dr, San Francisco, CA 94118",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/golden-gate-park-singing-in-the-park-community-party-sf-22/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=501%20MLK%20Jr%20Dr%2C%20San%20Francisco%2C%20CA%2094118",
+          "apple": "https://maps.apple.com/?q=501%20MLK%20Jr%20Dr%2C%20San%20Francisco%2C%20CA%2094118"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cdn.funcheap.com/wp-content/uploads/2025/01/Screenshot-2025-01-29-8.42.23-AM.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-57000f",
+        "eid": "head-games-trivia-night-9443",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-i-found-luv-with-david-harness-a5156b",
+        "eid": "i-found-luv-with-david-h-ffde",
+        "track": "music",
+        "category": "",
+        "name": "I Found Luv with David Harness, Jayvi Velasco & Hannah Lee",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Fluid510",
+        "address": "1544 Broadway, Oakland, CA 94612",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$5-$20",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2601176"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1544%20Broadway%2C%20Oakland%2C%20CA%2094612",
+          "apple": "https://maps.apple.com/?q=1544%20Broadway%2C%20Oakland%2C%20CA%2094612"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/36130ee95aeeb5166f86ced59ba014538bb9c752.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "David Harness"
+          },
+          {
+            "name": "Jayvi Velasco",
+            "instagram": "jayvi_velasco"
+          },
+          {
+            "name": "Hannah Lee"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-lis-dalton-yumi-llloyd-16716f",
+        "eid": "lis-dalton-yumi-llloyd-63c0",
+        "track": "music",
+        "category": "",
+        "name": "Lis Dalton, Yumi, llloyd",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2563283",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-natural-orbit-sound-system-wit-58a283",
+        "eid": "natural-orbit-sound-syst-56f9",
+        "track": "music",
+        "category": "",
+        "name": "Natural Orbit Sound System with Tide Swing: r.downstairs, daizz",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Faight",
+        "address": "475 Haight St.",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/natural-orbit-sound-system-with-tide-swing-tickets-2005563124293",
+          "https://ra.co/events/2601771"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=475%20Haight%20St.",
+          "apple": "https://maps.apple.com/?q=475%20Haight%20St."
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198820684%2F1910424802523%2F1%2Foriginal.20261128-090414?w=940&auto=format%2Ccompress&q=75&sharp=10&s=f7d1dd3b27bfd03dfc5e6e154db71a17",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Natural Orbit",
+            "instagram": "natural.orbit"
+          },
+          {
+            "name": "Erik Vehmeyer",
+            "instagram": "rikvinegar"
+          },
+          {
+            "name": "Daizz"
+          },
+          {
+            "name": "Modyl"
+          },
+          {
+            "name": "scummy rumi"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-pace-presents-albion-street-mu-e3f6fa",
+        "eid": "pace-presents-albion-str-f4b5",
+        "track": "music",
+        "category": "",
+        "name": "PACE presents Albion Street Music",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Veni Vidi Vici",
+        "address": "1116 N Fulton St, Fresno, CA 93728",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "5",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2597543"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1116%20N%20Fulton%20St%2C%20Fresno%2C%20CA%2093728",
+          "apple": "https://maps.apple.com/?q=1116%20N%20Fulton%20St%2C%20Fresno%2C%20CA%2093728"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/7bd76eac9d2c6574c081b133b57a5d290ed68cb5.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Albion Street Music"
+          },
+          {
+            "name": "The Solo Twins",
+            "instagram": "thesolotwins"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-santa-con-afterparty-royal-cal-70ced3",
+        "eid": "santa-con-afterparty-roy-19db",
+        "track": "music",
+        "category": "",
+        "name": "Santa Con Afterparty: Royal Call Girl, Malek b2b Scilla, Mulleke b2b Mar, LeeBra b2b Onall10s",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Paname",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp",
+        "tags": [],
+        "sources": [
+          "https://partiful.com/e/MmGlRgtAQ3Po2NsbWJlo"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Paname%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Paname%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-secret-psychedelica-sagittariu-78c8ec",
+        "eid": "secret-psychedelica-sagi-405c",
+        "track": "music",
+        "category": "",
+        "name": "Secret Psychedelica: Sagittarius - Lixx, niTuK, Ana Fibonacci, Amber, Michael Liu, Ceno.B1t, DJ Vital_1, Jamie Lin, Jeff Taisch, Terry Estioko",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "DNA Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$11-18 pre / $25",
+        "tags": [],
+        "sources": [
+          "https://www.dnalounge.com/calendar/2026/12-12d.html"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-shakebody-naughty-list-dfa6f2",
+        "eid": "shakebody-naughty-list-ebd7",
+        "track": "music",
+        "category": "",
+        "name": "Shakebody - Naughty List",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Valencia Room",
+        "address": "647 Valencia Street, SAN FRANCISCO, CA 94110",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free b4 9:30pm",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/shakebody-naughty-list-1212-tickets-2005560887603"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=647%20Valencia%20Street%2C%20SAN%20FRANCISCO%2C%20CA%2094110",
+          "apple": "https://maps.apple.com/?q=647%20Valencia%20Street%2C%20SAN%20FRANCISCO%2C%20CA%2094110"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198817723%2F319442407985%2F1%2Foriginal.20261128-053855?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6e43f0590b398890cdda6e543b1b144a",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-velour-on-location-cc4412",
+        "eid": "velour-on-location-43bf",
+        "track": "music",
+        "category": "",
+        "name": "Velour: On Location",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "12:00",
+        "start": "12:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Mission Rock",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$115",
+        "tags": [],
+        "sources": [
+          "https://buy.stripe.com/4gMcN7csQ1G1dfC3RW0000g"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mission%20Rock%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Mission%20Rock%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-winter-warehouse-edmunchies-b2-3c7fa7",
+        "eid": "winter-warehouse-edmunch-f609",
+        "track": "music",
+        "category": "",
+        "name": "Winter Warehouse: Edmunchies B2B Shuimei, MINNA, Powderpuffs, Theus",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Foundry",
+        "address": "1425 Folsom St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "26",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/supper-club-presents-winter-warehouse-tickets-2004981146582",
+          "https://ra.co/events/2597357"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1425%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1425%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/295672d68db46ade655c83492e8c7dca1213e398.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shuimei B2B Edmunchies"
+          },
+          {
+            "name": "MINNA"
+          },
+          {
+            "name": "Powderpuffs"
+          },
+          {
+            "name": "Theus"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-the-box-shop-s-holidaze-market-e7dae9",
+        "eid": "the-box-shop-s-holidaze-48ed",
+        "track": "music",
+        "category": "",
+        "name": "The Box Shop’s Holidaze Market & Light Up The Night Party (SF)",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Box Shop",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/box-shops-holidaze-market-light-night-party-sf/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Box%20Shop%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Box%20Shop%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-head-games-trivia-night-c0d14d",
+        "eid": "head-games-trivia-night-d4a9",
+        "track": "music",
+        "category": "",
+        "name": "Head Games TRIVIA NIGHT",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "7:00PM",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "O'Reilly's Pub",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2026/12/2/head-games-trivia-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=O%27Reilly%27s%20Pub%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=O%27Reilly%27s%20Pub%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-music-hear-there-x-the-mudd-show-ped-554f4a",
+        "eid": "hear-there-x-the-mudd-sh-6600",
+        "track": "music",
+        "category": "",
+        "name": "Hear + There x The MUDD Show: Pedro Borlado, Daizz, jayah, Moorhaus, renai + special guest",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "13:00",
+        "start": "13:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Arcana",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2600848"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Arcana%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Arcana%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "a-z"
+          },
+          {
+            "name": "Daizz"
+          },
+          {
+            "name": "jayah",
+            "instagram": "jayah_papaya"
+          },
+          {
+            "name": "Moorhaus",
+            "instagram": "moorhaus_"
+          },
+          {
+            "name": "Pedro Borlado",
+            "instagram": "pedroborlado"
+          },
+          {
+            "name": "renai",
+            "instagram": "renaigrooves"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-07-music-sindustry-sundays-with-kina-an-e6fe3c",
+        "eid": "sindustry-sundays-with-k-498e",
+        "track": "music",
+        "category": "",
+        "name": "Sindustry Sundays with .KINA and Jeff Straw",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Butter",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2598836"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Butter%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Butter%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jeff Straw",
+            "instagram": "jeffstraw_official"
+          },
+          {
+            "name": ".KINA"
+          }
+        ]
       }
     ],
     "sports": [
@@ -6968,7 +9020,8 @@
         ],
         "sources": [
           "https://www.meetup.com/the-sweeps-hiking-group/events/317582278/",
-          "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-4/"
+          "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-4/",
+          "https://www.meetup.com/san-francisco-hiking-meetup-7-12-miles-slow-paced/events/317719934/"
         ],
         "tickets": [],
         "maps": {
@@ -7112,6 +9165,609 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-chess-night-at-barebottle-brew-117ac4",
+        "eid": "chess-night-at-barebottl-6a71",
+        "track": "sports",
+        "category": "",
+        "name": "Chess Night at Barebottle Brewery",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "5:00PM",
+        "start": "17:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "BAREBOTTLE BREWING CO. ",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/mon/chess-night-at-barebottle-brewery-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=BAREBOTTLE%20BREWING%20CO.%20%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=BAREBOTTLE%20BREWING%20CO.%20%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-mission-5k-fun-run-5f4276",
+        "eid": "mission-5k-fun-run-a963",
+        "track": "sports",
+        "category": "",
+        "name": "Mission 5k fun run!",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Sycamore to the Willows",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/missionfunruns/events/317477219/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Sycamore%20to%20the%20Willows%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Sycamore%20to%20the%20Willows%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-ed34b3",
+        "eid": "safeway-holiday-ice-rink-6335",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Mon",
+        "date": "2026-12-07",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-822cc6",
+        "eid": "safeway-holiday-ice-rink-ffd7",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Tue",
+        "date": "2026-12-08",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-free-talk-catherine-breed-on-s-e7abc1",
+        "eid": "free-talk-catherine-bree-3590",
+        "track": "sports",
+        "category": "",
+        "name": "Free Talk: Catherine Breed on Swimming California’s Entire Coast (SF)",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "KALW",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "FREE*",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/free-talk-catherine-breed-swimming-californias-entire-coast-sf/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=KALW%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=KALW%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-297676",
+        "eid": "safeway-holiday-ice-rink-d486",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Wed",
+        "date": "2026-12-09",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-picklefun-in-san-francisco-e9e56a",
+        "eid": "picklefun-in-san-francis-12f5",
+        "track": "sports",
+        "category": "",
+        "name": "PickleFun in San Francisco 🥒🎾🎉🎉",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "10:30",
+        "start": "10:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Buena Vista Park - North West Entrance",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/baypickleball/events/317705296/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Buena%20Vista%20Park%20-%20North%20West%20Entrance%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Buena%20Vista%20Park%20-%20North%20West%20Entrance%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-queer-crush-dogpatch-boulders-b83907",
+        "eid": "queer-crush-dogpatch-bou-804f",
+        "track": "sports",
+        "category": "",
+        "name": "Queer Crush @ Dogpatch Boulders",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Dogpatch Boulders",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/queer-crush-norcal/events/317650807/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Dogpatch%20Boulders%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Dogpatch%20Boulders%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-6e45e9",
+        "eid": "safeway-holiday-ice-rink-b3d5",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Thu",
+        "date": "2026-12-10",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-1fc67b",
+        "eid": "safeway-holiday-ice-rink-bdef",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Fri",
+        "date": "2026-12-11",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-bernal-chess-club-game-day-f5ba91",
+        "eid": "bernal-chess-club-game-d-1967",
+        "track": "sports",
+        "category": "",
+        "name": "Bernal Chess Club Game Day",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "3:00PM",
+        "start": "15:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Progressive Grounds",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free, all ages",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/weekly/sat/bernal-chess-club-game-day-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Progressive%20Grounds%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Progressive%20Grounds%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-832b3e",
+        "eid": "safeway-holiday-ice-rink-5ed7",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-softball-mccopin-10-am-game-49-2bfa99",
+        "eid": "softball-mccopin-10-am-g-7bee",
+        "track": "sports",
+        "category": "",
+        "name": "Softball @ Mccopin @ 10 AM. Game #492",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "West Sunset Field",
+        "address": "1962 41st Avenue, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-softball-players/events/317693197/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1962%2041st%20Avenue%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1962%2041st%20Avenue%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure-content.meetupstatic.com/images/classic-events/534299119/676x676.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-sunset-dunes-parkrun-764caa",
+        "eid": "sunset-dunes-parkrun-3047",
+        "track": "sports",
+        "category": "",
+        "name": "Sunset Dunes parkrun",
+        "day": "Sat",
+        "date": "2026-12-12",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Sunset Dunes",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.runningintheusa.com/race/list/san%20francisco-CA/upcoming",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sunset%20Dunes%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Sunset%20Dunes%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-learn-to-skate-c3c596",
+        "eid": "learn-to-skate-0f52",
+        "track": "sports",
+        "category": "",
+        "name": "Learn to Skate",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "8:00AM",
+        "start": "08:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Safeway Holiday Ice Rink in Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free w/ registration, All ages",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/weekly/sun/learn-to-skate-at-the-safeway-holiday-ice-rink-in-union-square-presented-by-kaiser-permanente-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Safeway%20Holiday%20Ice%20Rink%20in%20Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Safeway%20Holiday%20Ice%20Rink%20in%20Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-07-sports-safeway-holiday-ice-rink-c887e4",
+        "eid": "safeway-holiday-ice-rink-5aef",
+        "track": "sports",
+        "category": "",
+        "name": "Safeway Holiday Ice Rink",
+        "day": "Sun",
+        "date": "2026-12-13",
+        "time": "11:00AM",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-$35, All Ages",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/venues/the-safeway-holiday-ice-rink-in-union-square",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
