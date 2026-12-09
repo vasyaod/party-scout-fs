@@ -1,6 +1,6 @@
 {
   "kind": "stats",
-  "generated_at": "2026-12-09T11:26:18+00:00",
+  "generated_at": "2026-12-09T11:36:36+00:00",
   "weights_version": "v1",
   "total": {
     "n": 8394,
@@ -15,16 +15,16 @@
       "image": 3205,
       "price": 1656,
       "address": 1649,
-      "category": 1125,
+      "category": 1124,
       "start": 900,
       "sources": 632,
       "time": 596,
       "why": 417,
-      "summary": 368,
-      "tags": 272,
+      "summary": 367,
+      "tags": 271,
       "maps": 229,
       "venue": 65,
-      "area": 2
+      "area": 1
     },
     "weights_version": "v1",
     "cities": 2,
@@ -48,16 +48,15 @@
           "tickets": 1425,
           "address": 894,
           "price": 742,
-          "category": 589,
+          "category": 588,
           "start": 463,
           "sources": 315,
           "time": 276,
           "why": 185,
-          "summary": 172,
-          "tags": 128,
+          "summary": 171,
+          "tags": 127,
           "maps": 99,
-          "venue": 14,
-          "area": 1
+          "venue": 14
         },
         "weights_version": "v1"
       },
@@ -1497,13 +1496,11 @@
               "image": 19,
               "time": 9,
               "start": 9,
-              "summary": 7,
-              "category": 5,
+              "summary": 6,
               "why": 5,
+              "category": 4,
               "sources": 2,
-              "maps": 1,
-              "area": 1,
-              "tags": 1
+              "maps": 1
             },
             "weights_version": "v1"
           },
@@ -1579,8 +1576,8 @@
               "date": "2027-01-03",
               "day": "Sun",
               "n": 2,
-              "median": 0.2885,
-              "p25": 0.2885,
+              "median": 0.4615,
+              "p25": 0.4615,
               "pct_ge_075": 0.5,
               "invalid": 0,
               "tba_rate": 0.0,
