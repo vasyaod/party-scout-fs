@@ -3051,11 +3051,16 @@
         "area": "San Francisco",
         "venue": "Great American Music Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare chance to see the Thee Sinseers frontman up front in one of SF's most ornate rooms, with soul and oldies-flavored songs.",
+        "summary": "Joey Quiñones, lead singer of Thee Sinseers, plays Great American Music Hall. Doors 7pm, show 8pm.",
         "promoter": "",
         "price": "$34.50-$55.00",
-        "tags": [],
+        "tags": [
+          "live-music",
+          "soul",
+          "oldies",
+          "great-american-music-hall"
+        ],
         "sources": [
           "https://wl.seetickets.us/event/joey-quinones/714517?afflky=GreatAmericanMusicHall"
         ],
@@ -3067,11 +3072,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/joey-quinones-1b72.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joey Quiñones",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-2027-70-s-vs-80-s-new-years-ev-ee3b4c",
@@ -3086,7 +3098,7 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Cat Club",
-        "address": "",
+        "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3096,9 +3108,13 @@
           {
             "url": "https://www.sfcatclub.com/",
             "hidden": true
-          }
+          },
+          "https://ra.co/events/2552124",
+          "https://sf.funcheap.com/daft-disko-years-eve/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2552124"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cat%20Club%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Cat%20Club%2C%20San%20Francisco"
@@ -3106,11 +3122,61 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/2027-70-s-vs-80-s-new-ye-5baf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Above & Beyond",
+            "instagram": "aboveandbeyond"
+          },
+          {
+            "name": "Jody Wisternoff",
+            "instagram": null
+          },
+          {
+            "name": "Melvate B2B Agapē",
+            "instagram": null
+          },
+          {
+            "name": "Angel X & Artimus",
+            "instagram": null
+          },
+          {
+            "name": "John Beaver",
+            "instagram": null
+          },
+          {
+            "name": "Nisene",
+            "instagram": null
+          },
+          {
+            "name": "Angelo Melodic B2B Artavius",
+            "instagram": null
+          },
+          {
+            "name": "Animated B2B Justin Duke",
+            "instagram": null
+          },
+          {
+            "name": "ALMAS B2B Pixxie",
+            "instagram": null
+          },
+          {
+            "name": "APHEX",
+            "instagram": null
+          },
+          {
+            "name": "Blurr",
+            "instagram": null
+          },
+          {
+            "name": "Stüx",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-amor-digital-c179f0",
@@ -3122,10 +3188,10 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "01:30",
+        "area": "Mission",
         "venue": "Bar Part Time (San Francisco)",
-        "address": "",
+        "address": "496 14th Street",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3138,7 +3204,9 @@
           },
           "https://ra.co/events/2603631"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603631"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Part%20Time%20%28San%20Francisco%29%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Bar%20Part%20Time%20%28San%20Francisco%29%2C%20San%20Francisco"
@@ -3146,10 +3214,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/amor-digital-858c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3174,8 +3242,8 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "01:30",
+        "area": "SF",
         "venue": "Phonobar (San Francisco)",
         "address": "",
         "why": "",
@@ -3200,7 +3268,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4349,14 +4417,14 @@
         "date": "2026-12-30",
         "time": "07:00",
         "start": "07:00",
-        "end": null,
+        "end": "08:00",
         "area": "San Francisco",
         "venue": "WeWork Office Space & Coworking",
-        "address": "",
+        "address": "156 2nd St, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Rise By We San Francisco Running Group",
-        "price": "",
+        "price": "$16",
         "tags": [],
         "sources": [
           "https://www.meetup.com/san-francisco-fitness-meetup-group/events/317775917/"
@@ -4369,10 +4437,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/rise-run-w-morgan-bec9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4383,8 +4451,8 @@
         "name": "Brazen New Year's Eve Half Marathon / 10K / 5K",
         "day": "Thu",
         "date": "2026-12-31",
-        "time": "",
-        "start": null,
+        "time": "08:30",
+        "start": "08:30",
         "end": null,
         "area": "Castro Valley",
         "venue": "Castro Valley",
@@ -4392,12 +4460,15 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$55.63–$114.34",
         "tags": [],
         "sources": [
-          "https://www.runguides.com/event/2914/brazen-new-years-eve-half-marathon-10k-5k"
+          "https://www.runguides.com/event/2914/brazen-new-years-eve-half-marathon-10k-5k",
+          "https://raceroster.com/events/2026/114671/brazen-new-years-eve-2026"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://raceroster.com/events/2026/114671/brazen-new-years-eve-2026"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Castro%20Valley%2C%20Castro%20Valley",
           "apple": "https://maps.apple.com/?q=Castro%20Valley%2C%20Castro%20Valley"
@@ -4408,7 +4479,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
