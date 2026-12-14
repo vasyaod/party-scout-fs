@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "tracks": {
     "music": [
       {
@@ -19,7 +19,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A rare chance to catch a jazz great in an intimate club room with dinner and drinks.",
@@ -131,7 +131,10 @@
           "intimate"
         ],
         "sources": [
-          "https://www.bluenotejazz.com/la/tm-event/niia-3/",
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/niia-3/",
+            "hidden": true
+          },
           "https://www.bluenotejazz.com/los-angeles/shows/",
           "https://www.bluenote.net/losangeles/shows/",
           "https://www.bluenote.com/los-angeles/"
@@ -209,7 +212,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A celebrated jazz vocalist brings fresh swing and intimate phrasing to holiday standards.",
@@ -321,7 +324,10 @@
           "design"
         ],
         "sources": [
-          "https://ra.co/events/2596364"
+          {
+            "url": "https://ra.co/events/2596364",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596364"
@@ -334,7 +340,23 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "NAP (MX)",
+            "instagram": "daniel__rincon"
+          },
+          {
+            "name": "Gay Felony",
+            "instagram": "gayfelony"
+          },
+          {
+            "name": "Schedule I"
+          },
+          {
+            "name": "r.downstairs"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-surface-diy-xmas-with-kana-his-1c5ce4",
@@ -397,8 +419,8 @@
         "time": "21:00",
         "start": "21:00",
         "end": "05:00",
-        "area": "DTLA",
-        "venue": "TBA (DTLA/Los Angeles)",
+        "area": "Los Angeles",
+        "venue": "TBA",
         "address": "undefined undefined, Los Angeles, California 90012",
         "why": "A holiday-themed underground techno party with glitched-out installations and a nearly all-human dancefloor.",
         "summary": "Tkristmas is the crew’s annual holiday gathering — an indoor/outdoor night of underground electronic music, leaning into techno and breaks with heavy low-end, raw melodic sequences, glitched holiday visuals and a dancefloor that’s 99% human; the exact DTLA location is revealed closer to the date.",
@@ -412,7 +434,10 @@
           "holiday"
         ],
         "sources": [
-          "https://partiful.com/e/8DGdgj6iCmxcO5v8xh2q?c=dBiPfIkd&fbclid=IwY2xjawVuKntleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ0Q2xtVWlIMUptOHIwclFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEflKHuymLN5zEFybVg_qbmOz8U1KzSeb67qX_pzQd62-w35y4EtdxS2EREATI_aem_pOcdWA1pZx0QkM7CYswdGw",
+          {
+            "url": "https://partiful.com/e/8DGdgj6iCmxcO5v8xh2q?c=dBiPfIkd&fbclid=IwY2xjawVuKntleHRuA2FlbQIxMABwZG9mAWJyaWQRMTQ0Q2xtVWlIMUptOHIwclFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEflKHuymLN5zEFybVg_qbmOz8U1KzSeb67qX_pzQd62-w35y4EtdxS2EREATI_aem_pOcdWA1pZx0QkM7CYswdGw",
+            "hidden": true
+          },
           {
             "url": "https://ra.co/events/2587746",
             "hidden": true
@@ -434,7 +459,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Coming Soon .."
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-anime-a6ff24",
@@ -502,7 +532,7 @@
         "why": "A rare all-night dose of dark, hypnotic techno and indie dance in the Berlin club tradition.",
         "summary": "German label collective Lelantus brings Berlin-style underground sound to The Community Berlin, 10pm–5am, with Black Box and Sesli plus more artists to be announced.",
         "promoter": "",
-        "price": "",
+        "price": "$",
         "tags": [
           "techno",
           "indie-dance",
@@ -557,7 +587,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
         "why": "A rare intimate night with the \"I Try\" singer in a jazz-club room, with dinner and a full bar.",
@@ -824,7 +854,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": "02:00",
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Avalon Hollywood",
         "address": "",
         "why": "A headliner-led EDM set anchoring the holiday-week club schedule.",
@@ -1102,10 +1132,10 @@
         "name": "Cory Henry Presents: The Gospel Brunch Experience",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "11:30",
+        "time": "19:00",
         "start": "11:30",
         "end": null,
-        "area": "Hollywood",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "6801 Hollywood Blvd, Los Angeles, CA 90028",
         "why": "Live gospel-soul from a Grammy-winning organist over brunch, with a low $20 minimum.",
@@ -1149,10 +1179,10 @@
         "name": "Christmas Eve - Open Decks: Millusion",
         "day": "Thu",
         "date": "2026-12-24",
-        "time": "",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
-        "area": "Rowland Heights",
+        "area": "Los Angeles",
         "venue": "Banana Bay Restaurant (Rowland Heights)",
         "address": "",
         "why": "A true open-deck format that hands local DJs a 30-minute spotlight each.",
@@ -1434,6 +1464,290 @@
             "instagram": null
           }
         ]
+      },
+      {
+        "id": "2026-12-21-music-paris-at-night-la-house-tuesda-93d19b",
+        "eid": "paris-at-night-la-house-9e6f",
+        "track": "music",
+        "category": "",
+        "name": "Paris at Night LA: House Tuesday",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Keys Nightclub (West Hollywood)",
+        "address": "9039 Sunset Boulevard, West Hollywood, CA 90069",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11:15 / $70+",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/paris-at-night-house-tuesdays-at-the-iconic-keys-los-angeles-tickets-2005167653429"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=9039%20Sunset%20Boulevard%2C%20West%20Hollywood%2C%20CA%2090069",
+          "apple": "https://maps.apple.com/?q=9039%20Sunset%20Boulevard%2C%20West%20Hollywood%2C%20CA%2090069"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F932936673%2F188787412609%2F1%2Foriginal.20250111-005811?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=436b828981fe67032c3944671ea6f154",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-space-taco-house-tuesdays-907594",
+        "eid": "space-taco-house-tuesday-e94d",
+        "track": "music",
+        "category": "",
+        "name": "Space Taco House Tuesdays",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Basement (Pomona)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11 / $10",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/spacetaco.tuesdays/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Basement%20%28Pomona%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=The%20Basement%20%28Pomona%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-matriarch-la-christmas-eve-par-705f4e",
+        "eid": "matriarch-la-christmas-e-1bf8",
+        "track": "music",
+        "category": "",
+        "name": "Matriarch LA: CHRISTMAS EVE PARTY",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Matriarch LA",
+        "address": "3680 Wilshire Blvd #503, Los Angeles, CA 90010",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2602669"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3680%20Wilshire%20Blvd%20%23503%2C%20Los%20Angeles%2C%20CA%2090010",
+          "apple": "https://maps.apple.com/?q=3680%20Wilshire%20Blvd%20%23503%2C%20Los%20Angeles%2C%20CA%2090010"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/ca23ea98f0c66cc602f08480f1eb37a5bc3cc3bf.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Benbckwrdz"
+          },
+          {
+            "name": "ghandi (us)"
+          },
+          {
+            "name": "Karly"
+          },
+          {
+            "name": "Undress"
+          },
+          {
+            "name": "kennycordeiro"
+          },
+          {
+            "name": "rayofsun"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-off-record-and-14th-door-prese-b07113",
+        "eid": "off-record-and-14th-door-397d",
+        "track": "music",
+        "category": "",
+        "name": "Off Record and 14th Door present Ray Kash & Nelinæ (White Xmas Party)",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "TBA - DTLA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "20",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2607260"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/d4280e97722d25495d3ec19a77b63aab8f462583.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ray Kash"
+          },
+          {
+            "name": "Nelinæ"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-ben-bckwrdz-ghandi-karly-undre-802654",
+        "eid": "ben-bckwrdz-ghandi-karly-5509",
+        "track": "music",
+        "category": "",
+        "name": "Ben Bckwrdz, Ghandi, Karly, Undress, Kenny Cordeiro, rayofsun",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Matriarch LA",
+        "address": "3680 Wilshire Boulevard, #Suite 503, Los Angeles, CA 90010",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/matriarch-la-christmas-eve-party-tickets-2006054523080"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3680%20Wilshire%20Boulevard%2C%20%23Suite%20503%2C%20Los%20Angeles%2C%20CA%2090010",
+          "apple": "https://maps.apple.com/?q=3680%20Wilshire%20Boulevard%2C%20%23Suite%20503%2C%20Los%20Angeles%2C%20CA%2090010"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199320248%2F533151786669%2F1%2Foriginal.20261207-091912?w=940&auto=format%2Ccompress&q=75&sharp=10&s=174e8867c18c5d0f6727de40e9cb8609",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kenny Cordeiro",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-reflections-holiday-affair-39e892",
+        "eid": "reflections-holiday-affa-fa86",
+        "track": "music",
+        "category": "",
+        "name": "Reflections - Holiday Affair",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "20:30",
+        "start": "20:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Airliner",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2606372"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036",
+          "apple": "https://maps.apple.com/?q=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/c9f52e3bfa3a64d47446c202032102b4db99ec68.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Force Placement"
+          },
+          {
+            "name": "Glo Phase"
+          },
+          {
+            "name": "Adult Hits",
+            "instagram": "adulthits"
+          },
+          {
+            "name": "Jeremy Groove"
+          },
+          {
+            "name": "Abbyliciouss"
+          },
+          {
+            "name": "LUPE",
+            "instagram": "paulloops"
+          },
+          {
+            "name": "Evade Robots"
+          },
+          {
+            "name": "Landopolo"
+          },
+          {
+            "name": "Sir. Roscoe"
+          }
+        ]
       }
     ],
     "sports": [
@@ -1449,11 +1763,11 @@
         "start": "19:00",
         "end": "21:00",
         "area": "Los Angeles",
-        "venue": "Merry Go Round Lot Two, Griffith Park",
+        "venue": "Merry Go Round Lot Two",
         "address": "Los Angeles, CA",
         "why": "A free, social after-work workout with city views and a regular crowd, and no sign-up fee.",
         "summary": "Weekly Tuesday evening group hike through Griffith Park, starting at 7 PM from Merry-Go-Round Lot Two. Newcomers should arrive around 6:40 PM to sign the participation waiver.",
-        "promoter": "Sierra Club Griffith Park Hikes",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -1467,7 +1781,10 @@
           "social"
         ],
         "sources": [
-          "https://www.meetup.com/sierra-club-griffith-park-hikes/events/316809001/"
+          {
+            "url": "https://www.meetup.com/sierra-club-griffith-park-hikes/events/316809001/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1630,7 +1947,7 @@
         "address": "6333 W 3rd St, Los Angeles, CA 90036, Los Angeles, Ca",
         "why": "An easy, free way to meet people and play pickleball over the holiday weekend, no experience needed.",
         "summary": "Relaxed, beginner-friendly Saturday-morning pickleball and mingling mixer from the LA Societal \"City of Angels\" Mix & Mingle group. First-time attendees get a free gift.",
-        "promoter": "",
+        "promoter": "LA Societal \"City of Angels\" \"Mix & Mingle!!\"",
         "price": "Free",
         "tags": [
           "sports",
@@ -1718,7 +2035,7 @@
         "address": "12702 W. Bluff Creek Dr.   90094, Los Angeles, CA",
         "why": "A friendly, no-slide-tackle game to get a morning workout and meet people on the Westside.",
         "summary": "Saturday morning pickup soccer on a turf field with big goals and goalies at Bluff Creek in Playa Vista. First-timers get a discount and package deals are available.",
-        "promoter": "",
+        "promoter": "Best Turf Pickup Big Goals, Goalies every Saturday & Sunday",
         "price": "$15 first-timers if paid by Monday",
         "tags": [
           "sports",
@@ -1902,11 +2219,11 @@
         "start": "19:00",
         "end": "21:30",
         "area": "Los Angeles",
-        "venue": "Merry Go Round Lot Two, Griffith Park",
+        "venue": "Merry Go Round Lot Two",
         "address": "Los Angeles, CA",
         "why": "A free night hike with a friendly group and city views, easy to join on the Saturday after Christmas.",
         "summary": "Moderate Sierra Club group hike to a vista in Griffith Park, about 4–5 miles round trip with roughly 1,100 ft of climbing, starting at the Merry-Go-Round lot. Bring a food item to share; leashed, well-behaved dogs welcome.",
-        "promoter": "",
+        "promoter": "Sierra Club Griffith Park Section: Evening Hikes and More!",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -1918,7 +2235,10 @@
           "free"
         ],
         "sources": [
-          "https://www.meetup.com/sierra-club-griffith-park-hikes/events/316864101/"
+          {
+            "url": "https://www.meetup.com/sierra-club-griffith-park-hikes/events/316864101/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2115,12 +2435,12 @@
         "time": "18:15",
         "start": "18:15",
         "end": "19:15",
-        "area": "Playa Vista",
+        "area": "Los Angeles",
         "venue": "Playa Vista",
         "address": "Los Angeles, CA",
         "why": "Daily, co‑ed pickup across many fields makes it easy to find a casual game any evening.",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [
           "soccer",
@@ -2326,12 +2646,12 @@
         "time": "19:00",
         "start": "19:00",
         "end": "21:00",
-        "area": "Westwood",
+        "area": "Los Angeles",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "An easy, social way to get a game in midweek — all levels, good vibes, and a $15 cash buy-in.",
         "summary": "Weekly Wednesday-night pickleball meetup at the Westwood Tennis Courts, 7–9 PM, run by Dinks & Drinks Club with music on court.",
-        "promoter": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
         "price": "$15",
         "tags": [
           "sports",
@@ -2496,12 +2816,12 @@
         "time": "19:00",
         "start": "19:00",
         "end": "21:00",
-        "area": "Westwood",
+        "area": "Los Angeles",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "Community-driven format centered on casual play and socializing for a large Heylo group.",
         "summary": "Dinks & Drinks Pickleball Club — a social meetup organized via Heylo that brings together a 100+ community for casual pickleball play and post-game socializing.",
-        "promoter": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
         "price": "$10",
         "tags": [
           "pickleball",
@@ -2543,7 +2863,7 @@
         "address": "700 Exposition Park Dr, Los Angeles, CA",
         "why": "Drop-in mixed-gender games organized via the Pezo app for easy sign-up.",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [
           "soccer",
@@ -2567,6 +2887,114 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-xmas-eve-morning-urban-hybrid-9f8938",
+        "eid": "xmas-eve-morning-urban-h-4b55",
+        "track": "sports",
+        "category": "",
+        "name": "Xmas Eve Morning Urban Hybrid Hike in Los Feliz and GP, Level: Moderate+",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "North Commonwealth Avenue & Cromwell Avenue",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Los Angeles Hiking Group",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317817184/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=North%20Commonwealth%20Avenue%20%26%20Cromwell%20Avenue%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=North%20Commonwealth%20Avenue%20%26%20Cromwell%20Avenue%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/c/c/8/3/highres_511012355.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-chinese-jewish-christmas-urban-ac0272",
+        "eid": "chinese-jewish-christmas-81d1",
+        "track": "sports",
+        "category": "",
+        "name": "Chinese Jewish Christmas Urban Hike",
+        "day": "Fri",
+        "date": "2026-12-25",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Chinatown Gold Line Station, 901 N Spring St",
+        "address": "901 N Spring St, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Los Angeles Hiking Group",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317763213/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=901%20N%20Spring%20St%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=901%20N%20Spring%20St%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/5/2/1/3/highres_537501011.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-cypress-park-to-the-la-river-5-06fb46",
+        "eid": "cypress-park-to-the-la-r-ea07",
+        "track": "sports",
+        "category": "",
+        "name": "Cypress Park to the LA River 5K + Coffee",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
+        "address": "1206 Cypress Avenue, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Cypress Park / Mt. Washington Run Club",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317736125/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1206%20Cypress%20Avenue%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1206%20Cypress%20Avenue%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/e/5/3/6/highres_535858678.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]

@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "tracks": {
     "music": [
       {
@@ -62,8 +62,8 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Potrero Hill",
-        "venue": "Bottom Of The Hill",
+        "area": "San Francisco",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A compact three-act bill that lets you sample multiple bands in one show.",
         "summary": "A three-band bill featuring Voodoo Dolly, The Reptile House, and Debased, with each act delivering a live set.",
@@ -102,7 +102,7 @@
         "time": "20:30",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Bottom of the Hill",
         "address": "",
         "why": "Punchy, punk-inflected power pop driven by bright, dueling guitars and singalong hooks.",
@@ -160,9 +160,15 @@
           "dj"
         ],
         "sources": [
-          "https://ra.co/events/2596206",
+          {
+            "url": "https://ra.co/events/2596206",
+            "hidden": true
+          },
           "https://edmtrain.com/san-francisco-ca",
-          "https://edmtrain.com/san-francisco-ca/interzone-darkwave-and-renfaire-night-hex-embrace-556996"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/interzone-darkwave-and-renfaire-night-hex-embrace-556996",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2596206"
@@ -182,11 +188,11 @@
         "lineup": [
           {
             "name": "Hex Embrace",
-            "instagram": null
+            "instagram": "dj_hexembrace"
           },
           {
             "name": "Byter",
-            "instagram": null
+            "instagram": "nos4ratu"
           }
         ]
       },
@@ -289,8 +295,8 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Potrero Hill",
-        "venue": "Bottom Of The Hill",
+        "area": "San Francisco",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "A pre-Christmas punk show from a long-running Bay Area band in one of SF's best small rooms.",
         "summary": "Swingin' Utters bring their Bay Area punk to Bottom of the Hill with Western Addiction and Seized Up. Doors 7:30, music at 8:30, 21+.",
@@ -390,7 +396,10 @@
           "free"
         ],
         "sources": [
-          "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-102/"
+          {
+            "url": "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-102/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -714,16 +723,16 @@
         "name": "X-Mess Night",
         "day": "Fri",
         "date": "2026-12-25",
-        "time": "9:00PM",
+        "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "DNA Lounge",
         "address": "",
         "why": "A holiday-themed edition of a longrunning goth/industrial dance institution.",
         "summary": "Death Guild's holiday X-Mess edition brings goth, industrial and dark electronic DJ sets for a dance-floor–focused evening.",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [
           "goth",
           "industrial",
@@ -732,7 +741,8 @@
           "holiday"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/25/x-mess-night-tickets"
+          "https://dothebay.com/events/2026/12/25/x-mess-night-tickets",
+          "https://www.dnalounge.com/calendar/2026/12-25.html"
         ],
         "tickets": [],
         "maps": {
@@ -759,7 +769,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Mission",
+        "area": "San Francisco",
         "venue": "The Chapel",
         "address": "",
         "why": "A veteran San Francisco songwriter with a sharp live band, in an intimate room, for about $30.",
@@ -802,16 +812,16 @@
         "name": "Clownzone: Hex Embrace, Byter, CarnieRobber",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "F8 1192 Folsom",
         "address": "1192 Folsom St, San Francisco, CA 94103",
         "why": "The goth-clown “dark circus” theme — five dedicated ‘clown’ DJs across two rooms.",
         "summary": "A two-room darkwave dance night run by Interzone’s Darkwave Dance club, featuring five ‘clown’ DJs in a goth-clown, dark circus–style party that blends moody darkwave with dancefloor energy.",
         "promoter": "",
-        "price": "$15",
+        "price": "free b4 10 / $5",
         "tags": [
           "dj",
           "darkwave",
@@ -851,6 +861,9 @@
           },
           {
             "name": "CarnieRobber"
+          },
+          {
+            "name": "More!"
           }
         ]
       },
@@ -910,12 +923,12 @@
         "name": "Level III Collective: Dennis Free, Mesa",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "9pm-1am",
+        "time": "21:00",
         "start": "21:00",
         "end": "01:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Bar Part Time",
-        "address": "",
+        "address": "496 14th Street",
         "why": "A late-night bass-leaning dance session with house, UK garage, breaks and ghettotech.",
         "summary": "Level III Collective night at Bar Part Time with Dennis Free and Mesa, 9pm to 1am. 21+.",
         "promoter": "",
@@ -932,11 +945,15 @@
           "21+"
         ],
         "sources": [
-          "https://www.instagram.com/juliancduron/p/DfqDV8NgWxd/",
+          {
+            "url": "https://www.instagram.com/juliancduron/p/DfqDV8NgWxd/",
+            "hidden": true
+          },
           {
             "url": "https://19hz.info/eventlisting_BayArea.php",
             "hidden": true
-          }
+          },
+          "https://ra.co/events/2603630"
         ],
         "tickets": [],
         "maps": {
@@ -950,7 +967,17 @@
         "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "MESA (DJ)",
+            "instagram": "mesa.wav"
+          },
+          {
+            "name": "Dennis Free",
+            "instagram": "dennisfreee"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-nyx-late-night-clubbing-105-sa-4debe3",
@@ -1005,16 +1032,16 @@
         "name": "Pre Game NYE - Mario E, Mark G",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "10pm",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "715 Harrison",
         "address": "715 Harrison Street, San Francisco, CA 94107",
         "why": "A two-DJ format delivering extended, dancefloor-focused EDM and house sets as a warm-up.",
         "summary": "Mario E and Mark G spin EDM, house and upbeat club hits in a high-energy dance set.",
         "promoter": "",
-        "price": "$13.11-670.86",
+        "price": "free w/rsvp b4 10:30 / $13-49+",
         "tags": [
           "edm",
           "house",
@@ -1023,7 +1050,14 @@
           "club"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/nye-pre-game-tickets-2004799184328"
+          {
+            "url": "https://www.eventbrite.com/e/nye-pre-game-tickets-2004799184328",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/nye-pre-game-tickets-2004799184328"
@@ -1052,7 +1086,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "1015 Folsom",
         "address": "1015 Folsom St, San Francisco, CA",
         "why": "A last-of-the-year dance floor on Christmas night in SoMa, with VIP and table service available.",
@@ -1101,8 +1135,8 @@
         "time": "16:00",
         "start": "16:00",
         "end": null,
-        "area": "SoMa",
-        "venue": "Bottom Of The Hill",
+        "area": "San Francisco",
+        "venue": "Bottom of the Hill",
         "address": "1233 17th St, San Francisco, CA",
         "why": "An afternoon of power dance, garage punk and indie pop from a dozen bands, all ages and only $10 at the door.",
         "summary": "All-ages, multi-band bill at Bottom of the Hill headlined by Top Secret Robot Alliance, a New Order tribute, with Electric Machine Gun Tits, Varona, Luke Sweeney, Henry Thayer and more. Doors 4 PM, music 4:30 PM.",
@@ -1120,7 +1154,10 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/26/top-secret-robot-alliance-electric-machine-gun-tits-varona-luke-sweeney-henry-thayer-and-more-tickets",
-          "https://www.bottomofthehill.com/calendar.html"
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1148,8 +1185,8 @@
         "time": "16:00",
         "start": "16:00",
         "end": null,
-        "area": "Potrero Hill",
-        "venue": "Bottom Of The Hill",
+        "area": "San Francisco",
+        "venue": "Bottom of the Hill",
         "address": "",
         "why": "Cheap, early, all-ages-feeling Sunday show with a Mark Eitzel set as the draw.",
         "summary": "A Sunday-afternoon indie and punk bill at Bottom of the Hill, with Funeral Cake, Mark Eitzel, Strange Cities, Devoted Fans and more. Doors 4pm, music 4:30pm.",
@@ -1167,7 +1204,11 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/27/crop-top-funeral-cake-mark-eitzel-strange-cities-devoted-fans-and-more-tickets",
-          "http://www.bottomofthehill.com/calendar.html"
+          "http://www.bottomofthehill.com/calendar.html",
+          {
+            "url": "https://www.bottomofthehill.com/calendar.html",
+            "hidden": true
+          }
         ],
         "tickets": [
           "http://www.bottomofthehill.com/dice/event20261227.html"
@@ -1387,7 +1428,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Bottom of the Hill",
         "address": "",
         "why": "A triple bill of tribute/cover-minded acts spotlighting post‑punk and alt‑rock influences.",
@@ -1429,7 +1470,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Civic Center",
+        "area": "San Francisco",
         "venue": "Davies Symphony Hall",
         "address": "",
         "why": "A rare opportunity to hear authentic swing‑era big‑band holiday arrangements live.",
@@ -1471,13 +1512,13 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Civic Center",
+        "area": "San Francisco",
         "venue": "Davies Symphony Hall",
-        "address": "",
+        "address": "201 Van Ness Ave, San Francisco, CA 94102",
         "why": "A seasonal program featuring full orchestra and chorus under Enrico Lopez-Yañez.",
         "summary": "Conductor Enrico Lopez-Yañez leads the San Francisco Symphony and Chorus through a festive program of holiday favorites, old and new, presented with the full richness of orchestra and chorus.",
         "promoter": "",
-        "price": "Ticketed (kids half off)",
+        "price": "from $75",
         "tags": [
           "classical",
           "holiday",
@@ -1487,7 +1528,8 @@
           "chorus"
         ],
         "sources": [
-          "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holly-Jolly-Pops"
+          "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holly-Jolly-Pops",
+          "https://sf.funcheap.com/holly-jolly-pops-sf-symphony/"
         ],
         "tickets": [],
         "maps": {
@@ -1600,7 +1642,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "NoPa",
+        "area": "San Francisco",
         "venue": "The Independent",
         "address": "",
         "why": "A live-music night two days before Christmas at one of the city's best mid-size rooms, open to all ages.",
@@ -1657,7 +1699,10 @@
           "two-rooms"
         ],
         "sources": [
-          "https://ra.co/events/2598814"
+          {
+            "url": "https://ra.co/events/2598814",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2598814"
@@ -1701,10 +1746,10 @@
         "name": "Project X: 2010's Dance Party - Ayo, Netwerk",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "9:30pm–2am",
+        "time": "21:30",
         "start": "21:30",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "DNA Lounge",
         "address": "",
         "why": "Sing-along Top 40 and club anthems from 2010 on a big SoMa dance floor, two days after Christmas.",
@@ -1966,7 +2011,10 @@
           "latin"
         ],
         "sources": [
-          "https://ra.co/events/2599871"
+          {
+            "url": "https://ra.co/events/2599871",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2599871"
@@ -2001,13 +2049,13 @@
         "time": "22:00",
         "start": "22:00",
         "end": "04:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Halcyon SF",
         "address": "314 11th St, San Francisco, CA 94103",
         "why": "A headline set from the Panda Lab Records boss showcasing melodic, acid-tinged techno and house.",
         "summary": "Silver Panda brings melodic techno and house, slinging unique melodies, acid vibes and groovy sounds, with support from Almas, Anderson Bourne and the Polaris Crew.",
         "promoter": "",
-        "price": "$12",
+        "price": "$12 b4 11 / $19-30",
         "tags": [
           "techno",
           "house",
@@ -2019,7 +2067,8 @@
           "https://edmtrain.com/san-francisco-ca",
           "https://edmtrain.com/tours/silver-panda-54222",
           "https://halcyon-sf.com/",
-          "https://link.dice.fm/n99ab3360257?pid=d6c08999"
+          "https://link.dice.fm/n99ab3360257?pid=d6c08999",
+          "https://dice.fm/event/3koo6v-silver-panda-26th-dec-halcyon-sf-san-francisco-tickets?dice_source=ee15ecdb&eventref=fb_oea"
         ],
         "tickets": [
           "https://link.dice.fm/n99ab3360257?pid=d6c08999"
@@ -2087,6 +2136,722 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-21-music-death-guild-0e780a",
+        "eid": "death-guild-9bf4",
+        "track": "music",
+        "category": "",
+        "name": "Death Guild",
+        "day": "Mon",
+        "date": "2026-12-21",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "DNA Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$5 b4 10:30 / $8",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.dnalounge.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-so-house-your-evening-so-far-1b9c65",
+        "eid": "so-house-your-evening-so-e953",
+        "track": "music",
+        "category": "",
+        "name": "So House Your Evening So Far?",
+        "day": "Mon",
+        "date": "2026-12-21",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Valencia Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/e/so-house-your-evening-so-far-tickets-1158414903159",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-tribute-to-blues-legend-charle-ef05ac",
+        "eid": "tribute-to-blues-legend-2b8e",
+        "track": "music",
+        "category": "",
+        "name": "Tribute to Blues Legend Charles Brown",
+        "day": "Mon",
+        "date": "2026-12-21",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Freight",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/21/tribute-to-blues-legend-charles-brown-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Freight%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-ali-wong-live-832f72",
+        "eid": "ali-wong-live-c99b",
+        "track": "music",
+        "category": "",
+        "name": "Ali Wong Live",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Masonic",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/22/ali-wong-live-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Masonic%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Masonic%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-the-christmas-jug-band-f46c5e",
+        "eid": "the-christmas-jug-band-f10a",
+        "track": "music",
+        "category": "",
+        "name": "The Christmas Jug Band",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Freight",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/22/the-christmas-jug-band-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Freight%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-joe-klocek-friends-3a21fd",
+        "eid": "joe-klocek-friends-10e1",
+        "track": "music",
+        "category": "",
+        "name": "Joe Klocek & Friends",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Punch Line San Francisco",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Punch%20Line%20San%20Francisco%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Punch%20Line%20San%20Francisco%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-post-game-house-music-ea2787",
+        "eid": "post-game-house-music-48fd",
+        "track": "music",
+        "category": "",
+        "name": "Post-game House Music",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Sea Star",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2607669"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Sea%20Star%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Sea%20Star%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-wtf-2c-bunny-alexxii-mona-ada-4af00c",
+        "eid": "wtf-2c-bunny-alexxii-mon-3c5a",
+        "track": "music",
+        "category": "",
+        "name": "WTF: 2C-Bunny, Alexxii, Mona, Ada Lovebass",
+        "day": "Tue",
+        "date": "2026-12-22",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Stud",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10-15",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/theageofsin/p/Dgq-bL_BTVA/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Stud%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Stud%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-strut-sf-and-f8-present-sunset-d9cec4",
+        "eid": "strut-sf-and-f8-present-23c8",
+        "track": "music",
+        "category": "",
+        "name": "Strut SF and F8 present Sunset Sound System Winter Solstice Party",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10-15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2606521",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/9a7a5d68c3f05e5d9fc7a7357c313b323748d16f.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Carlos Souffront"
+          },
+          {
+            "name": "Solar",
+            "instagram": "allthewildeyes"
+          },
+          {
+            "name": "Galen"
+          },
+          {
+            "name": "Day Thief",
+            "instagram": "day.thief"
+          },
+          {
+            "name": "R. Downstairs"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-crazy-karaoke-thursday-at-the-bd4d77",
+        "eid": "crazy-karaoke-thursday-a-7495",
+        "track": "music",
+        "category": "",
+        "name": "Crazy Karaoke Thursday at The Function",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Function",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/ RSVP",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://sf.funcheap.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Function%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Function%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-huffy-23e542",
+        "eid": "huffy-f72b",
+        "track": "music",
+        "category": "",
+        "name": "Huffy",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Phonobar",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Phonobar%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Phonobar%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-ghenji-marie-mic-may-mario-dub-9894af",
+        "eid": "ghenji-marie-mic-may-mar-c208",
+        "track": "music",
+        "category": "",
+        "name": "Ghenji, Marie, Mic May, Mario Dubbz, Tone Rangole, Nesto Fuentez",
+        "day": "Fri",
+        "date": "2026-12-25",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "1192 Folsom Street, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $10",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/strut-sf-f8-present-xmas-day-ft-strut-sf-residents-tickets-2006011971808"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266676%2F752911090443%2F1%2Foriginal.20261206-001939?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=93edaf63a32f0c9fd94520259cbeab24",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-strut-sf-and-f8-present-xmas-d-180c3a",
+        "eid": "strut-sf-and-f8-present-66b3",
+        "track": "music",
+        "category": "",
+        "name": "Strut SF and F8 present Xmas Day",
+        "day": "Fri",
+        "date": "2026-12-25",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2603445",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/3f9c36127b2e0f587b543235be400e2e031a0f7b.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nesto Fuentez"
+          },
+          {
+            "name": "Mario Dubbz",
+            "instagram": "mariodubbz"
+          },
+          {
+            "name": "Tone Rangole"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-burn-down-the-disco-w-dj-2shy-b4280b",
+        "eid": "burn-down-the-disco-w-dj-2351",
+        "track": "music",
+        "category": "",
+        "name": "Burn Down the Disco w/DJ 2shy-shy, melt w/U",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Make-Out Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          {
+            "url": "http://www.makeoutroom.com/calendar.html",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Make-Out%20Room%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Make-Out%20Room%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-coffee-beats-edwin-carbajal-el-272055",
+        "eid": "coffee-beats-edwin-carba-286a",
+        "track": "music",
+        "category": "",
+        "name": "Coffee & Beats: Edwin Carbajal, Elbo, AM:PM",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Hedge Coffee",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hedge%20Coffee%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Hedge%20Coffee%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-sake-one-661dbd",
+        "eid": "sake-one-4586",
+        "track": "music",
+        "category": "",
+        "name": "Sake One",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Phonobar",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Phonobar%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Phonobar%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-coffee-beats-chris-sedayao-mik-526de7",
+        "eid": "coffee-beats-chris-seday-9650",
+        "track": "music",
+        "category": "",
+        "name": "Coffee & Beats: Chris Sedayao, Mikle, Stefanking",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Hedge Coffee",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hedge%20Coffee%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Hedge%20Coffee%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-music-vienna-teng-735f72",
+        "eid": "vienna-teng-2068",
+        "track": "music",
+        "category": "",
+        "name": "Vienna Teng",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Freight",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/27/vienna-teng-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Freight%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -2101,12 +2866,12 @@
         "time": "17:00",
         "start": "17:00",
         "end": "18:30",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Lake Merced Trail, 700 John Muir Drive",
         "address": "700 John Muir Drive, San Francisco, CA",
         "why": "The route combines lakeside scenery with ocean views and regular wildlife and hang-glider sightings.",
         "summary": "A guided group walk that follows a just-under-two-mile route from the lake out to the ocean-facing observation deck, with pauses for coastal and skyline views, wildlife spotting (dolphins, whales) and to watch hang gliders and paragliders overhead during golden hour.",
-        "promoter": "",
+        "promoter": "Lake Merced (SF)",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -2142,7 +2907,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Mission Bay",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "A holiday-week NBA game at Chase Center, an easy big-night out in Mission Bay.",
@@ -2311,7 +3076,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Mission Bay",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "Arena production and music amplify the on-court intensity for a playoff-caliber atmosphere.",
@@ -2522,7 +3287,7 @@
         "time": "17:30",
         "start": "17:30",
         "end": null,
-        "area": "Mission Bay",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "A holiday-week NBA game in a packed Chase Center, easy to pair with dinner in Mission Bay or SoMa.",
@@ -2695,12 +3460,12 @@
         "time": "10:00",
         "start": "10:00",
         "end": "12:00",
-        "area": "Golden Gate Park",
+        "area": "San Francisco",
         "venue": "Panhandle",
         "address": "San Francisco, CA",
         "why": "A friendly run club where all paces are welcome (10-15 min/mile), with optional coffee after.",
         "summary": "Weekly no-pressure 5K through Golden Gate Park with the Slow Runners Club. Meet at the southeast corner of the Panhandle near the McKinley statue, warm up 10:10, run at 10:15.",
-        "promoter": "Slow Runners Club SF",
+        "promoter": "Slow Runners Club",
         "price": "Free",
         "tags": [
           "outdoor",
@@ -2780,13 +3545,13 @@
         "time": "07:00",
         "start": "07:00",
         "end": "08:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "WeWork Office Space & Coworking, 156 2nd St",
         "address": "156 2nd St, San Francisco, CA",
         "why": "An easy, welcoming way to start a mid-week morning with a group run in SoMa, whatever your pace.",
         "summary": "Weekly Wednesday morning run club from WeWork on 2nd St, built for both seasoned runners and beginners to work on form, endurance and strength.",
-        "promoter": "",
-        "price": "$16 (cash)",
+        "promoter": "Rise By We San Francisco Running Group",
+        "price": "$16",
         "tags": [
           "fitness",
           "running",
@@ -2823,12 +3588,12 @@
         "time": "19:30",
         "start": "19:30",
         "end": "22:15",
-        "area": "Western Addition",
+        "area": "San Francisco",
         "venue": "Raymond Kimbell Playground Park, 1901 Geary Blvd, San Francisco, CA 94115, USA",
         "address": "1901 Geary Blvd, San Francisco, CA 94115, USA, San Francisco, CA",
         "why": "A free, casual way to play roundnet with locals on Christmas Eve night, no partner or experience needed.",
         "summary": "Weekly Thursday-night Spikeball pickup with the Bay Area Roundnet group at Raymond Kimbell Playground. Everyone is welcome, so show up and rotate into games.",
-        "promoter": "",
+        "promoter": "Bay Area Spikeball",
         "price": "Free",
         "tags": [
           "sports",
@@ -2867,12 +3632,12 @@
         "time": "09:30",
         "start": "09:30",
         "end": "11:30",
-        "area": "Presidio",
+        "area": "San Francisco",
         "venue": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129, USA",
         "address": "104 Montgomery St, San Francisco, CA 94129, USA, San Francisco, CA",
         "why": "Networking on the move: a laid-back group run tailored to founders, investors and creators.",
         "summary": "A casual meetup that brings founders, investors, operators and creators together for weekly easy runs and networking — a comfortable group run with informal conversation.",
-        "promoter": "",
+        "promoter": "Founders Running Club :: San Francisco",
         "price": "Free",
         "tags": [
           "running",
@@ -2953,12 +3718,12 @@
         "time": "09:00",
         "start": "09:00",
         "end": "11:00",
-        "area": "Mission",
+        "area": "San Francisco",
         "venue": "Mission Recreation Center, 2450 Harrison St",
         "address": "2450 Harrison St, San Francisco, CA",
         "why": "Weekly drop-in pickup sessions that welcome players without requiring RSVP.",
         "summary": "",
-        "promoter": "",
+        "promoter": "San Francisco Squash",
         "price": "Free",
         "tags": [
           "sports",
@@ -2994,13 +3759,13 @@
         "time": "09:00",
         "start": "09:00",
         "end": "14:00",
-        "area": "Ocean Beach",
+        "area": "San Francisco",
         "venue": "Ocean Beach, Stairwell 17, just across from Beach Chalet, 1000 Great Hwy",
         "address": "1000 Great Hwy, San Francisco, CA",
         "why": "Training-first VBX format that accelerates improvement by maximizing touches and rallies before open play.",
         "summary": "A training-and-play session that begins with three short phases of VBX no-net training to give players more touches, rallies and game-like reps, then moves onto the nets for open play; as the group improves, additional courts are added for faster, competitive doubles. All levels are welcome, with an emphasis on training first to play better and build a stronger Ocean Beach volleyball community.",
-        "promoter": "",
-        "price": "Free (donations welcome)",
+        "promoter": "Ocean Beach Volleyball Training and Playing. San Francisco",
+        "price": "Free",
         "tags": [
           "sports",
           "outdoor",
@@ -3023,6 +3788,117 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-friendly-cricket-game-fb3b1d",
+        "eid": "friendly-cricket-game-f573",
+        "track": "sports",
+        "category": "",
+        "name": "Friendly cricket game 🏏",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "128 King St, 128 King St",
+        "address": "128 King St, San Francisco, Ca",
+        "why": "",
+        "summary": "",
+        "promoter": "Weekend cricket in San Francisco city area 🏏",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/friendly-cricket-in-san-francisco/events/317738808/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=128%20King%20St%2C%20San%20Francisco%2C%20Ca",
+          "apple": "https://maps.apple.com/?q=128%20King%20St%2C%20San%20Francisco%2C%20Ca"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-lower-nob-hill-weekly-cleanup-f6dc7f",
+        "eid": "lower-nob-hill-weekly-cl-8806",
+        "track": "sports",
+        "category": "",
+        "name": "Lower Nob Hill Weekly Cleanup",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "09:45",
+        "start": "09:45",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Another Cafe, 1191 Pine St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://sf.funcheap.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Another%20Cafe%2C%201191%20Pine%20St%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Another%20Cafe%2C%201191%20Pine%20St%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-round-robin-social-game-night-34fa00",
+        "eid": "round-robin-social-game-c830",
+        "track": "sports",
+        "category": "",
+        "name": "Round Robin Social Game Night with Internationals and Expats",
+        "day": "Sun",
+        "date": "2026-12-27",
+        "time": "20:30",
+        "start": "20:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Peter Macchiarini Steps, Peter Macchiarini Steps",
+        "address": "Peter Macchiarini Steps, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "B.A.R.S. - Bay Area Random Sports league",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/sports-20/events/292678564/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Peter%20Macchiarini%20Steps%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Peter%20Macchiarini%20Steps%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/6/5/d/0/highres_465686064.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
