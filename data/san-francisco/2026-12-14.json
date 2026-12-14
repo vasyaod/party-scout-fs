@@ -7936,15 +7936,20 @@
         "date": "2026-12-20",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
+        "end": "17:00",
         "area": "San Francisco",
         "venue": "Hedge Coffee",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Free, no-cover daytime beats over coffee, a relaxed way to start a Sunday.",
+        "summary": "A free Sunday daytime session at Hedge Coffee, with Bobby Booffet, Soulfunky and Fusion playing from 11am to 5pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "daytime",
+          "free",
+          "coffee-shop",
+          "beats"
+        ],
         "sources": [
           {
             "url": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
@@ -7962,8 +7967,22 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Bobby Booffet",
+            "instagram": null
+          },
+          {
+            "name": "Soulfunky",
+            "instagram": null
+          },
+          {
+            "name": "Fusion",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-pinponpanpon-technopagan-0d76ac",
@@ -7976,7 +7995,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "DNA Lounge",
         "address": "",
         "why": "",
@@ -7998,7 +8017,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -9409,14 +9428,14 @@
         "date": "2026-12-20",
         "time": "12:00",
         "start": "12:00",
-        "end": null,
+        "end": "17:00",
         "area": "San Francisco",
         "venue": "Gott's Roadside, The Embarcadero S",
-        "address": "",
+        "address": "The Embarcadero S, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/bay-area-go-outside-and-take-a-hike/events/317805842/"
@@ -9429,10 +9448,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/wonderful-time-of-the-ye-d326.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
