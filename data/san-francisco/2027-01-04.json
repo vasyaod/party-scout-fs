@@ -453,19 +453,26 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "NoPa",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco",
+        "why": "A multimedia live-band show rooted in SF music history, in one of the city's best mid-size rooms.",
+        "summary": "A live-band night at The Independent tied to San Francisco music history, billed around the group Top Chefs. Doors 7:30pm, show 8pm, 18+.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live-band",
+          "18+",
+          "nopa"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/13/alexander-james-tickets",
-          "https://dothebay.com/events/2027/1/7/live-on-the-stoop-tickets"
+          "https://dothebay.com/events/2027/1/7/live-on-the-stoop-tickets",
+          "https://www.theindependentsf.com/tm-event/stoop-sessions-live/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/live-on-the-stoop-the-independent-tickets/14316534"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent",
           "apple": "https://maps.apple.com/?q=The%20Independent"
@@ -473,11 +480,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/live-on-the-stoop-98d5.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Top Chefs",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-the-loved-ones-latest-hits-rec-2286c5",
@@ -490,14 +503,20 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Civic Center",
         "venue": "The Chapel",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare West Coast stop for a long-running Philly punk band marking a new record, in an intimate all-ages room.",
+        "summary": "Philadelphia punk-rock band The Loved Ones celebrate their Latest Hits record release at The Chapel, with Chico's The Vesuvians, Karina Denike and Russell Quan. All ages.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$24-$28",
+        "tags": [
+          "punk",
+          "rock",
+          "live-music",
+          "all-ages",
+          "record-release"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/22/sf-sketchfest-tight-nerdy-tickets",
           "https://dothebay.com/events/2027/1/7/the-loved-ones-latest-hits-record-release-tickets"
@@ -510,11 +529,30 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/the-loved-ones-latest-hi-c881.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Loved Ones",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "The Vesuvians",
+            "instagram": null
+          },
+          {
+            "name": "Karina Denike",
+            "instagram": null
+          },
+          {
+            "name": "Russell Quan",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-popozuda-first-thursdays-jhenn-00db8b",
@@ -526,19 +564,21 @@
         "date": "2027-01-07",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "City Nights",
-        "address": "",
+        "address": "715 Harrison Street, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$13–$857",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/popozuda-first-thursdays-tickets-2006236263671"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/popozuda-first-thursdays-tickets-2006236263671"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=City%20Nights",
           "apple": "https://maps.apple.com/?q=City%20Nights"
@@ -546,11 +586,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/popozuda-first-thursdays-ce85.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jhenni Torres",
+            "instagram": null
+          },
+          {
+            "name": "DOUBLE B",
+            "instagram": "doublebonthebeat"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-sadderday-an-emo-pop-punk-scre-4f17b4",
@@ -563,14 +613,21 @@
         "time": "21:30",
         "start": "21:30",
         "end": null,
-        "area": "",
-        "venue": "San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "area": "Mission",
+        "venue": "Pop's Bar",
+        "address": "2800 24th St, San Francisco, CA 94110",
+        "why": "A free, singalong night of white-belt, MySpace-era nostalgia in the Mission.",
+        "summary": "Monthly first-Thursday dance night at Pop's Bar spinning emo, pop punk, post-hardcore, screamo, indie and electro, plus 90s and 2000s throwbacks. Free entry, starts 9:30 pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "emo",
+          "pop-punk",
+          "screamo",
+          "dance-party",
+          "free",
+          "nostalgia"
+        ],
         "sources": [
           "https://sf.funcheap.com/sadderday-an-emo-pop-punk-screamo-dance-party-sf-105/"
         ],
@@ -585,7 +642,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -598,14 +655,14 @@
         "date": "2027-01-08",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "SF",
         "venue": "North Beach, San Francisco",
-        "address": "",
+        "address": "473 Broadway Street, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/1-drink-fridays-battle-of-the-decades-dj-party-north-beach-271/",
@@ -619,10 +676,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/1-drink-fridays-battle-o-fa0b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -635,8 +692,8 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "SF",
         "venue": "Halcyon",
         "address": "314 11th St, San Francisco, CA 94103",
         "why": "",
@@ -648,7 +705,10 @@
           "https://dice.fm/event/6b124a31bdb8c50001a3558f",
           "https://link.dice.fm/aeef3470515b?pid=d6c08999"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b124a31bdb8c50001a3558f",
+          "https://link.dice.fm/aeef3470515b?pid=d6c08999"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -659,7 +719,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-12-04/a07753f1-19c0-43ff-8f78-34003087e8fb.jpg?rect=0%2C216%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -678,14 +738,14 @@
         "date": "2027-01-08",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "SF",
         "venue": "The Independent",
         "address": "628 Divisadero Street, San Francisco, CA, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$34",
         "tags": [],
         "sources": [
           "https://www.ticketweb.com/event/id/14244884",
@@ -693,7 +753,9 @@
           "https://ra.co/events/2603285",
           "https://edmtrain.com/tours/matthew-dear-1173"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603285"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=628%20Divisadero%20Street%2C%20San%20Francisco%2C%20CA%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=628%20Divisadero%20Street%2C%20San%20Francisco%2C%20CA%2C%20United%20States"
@@ -704,7 +766,7 @@
         "image": "https://images.ra.co/f4f46dae15ff082ce90bdd44d505f308658098f9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
