@@ -965,7 +965,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Great American Music Hall",
         "address": "",
         "why": "",
@@ -991,7 +991,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1140,8 +1140,8 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "1015 Folsom",
         "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
         "why": "",
@@ -1153,7 +1153,10 @@
           "https://www.tixr.com/groups/1015/events/pluko-umru-214273",
           "https://ra.co/events/2585253"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/1015/events/pluko-umru-214273",
+          "https://ra.co/events/2585253"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%20Street%3B%20San%20Francisco%2C%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=1015%20Folsom%20Street%3B%20San%20Francisco%2C%20CA%2094103%3B%20United%20States"
@@ -1164,7 +1167,7 @@
         "image": "https://images.ra.co/953be8ffea0408ffd15d360752a0a4fd33693ad0.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2322,13 +2325,13 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "Mission",
         "venue": "El Rio",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/6/los-train-wreck-s-all-star-jam-every-1-st-wed-free-tickets"
@@ -2341,7 +2344,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/los-train-wreck-s-all-st-e834.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2358,14 +2361,18 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "North Beach",
         "venue": "The Lost Church San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "988 Columbus Avenue",
+        "why": "An intimate midweek show at one of North Beach's best small listening rooms.",
+        "summary": "Lucy London & Ernest Tom share a bill with Lucas Lawson at The Lost Church San Francisco on Wednesday, Jan 6. Doors at 7:30 PM.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live-music",
+          "north-beach",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/6/lucy-london-ernest-tom-lucas-lawson-tickets"
         ],
@@ -2380,7 +2387,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2394,13 +2401,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$34 - $55",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/6/steve-turre-quartet-tickets"
@@ -2413,11 +2420,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/steve-turre-quartet-cb72.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Steve Turre Quartet",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-coco-montoya-1e01a0",
@@ -2430,7 +2444,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
         "why": "",
@@ -2449,10 +2463,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/coco-montoya-ac8b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2465,15 +2479,20 @@
         "date": "2027-01-08",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Oakland",
         "venue": "TBA (Oakland)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A cheap, early Friday bill of local underground DJs that wraps up by 10pm.",
+        "summary": "An early-evening Oakland night of underground electronic sets from SativaNotSex, Estellita, Kandikweer69, shaddowmar and 1ycia, 5–10pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "electronic",
+          "underground",
+          "oakland",
+          "early"
+        ],
         "sources": [
           "https://www.instagram.com/sativanotsex2/p/DguAK5IFbDk/"
         ],
@@ -2485,8 +2504,30 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SativaNotSex",
+            "instagram": null
+          },
+          {
+            "name": "Estellita",
+            "instagram": null
+          },
+          {
+            "name": "Kandikweer69",
+            "instagram": null
+          },
+          {
+            "name": "shaddowmar",
+            "instagram": null
+          },
+          {
+            "name": "1ycia",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-cris-williamson-greatest-hits-3cd428",
