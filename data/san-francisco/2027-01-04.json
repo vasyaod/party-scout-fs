@@ -1428,13 +1428,13 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "Lower Nob Hill",
         "venue": "Great American Music Hall",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$25-$30",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/9/full-lp-townes-van-zandt-santa-rosa-tickets",
@@ -1442,7 +1442,8 @@
             "url": "https://dothebay.com/events/2027/1/9/anna-von-hausswolff-tickets",
             "hidden": true
           },
-          "https://wl.seetickets.us/event/anna-von-hausswolff/683672?afflky=GreatAmericanMusicHall"
+          "https://wl.seetickets.us/event/anna-von-hausswolff/683672?afflky=GreatAmericanMusicHall",
+          "https://gamh.com/seetickets-event/anna-von-hausswolff/"
         ],
         "tickets": [],
         "maps": {
@@ -1452,11 +1453,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/anna-von-hausswolff-b45b.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Anna von Hausswolff",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Katz",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Pascale",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-bit-city-at-mr-bing-s-f0d826",
@@ -1469,14 +1487,18 @@
         "time": "19:45",
         "start": "19:45",
         "end": null,
-        "area": "",
+        "area": "North Beach",
         "venue": "Mr. Bing's",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A cheap-and-close Saturday-night laugh in a hidden basement room, with a lineup of local comedians.",
+        "summary": "Bit City is a recurring 21+ comedy night in the basement room under Mr. Bing's bar in North Beach.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "21+",
+          "north-beach"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/9/avatar-live-in-concert-tickets"
         ],
@@ -1491,7 +1513,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1505,7 +1527,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Ace Of Spades",
         "address": "",
         "why": "",
@@ -1527,7 +1549,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1540,8 +1562,8 @@
         "date": "2027-01-09",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "City Nights",
         "address": "715 Harrison Street, San Francisco, CA 94107",
         "why": "",
@@ -1552,7 +1574,9 @@
         "sources": [
           "https://www.eventbrite.com/e/club-x-saturdays-tickets-2006235287752"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/club-x-saturdays-tickets-2006235287752"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107",
           "apple": "https://maps.apple.com/?q=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107"
@@ -1563,7 +1587,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199455956%2F3002118097464%2F1%2Foriginal.20261209-023327?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.489&fp-y=0.358&s=035c53f17b1ed728ec468dbaf8dd77be",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1576,8 +1600,8 @@
         "date": "2027-01-09",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Underground SF",
         "address": "424 Haight St, San Francisco, CA 94117, United States",
         "why": "",
@@ -1588,7 +1612,9 @@
         "sources": [
           "https://ra.co/events/2603229"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603229"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=424%20Haight%20St%2C%20San%20Francisco%2C%20CA%2094117%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=424%20Haight%20St%2C%20San%20Francisco%2C%20CA%2094117%2C%20United%20States"
@@ -1599,7 +1625,7 @@
         "image": "https://images.ra.co/8a53f809f2a8a9a90a5aafe4d43bb7344ce42bb8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1626,8 +1652,8 @@
         "date": "2027-01-09",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "SF",
         "venue": "Halcyon",
         "address": "314 11th St, San Francisco, California, 94103",
         "why": "",
@@ -1638,7 +1664,9 @@
         "sources": [
           "https://ra.co/events/2571305"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2571305"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103"
@@ -1649,7 +1677,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2581,7 +2609,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
         "address": "",
         "why": "",
@@ -2600,10 +2628,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/cris-williamson-greatest-2acd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
