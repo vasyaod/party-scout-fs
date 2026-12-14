@@ -6684,14 +6684,14 @@
         "date": "2026-12-17",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Underground",
-        "address": "",
+        "address": "424 Haight St, San Francisco, CA 94117, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -6699,7 +6699,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607434"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Underground%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Underground%2C%20San%20Francisco"
@@ -6707,10 +6709,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/qualafox-how-alexxii-kin-9321.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6740,19 +6742,21 @@
         "date": "2026-12-17",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
+        "end": "21:00",
         "area": "San Francisco",
         "venue": "Sunset Village Music Hall",
-        "address": "",
+        "address": "4114 Judah Street, San Francisco, CA 94122, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2607914"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607914"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sunset%20Village%20Music%20Hall%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Sunset%20Village%20Music%20Hall%2C%20San%20Francisco"
@@ -6760,10 +6764,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/sunset-village-holiday-j-5eaa.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6784,15 +6788,19 @@
         "date": "2026-12-18",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Make-Out Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A long-running Friday dance party from two SF DJs, with a cheap $10 cover.",
+        "summary": "DJ Centipede and Tom Thump spin eclectic beats on the Make-Out Room dance floor, 10pm to 2am.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "dj",
+          "dance",
+          "mission"
+        ],
         "sources": [
           {
             "url": "http://www.makeoutroom.com/calendar.html",
@@ -6810,8 +6818,20 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Centipede",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Tom Thump",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-darren-davis-in-the-lounge-bf25a4",
@@ -6823,19 +6843,21 @@
         "date": "2026-12-18",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Monarch Lounge",
-        "address": "",
+        "address": "101 6th St, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/darren-davis-in-the-lounge-tickets-2005995128429"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/darren-davis-in-the-lounge-tickets-2005995128429"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Monarch%20Lounge%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Monarch%20Lounge%2C%20San%20Francisco"
@@ -6843,11 +6865,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/darren-davis-in-the-loun-db91.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Darren Davis",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-devils-vs-angels-zerowishes-no-b325c8",
@@ -6859,17 +6887,27 @@
         "date": "2026-12-18",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "04:00",
+        "area": "SF",
         "venue": "TBA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Rare chance to hear gabber, tekno and jumpstyle in one SF night for $10, with six acts on the bill.",
+        "summary": "A Friday-night hardcore, gabber, tekno and hardstyle bill in San Francisco led by TrippinonLos, running 10pm to 4am. Venue is still to be announced.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "hardcore",
+          "gabber",
+          "tekno",
+          "hardstyle",
+          "acid house"
+        ],
         "sources": [
-          "https://www.instagram.com/trippinonlos/p/DgxYUnAGNHY/"
+          "https://www.instagram.com/trippinonlos/p/DgxYUnAGNHY/",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -6882,8 +6920,34 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ZeroWishes",
+            "instagram": null
+          },
+          {
+            "name": "notsovery",
+            "instagram": null
+          },
+          {
+            "name": "TrippinonLos",
+            "instagram": null
+          },
+          {
+            "name": "MaxVolMadMax",
+            "instagram": null
+          },
+          {
+            "name": "DJCig",
+            "instagram": null
+          },
+          {
+            "name": "Perc30Poww",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-drop-the-trends-presents-techn-a81f80",
@@ -6898,16 +6962,18 @@
         "end": null,
         "area": "San Francisco",
         "venue": "7th West",
-        "address": "",
+        "address": "1255 7th St Oakland, CA 94607",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2607398"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607398"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=7th%20West%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=7th%20West%2C%20San%20Francisco"
@@ -6915,10 +6981,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-14/drop-the-trends-presents-0a03.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6935,6 +7001,10 @@
           },
           {
             "name": "S0N4R (Liminial)"
+          },
+          {
+            "name": "S0N4R (Liminal)",
+            "instagram": null
           }
         ]
       },
@@ -6948,15 +7018,21 @@
         "date": "2026-12-18",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "01:30",
         "area": "San Francisco",
         "venue": "Phonobar",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A warm, groove-first Friday for anyone who wants disco and boogie rather than a peak-time techno night.",
+        "summary": "Empress SF at Phonobar on Friday night, 9pm to 1:30am: a dance floor of disco, boogie, funk and house. 21+.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "disco",
+          "boogie",
+          "funk",
+          "house",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
@@ -6974,7 +7050,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
