@@ -2148,14 +2148,20 @@
         "time": "21:30",
         "start": "21:30",
         "end": "02:30",
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "DNA Lounge",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A weekly Bay Area dark-music institution. It's a cheap, reliable Monday-night dance floor for goth and industrial fans.",
+        "summary": "Death Guild, the long-running Monday goth, industrial and darkwave night at DNA Lounge in SoMa. Doors open at 9:30pm and it runs until 2:30am.",
         "promoter": "",
         "price": "$5 b4 10:30 / $8",
-        "tags": [],
+        "tags": [
+          "goth",
+          "industrial",
+          "darkwave",
+          "dj",
+          "weekly"
+        ],
         "sources": [
           {
             "url": "https://www.dnalounge.com",
@@ -2189,7 +2195,7 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Valencia Room",
-        "address": "",
+        "address": "647 Valencia Street, SAN FRANCISCO, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2201,7 +2207,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/so-house-your-evening-so-far-tickets-1158414903159"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%2C%20San%20Francisco"
@@ -2209,10 +2217,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/so-house-your-evening-so-e953.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2226,7 +2234,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Berkeley",
         "venue": "The Freight",
         "address": "",
         "why": "",
@@ -2248,8 +2256,34 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ruth Davies",
+            "instagram": null
+          },
+          {
+            "name": "Nicolas Bearde",
+            "instagram": null
+          },
+          {
+            "name": "Kristen Strom",
+            "instagram": null
+          },
+          {
+            "name": "Eamonn Flynn",
+            "instagram": null
+          },
+          {
+            "name": "Deszon Claiborne",
+            "instagram": null
+          },
+          {
+            "name": "Danny Caron",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-ali-wong-live-832f72",
@@ -2262,7 +2296,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Nob Hill",
         "venue": "The Masonic",
         "address": "",
         "why": "",
@@ -2271,7 +2305,8 @@
         "price": "",
         "tags": [],
         "sources": [
-          "https://dothebay.com/events/2026/12/22/ali-wong-live-tickets"
+          "https://dothebay.com/events/2026/12/22/ali-wong-live-tickets",
+          "https://www.livenation.com/event/G5vYZ_A5ZMtw6/ali-wong-live"
         ],
         "tickets": [],
         "maps": {
@@ -2281,10 +2316,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/ali-wong-live-c99b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2333,17 +2368,18 @@
         "date": "2026-12-22",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
+        "end": "21:30",
         "area": "San Francisco",
         "venue": "Punch Line San Francisco",
-        "address": "",
+        "address": "444 Battery Street, San Francisco, CA 94111",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets"
+          "https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets",
+          "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-joe-klocek-friends-3/"
         ],
         "tickets": [],
         "maps": {
@@ -2353,10 +2389,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/joe-klocek-friends-10e1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2369,10 +2405,10 @@
         "date": "2026-12-22",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "00:00",
         "area": "San Francisco",
         "venue": "The Sea Star",
-        "address": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2381,7 +2417,9 @@
         "sources": [
           "https://ra.co/events/2607669"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607669"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Sea%20Star%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Sea%20Star%2C%20San%20Francisco"
@@ -2389,10 +2427,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/post-game-house-music-48fd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
