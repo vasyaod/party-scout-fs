@@ -326,7 +326,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Albany",
         "venue": "Ivy Room",
         "address": "",
         "why": "",
@@ -352,7 +352,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -366,13 +366,13 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Rickshaw Stop",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30, All Ages",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/7/chris-simpson-plays-the-songs-of-mineral-tickets"
@@ -385,10 +385,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/chris-simpson-plays-the-b764.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -402,17 +402,18 @@
         "time": "17:00",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Market & 2nd",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/7/chiara-and-the-cobras-silentcities-dig-your-own-grave-beneath-you-tickets",
-          "https://dothebay.com/events/2027/1/7/downtown-first-thursdays-w-ruby-ibarra-x-fijiana-tickets"
+          "https://dothebay.com/events/2027/1/7/downtown-first-thursdays-w-ruby-ibarra-x-fijiana-tickets",
+          "https://www.dftsf.com/special-events/ruby-ibarra-fijiana"
         ],
         "tickets": [],
         "maps": {
@@ -422,11 +423,24 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/downtown-first-thursdays-64fd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ruby Ibarra and the Balikbayans",
+            "instagram": null,
+            "role": "headliner",
+            "set_time": "20:00"
+          },
+          {
+            "name": "Fijiana",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-live-on-the-stoop-735895",
@@ -439,7 +453,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Independent",
         "address": "",
         "why": "",
@@ -462,7 +476,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2682,14 +2696,18 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Chase Center",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "NBA night at Chase Center — a loud, easy Thursday plan in San Francisco.",
+        "summary": "The Golden State Warriors host the Detroit Pistons at Chase Center in Mission Bay.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "sports",
+          "nba",
+          "basketball"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/7/golden-state-warriors-vs-detroit-pistons-tickets"
         ],
@@ -2701,10 +2719,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/golden-state-warriors-vs-d164.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
