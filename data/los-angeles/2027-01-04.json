@@ -1291,8 +1291,8 @@
         "date": "2027-01-06",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "00:00",
+        "area": "Los Angeles",
         "venue": "Club Cobra",
         "address": "10937 Burbank Blvd, North Hollywood, CA 91601",
         "why": "",
@@ -1303,7 +1303,9 @@
         "sources": [
           "https://ra.co/events/2608180"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608180"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601",
           "apple": "https://maps.apple.com/?q=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601"
@@ -1314,7 +1316,7 @@
         "image": "https://images.ra.co/216392192c97d1f013f2bd417fdbddf044a17218.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {

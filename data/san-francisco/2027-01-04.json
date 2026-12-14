@@ -1060,8 +1060,8 @@
         "date": "2027-01-08",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Audio SF",
         "address": "316 11th St; San Francisco CA 94103; United States",
         "why": "",
@@ -1073,7 +1073,9 @@
           "https://ra.co/events/2582970",
           "https://wl.eventim.us/event/night-tales/710855?afflky=AudioSF"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582970"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States"
@@ -1084,7 +1086,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiY2Q2ZjUwNzQtZWZiMy00YjQ4LWJkNjEtMWUwMmNjMTUwNGNhIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1103,7 +1105,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Thee Stork Club",
         "address": "",
         "why": "",
@@ -1125,7 +1127,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2158,14 +2160,19 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Monday-night soul showcase from Oakland's own \"Ms. Yoshi's\" and LA vocalist Mirraje, in one of the Bay's best listening rooms.",
+        "summary": "Two Bay-rooted soul vocalists, Nate' THESOULSANGER and Mirraje, share the stage at Yoshi's Oakland for a night of soul, R&B and gospel-tinged songwriting.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$40 - $50",
+        "tags": [
+          "soul",
+          "r&b",
+          "live-music",
+          "oakland"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/4/music-monday-presents-sang-sis-tickets"
         ],
@@ -2180,8 +2187,20 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nate' THESOULSANGER",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Mirraje",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-dj-lotta-notta-b5ad59",
@@ -2194,13 +2213,13 @@
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Make-Out Room",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/5/dj-lotta-notta-tickets"
@@ -2213,10 +2232,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/dj-lotta-notta-56b2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2230,13 +2249,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$29 - $49",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/5/the-reunion-feat-lloyd-gregory-friends-w-janice-maxie-reid-tickets"
@@ -2252,7 +2271,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2266,16 +2285,17 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Zoe Cocktail Bar",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://dothebay.com/events/2027/1/5"
+          "https://dothebay.com/events/2027/1/5",
+          "https://sf.funcheap.com/sabor-taco-tuesdays-latin-beats-zoe-bar-sf/"
         ],
         "tickets": [],
         "maps": {
@@ -2288,7 +2308,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2302,7 +2322,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "El Rio",
         "address": "",
         "why": "",
@@ -2324,7 +2344,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
