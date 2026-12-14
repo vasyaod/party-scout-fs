@@ -6488,14 +6488,19 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "Hollywood",
         "venue": "The Masonic Lodge at Hollywood Forever",
         "address": "5970 Santa Monica Blvd, Los Angeles, CA 90038",
-        "why": "",
-        "summary": "",
+        "why": "An intimate live evening with one of podcasting's best-known storytellers, in a historic lodge setting.",
+        "summary": "Criminal host Phoebe Judge takes the true-crime podcast's storytelling to the stage at the Masonic Lodge at Hollywood Forever.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "podcast",
+          "live-show",
+          "true-crime",
+          "storytelling"
+        ],
         "sources": [
           {
             "url": "https://hollywoodforever.com/event/criminal-presents-an-evening-with-phoebe-judge-2/",
@@ -6514,7 +6519,14 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Phoebe Judge",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-nightshift-after-hours-b72aae",
@@ -6524,21 +6536,24 @@
         "name": "Nightshift After Hours",
         "day": "Mon",
         "date": "2026-12-14",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11pm–5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "Los Angeles",
         "venue": "129 E 3rd St (Los Angeles)",
-        "address": "",
+        "address": "129 E. 3rd St, Los Angeles, Ca, 90013",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-558652"
+          "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-558652",
+          "https://ra.co/events/2602579"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2602579"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%20%28Los%20Angeles%29"
@@ -6546,11 +6561,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-14/nightshift-after-hours-81c4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SECRET DJ LINE UP",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-14-music-good-evening-585727",
@@ -6562,8 +6583,8 @@
         "date": "2026-12-18",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "TBA - DTLA",
         "address": "",
         "why": "",
@@ -6577,15 +6598,17 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2604494"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-14/good-evening-12a8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6613,7 +6636,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Venice",
         "venue": "Townhouse (Los Angeles)",
         "address": "",
         "why": "",
@@ -6638,7 +6661,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -8506,22 +8529,24 @@
         "name": "Reindeer Run GP Half Marathon, 15K, 10K, 5K",
         "day": "Sat",
         "date": "2026-12-19",
-        "time": "",
-        "start": null,
+        "time": "7:30 AM",
+        "start": "07:30",
         "end": null,
-        "area": "",
+        "area": "Griffith Park",
         "venue": "Griffith Park",
-        "address": "",
+        "address": "Merry-Go-Round Lot One, 4730 Crystal Springs Dr, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$26.99–$40.99",
         "tags": [],
         "sources": [
           {
             "url": "https://www.runningintheusa.com/race/list/los%20angeles-county-ca/december",
             "hidden": true
-          }
+          },
+          "https://www.runguides.com/event/35707/reindeer-run-5k-10k-15k-half-marathon-griffith-park",
+          "https://haid.app/en/events/reindeer-run-gp-5k-10k-15k-half-marathon-mohzjegk"
         ],
         "tickets": [],
         "maps": {
@@ -8531,10 +8556,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-14/reindeer-run-gp-half-mar-597f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8547,8 +8572,8 @@
         "date": "2026-12-19",
         "time": "08:30",
         "start": "08:30",
-        "end": null,
-        "area": "",
+        "end": "10:30",
+        "area": "Los Angeles",
         "venue": "2150 Dell Ave, 2150 Dell Ave, Venice, CA 90291, USA",
         "address": "2150 Dell Ave, Venice, CA 90291, USA, Los Angeles, CA",
         "why": "",
@@ -8570,7 +8595,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/b/e/d/1/highres_537528849.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
