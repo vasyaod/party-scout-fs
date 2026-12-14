@@ -3282,7 +3282,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "F8",
         "address": "",
         "why": "",
@@ -3307,7 +3307,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3323,16 +3323,20 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Madarae SF",
-        "address": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/darna-new-years-eve-27-dj-rony-560396"
+          "https://edmtrain.com/san-francisco-ca/darna-new-years-eve-27-dj-rony-560396",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/oakland-nye-2024-2025/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Madarae%20SF%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Madarae%20SF%2C%20San%20Francisco"
@@ -3340,11 +3344,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/darna-new-year-s-eve-27-ca4a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-disco-plastique-dj-2shy-shy-dj-436def",
@@ -3356,14 +3366,14 @@
         "date": "2026-12-31",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Make-Out Room (San Francisco)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20 b4 10 / $30",
         "tags": [],
         "sources": [
           {
@@ -3382,7 +3392,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3395,17 +3405,28 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Underground (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A weirder, club-minded way to see out 2026, with Oso Feo and S4M23 on the bill instead of a countdown-pop party.",
+        "summary": "New Year's Eve night at Underground (San Francisco) with S4M23 and Oso Feo, 9pm to 2am. 21+, with a leftfield bill of electro, techno, breaks and experimental sounds.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "electro",
+          "techno",
+          "breaks",
+          "experimental",
+          "nye",
+          "21+"
+        ],
         "sources": [
-          "https://www.instagram.com/oscars_new_handle/p/Dgs-2gfEi49EEADWZ6SLvYviacLutjRjca3n5U0/"
+          "https://www.instagram.com/oscars_new_handle/p/Dgs-2gfEi49EEADWZ6SLvYviacLutjRjca3n5U0/",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3418,8 +3439,18 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "S4M23",
+            "instagram": null
+          },
+          {
+            "name": "Oso Feo",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-new-bohemia-nye-2027-at-the-mi-b2ee04",
@@ -3431,10 +3462,10 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "The SF Mint",
-        "address": "",
+        "address": "88 5th St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3444,7 +3475,10 @@
           "https://www.tixr.com/groups/midwaysf/events/new-bohemia-nye-2027-at-the-mint-218441",
           "https://ra.co/events/2606695"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/midwaysf/events/new-bohemia-nye-2027-at-the-mint-218441",
+          "https://ra.co/events/2606695"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20SF%20Mint%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20SF%20Mint%2C%20San%20Francisco"
@@ -3452,10 +3486,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-bohemia-nye-2027-at-8cc6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3493,20 +3527,22 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "01:00",
         "area": "San Francisco",
         "venue": "TBA - San Francisco",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15–$70",
         "tags": [],
         "sources": [
           "https://posh.vip/f/102aba",
           "https://ra.co/events/2603458"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603458"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco"
@@ -3517,7 +3553,7 @@
         "image": "https://images.ra.co/77f8f9aba61fc1c7644b8de37b18331141278698.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3558,7 +3594,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

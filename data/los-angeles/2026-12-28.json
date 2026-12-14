@@ -3289,7 +3289,7 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "The Saguaro (Palm Springs)",
         "address": "1800 E. Palm Canyon Dr., Palm Springs, CA 92264",
@@ -3299,9 +3299,13 @@
         "price": "$25.67-852.43",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878"
+          "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
+          "https://ra.co/events/2590056"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/the-hustle-a-70s-disco-new-years-eve-palm-springs-tickets-2004686697878",
+          "https://ra.co/events/2590056"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1800%20E.%20Palm%20Canyon%20Dr.%2C%20Palm%20Springs%2C%20CA%2092264",
           "apple": "https://maps.apple.com/?q=1800%20E.%20Palm%20Canyon%20Dr.%2C%20Palm%20Springs%2C%20CA%2092264"
@@ -3312,8 +3316,34 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197727926%2F290918113901%2F1%2Foriginal.20261110-231657?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.538&fp-y=0.498&s=a690cce998a5381c5371267301dcacb9",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Skemaddox",
+            "instagram": null
+          },
+          {
+            "name": "Uno Más",
+            "instagram": null
+          },
+          {
+            "name": "Waxthieves",
+            "instagram": null
+          },
+          {
+            "name": "Betso",
+            "instagram": null
+          },
+          {
+            "name": "Came to Be",
+            "instagram": null
+          },
+          {
+            "name": "Westside V.",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-low-recordings-charity-event-w-706082",
@@ -3511,7 +3541,7 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:30",
         "area": "Los Angeles",
         "venue": "TBA - West LA",
         "address": "",
@@ -3523,7 +3553,9 @@
         "sources": [
           "https://ra.co/events/2606437"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2606437"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Los%20Angeles"
@@ -3531,10 +3563,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nye-groove-factory-clubv-7be7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3567,19 +3599,23 @@
         "date": "2026-12-31",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "Hyde Sunset",
-        "address": "",
+        "address": "8117 Sunset Blvd, Los Angeles, CA 90046, USA",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "50.00",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2607471"
+          "https://ra.co/events/2607471",
+          "https://ra.co/events/2590056"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607471",
+          "https://ra.co/events/2590056"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hyde%20Sunset%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Hyde%20Sunset%2C%20Los%20Angeles"
@@ -3587,10 +3623,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/ohgeesy-nye-2027-los-ang-849d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3614,15 +3650,20 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "Los Angeles",
+        "end": "02:00",
+        "area": "Long Beach",
         "venue": "Altar Society Brewing Co (Long Beach)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A club-style NYE with a deep local lineup in a brewery setting, at $10–$40 depending on ticket tier.",
+        "summary": "Secret Service's New Year's Eve party at Altar Society Brewing in Long Beach, with a twelve-act bill of house and techno DJs running 9pm to 2am.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10–$40",
+        "tags": [
+          "nye",
+          "house",
+          "techno",
+          "long-beach"
+        ],
         "sources": [
           "https://shotgun.live/en/events/ssnye27"
         ],
@@ -3637,8 +3678,58 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Big Cee",
+            "instagram": null
+          },
+          {
+            "name": "Binky",
+            "instagram": null
+          },
+          {
+            "name": "Eder",
+            "instagram": null
+          },
+          {
+            "name": "Freaky Deaky",
+            "instagram": null
+          },
+          {
+            "name": "Jacob Cardell",
+            "instagram": null
+          },
+          {
+            "name": "Jon Besant",
+            "instagram": null
+          },
+          {
+            "name": "Kharachi",
+            "instagram": null
+          },
+          {
+            "name": "Larsa",
+            "instagram": null
+          },
+          {
+            "name": "Mr Stache",
+            "instagram": null
+          },
+          {
+            "name": "Oso",
+            "instagram": null
+          },
+          {
+            "name": "Rosko",
+            "instagram": null
+          },
+          {
+            "name": "Swanya",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-the-sponges-n2n-sosh-mosh-stol-c44a68",
@@ -3650,19 +3741,22 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:30",
         "area": "Los Angeles",
         "venue": "TBA (Los Angeles)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20/$30/$40",
         "tags": [],
         "sources": [
-          "https://shotgun.live/en/events/nyegrooveclubview"
+          "https://shotgun.live/en/events/nyegrooveclubview",
+          "https://ra.co/events/2600894"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600894"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Los%20Angeles"
@@ -3670,11 +3764,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/the-sponges-n2n-sosh-mos-0882.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Chad",
+            "instagram": null
+          },
+          {
+            "name": "Spiñorita",
+            "instagram": "spinorita"
+          },
+          {
+            "name": "DJ Kita",
+            "instagram": "djkitaturnitup"
+          },
+          {
+            "name": "BLOODHOUND",
+            "instagram": "9bloodhound9"
+          },
+          {
+            "name": "Sonic Warfare",
+            "instagram": null
+          },
+          {
+            "name": "Messtizo",
+            "instagram": null
+          },
+          {
+            "name": "Weepingwillowtree x Webmistress",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-free-dance-party-w-dj-burgers-41407b",
@@ -3686,19 +3810,21 @@
         "date": "2027-01-01",
         "time": "00:15",
         "start": "00:15",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "Zebulon (Los Angeles)",
         "address": "2478 Fletcher Dr, Los Angeles, CA 90039",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6b05e68e5628a40001f9b36f"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b05e68e5628a40001f9b36f"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039",
           "apple": "https://maps.apple.com/?q=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039"
@@ -3709,7 +3835,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-11-24/28dbe0f4-5d5f-4c95-b8c7-4102d49b39e8.jpg?rect=0%2C240%2C1200%2C720",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4615,7 +4741,7 @@
         "date": "2027-01-01",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
+        "end": "21:00",
         "area": "Los Angeles",
         "venue": "Westwood Tennis Courts",
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
@@ -4638,7 +4764,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/8/0/1/f/highres_533372799.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4649,19 +4775,20 @@
         "name": "Happy New Year 5k 10k 15k Half Marathon - Long Beach",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "10am–1pm",
+        "start": "10:00",
+        "end": "13:00",
         "area": "Long Beach",
         "venue": "Long Beach",
-        "address": "",
+        "address": "Appian Way, below 2nd St., Long Beach, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://www.runguides.com/event/35942/happy-new-year-5k-10k-15k-half-marathon-long-beach"
+          "https://www.runguides.com/event/35942/happy-new-year-5k-10k-15k-half-marathon-long-beach",
+          "https://www.meetup.com/long-beach-beach-volleyball-meetup/events/317802029/"
         ],
         "tickets": [],
         "maps": {
@@ -4671,10 +4798,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/happy-new-year-5k-10k-15-7ed5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4710,7 +4837,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
