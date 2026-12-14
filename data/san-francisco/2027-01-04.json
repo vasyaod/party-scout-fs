@@ -180,7 +180,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Cat Club",
         "address": "",
         "why": "",
@@ -203,33 +203,41 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-music-sab-star-578c36",
         "eid": "sab-star-9e96",
         "track": "music",
-        "category": "",
+        "category": "indie rock",
         "name": "Sab Star",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "NoPa",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco, CA",
+        "why": "A midweek bill of Bay Area DIY indie, from dreamy shoegaze to post-rock, in one of SF's best mid-size rooms.",
+        "summary": "Sab Star, the shoegaze-and-ambient-leaning indie solo project of San Jose artist Sab Mai, plays The Independent with Gloomhead, swell foop and DJ Seesh. Doors 7:30 pm, show 8:00 pm, all ages.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie",
+          "shoegaze",
+          "live music",
+          "all ages"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/6/mark-larson-the-lucky-so-so-s-peacetown-tickets",
-          "https://dothebay.com/events/2027/1/6/sab-star-tickets"
+          "https://dothebay.com/events/2027/1/6/sab-star-tickets",
+          "https://www.theindependentsf.com/tm-event/sab-star/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/sab-star-the-independent-tickets/14421644"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent",
           "apple": "https://maps.apple.com/?q=The%20Independent"
@@ -237,11 +245,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/sab-star-9e96.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sab Star",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Gloomhead",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "swell foop",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "DJ Seesh",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-after-dark-glow-out-8a16de",
@@ -254,16 +284,22 @@
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Embarcadero",
         "venue": "Exploratorium",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Last chance for the Glow programming, plus 650+ hands-on exhibits, the Tactile Dome and a drink in hand, 18+.",
+        "summary": "The Exploratorium's adults-only Thursday night closes its Glow season with luminous lasers, glowing creatures and glow-themed programs at Pier 15.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "museum",
+          "18+",
+          "science",
+          "nightlife"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/15/sf-sketchfest-smug-shift-tickets"
+          "https://dothebay.com/events/2027/1/15/sf-sketchfest-smug-shift-tickets",
+          "https://www.exploratorium.edu/visit/calendar/after-dark"
         ],
         "tickets": [],
         "maps": {
@@ -276,7 +312,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2538,7 +2574,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Mission Bay",
         "venue": "Chase Center",
         "address": "",
         "why": "",
@@ -2557,10 +2593,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/golden-state-warriors-vs-8b05.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2574,7 +2610,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "San Jose",
         "venue": "SAP Center",
         "address": "",
         "why": "",
@@ -2596,7 +2632,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2609,14 +2645,14 @@
         "date": "2027-01-06",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "SF",
         "venue": "Martin Luther King Pool, 5701 3rd St (At Carroll Ave, near Candlestick Park)",
-        "address": "",
+        "address": "5701 3rd St (At Carroll Ave, near Candlestick Park), San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Northern California Underwater Hockey Meetup Group",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317300957/"
@@ -2629,10 +2665,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/sf-underwater-hockey-beg-ecc1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

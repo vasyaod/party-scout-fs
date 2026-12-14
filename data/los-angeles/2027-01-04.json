@@ -111,7 +111,11 @@
           "21+"
         ],
         "sources": [
-          "https://dice.fm/event/nvxqq3-deadmau5-birthday-celebration-9th-jan-reframe-studios-indoors-los-angeles-tickets"
+          {
+            "url": "https://dice.fm/event/nvxqq3-deadmau5-birthday-celebration-9th-jan-reframe-studios-indoors-los-angeles-tickets",
+            "hidden": true
+          },
+          "https://edmtrain.com/tours/deadmau5-203"
         ],
         "tickets": [
           "https://dice.fm/event/nvxqq3-deadmau5-birthday-celebration-9th-jan-reframe-studios-indoors-los-angeles-tickets"
@@ -281,7 +285,10 @@
         "price": "0",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2580639"
+          {
+            "url": "https://ra.co/events/2580639",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2580639"
@@ -399,7 +406,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "Don Quixote",
         "address": "",
         "why": "",
@@ -421,7 +428,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -435,9 +442,9 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Silver Lake",
         "venue": "Los Globos",
-        "address": "",
+        "address": "3040 W Sunset Blvd, Los Angeles, CA 90026",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -457,7 +464,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -470,20 +477,24 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Los Angeles",
         "venue": "Exchange LA",
         "address": "618 S. Spring St., Los Angeles, CA 90014",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "free w/rsvp b4 11pm / $10+",
         "tags": [],
         "sources": [
           "https://ra.co/events/2580927",
+          "https://www.tixr.com/groups/exchangela/events/mutate-luca-lush-214193",
+          "https://edmtrain.com/los-angeles-ca/luca-lush-angel-cannon-551469"
+        ],
+        "tickets": [
+          "https://ra.co/events/2580927",
           "https://www.tixr.com/groups/exchangela/events/mutate-luca-lush-214193"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=618%20S.%20Spring%20St.%2C%20Los%20Angeles%2C%20CA%2090014",
           "apple": "https://maps.apple.com/?q=618%20S.%20Spring%20St.%2C%20Los%20Angeles%2C%20CA%2090014"
@@ -494,7 +505,7 @@
         "image": "https://images.ra.co/72ee405cebe71eb0df400ee9408b3b7934a7622f.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -518,8 +529,8 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Kiss Kiss Bang Bang",
         "address": "3531 Wilshire Boulevard, Los Angeles, CA 90010",
         "why": "",
@@ -530,7 +541,9 @@
         "sources": [
           "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3531%20Wilshire%20Boulevard%2C%20Los%20Angeles%2C%20CA%2090010",
           "apple": "https://maps.apple.com/?q=3531%20Wilshire%20Boulevard%2C%20Los%20Angeles%2C%20CA%2090010"
@@ -541,7 +554,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F960172843%2F191685808345%2F1%2Foriginal.20250213-180902?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=501197caef020ab4dfdcd849b3afe953",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -554,10 +567,10 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Akbar",
-        "address": "",
+        "address": "4356 Sunset Blvd, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -569,7 +582,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2601670"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Akbar",
           "apple": "https://maps.apple.com/?q=Akbar"
@@ -577,10 +592,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/sebastiane-2187.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -604,7 +619,7 @@
         "time": "14:00",
         "start": "14:00",
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "TBA - JW Marriott Los Angeles L.A. LIVE",
         "address": "",
         "why": "",
@@ -615,7 +630,9 @@
         "sources": [
           "https://ra.co/events/2605105"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2605105"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
@@ -623,7 +640,7 @@
         "image": "https://images.ra.co/ab533fb4fefdbfb904f4be49192f3a205aef354e.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -636,8 +653,8 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Academy LA",
         "address": "6021 Hollywood Blvd.  Los Angeles, CA 90028, USA",
         "why": "",
@@ -647,9 +664,12 @@
         "tags": [],
         "sources": [
           "https://spaceyacht.link/techmyhouse.19hz?utm_medium=19hz",
+          "https://ra.co/events/2601262",
+          "https://edmtrain.com/los-angeles-ca/space-yacht-tech-my-house-558123"
+        ],
+        "tickets": [
           "https://ra.co/events/2601262"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=6021%20Hollywood%20Blvd.%20%20Los%20Angeles%2C%20CA%2090028%2C%20USA",
           "apple": "https://maps.apple.com/?q=6021%20Hollywood%20Blvd.%20%20Los%20Angeles%2C%20CA%2090028%2C%20USA"
@@ -660,7 +680,7 @@
         "image": "https://images.ra.co/88dea2b75fc9306d3c0c9c7964f6c1649d9a4c91.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -681,8 +701,8 @@
         "date": "2027-01-08",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "1720",
         "address": "1720 East 16th Street, Los Angeles, CA 90021",
         "why": "",
@@ -691,9 +711,12 @@
         "price": "$14.72-25.38",
         "tags": [],
         "sources": [
+          "https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432",
+          "https://edmtrain.com/los-angeles-ca/trinity-presents-stan-christ-553455"
+        ],
+        "tickets": [
           "https://www.eventbrite.com/e/wated-x-trinity-stan-christ-1720-warehouse-18-tickets-2005082399432"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1720%20East%2016th%20Street%2C%20Los%20Angeles%2C%20CA%2090021",
           "apple": "https://maps.apple.com/?q=1720%20East%2016th%20Street%2C%20Los%20Angeles%2C%20CA%2090021"
@@ -704,7 +727,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198320107%2F159033129452%2F1%2Foriginal.20261119-141510?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eb41cd35d1770dda4e7bbc9160b71725",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -727,8 +750,8 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Los Angeles",
         "venue": "Sound Nightclub",
         "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028",
         "why": "",
@@ -739,7 +762,9 @@
         "sources": [
           "https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028",
           "apple": "https://maps.apple.com/?q=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028"
@@ -750,7 +775,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-11-11/8163ccf8-33ac-47aa-8c6d-b0957238e703.jpg?rect=0%2C233%2C1164%2C698",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1079,7 +1104,8 @@
         "tags": [],
         "sources": [
           "https://spaceyacht.link/bigbassting.19hz?utm_medium=19hz",
-          "https://ra.co/events/2601157"
+          "https://ra.co/events/2601157",
+          "https://edmtrain.com/los-angeles-ca/space-yacht-big-bass-ting-558124"
         ],
         "tickets": [],
         "maps": {
@@ -1123,7 +1149,8 @@
         "price": "$25.38-46.70",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/wated-x-trinity-toxic-machinery-the-vermont-hollywood-18-tickets-2005687325783"
+          "https://www.eventbrite.com/e/wated-x-trinity-toxic-machinery-the-vermont-hollywood-18-tickets-2005687325783",
+          "https://edmtrain.com/los-angeles-ca/trinity-presents-toxic-machinery-557113"
         ],
         "tickets": [],
         "maps": {
@@ -1229,6 +1256,51 @@
         "popularity": 0,
         "enriched": 0,
         "active": true
+      },
+      {
+        "id": "2027-01-04-music-wank-d8fce7",
+        "eid": "wank-373a",
+        "track": "music",
+        "category": "",
+        "name": "WANK",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Club Cobra",
+        "address": "10937 Burbank Blvd, North Hollywood, CA 91601",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2608180"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601",
+          "apple": "https://maps.apple.com/?q=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/216392192c97d1f013f2bd417fdbddf044a17218.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sindri",
+            "instagram": "djsindri"
+          },
+          {
+            "name": "8pm - Midnight"
+          }
+        ]
       }
     ],
     "sports": [
@@ -1262,7 +1334,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/queer-crush-rockreation-231b.jpg",
+        "image": "https://secure.meetupstatic.com/photos/event/d/6/6/e/highres_512574894.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
