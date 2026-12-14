@@ -1653,7 +1653,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": "04:00",
-        "area": "SF",
+        "area": "SoMa",
         "venue": "Halcyon",
         "address": "314 11th St, San Francisco, California, 94103",
         "why": "",
@@ -1697,13 +1697,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$79-$129",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/10/nurse-georgie-carroll-tickets",
@@ -1717,10 +1717,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/lalah-hathaway-f415.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1734,14 +1734,19 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Monterey",
         "venue": "Golden State Theatre",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare chance to hear \"How Do I Live\" and \"Can't Fight the Moonlight\" live in a historic theatre.",
+        "summary": "Country-pop star LeAnn Rimes plays the Golden State Theatre in Monterey, with an 8pm show.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$59–$153",
+        "tags": [
+          "live music",
+          "country",
+          "pop",
+          "concert"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/9/leann-rimes-tickets"
         ],
@@ -1753,10 +1758,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/leann-rimes-694f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1769,8 +1774,8 @@
         "date": "2027-01-09",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "SF",
         "venue": "Public Works",
         "address": "161 Erie Street, San Francisco, CA 94103, United States",
         "why": "",
@@ -1789,7 +1794,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2597503"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Public%20Works",
           "apple": "https://maps.apple.com/?q=Public%20Works"
@@ -1800,7 +1807,7 @@
         "image": "https://images.ra.co/b78139ba5a8790b99f10f32b3575be5e95cd3df1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2985,14 +2992,14 @@
         "date": "2027-01-09",
         "time": "12:00",
         "start": "12:00",
-        "end": null,
-        "area": "",
+        "end": "13:30",
+        "area": "SF",
         "venue": "San Francisco",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/free-beginner-parkour-urban-ninja-class-132/"
@@ -3008,7 +3015,7 @@
         "image": "https://cdn.funcheap.com/wp-content/uploads/2014/03/Screen-Shot-2018-09-07-at-11.50.06-PM.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3021,8 +3028,8 @@
         "date": "2027-01-09",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "SF",
         "venue": "San Francisco San Francisco, CA, San Francisco San Francisco, CA",
         "address": "San Francisco San Francisco, CA, San Francisco, CA",
         "why": "",
@@ -3044,32 +3051,39 @@
         "image": "https://secure.meetupstatic.com/photos/event/f/8/8/highres_536223976.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-sports-golden-state-warriors-vs-chica-b1c433",
         "eid": "golden-state-warriors-vs-5b4a",
         "track": "sports",
-        "category": "",
+        "category": "NBA basketball",
         "name": "Golden State Warriors Vs. Chicago Bulls",
         "day": "Sat",
         "date": "2027-01-09",
         "time": "17:30",
         "start": "17:30",
         "end": null,
-        "area": "",
+        "area": "Mission Bay",
         "venue": "Chase Center",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Saturday-night NBA game in a buzzing arena, an easy plan before a night out in the city.",
+        "summary": "The Warriors host the Chicago Bulls at Chase Center on Saturday evening, with a 5:30 PM tip-off.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "From ~$60 (resale)",
+        "tags": [
+          "nba",
+          "basketball",
+          "chase-center",
+          "sports"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/10/lalah-hathaway-tickets-9eqpxna"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://gametime.co/nba-basketball/bulls-at-warriors-tickets/1-9-2027-san-francisco-ca-chase-center/events/6a7e5cb9f900d09f560fbfc3"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Chase%20Center",
           "apple": "https://maps.apple.com/?q=Chase%20Center"
@@ -3077,10 +3091,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/golden-state-warriors-vs-5b4a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
