@@ -1841,8 +1841,8 @@
         "date": "2027-01-09",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:30",
+        "area": "SF",
         "venue": "Thee Stork Club",
         "address": "2330 Telegraph Ave, Oakland, CA 94612",
         "why": "",
@@ -1854,7 +1854,9 @@
           "https://wl.eventim.us/event/melodies-of-love/710764?afflky=TheeStorkClub",
           "https://ra.co/events/2600072"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600072"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2330%20Telegraph%20Ave%2C%20Oakland%2C%20CA%2094612",
           "apple": "https://maps.apple.com/?q=2330%20Telegraph%20Ave%2C%20Oakland%2C%20CA%2094612"
@@ -1865,7 +1867,7 @@
         "image": "https://images.ra.co/5a3217b1dc0a57807b3c7e1cbebde2c13a7aa96b.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1894,8 +1896,8 @@
         "date": "2027-01-09",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Audio SF",
         "address": "316 11th St; San Francisco CA 94103; United States",
         "why": "",
@@ -1910,7 +1912,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582971"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States"
@@ -1921,7 +1925,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNWY3YTE1OGQtNWZjMC00YmZkLWE0YmQtOTNkYmRhYTMxNTdjIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1941,13 +1945,13 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Independent",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$34.01",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/9/mario-adrion-tickets-zmobvvz",
@@ -1961,11 +1965,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/scott-pemberton-the-west-038c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Scott Pemberton",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "The Westones",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Boot Juice",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-clue-movie-screening-dance-par-40cfba",
@@ -1978,7 +1999,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "DNA Lounge",
         "address": "",
         "why": "",
@@ -2000,7 +2021,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2652,7 +2673,7 @@
         "time": "14:00",
         "start": "14:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Freight",
         "address": "",
         "why": "",
@@ -2674,7 +2695,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3326,22 +3347,23 @@
         "name": "Sunset Dunes parkrun 5K",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
+        "time": "8:00 AM",
+        "start": "08:00",
         "end": null,
-        "area": "",
+        "area": "Outer Sunset",
         "venue": "Sunset Dunes, San Francisco",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
             "url": "https://www.runningintheusa.com/race/list/san%20francisco-ca/january",
             "hidden": true
-          }
+          },
+          "https://sunsetdunes.org/events/sunset-dunes-parkrun"
         ],
         "tickets": [],
         "maps": {
@@ -3351,10 +3373,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/sunset-dunes-parkrun-5k-fe86.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
