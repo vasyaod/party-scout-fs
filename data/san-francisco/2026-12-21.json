@@ -2776,8 +2776,8 @@
         "date": "2026-12-26",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Make-Out Room",
         "address": "",
         "why": "",
@@ -2802,7 +2802,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2815,8 +2815,8 @@
         "date": "2026-12-26",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "17:00",
+        "area": "Mission",
         "venue": "Hedge Coffee",
         "address": "",
         "why": "",
@@ -2841,7 +2841,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2854,7 +2854,7 @@
         "date": "2026-12-26",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "01:30",
         "area": "San Francisco",
         "venue": "Phonobar",
         "address": "",
@@ -2880,7 +2880,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2893,7 +2893,7 @@
         "date": "2026-12-27",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
+        "end": "17:00",
         "area": "San Francisco",
         "venue": "Hedge Coffee",
         "address": "",
@@ -2919,7 +2919,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3905,15 +3905,21 @@
         "date": "2026-12-27",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "12:00",
+        "area": "SF",
         "venue": "128 King St, 128 King St",
         "address": "128 King St, San Francisco, Ca",
-        "why": "",
-        "summary": "",
+        "why": "A free, low-key way to play or try cricket with a friendly crowd on a weekend morning.",
+        "summary": "A casual Sunday-morning pickup cricket game from the Friendly Cricket in San Francisco Meetup group. Free to join; coordination happens in the group's WhatsApp chat.",
         "promoter": "Weekend cricket in San Francisco city area 🏏",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "cricket",
+          "pickup",
+          "outdoor",
+          "free",
+          "sports"
+        ],
         "sources": [
           "https://www.meetup.com/friendly-cricket-in-san-francisco/events/317738808/"
         ],
@@ -3928,7 +3934,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3941,10 +3947,10 @@
         "date": "2026-12-27",
         "time": "09:45",
         "start": "09:45",
-        "end": null,
+        "end": "11:45",
         "area": "San Francisco",
         "venue": "Another Cafe, 1191 Pine St",
-        "address": "",
+        "address": "1191 Pine St, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3954,7 +3960,9 @@
           {
             "url": "https://sf.funcheap.com",
             "hidden": true
-          }
+          },
+          "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-13/",
+          "https://www.meetup.com/refuse-refuse-san-francisco/events/317738188/"
         ],
         "tickets": [],
         "maps": {
@@ -3964,10 +3972,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/lower-nob-hill-weekly-cl-8806.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

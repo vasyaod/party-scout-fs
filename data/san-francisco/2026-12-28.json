@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "tracks": {
     "music": [
       {
@@ -19,8 +19,8 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Potrero Hill",
-        "venue": "Bottom of the Hill",
+        "area": "San Francisco",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "A rare chance to see the theremin-and-reverb surf legends in a tiny room.",
         "summary": "Cult surf/space-rock band Man or Astro-Man? plays Bottom of the Hill with garage punks The Subsonics and a surf and 60s rock n roll DJ set from Fuzz. All ages, doors 8pm, music at 9.",
@@ -38,7 +38,8 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/28/man-or-astro-man-the-subsonics-tickets",
-          "https://www.bottomofthehill.com/calendar.html"
+          "https://www.bottomofthehill.com/calendar.html",
+          "https://dothebay.com/events/2026/12/28"
         ],
         "tickets": [],
         "maps": {
@@ -119,7 +120,7 @@
         "start": "20:00",
         "end": null,
         "area": "San Francisco",
-        "venue": "Bottom of the Hill",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "",
         "summary": "",
@@ -132,7 +133,8 @@
         ],
         "sources": [
           "https://dothebay.com/events/2026/12/29/man-or-astro-man-the-subsonics-tickets",
-          "https://www.bottomofthehill.com/calendar.html"
+          "https://www.bottomofthehill.com/calendar.html",
+          "https://dothebay.com/events/2026/12/29"
         ],
         "tickets": [],
         "maps": {
@@ -168,8 +170,8 @@
         "name": "Coflo",
         "day": "Wed",
         "date": "2026-12-30",
-        "time": "",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
         "area": "SoMa",
         "venue": "F8",
@@ -177,7 +179,7 @@
         "why": "Showcases a Bay Area producer/label head known for blending deep, Afro‑house and even capoeira‑inspired rhythms.",
         "summary": "A set of soulful East Bay deep house with Afro‑house and percussive influences, blending warm, dancefloor‑focused grooves rooted in house culture.",
         "promoter": "",
-        "price": "",
+        "price": "10",
         "tags": [
           "deep-house",
           "afro-house",
@@ -185,7 +187,8 @@
           "soulful"
         ],
         "sources": [
-          "https://edmtrain.com/tours/coflo-24792"
+          "https://edmtrain.com/tours/coflo-24792",
+          "https://ra.co/events/2605319"
         ],
         "tickets": [],
         "maps": {
@@ -199,7 +202,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Coflo"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-primus-92817a",
@@ -250,10 +258,10 @@
         "name": "RL Grime",
         "day": "Wed",
         "date": "2026-12-30",
-        "time": "22:00",
+        "time": "21:00",
         "start": "22:00",
         "end": null,
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "1015 Folsom",
         "address": "",
         "why": "A marquee bass headliner in a SoMa club room, a few days before New Year.",
@@ -297,8 +305,8 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Potrero Hill",
-        "venue": "Bottom of the Hill",
+        "area": "San Francisco",
+        "venue": "Bottom Of The Hill",
         "address": "",
         "why": "A year‑end closing performance from a prominent local soul-rock artist.",
         "summary": "Soulful local powerhouse Shannon Shaw closes out the year, joined on the bill by Tino Drima, promising a soulful, high‑energy live set.",
@@ -416,7 +424,8 @@
           "retro"
         ],
         "sources": [
-          "https://sf.funcheap.com/3rd-annual-purple-nye-purple-rain-sign-times-vogue-theatre/"
+          "https://sf.funcheap.com/3rd-annual-purple-nye-purple-rain-sign-times-vogue-theatre/",
+          "https://sf.funcheap.com/2026/12/31/"
         ],
         "tickets": [],
         "maps": {
@@ -699,7 +708,7 @@
         "why": "A glitter‑first, singalong disco format focused on ABBA and ’70s/’80s floor‑fillers.",
         "summary": "A Studio 54–meets‑Mamma Mia disco extravaganza spinning ABBA, Bee Gees, Village People, Queen, the Grease soundtrack and wall‑to‑wall ’70s and ’80s anthems — a glittery, sing‑and‑strut dance party with an encouraged full‑on ’70s glam dress code.",
         "promoter": "",
-        "price": "$49+ | 21+",
+        "price": "$40.00 - 200.00",
         "tags": [
           "d",
           "i",
@@ -709,7 +718,10 @@
         ],
         "sources": [
           "https://ra.co/events/2532348",
-          "https://www.eventbrite.com/e/dancing-queen-abba-glitter-disco-nye-extravaganza-tickets-2000197643997"
+          {
+            "url": "https://www.eventbrite.com/e/dancing-queen-abba-glitter-disco-nye-extravaganza-tickets-2000197643997",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2532348",
@@ -722,7 +734,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/dancing-queen-abba-glitt-d8bf.jpg",
+        "image": "https://images.ra.co/c80d27f290aaa94381dab279ad43d9247b8ef95f.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1106,7 +1118,7 @@
         "time": "17:00",
         "start": "17:00",
         "end": null,
-        "area": "Dogpatch",
+        "area": "San Francisco",
         "venue": "Pier 80 Warehouse",
         "address": "",
         "why": "Genre-blending, bilingual set that shifts from intimate ballads to full-on dance grooves.",
@@ -1121,7 +1133,12 @@
           "dance"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/31/kali-uchis-nye-tickets"
+          "https://dothebay.com/events/2026/12/31/kali-uchis-nye-tickets",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          },
+          "https://www.tixr.com/groups/npulive/events/kali-uchis-nye-213671"
         ],
         "tickets": [],
         "maps": {
@@ -1160,7 +1177,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Apéro Club",
         "address": "402 Ingalls St unit #29, Santa Cruz, CA 95060",
         "why": "Seasoned selectors delivering journey-style disco-to-boogie sets.",
@@ -1467,7 +1484,10 @@
           "tarot"
         ],
         "sources": [
-          "https://ra.co/events/2601844"
+          {
+            "url": "https://ra.co/events/2601844",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2601844"
@@ -1615,7 +1635,7 @@
         "time": "21:30",
         "start": "21:30",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Audio SF",
         "address": "316 11th St; San Francisco CA 94103; United States",
         "why": "A UK headliner known for smooth, soulful dance-pop sets on a club NYE, with table service available.",
@@ -1725,7 +1745,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Fillmore",
         "address": "",
         "why": "A rare collaborative set that pairs indie‑rock veterans with Fred Armisen's drumming.",
@@ -1823,7 +1843,10 @@
           "dj"
         ],
         "sources": [
-          "https://ra.co/events/2523147"
+          {
+            "url": "https://ra.co/events/2523147",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2523147"
@@ -1897,7 +1920,8 @@
           "concert"
         ],
         "sources": [
-          "https://dothebay.com/events/2026/12/31/steel-pulse-new-years-eve-tickets"
+          "https://dothebay.com/events/2026/12/31/steel-pulse-new-years-eve-tickets",
+          "https://dothebay.com/events/2026/12/31"
         ],
         "tickets": [],
         "maps": {
@@ -1939,7 +1963,11 @@
           "outdoor"
         ],
         "sources": [
-          "https://sf.funcheap.com/1-drink-fridays-battle-of-the-decades-dj-party-north-beach-270/"
+          "https://sf.funcheap.com/1-drink-fridays-battle-of-the-decades-dj-party-north-beach-270/",
+          {
+            "url": "https://sf.funcheap.com/2027/01/01/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1972,7 +2000,7 @@
         "why": "A headline tech-house set built on sinister basslines and irresistible grooves, backed by a breakout hit and major dance-world co-signs.",
         "summary": "Anaheim's AYYBO brings sinister, funky tech house anchored by throbbing basslines and an irresistible groove — dark enough to feel dangerous, funky enough to keep you moving. His breakout track \"HYPNOSIS\" crossed 10 million streams and earned a Pitbull remix, and his GDB Records releases have drawn co-signs from John Summit, Dom Dolla, and Pete Tong.",
         "promoter": "",
-        "price": "$43-55 | 21+",
+        "price": "35-45",
         "tags": [
           "h",
           "o",
@@ -1984,7 +2012,10 @@
           "https://www.tixr.com/groups/1015/events/ayybo-212373",
           "https://edmtrain.com/tours/ayybo-46169",
           "https://ra.co/events/2588630",
-          "https://wl.eventim.us/event/ayybo/708866?afflky=1015Folsom&nts_trk=a9e71352-915a-4f20-8ead-c18765e4a3cc"
+          {
+            "url": "https://wl.eventim.us/event/ayybo/708866?afflky=1015Folsom&nts_trk=a9e71352-915a-4f20-8ead-c18765e4a3cc",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.tixr.com/groups/1015/events/ayybo-212373",
@@ -2123,10 +2154,10 @@
         "name": "FIRST OFFENSE - DELINQUENT NEW YEARS",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "10pm–3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Club Six",
         "address": "",
         "why": "A dark, dancey New Year hangover alternative: a full goth/industrial lineup on January 1 for those who skip the countdown crowds.",
@@ -2301,7 +2332,7 @@
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Channel 24",
         "address": "",
         "why": "A widescreen, arena-scaled live sound and production shaped by their recent album cycle.",
@@ -2470,7 +2501,10 @@
           "party"
         ],
         "sources": [
-          "https://ra.co/events/2599383"
+          {
+            "url": "https://ra.co/events/2599383",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2599383"
@@ -2482,7 +2516,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/sunset-sound-system-new-175c.jpg",
+        "image": "https://images.ra.co/c21d8c3e440ce264af3f65e2c2407ae611461cd1.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2495,6 +2529,10 @@
           {
             "name": "Solar",
             "instagram": "allthewildeyes"
+          },
+          {
+            "name": "Nicolas Lutz",
+            "instagram": "nicolaslutz__"
           }
         ]
       },
@@ -2580,7 +2618,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/the-sound-garden-present-86bb.jpg",
+        "image": "https://images.ra.co/6020d7059a04bd87a1d1e4ef89daaa0f29bb96c7.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2639,7 +2677,7 @@
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "Oakland",
+        "area": "San Francisco",
         "venue": "Fox Theater",
         "address": "",
         "why": "A rare chance to see one of indie folk's biggest live acts in a historic 2,800-seat Oakland theater.",
@@ -2709,7 +2747,11 @@
           "party"
         ],
         "sources": [
-          "https://ra.co/events/2557159"
+          "https://ra.co/events/2557159",
+          {
+            "url": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2557159"
@@ -2721,7 +2763,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/rufus-du-sol-dj-set-dixo-2075.jpg",
+        "image": "https://images.ra.co/ba599dfedcaa2cc10a2c52417a64bfe4db562226.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2745,6 +2787,1053 @@
             "instagram": "riche"
           }
         ]
+      },
+      {
+        "id": "2026-12-28-music-death-guild-bf7a7f",
+        "eid": "death-guild-a553",
+        "track": "music",
+        "category": "",
+        "name": "Death Guild",
+        "day": "Mon",
+        "date": "2026-12-28",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "DNA Lounge (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.dnalounge.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-sade-selected-works-envelop-im-6b2cfe",
+        "eid": "sade-selected-works-enve-1bb6",
+        "track": "music",
+        "category": "",
+        "name": "Sade - Selected Works (Envelop immersive listening)",
+        "day": "Mon",
+        "date": "2026-12-28",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://themidwaysf.com/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-so-house-your-evening-so-far-80d9e7",
+        "eid": "so-house-your-evening-so-44c0",
+        "track": "music",
+        "category": "",
+        "name": "So House Your Evening So Far?",
+        "day": "Mon",
+        "date": "2026-12-28",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Valencia Room (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/e/so-house-your-evening-so-far-tickets-1158414903159",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-disco-taco-tuesday-at-underdog-889338",
+        "eid": "disco-taco-tuesday-at-un-3d9f",
+        "track": "music",
+        "category": "",
+        "name": "Disco Taco Tuesday at Underdogs",
+        "day": "Tue",
+        "date": "2026-12-29",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Underdogs Cantina (SoMa)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/2026/12/29/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underdogs%20Cantina%20%28SoMa%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Underdogs%20Cantina%20%28SoMa%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-house-not-house-huffy-cc684d",
+        "eid": "house-not-house-huffy-9943",
+        "track": "music",
+        "category": "",
+        "name": "House/Not House - Huffy",
+        "day": "Tue",
+        "date": "2026-12-29",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Makeout Room (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "http://www.makeoutroom.com/calendar.html",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Makeout%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Makeout%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-club-darc-fcukers-fundido-sfco-f74776",
+        "eid": "club-darc-fcukers-fundid-1767",
+        "track": "music",
+        "category": "",
+        "name": "Club Darc: Fcukers, Fundido, sfcowboy",
+        "day": "Wed",
+        "date": "2026-12-30",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Pier 48's Shed A",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2026/12/30"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Pier%2048%27s%20Shed%20A%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Pier%2048%27s%20Shed%20A%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-joey-quinones-85f100",
+        "eid": "joey-quinones-1b72",
+        "track": "music",
+        "category": "",
+        "name": "Joey Quiñones",
+        "day": "Wed",
+        "date": "2026-12-30",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$34.50-$55.00",
+        "tags": [],
+        "sources": [
+          "https://wl.seetickets.us/event/joey-quinones/714517?afflky=GreatAmericanMusicHall"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-2027-70-s-vs-80-s-new-years-ev-ee3b4c",
+        "eid": "2027-70-s-vs-80-s-new-ye-5baf",
+        "track": "music",
+        "category": "",
+        "name": "2027 70's vs 80's New Years Eve: The Best of the 80s on 2 Dance Floors",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Cat Club",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.sfcatclub.com/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cat%20Club%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Cat%20Club%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-amor-digital-c179f0",
+        "eid": "amor-digital-858c",
+        "track": "music",
+        "category": "",
+        "name": "Amor Digital",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Bar Part Time (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/p/DglK4SLBF7W/",
+            "hidden": true
+          },
+          "https://ra.co/events/2603631"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Part%20Time%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Bar%20Part%20Time%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ JUANNY",
+            "instagram": "dj_juanny"
+          },
+          {
+            "name": "Javi (US)"
+          },
+          {
+            "name": "tresX"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-boogie-nye-discoesq-on-the-roc-8b8180",
+        "eid": "boogie-nye-discoesq-on-t-855c",
+        "track": "music",
+        "category": "",
+        "name": "Boogie Nye - Discoesq, On The Rocks",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Phonobar (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/p/Dgigbe_EvvF/?img_index=1",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Phonobar%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Phonobar%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-carlos-souffront-day-thief-8c53ad",
+        "eid": "carlos-souffront-day-thi-1cf4",
+        "track": "music",
+        "category": "",
+        "name": "Carlos Souffront, Day Thief",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://edmtrain.com/san-francisco-ca",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=F8%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=F8%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-darna-new-year-s-eve-27-dj-ron-596561",
+        "eid": "darna-new-year-s-eve-27-ca4a",
+        "track": "music",
+        "category": "",
+        "name": "Darna New Year's Eve '27: DJ Rony, LeMuze",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Madarae SF",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/darna-new-years-eve-27-dj-rony-560396"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Madarae%20SF%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Madarae%20SF%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-disco-plastique-dj-2shy-shy-dj-436def",
+        "eid": "disco-plastique-dj-2shy-24ca",
+        "track": "music",
+        "category": "",
+        "name": "Disco-Plastique - DJ 2Shy-Shy + DJ Melt w/U",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Make-Out Room (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "http://www.makeoutroom.com/calendar.html",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Make-Out%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Make-Out%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-ew-year-s-eve-s4m23-oso-feo-e829e6",
+        "eid": "ew-year-s-eve-s4m23-oso-2ce9",
+        "track": "music",
+        "category": "",
+        "name": "Ew Year's Eve!: S4M23, Oso Feo",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Underground (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/oscars_new_handle/p/Dgs-2gfEi49EEADWZ6SLvYviacLutjRjca3n5U0/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Underground%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Underground%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-new-bohemia-nye-2027-at-the-mi-b2ee04",
+        "eid": "new-bohemia-nye-2027-at-8cc6",
+        "track": "music",
+        "category": "",
+        "name": "New Bohemia NYE 2027 at the Mint",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The SF Mint",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "109.00",
+        "tags": [],
+        "sources": [
+          "https://www.tixr.com/groups/midwaysf/events/new-bohemia-nye-2027-at-the-mint-218441",
+          "https://ra.co/events/2606695"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20SF%20Mint%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20SF%20Mint%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Casmalia",
+            "instagram": "casmaliamusic"
+          },
+          {
+            "name": "Syd Gris",
+            "instagram": "opelproductions"
+          },
+          {
+            "name": "Qbert",
+            "instagram": "djqbert"
+          },
+          {
+            "name": "AMPRS&ND",
+            "instagram": "amprsndmusic"
+          },
+          {
+            "name": "Emanate",
+            "instagram": "emanatesound"
+          },
+          {
+            "name": "Matony"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-new-year-s-castle-rave-17ce6e",
+        "eid": "new-year-s-castle-rave-712c",
+        "track": "music",
+        "category": "",
+        "name": "New Year's Castle Rave",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "TBA - San Francisco",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/f/102aba",
+          "https://ra.co/events/2603458"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/77f8f9aba61fc1c7644b8de37b18331141278698.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lineup not announced"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-peter-napoli-8f267b",
+        "eid": "peter-napoli-7676",
+        "track": "music",
+        "category": "",
+        "name": "Peter Napoli",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "San Francisco Eagle Bar",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/tours/peter-napoli-18504"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%20Eagle%20Bar%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco%20Eagle%20Bar%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-steal-the-show-baytvn-is-that-3d1af3",
+        "eid": "steal-the-show-baytvn-is-e435",
+        "track": "music",
+        "category": "",
+        "name": "Steal the Show, Baytvn, Is That Jerel - Countdown New Year's Eve",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Valencia Room (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/countdown-new-years-eve-2027-tickets-2004939328503"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-down-get-down-dfcda5",
+        "eid": "down-get-down-d100",
+        "track": "music",
+        "category": "",
+        "name": "Down Get Down!",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "F8 1192 Folsom (San Francisco)",
+        "address": "1192 Folsom Street, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free-$12.51",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2006011875520"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266484%2F752911090443%2F1%2Foriginal.20261206-001126?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fcf00aa4846886c39b7af07c63cc39ae",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-fuse-presents-une-nuit-a-paris-a04f83",
+        "eid": "fuse-presents-une-nuit-a-167c",
+        "track": "music",
+        "category": "",
+        "name": "FUSE Presents - Une Nuit A Paris: DJ S², MINAKO",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Paris 75",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/fuse-presents-une-nuit-a-paris-dj-s-559944",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Paris%2075%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Paris%2075%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-madeon-re-fresh-dj-set-a9bbbb",
+        "eid": "madeon-re-fresh-dj-set-53f9",
+        "track": "music",
+        "category": "",
+        "name": "Madeon (Re:Fresh DJ set)",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/2027/1/1",
+            "hidden": true
+          },
+          "https://edmtrain.com/san-francisco-ca/madeon-dj-dave-559975",
+          "https://www.tixr.com/groups/midwaysf/events/re-fresh-with-madeon-dj-set--218079"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-the-hangover-party-c1cb5b",
+        "eid": "the-hangover-party-bd7c",
+        "track": "music",
+        "category": "",
+        "name": "The Hangover Party",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "City Nights (San Francisco)",
+        "address": "715 Harrison Street, San Francisco, CA 94107",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$13.11-670.86",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/the-hangover-party-nye-weekend-tickets-2004857011290"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107",
+          "apple": "https://maps.apple.com/?q=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198010607%2F3002118097464%2F1%2Foriginal.20261115-102640?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.418&fp-y=0.473&s=3c476b42cc434f63a6d7db6a2c1a6a67",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-project-tomb-rave-briggs-candy-515c50",
+        "eid": "project-tomb-rave-briggs-24a9",
+        "track": "music",
+        "category": "",
+        "name": "Project Tomb Rave: Briggs, CandyCat, Mysteriouswolfgyal, Cuntmille, Zero",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "TBA (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/dyinginmytomb/p/DgjRH6tB-vp/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
+          "apple": "https://maps.apple.com/?q=San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-reset-2027-itsgmo-klush-afterp-87a915",
+        "eid": "reset-2027-itsgmo-klush-8dda",
+        "track": "music",
+        "category": "",
+        "name": "Reset 2027: ItsGmo, KLUSH, AfterPRTY, Sol8, Kasa Ma, Cozima",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Monarch (San Francisco)",
+        "address": "101 6th Street, San Francisco, CA 94103",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15-65",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103",
+          "apple": "https://maps.apple.com/?q=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196323584%2F2342731624493%2F1%2Foriginal.20261021-231659?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=71934e547684a54204d6486a9ba0cb7d",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ItsGmo",
+            "instagram": null
+          },
+          {
+            "name": "KLUSH",
+            "instagram": null
+          },
+          {
+            "name": "AfterPRTY",
+            "instagram": null
+          },
+          {
+            "name": "Sol8",
+            "instagram": null
+          },
+          {
+            "name": "Kasa Ma",
+            "instagram": null
+          },
+          {
+            "name": "Cozima",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-classical-sundays-cdfd81",
+        "eid": "classical-sundays-565c",
+        "track": "music",
+        "category": "",
+        "name": "Classical Sundays",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Safeway Holiday Ice Rink in Union Square",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/3"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Safeway%20Holiday%20Ice%20Rink%20in%20Union%20Square%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Safeway%20Holiday%20Ice%20Rink%20in%20Union%20Square%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-nora-en-pure-418316",
+        "eid": "nora-en-pure-2f0a",
+        "track": "music",
+        "category": "",
+        "name": "Nora En Pure",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Midway",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://edmtrain.com/tours/nora-en-pure-2853",
+            "hidden": true
+          },
+          "https://www.tixr.com/groups/midwaysf/events/nora-en-pure-217285",
+          "https://tixr.com/e/217285"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -2759,7 +3848,7 @@
         "time": "17:00",
         "start": "17:00",
         "end": "18:30",
-        "area": "Lake Merced",
+        "area": "San Francisco",
         "venue": "Lake Merced Trail",
         "address": "700 John Muir Drive, San Francisco, CA",
         "why": "A relaxed, social weekly route that finishes at a coastal observation deck popular with regular walkers.",
@@ -2801,7 +3890,7 @@
         "time": "18:30",
         "start": "18:30",
         "end": "20:30",
-        "area": "Mission",
+        "area": "San Francisco",
         "venue": "Mission Recreation Center",
         "address": "2450 Harrison St, San Francisco, CA",
         "why": "Drop-in, community-oriented sessions that welcome players of all skill levels.",
@@ -2842,7 +3931,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Mission Bay",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "Proceeds support scholarship and professional development programs for the Filipino community.",
@@ -2883,7 +3972,7 @@
         "time": "18:00",
         "start": "18:00",
         "end": "20:00",
-        "area": "Bayview",
+        "area": "San Francisco",
         "venue": "Martin Luther King Pool",
         "address": "5701 3rd St (At Carroll Ave, near Candlestick Park), San Francisco, CA",
         "why": "A one-of-a-kind way to spend a winter evening: learn a game played on the pool floor, with coaches teaching you and no experience needed.",
@@ -2947,7 +4036,11 @@
         ],
         "sources": [
           "https://dothebay.com/events/2027/1/1/polar-bear-skate-at-the-safeway-holiday-ice-rink-in-union-square-tickets",
-          "https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/"
+          "https://sf.funcheap.com/san-franciscostyle-polar-bear-ice-skate-union-square/",
+          {
+            "url": "https://dothebay.com/events/2027/1/1",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2988,7 +4081,11 @@
           "free"
         ],
         "sources": [
-          "https://sf.funcheap.com/san-francisco-bike-party-first-fridays-162/"
+          "https://sf.funcheap.com/san-francisco-bike-party-first-fridays-162/",
+          {
+            "url": "https://sf.funcheap.com/2027/01/01/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3015,7 +4112,7 @@
         "time": "17:30",
         "start": "17:30",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
         "why": "Live mariachi and salsa performances are integrated into the game's entertainment.",
@@ -3057,7 +4154,7 @@
         "time": "10:30",
         "start": "10:30",
         "end": "14:00",
-        "area": "Outer Sunset",
+        "area": "San Francisco",
         "venue": "1000 Great Hwy",
         "address": "1000 Great Hwy, San Francisco, CA",
         "why": "Start 2027 outdoors with a free, dog-friendly coastal walk led by Urban and Bay Hikers.",
@@ -3161,7 +4258,10 @@
           "community"
         ],
         "sources": [
-          "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/"
+          {
+            "url": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3188,7 +4288,7 @@
         "time": "10:00",
         "start": "10:00",
         "end": "12:00",
-        "area": "Panhandle",
+        "area": "San Francisco",
         "venue": "Panhandle",
         "address": "San Francisco, CA",
         "why": "Pace-first format that welcomes walkers and beginners—no speed pressure.",
@@ -3216,6 +4316,439 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-rise-run-w-morgan-acb854",
+        "eid": "rise-run-w-morgan-bec9",
+        "track": "sports",
+        "category": "",
+        "name": "RISE + RUN W/ MORGAN",
+        "day": "Wed",
+        "date": "2026-12-30",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "WeWork Office Space & Coworking",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Rise By We San Francisco Running Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-fitness-meetup-group/events/317775917/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=WeWork%20Office%20Space%20%26%20Coworking%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=WeWork%20Office%20Space%20%26%20Coworking%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-brazen-new-year-s-eve-half-mar-e8a24a",
+        "eid": "brazen-new-year-s-eve-ha-8845",
+        "track": "sports",
+        "category": "",
+        "name": "Brazen New Year's Eve Half Marathon / 10K / 5K",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Castro Valley",
+        "venue": "Castro Valley",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runguides.com/event/2914/brazen-new-years-eve-half-marathon-10k-5k"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Castro%20Valley%2C%20Castro%20Valley",
+          "apple": "https://maps.apple.com/?q=Castro%20Valley%2C%20Castro%20Valley"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-san-francisco-thursday-pickup-439764",
+        "eid": "san-francisco-thursday-p-1a23",
+        "track": "sports",
+        "category": "",
+        "name": "San Francisco - Thursday Pickup Spikeball",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Raymond Kimbell Playground Park",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Bay Area Spikeball",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/bay-area-roundnet/events/317797361/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Raymond%20Kimbell%20Playground%20Park%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Raymond%20Kimbell%20Playground%20Park%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-brazen-new-year-s-day-half-mar-1ea319",
+        "eid": "brazen-new-year-s-day-ha-0a33",
+        "track": "sports",
+        "category": "",
+        "name": "Brazen New Year's Day Half Marathon, 10k/5k",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Castro Valley",
+        "venue": "Castro Valley",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runguides.com/event/30662/brazen-new-years-day-half-marathon-10k-5k"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Castro%20Valley%2C%20Castro%20Valley",
+          "apple": "https://maps.apple.com/?q=Castro%20Valley%2C%20Castro%20Valley"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-founders-running-club-easy-5-1-0d338c",
+        "eid": "founders-running-club-ea-5816",
+        "track": "sports",
+        "category": "",
+        "name": "Founders Running Club :: Easy 5-10km Run + Talks",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "09:30",
+        "start": "09:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Walt Disney Family Museum",
+        "address": "104 Montgomery St, San Francisco, CA 94129, USA, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Founders Running Club :: San Francisco",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/founders-running-club/events/317785289/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=104%20Montgomery%20St%2C%20San%20Francisco%2C%20CA%2094129%2C%20USA%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=104%20Montgomery%20St%2C%20San%20Francisco%2C%20CA%2094129%2C%20USA%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/d/b/9/b/highres_537416219.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-kiwanis-resolution-run-f18d6b",
+        "eid": "kiwanis-resolution-run-7274",
+        "track": "sports",
+        "category": "",
+        "name": "Kiwanis Resolution Run",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Mountain View",
+        "venue": "Mountain View",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runguides.com/event/18454/kiwanis-resolution-run"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mountain%20View%2C%20Mountain%20View",
+          "apple": "https://maps.apple.com/?q=Mountain%20View%2C%20Mountain%20View"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-saturday-morning-co-ed-soccer-54bb30",
+        "eid": "saturday-morning-co-ed-s-2ad7",
+        "track": "sports",
+        "category": "",
+        "name": "Saturday Morning Co-Ed Soccer in the Park",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "08:45",
+        "start": "08:45",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Golden Gate Park Polo Field",
+        "address": "John F Kennedy Drive, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "San Francisco Outdoor Co-Ed Pick-Up Soccer Meetup Group",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-outdoor-soccer-meetup-group/events/317811956/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=John%20F%20Kennedy%20Drive%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=John%20F%20Kennedy%20Drive%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/4/8/0/1/highres_505878433.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-squash-in-the-mission-saturday-f6977f",
+        "eid": "squash-in-the-mission-sa-7239",
+        "track": "sports",
+        "category": "",
+        "name": "Squash in the Mission (Saturday)",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Mission Recreation Center",
+        "address": "2450 Harrison St, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "San Francisco Squash",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-racquet-sports/events/317812126/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2450%20Harrison%20St%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=2450%20Harrison%20St%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/9/d/c/7/highres_464680391.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-the-staircases-of-noe-valley-f29ae9",
+        "eid": "the-staircases-of-noe-va-577f",
+        "track": "sports",
+        "category": "",
+        "name": "The Staircases of Noe Valley",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "13:30",
+        "start": "13:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "St Paul's Catholic Church",
+        "address": "221 Valley Street, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Roaming Zen",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/roaming-zen/events/317818972/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=221%20Valley%20Street%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=221%20Valley%20Street%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/6/a/7/2/highres_521907250.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-volleyball-training-and-playin-3b8a84",
+        "eid": "volleyball-training-and-e5b3",
+        "track": "sports",
+        "category": "",
+        "name": "Volleyball. Training and Playing.",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Ocean Beach",
+        "address": "1000 Great Hwy, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Ocean Beach Volleyball Training and Playing. San Francisco",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317812009/",
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317812032/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/9/0/5/a/highres_499116954.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-golden-gate-park-sunday-roller-b6020d",
+        "eid": "golden-gate-park-sunday-7c5f",
+        "track": "sports",
+        "category": "",
+        "name": "Golden Gate Park Sunday Roller Disco Party",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "13:00",
+        "start": "13:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Golden Gate Park",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-311/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Park%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Golden%20Gate%20Park%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-lindy-in-the-park-swing-dance-ee089b",
+        "eid": "lindy-in-the-park-swing-d18b",
+        "track": "sports",
+        "category": "",
+        "name": "\"Lindy in the Park\" Swing Dance Party",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Golden Gate Park",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Park%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Golden%20Gate%20Park%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
