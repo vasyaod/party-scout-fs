@@ -2005,7 +2005,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15 limited advance, $20 after (GA); seated $20-$35",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/10/clue-movie-screening-dance-party-tickets"
@@ -2022,7 +2022,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "MC Kingfish",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-dimensions-274558",
@@ -2035,13 +2041,13 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Make-Out Room",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -2057,10 +2063,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/dimensions-14a1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2074,7 +2080,7 @@
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
         "why": "",
@@ -2100,7 +2106,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2673,7 +2679,7 @@
         "time": "14:00",
         "start": "14:00",
         "end": null,
-        "area": "SF",
+        "area": "Berkeley",
         "venue": "The Freight",
         "address": "",
         "why": "",
@@ -2684,7 +2690,9 @@
         "sources": [
           "https://dothebay.com/events/2027/1/10/cris-williamson-greatest-hits-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://secure.thefreight.org/16408/16410-cris-williamson-270110"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -3128,14 +3136,14 @@
         "date": "2027-01-10",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "17:00",
+        "area": "SF",
         "venue": "Golden Gate Park, San Francisco",
-        "address": "",
+        "address": "6th Ave. and Kennedy Drive, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-312/"
@@ -3148,40 +3156,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/golden-gate-park-sunday-9364.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-sports-hot-chocolate-run-san-francisc-fd4592",
         "eid": "hot-chocolate-run-san-fr-88d2",
         "track": "sports",
-        "category": "",
+        "category": "Run",
         "name": "Hot Chocolate Run - San Francisco",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "",
-        "start": null,
+        "time": "7:20 AM",
+        "start": "07:20",
         "end": null,
-        "area": "",
+        "area": "Golden Gate Park",
         "venue": "San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "Music Concourse, Golden Gate Park, San Francisco, CA",
+        "why": "A big, festive Sunday-morning run where every finisher gets a mug of hot chocolate and dippable treats at the party.",
+        "summary": "Chocolate-themed 5K, 10K and 15K through Golden Gate Park, ending with a post-race party of hot chocolate and fondue.",
+        "promoter": "Ventures Endurance",
+        "price": "$49–$69",
+        "tags": [
+          "running",
+          "5k",
+          "10k",
+          "15k",
+          "chocolate",
+          "golden-gate-park"
+        ],
         "sources": [
           "https://www.runguides.com/event/1772/hot-chocolate-run-san-francisc",
           "https://www.runguides.com/event/1772/hot-chocolate-run-san-francisco",
           {
             "url": "https://www.runningintheusa.com/race/list/san%20francisco-ca/january",
             "hidden": true
-          }
+          },
+          "https://www.race-calendar.com/?p=148872"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://hotchocolate15k.com/city/san-francisco/"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco"
@@ -3192,7 +3210,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3383,28 +3401,36 @@
         "id": "2027-01-04-sports-lake-merced-4-5m-e5e72b",
         "eid": "lake-merced-4-5m-400e",
         "track": "sports",
-        "category": "",
+        "category": "Running",
         "name": "Lake Merced 4.5M",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "",
-        "start": null,
+        "time": "9:00 AM",
+        "start": "09:00",
         "end": null,
-        "area": "",
+        "area": "Lake Merced",
         "venue": "Lake Merced, San Francisco",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "Sunset Blvd. parking lot, Lake Merced, San Francisco",
+        "why": "A flat, friendly Sunday-morning run with ribbons for every finisher and a $10 entry.",
+        "summary": "A Dolphin South End Runners club race: one clockwise loop of the paved path around Lake Merced, about 4.5 miles, starting and finishing at the Sunset Blvd. lot. Walkers welcome (15 min/mile limit).",
+        "promoter": "Dolphin South End Runners",
+        "price": "$10 adults, $3 teens 13-17, free under 13",
+        "tags": [
+          "running",
+          "race",
+          "outdoors",
+          "family-friendly"
+        ],
         "sources": [
           {
             "url": "https://www.runningintheusa.com/race/list/san%20francisco-ca/january",
             "hidden": true
-          }
+          },
+          "https://www.active.com/san-francisco-ca/running/distance-running-races/lake-merced-4-5m-2027"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.active.com/san-francisco-ca/running/distance-running-races/lake-merced-4-5m-2027"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Lake%20Merced%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Lake%20Merced%2C%20San%20Francisco"
@@ -3415,7 +3441,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
