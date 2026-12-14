@@ -3572,7 +3572,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "San Francisco Eagle Bar",
         "address": "",
         "why": "",
@@ -3607,19 +3607,24 @@
         "date": "2026-12-31",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "The Valencia Room (San Francisco)",
-        "address": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/countdown-new-years-eve-2027-tickets-2004939328503"
+          "https://www.eventbrite.com/e/countdown-new-years-eve-2027-tickets-2004939328503",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/oakland-nye-2024-2025/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/countdown-new-years-eve-2027-tickets-2004939328503",
+          "https://ra.co/events/2600972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
@@ -3627,11 +3632,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/steal-the-show-baytvn-is-e435.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-down-get-down-dfcda5",
@@ -3643,7 +3654,7 @@
         "date": "2027-01-01",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "F8 1192 Folsom (San Francisco)",
         "address": "1192 Folsom Street, San Francisco, CA 94103",
@@ -3655,7 +3666,9 @@
         "sources": [
           "https://www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2006011875520"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2006011875520"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1192%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103"
@@ -3666,7 +3679,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199266484%2F752911090443%2F1%2Foriginal.20261206-001126?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fcf00aa4846886c39b7af07c63cc39ae",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3680,7 +3693,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "North Beach",
         "venue": "Paris 75",
         "address": "",
         "why": "",
@@ -3705,8 +3718,18 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ S²",
+            "instagram": null
+          },
+          {
+            "name": "MINAKO",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-madeon-re-fresh-dj-set-a9bbbb",
@@ -3735,7 +3758,9 @@
           "https://edmtrain.com/san-francisco-ca/madeon-dj-dave-559975",
           "https://www.tixr.com/groups/midwaysf/events/re-fresh-with-madeon-dj-set--218079"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/midwaysf/events/re-fresh-with-madeon-dj-set--218079"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
@@ -3746,7 +3771,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4528,14 +4553,14 @@
         "date": "2026-12-31",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
+        "end": "22:15",
         "area": "San Francisco",
         "venue": "Raymond Kimbell Playground Park",
-        "address": "",
+        "address": "1901 Geary Blvd, San Francisco, CA 94115, USA, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Bay Area Spikeball",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/bay-area-roundnet/events/317797361/"
@@ -4548,10 +4573,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/san-francisco-thursday-p-1a23.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4562,19 +4587,25 @@
         "name": "Brazen New Year's Day Half Marathon, 10k/5k",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "",
-        "start": null,
+        "time": "8:30 AM",
+        "start": "08:30",
         "end": null,
         "area": "Castro Valley",
-        "venue": "Castro Valley",
+        "venue": "Lake Chabot, Castro Valley",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A hangover-free way to start 2027 on the East Bay trails, with a finish-line crowd and a medal.",
+        "summary": "Brazen Racing's New Year's Day trail races at Lake Chabot: half marathon, 10k and 5k, with a hiker option. Run it with the New Year's Eve race for the Mega Medal.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$66–$109",
+        "tags": [
+          "running",
+          "trail",
+          "new-years-day",
+          "outdoors"
+        ],
         "sources": [
-          "https://www.runguides.com/event/30662/brazen-new-years-day-half-marathon-10k-5k"
+          "https://www.runguides.com/event/30662/brazen-new-years-day-half-marathon-10k-5k",
+          "https://findarace.com/us/events/brazen-new-years-day-2027"
         ],
         "tickets": [],
         "maps": {
@@ -4584,10 +4615,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/brazen-new-year-s-day-ha-0a33.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
