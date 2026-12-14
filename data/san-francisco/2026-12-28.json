@@ -2798,18 +2798,27 @@
         "date": "2026-12-28",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "San Francisco",
+        "end": "02:30",
+        "area": "SoMa",
         "venue": "DNA Lounge (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A cheap, dependable Monday-night dance floor for goth and industrial fans, with a lower cover if you arrive before 10:30.",
+        "summary": "Death Guild is DNA Lounge's long-running Monday goth, industrial and darkwave club night, with the dance floor open from 9:30 pm until 2:30 am.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$5 b4 1030/$8",
+        "tags": [
+          "goth",
+          "industrial",
+          "darkwave",
+          "club night"
+        ],
         "sources": [
           {
             "url": "https://www.dnalounge.com",
+            "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
             "hidden": true
           }
         ],
@@ -2824,7 +2833,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2838,7 +2847,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "The Midway",
         "address": "",
         "why": "",
@@ -2863,7 +2872,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2879,11 +2888,11 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Valencia Room (San Francisco)",
-        "address": "",
+        "address": "647 Valencia Street, SAN FRANCISCO, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -2891,7 +2900,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/so-house-your-evening-so-far-tickets-1158414903159"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Valencia%20Room%20%28San%20Francisco%29%2C%20San%20Francisco"
@@ -2899,10 +2910,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/so-house-your-evening-so-44c0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2915,17 +2926,18 @@
         "date": "2026-12-29",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
+        "end": "22:00",
         "area": "San Francisco",
         "venue": "Underdogs Cantina (SoMa)",
-        "address": "",
+        "address": "128 King St., San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://sf.funcheap.com/2026/12/29/"
+          "https://sf.funcheap.com/2026/12/29/",
+          "https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-129/"
         ],
         "tickets": [],
         "maps": {
@@ -2935,10 +2947,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/disco-taco-tuesday-at-un-3d9f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2951,14 +2963,14 @@
         "date": "2026-12-29",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Makeout Room (San Francisco)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -2977,7 +2989,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2991,18 +3003,21 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "Pier 48's Shed A",
-        "address": "",
+        "address": "Pier 48, Shed A, San Francisco, CA 94158",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
         "tags": [],
         "sources": [
-          "https://dothebay.com/events/2026/12/30"
+          "https://dothebay.com/events/2026/12/30",
+          "https://ra.co/events/2586604"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2586604"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Pier%2048%27s%20Shed%20A%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Pier%2048%27s%20Shed%20A%2C%20San%20Francisco"
@@ -3010,11 +3025,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/club-darc-fcukers-fundid-1767.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Justice",
+            "instagram": "etjusticepourtous"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-joey-quinones-85f100",
