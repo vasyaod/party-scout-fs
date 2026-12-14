@@ -3784,7 +3784,7 @@
         "date": "2027-01-02",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "City Nights (San Francisco)",
         "address": "715 Harrison Street, San Francisco, CA 94107",
@@ -3796,7 +3796,9 @@
         "sources": [
           "https://www.eventbrite.com/e/the-hangover-party-nye-weekend-tickets-2004857011290"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/the-hangover-party-nye-weekend-tickets-2004857011290"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107",
           "apple": "https://maps.apple.com/?q=715%20Harrison%20Street%2C%20San%20Francisco%2C%20CA%2094107"
@@ -3807,7 +3809,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198010607%2F3002118097464%2F1%2Foriginal.20261115-102640?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.418&fp-y=0.473&s=3c476b42cc434f63a6d7db6a2c1a6a67",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3820,15 +3822,21 @@
         "date": "2027-01-02",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "San Francisco",
+        "end": "04:00",
+        "area": "SF",
         "venue": "TBA (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare all-night run of hardcore, juke and footwork from the Tomb crew, for people who want their club night fast, weird and loud.",
+        "summary": "Project Tomb Rave brings a hardcore, juke, footwork and hyperpop bill to San Francisco on Jan 2, with Briggs, CandyCat, Mysteriouswolfgyal, Cuntmille and Zero. 18+, 10pm to 4am, venue still to be announced.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$25",
+        "tags": [
+          "hardcore",
+          "juke",
+          "footwork",
+          "hyperpop",
+          "18+"
+        ],
         "sources": [
           "https://www.instagram.com/dyinginmytomb/p/DgjRH6tB-vp/"
         ],
@@ -3843,8 +3851,30 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Briggs",
+            "instagram": null
+          },
+          {
+            "name": "CandyCat",
+            "instagram": null
+          },
+          {
+            "name": "Mysteriouswolfgyal",
+            "instagram": null
+          },
+          {
+            "name": "Cuntmille",
+            "instagram": null
+          },
+          {
+            "name": "Zero",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-reset-2027-itsgmo-klush-afterp-87a915",
@@ -3856,7 +3886,7 @@
         "date": "2027-01-02",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Monarch (San Francisco)",
         "address": "101 6th Street, San Francisco, CA 94103",
@@ -3866,9 +3896,13 @@
         "price": "$15-65",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198"
+          "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198",
+          "https://ra.co/events/2567196"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198",
+          "https://ra.co/events/2567196"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103"
@@ -3879,7 +3913,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196323584%2F2342731624493%2F1%2Foriginal.20261021-231659?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=71934e547684a54204d6486a9ba0cb7d",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3904,6 +3938,10 @@
           },
           {
             "name": "Cozima",
+            "instagram": null
+          },
+          {
+            "name": "Cozima B2B Kasama",
             "instagram": null
           }
         ]
@@ -4631,7 +4669,7 @@
         "date": "2027-01-02",
         "time": "09:30",
         "start": "09:30",
-        "end": null,
+        "end": "11:30",
         "area": "San Francisco",
         "venue": "Walt Disney Family Museum",
         "address": "104 Montgomery St, San Francisco, CA 94129, USA, San Francisco, CA",
@@ -4654,32 +4692,42 @@
         "image": "https://secure.meetupstatic.com/photos/event/d/b/9/b/highres_537416219.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-kiwanis-resolution-run-f18d6b",
         "eid": "kiwanis-resolution-run-7274",
         "track": "sports",
-        "category": "",
+        "category": "Running",
         "name": "Kiwanis Resolution Run",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
+        "time": "10:00 AM",
+        "start": "10:00",
         "end": null,
         "area": "Mountain View",
-        "venue": "Mountain View",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/18454/kiwanis-resolution-run"
+        "venue": "Mountain View Shoreline Park",
+        "address": "2955 N Shoreline Blvd, Mountain View, CA 94043",
+        "why": "A fresh-air way to start the year: flat, scenic bayside trails, all paces welcome, and a kids' run for the whole family.",
+        "summary": "New Year's Day-after 5K, 10K and kids' 1K run/walk through Shoreline Park and the Baylands trails in Mountain View. Free parking; finishers get a race T-shirt.",
+        "promoter": "West San Jose Kiwanis",
+        "price": "$15–$55",
+        "tags": [
+          "running",
+          "5k",
+          "10k",
+          "family",
+          "outdoors",
+          "new-year"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/18454/kiwanis-resolution-run",
+          "https://runsignup.com/Race/CA/MountainView/KiwanisResolutionRun"
+        ],
+        "tickets": [
+          "https://runsignup.com/Race/CA/MountainView/KiwanisResolutionRun"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Mountain%20View%2C%20Mountain%20View",
           "apple": "https://maps.apple.com/?q=Mountain%20View%2C%20Mountain%20View"
@@ -4687,10 +4735,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/kiwanis-resolution-run-7274.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4703,7 +4751,7 @@
         "date": "2027-01-02",
         "time": "08:45",
         "start": "08:45",
-        "end": null,
+        "end": "10:45",
         "area": "San Francisco",
         "venue": "Golden Gate Park Polo Field",
         "address": "John F Kennedy Drive, San Francisco, CA",
@@ -4726,7 +4774,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/4/8/0/1/highres_505878433.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4739,7 +4787,7 @@
         "date": "2027-01-02",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
+        "end": "11:00",
         "area": "San Francisco",
         "venue": "Mission Recreation Center",
         "address": "2450 Harrison St, San Francisco, CA",
@@ -4762,7 +4810,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/9/d/c/7/highres_464680391.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4775,7 +4823,7 @@
         "date": "2027-01-02",
         "time": "13:30",
         "start": "13:30",
-        "end": null,
+        "end": "16:30",
         "area": "San Francisco",
         "venue": "St Paul's Catholic Church",
         "address": "221 Valley Street, San Francisco, CA",
@@ -4798,7 +4846,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/6/a/7/2/highres_521907250.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

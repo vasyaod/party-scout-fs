@@ -4119,13 +4119,20 @@
         "area": "Los Angeles",
         "venue": "Lombardi House (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "why": "A decade-anniversary party from a long-running LA house promoter, on a Sunday night to start the year.",
+        "summary": "Stranger Than marks 10 years of its Strange party with a house night at Lombardi House in Los Angeles. Doors at 9pm, 21+.",
+        "promoter": "Stranger Than",
         "price": "",
-        "tags": [],
+        "tags": [
+          "house",
+          "21+"
+        ],
         "sources": [
-          "https://www.instagram.com/p/DgQs4_czD1m/"
+          "https://www.instagram.com/p/DgQs4_czD1m/",
+          {
+            "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -4138,7 +4145,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -5037,13 +5044,18 @@
         "start": null,
         "end": null,
         "area": "Long Beach",
-        "venue": "Long Beach",
+        "venue": "Alamitos Beach",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A friendly, low-key way to start the year on the coast with a few hundred runners of every pace and distance.",
+        "summary": "High Tide Runs kicks off 2027 with a coffee-themed beachside race in Long Beach: 5K, 10K, 10-miler and half marathon on the Alamitos Beach course.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "running",
+          "race",
+          "long-beach",
+          "new-year"
+        ],
         "sources": [
           "https://www.runguides.com/event/30333/the-coffee-cruise-5k-10k-10-miler-half-marathon"
         ],
@@ -5055,10 +5067,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/the-coffee-cruise-5k-10k-e205.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5071,7 +5083,7 @@
         "date": "2027-01-03",
         "time": "14:00",
         "start": "14:00",
-        "end": null,
+        "end": "18:00",
         "area": "Los Angeles",
         "venue": "Elisian Park Helipad",
         "address": "Park Rd., Los Angeles, CA",
@@ -5094,7 +5106,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/4/3/5/9/highres_526217241.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5105,21 +5117,30 @@
         "name": "Ring in the New Year 5k 10k 15k Half Marathon",
         "day": "Sun",
         "date": "2027-01-03",
-        "time": "",
-        "start": null,
+        "time": "8:00 AM",
+        "start": "08:00",
         "end": null,
         "area": "Simi Valley",
         "venue": "Simi Valley",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/36006/ring-in-the-new-year-5k-10k-15k-half-marathon"
+        "why": "A relaxed, walker-friendly way to start 2027 outdoors with a medal at the end, and race-day sign-up is open.",
+        "summary": "A New Year's Day-weekend 5K, 10K, 15K and half marathon on a loop path at Rancho Simi Park, with finisher medals, goodie bags and free race photos.",
+        "promoter": "A Better World Running",
+        "price": "$35-$50",
+        "tags": [
+          "running",
+          "5k",
+          "half-marathon",
+          "outdoors",
+          "family-friendly"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/36006/ring-in-the-new-year-5k-10k-15k-half-marathon",
+          "https://www.abetterworldrunning.com/ringinthenewyear"
+        ],
+        "tickets": [
+          "https://www.abetterworldrunning.com/ringinthenewyear"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Simi%20Valley%2C%20Simi%20Valley",
           "apple": "https://maps.apple.com/?q=Simi%20Valley%2C%20Simi%20Valley"
@@ -5127,10 +5148,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/ring-in-the-new-year-5k-2606.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
