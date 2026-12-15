@@ -53,6 +53,17 @@ def day_before(window):
     return (start - datetime.timedelta(days=1)).isoformat()
 
 
+def week_after(week_start):
+    """The Monday after `week_start` — a week the generator has not written yet.
+
+    The index is newest-first, so this is past every week on disk. A fixed date
+    here stops being "extra" the day the generator reaches it: 2026-12-28 did on
+    2026-12-14 and `index-extra-week` went red on every run.
+    """
+    start = datetime.date.fromisoformat(week_start)
+    return (start + datetime.timedelta(days=7)).isoformat()
+
+
 # (expected check code, mutation) — the mutation gets the scratch repo root.
 def _week(fn):
     def apply(root):
@@ -172,7 +183,7 @@ CASES = [
     ("event-duplicate-id", _week(lambda w: w["tracks"]["music"].append(dict(first_event(w), eid="dup-1")))),
     ("event-duplicate-eid", _week(lambda w: w["tracks"]["music"].append(dict(first_event(w), id="dup-1")))),
     ("index-count-mismatch", _index(lambda d: d["weeks"][0]["counts"].__setitem__("music", 999))),
-    ("index-extra-week", _index(lambda d: d["weeks"].insert(0, dict(d["weeks"][0], week_start="2026-12-28")))),
+    ("index-extra-week", _index(lambda d: d["weeks"].insert(0, dict(d["weeks"][0], week_start=week_after(d["weeks"][0]["week_start"]))))),
     ("index-missing-week", _index(lambda d: d["weeks"].pop(0))),
     ("index-order", _index(lambda d: d["weeks"].reverse())),
     ("index-title-mismatch", _index(lambda d: d["weeks"][0].__setitem__("title", "Some other week"))),
