@@ -471,15 +471,15 @@
     {
       "id": "the-wiltern",
       "name": "The Wiltern",
-      "url": "https://www.wiltern.com/shows",
+      "url": "https://www.livenation.com/venue/KovZpZAEAl6A/the-wiltern-events",
       "city": "los-angeles",
       "kind": "venue",
       "use": ["listing", "price"],
       "track": ["music"],
-      "fetch": ["common"],
+      "fetch": ["HTTP"],
       "status": "active",
-      "aliases": ["wiltern.com"],
-      "notes": "3790 Wilshire Blvd (Koreatown), Live Nation theatre (~1,850). /shows is the upcoming calendar — NOT /events, which is a placeholder stub. JS-rendered with no server HTML at all, so render via `common`. Links out to Ticketmaster for price."
+      "aliases": ["wiltern.com", "livenation.com/venue/KovZpZAEAl6A"],
+      "notes": "3790 Wilshire Blvd (Koreatown), Live Nation theatre (~1,850). wiltern.com (its /shows calendar) is Vercel-walled since 2026-11-30: HTTP 429 `Vercel Security Checkpoint` to plain fetches and \"Failed to verify your browser — Code 11\" in RBS. The Live Nation venue page lists the same calendar in plain server-rendered HTML (schema.org Event blocks), so read that over HTTP. Links out to Ticketmaster for price."
     },
     {
       "id": "hollywood-bowl",
