@@ -1632,21 +1632,28 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Two genre-blurring Chicago-to-LA heavyweights, jazz-meets-hip-hop, in an intimate club room.",
+        "summary": "Pianist Robert Glasper joins rapper Common for a Sunday night at Blue Note Los Angeles, with early (7:00 PM) and late (9:30 PM) shows. Full bar and dinner menu; bar area is 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20 minimum per person",
+        "tags": [
+          "jazz",
+          "hip-hop",
+          "live-music",
+          "blue-note"
+        ],
         "sources": [
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-common/",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/robert-glasper-with-common-blue-note-los-angeles-tickets/15108013?pl=bluenotela"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
@@ -1654,11 +1661,22 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/robert-glasper-with-comm-4335.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Robert Glasper",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Common",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
