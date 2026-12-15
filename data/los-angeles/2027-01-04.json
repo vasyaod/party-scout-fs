@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "tracks": {
     "music": [
       {
@@ -32,7 +32,14 @@
           "house",
           "ticketed"
         ],
-        "sources": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/sasha-and-john-digweed-538803",
+          {
+            "url": "https://dice.fm/event/oe95rm-sasha-john-digweed-8th-jan-reframe-studios-indoors-los-angeles-tickets",
+            "hidden": true
+          },
+          "https://edmtrain.com/tours/sasha-and-john-digweed-87754"
+        ],
         "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Reframe%20Studios%20Indoors%20%28Los%20Angeles%29%2C%20Los%20Angeles",
@@ -59,16 +66,23 @@
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
-        "venue": "Hollywood Palladium",
-        "address": "",
+        "venue": "Hollywood Palladium (Los Angeles)",
+        "address": "6215 Sunset Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
-        "price": "$41–$92",
+        "promoter": "SoCal Music Collective",
+        "price": "$41-92",
         "tags": [],
         "sources": [
           {
             "url": "https://19hz.info/eventlisting_LosAngeles.php",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/cid-538629",
+          "https://www.meetup.com/los-angeles-underground-music-collective/events/317306126/",
+          "https://www.ticketmaster.com/event/0900653032FDAFBF",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca",
             "hidden": true
           }
         ],
@@ -80,7 +94,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/d/f/6/4/highres_536997188.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -115,7 +129,8 @@
             "url": "https://dice.fm/event/nvxqq3-deadmau5-birthday-celebration-9th-jan-reframe-studios-indoors-los-angeles-tickets",
             "hidden": true
           },
-          "https://edmtrain.com/tours/deadmau5-203"
+          "https://edmtrain.com/tours/deadmau5-203",
+          "https://edmtrain.com/los-angeles-ca/deadmau5-538818"
         ],
         "tickets": [
           "https://dice.fm/event/nvxqq3-deadmau5-birthday-celebration-9th-jan-reframe-studios-indoors-los-angeles-tickets"
@@ -300,7 +315,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/intro-to-djing-with-mile-1edd.jpg",
+        "image": "https://images.ra.co/b7f0974a112b2cc8c68a9102ec7ccc6d8c376710.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -531,15 +546,22 @@
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
-        "venue": "Kiss Kiss Bang Bang",
+        "venue": "Kiss Kiss Bang Bang (Los Angeles)",
         "address": "3531 Wilshire Boulevard, Los Angeles, CA 90010",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free-$1282.33",
+        "price": "Free w/rsvp",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949"
+          {
+            "url": "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/muzique-fridays-557019",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/muzique-fridays-kiss-kiss-bang-bang-w-special-guest-djs-tickets-2005627869949"
@@ -760,7 +782,8 @@
         "price": "$24.93",
         "tags": [],
         "sources": [
-          "https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets"
+          "https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets",
+          "https://edmtrain.com/los-angeles-ca/worakls-554556"
         ],
         "tickets": [
           "https://dice.fm/event/ekgeb6-worakls-8th-jan-sound-nightclub-los-angeles-tickets"
@@ -796,15 +819,20 @@
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
-        "venue": "The Spotlight",
+        "venue": "The Spotlight (Los Angeles)",
         "address": "1601 North Cahuenga Boulevard, Los Angeles, California 90028",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$30.60",
+        "price": "$31",
         "tags": [],
         "sources": [
-          "https://dice.fm/event/5woqm8-andruss-9th-jan-the-spotlight-los-angeles-tickets"
+          {
+            "url": "https://dice.fm/event/5woqm8-andruss-9th-jan-the-spotlight-los-angeles-tickets",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/andruss-554585",
+          "https://edmtrain.com/tours/andruss-68202"
         ],
         "tickets": [
           "https://dice.fm/event/5woqm8-andruss-9th-jan-the-spotlight-los-angeles-tickets"
@@ -1327,6 +1355,242 @@
             "name": "8pm - Midnight"
           }
         ]
+      },
+      {
+        "id": "2027-01-04-music-robert-glasper-with-marsha-amb-c96e06",
+        "eid": "robert-glasper-with-mars-434c",
+        "track": "music",
+        "category": "",
+        "name": "Robert Glasper with Marsha Ambrosius",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-robert-glasper-with-marsha-amb-663b0e",
+        "eid": "robert-glasper-with-mars-4ea9",
+        "track": "music",
+        "category": "",
+        "name": "Robert Glasper with Marsha Ambrosius",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-robert-glasper-with-marsha-amb-c49d33",
+        "eid": "robert-glasper-with-mars-199d",
+        "track": "music",
+        "category": "",
+        "name": "Robert Glasper with Marsha Ambrosius",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-robert-glasper-with-common-48cdbf",
+        "eid": "robert-glasper-with-comm-43a6",
+        "track": "music",
+        "category": "",
+        "name": "Robert Glasper with Common",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-common/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-sexexpo-jw-marriott-los-angele-f11d59",
+        "eid": "sexexpo-jw-marriott-los-d5fc",
+        "track": "music",
+        "category": "",
+        "name": "SexExpo JW Marriott Los Angeles L.A. LIVE + Afterparty",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "12:00",
+        "start": "12:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA - JW Marriott Los Angeles L.A. LIVE",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "30",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2608666"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/75705f5054dfb3dd30324db5cbee9cc4ba24391e.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "LUIGI AMORE"
+          },
+          {
+            "name": "XBIZ"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-robert-glasper-with-common-d88af3",
+        "eid": "robert-glasper-with-comm-4335",
+        "track": "music",
+        "category": "",
+        "name": "Robert Glasper with Common",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-common/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
