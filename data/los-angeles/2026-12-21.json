@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-17",
   "tracks": {
     "music": [
       {
@@ -163,7 +163,7 @@
         "name": "Pio Gabriel",
         "day": "Tue",
         "date": "2026-12-22",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -419,7 +419,7 @@
         "name": "Tkristmas 2026 // How AI Stole Christmas",
         "day": "Fri",
         "date": "2026-12-25",
-        "time": "20:00-05:00",
+        "time": "20:00",
         "start": "21:00",
         "end": "05:00",
         "area": "Los Angeles",
@@ -851,7 +851,10 @@
           "consent"
         ],
         "sources": [
-          "https://ra.co/events/2581115"
+          {
+            "url": "https://ra.co/events/2581115",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2581115"
@@ -990,7 +993,7 @@
         "name": "The Dyke Agenda (hosted by Dykedomy Scissors)",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1136,7 +1139,7 @@
         "name": "Compra Y Venta",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1609,7 +1612,7 @@
         "name": "Matriarch LA: CHRISTMAS EVE PARTY",
         "day": "Wed",
         "date": "2026-12-23",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1667,7 +1670,7 @@
         "name": "Off Record and 14th Door present Ray Kash & Nelinæ (White Xmas Party)",
         "day": "Wed",
         "date": "2026-12-23",
-        "time": "20:00-03:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -1717,12 +1720,12 @@
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
-        "venue": "Matriarch LA",
+        "venue": "Matriarch La",
         "address": "3680 Wilshire Boulevard, #Suite 503, Los Angeles, CA 90010",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "free",
+        "price": "free | 21+",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/matriarch-la-christmas-eve-party-tickets-2006054523080"
@@ -1815,6 +1818,20 @@
           },
           {
             "name": "Sir. Roscoe"
+          },
+          {
+            "name": "Big Sam"
+          },
+          {
+            "name": "DJ Shroomie",
+            "instagram": "drewme_"
+          },
+          {
+            "name": "Dirt Vibes",
+            "instagram": "dirt_vibes"
+          },
+          {
+            "name": "323 AM"
           }
         ]
       },
@@ -1865,7 +1882,7 @@
         "name": "Nightshift After Hours",
         "day": "Tue",
         "date": "2026-12-22",
-        "time": "23:00-05:00",
+        "time": "23:00",
         "start": "23:00",
         "end": "05:00",
         "area": "Los Angeles",
@@ -2130,6 +2147,146 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-21-music-recollect-underground-e4ba7a",
+        "eid": "recollect-underground-69f4",
+        "track": "music",
+        "category": "",
+        "name": "Recollect Underground",
+        "day": "Thu",
+        "date": "2026-12-24",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2610388"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/75ca0c8bfd8c855a8f0c0e990147097bf574bfc8.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Thee-O"
+          },
+          {
+            "name": "ARISA",
+            "instagram": "_______cinnamoroll"
+          },
+          {
+            "name": "Miss Capri"
+          },
+          {
+            "name": "East/West"
+          },
+          {
+            "name": "Shredy",
+            "instagram": "shredy__DJ"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-the-sapphic-raver-x-von-kiss-p-becee7",
+        "eid": "the-sapphic-raver-x-von-4c87",
+        "track": "music",
+        "category": "",
+        "name": "The Sapphic Raver x Von Kiss present: Brinca",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Chica Bonita",
+        "address": "840 S Spring St., Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$0 - $10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2611501"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/888660dd5dad156e4e8655bd7ddba0eee0073526.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Von Kiss"
+          },
+          {
+            "name": "ErickaVee"
+          },
+          {
+            "name": "AVANI"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-21-music-steam-la-christmas-hammam-edit-66261e",
+        "eid": "steam-la-christmas-hamma-c577",
+        "track": "music",
+        "category": "",
+        "name": "STEAM LA - Christmas Hammam Edition",
+        "day": "Sat",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Bullet Bar",
+        "address": "10522 Burbank Blvd, North Hollywood, CA 91601",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "12",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2610400"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=10522%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601",
+          "apple": "https://maps.apple.com/?q=10522%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/f41b8f156f825611445c248b32696d7539ec32ce.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "C3"
+          }
+        ]
       }
     ],
     "sports": [
@@ -2434,7 +2591,8 @@
             "url": "https://www.meetup.com/playa-vista-soccer-pickup/events/317622349/",
             "hidden": true
           },
-          "https://www.meetup.com/playa-vista-pickup/events/317725538/"
+          "https://www.meetup.com/playa-vista-pickup/events/317725538/",
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317726456/"
         ],
         "tickets": [],
         "maps": {
@@ -3381,6 +3539,78 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-christmas-day-5mi-walk-from-ne-8ba90b",
+        "eid": "christmas-day-5mi-walk-f-95de",
+        "track": "sports",
+        "category": "",
+        "name": "Christmas Day 5mi walk from near Ricks LAX office, park, beach",
+        "day": "Fri",
+        "date": "2026-12-25",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "LAX Street Parking, 9111 Falmouth Ave.",
+        "address": "9111 Falmouth Ave., Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-hiking-group/events/317856768/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=9111%20Falmouth%20Ave.%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=9111%20Falmouth%20Ave.%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/a/d/e/0/highres_535004512.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-21-sports-christmas-day-hike-make-new-fr-8eabcc",
+        "eid": "christmas-day-hike-make-5e6e",
+        "track": "sports",
+        "category": "",
+        "name": "🎄🥾 Christmas Day Hike & Make New Friends – Griffith Park 🎅🌴",
+        "day": "Fri",
+        "date": "2026-12-25",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "Merry Go Round Lot One, Merry Go Round Lot One, Los Angeles, CA 90027, USA",
+        "address": "Merry Go Round Lot One, Los Angeles, CA 90027, USA, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/making-new-friends-santa-monica-los-angeles-social-fun/events/317852531/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Merry%20Go%20Round%20Lot%20One%2C%20Los%20Angeles%2C%20CA%2090027%2C%20USA%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Merry%20Go%20Round%20Lot%20One%2C%20Los%20Angeles%2C%20CA%2090027%2C%20USA%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/2/9/f/6/highres_537610742.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
