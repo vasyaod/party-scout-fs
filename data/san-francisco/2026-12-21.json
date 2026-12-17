@@ -2990,14 +2990,21 @@
         "end": null,
         "area": "Oakland",
         "venue": "Zanzi",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "19 Grand Ave, Oakland, CA 94612",
+        "why": "A rare Monday-night dance floor for South African amapiano, in a venue known for Afrobeats and Amapiano.",
+        "summary": "Weekly Monday amapiano and afro house night at Zanzi in Oakland, starting at 8pm.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "amapiano",
+          "afro house"
+        ],
         "sources": [
-          "https://www.instagram.com/amapianooak/"
+          "https://www.instagram.com/amapianooak/",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3010,7 +3017,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3024,7 +3031,7 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Envelop SF",
         "address": "",
         "why": "",
@@ -3049,7 +3056,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3063,21 +3070,29 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Dogpatch",
         "venue": "Envelop SF",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Hear a favorite album as if inside the mix, in a dark room with no phones and no stage, just spatial sound.",
+        "summary": "Radiohead's In Rainbows played start to finish in Envelop's 32-speaker 3D sound room at The Midway. Doors and a 7pm session; a 9pm repeat is also listed.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "From $27",
+        "tags": [
+          "listening session",
+          "immersive audio",
+          "radiohead",
+          "album night"
+        ],
         "sources": [
           {
             "url": "https://themidwaysf.com/events",
             "hidden": true
-          }
+          },
+          "https://www.eventbrite.com/e/radiohead-in-rainbows-listen-envelop-sf-7pm-tickets-2005583736946"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/radiohead-in-rainbows-listen-envelop-sf-7pm-tickets-2005583736946"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Envelop%20SF",
           "apple": "https://maps.apple.com/?q=Envelop%20SF"
@@ -3085,10 +3100,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/radiohead-in-rainbows-li-8a03.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3102,7 +3117,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "F8",
         "address": "",
         "why": "",
@@ -3124,7 +3139,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3137,8 +3152,8 @@
         "date": "2026-12-23",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "20:15",
+        "area": "SF",
         "venue": "Envelop SF",
         "address": "",
         "why": "",
@@ -3160,7 +3175,7 @@
         "image": "https://themidwaysf.com/artwork/s-0e5564b8a38835f972d1744e2d6da94907cfec22ec8919460eb60b34447030d0.webp",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
