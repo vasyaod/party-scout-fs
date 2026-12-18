@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "tracks": {
     "music": [
       {
@@ -508,10 +508,10 @@
         "name": "Anime",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "Los Angeles",
+        "area": "Hollywood",
         "venue": "The Vermont (Hollywood/Los Angeles)",
         "address": "1020 N Vermont Ave, Los Angeles, CA 90029",
         "why": "An extreme‑tempo, high‑energy focus on the harder end of electronic music.",
@@ -557,7 +557,7 @@
         "name": "Lelantus: Black Box, Sesli",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "10pm-5am",
+        "time": "22:00",
         "start": "22:00",
         "end": "05:00",
         "area": "Los Angeles",
@@ -671,7 +671,7 @@
         "name": "Night Trip Holiday Party: J.Worra, Will Clarke, Brandon, Kaysin",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -951,7 +951,7 @@
         "name": "Chowdur's Bday Rave: Honeybabykush, Kandi Kaos, Cloud, Hin4ru, Kilo",
         "day": "Sun",
         "date": "2026-12-27",
-        "time": "8:30pm-2am",
+        "time": "20:30",
         "start": "20:30",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1274,7 +1274,7 @@
         "name": "Ritual",
         "day": "Wed",
         "date": "2026-12-23",
-        "time": "11pm-6am",
+        "time": "23:00",
         "start": "23:00",
         "end": "06:00",
         "area": "Los Angeles",
@@ -1294,7 +1294,10 @@
           "21+"
         ],
         "sources": [
-          "https://posh.vip/e/wednesday-ritual-2026-12-24-11-0",
+          {
+            "url": "https://posh.vip/e/wednesday-ritual-2026-12-24-11-0",
+            "hidden": true
+          },
           "https://posh.vip/e/wednesday-ritual-2026-12-10-11-0"
         ],
         "tickets": [],
@@ -1337,7 +1340,10 @@
           "toy-drive"
         ],
         "sources": [
-          "https://www.eventbrite.com/e/clinic-ugly-sweater-xmas-party-tickets-2005046196147",
+          {
+            "url": "https://www.eventbrite.com/e/clinic-ugly-sweater-xmas-party-tickets-2005046196147",
+            "hidden": true
+          },
           {
             "url": "https://shotgun.live/en/events/naughty-or-nice-dec-4th",
             "hidden": true
@@ -1457,7 +1463,7 @@
         "name": "Ambiente Central: Henrry Rza, Koncierto, Giselle Peppers, DJ Rico 100, Roy Da Drumma, Downa",
         "day": "Sat",
         "date": "2026-12-26",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1530,10 +1536,10 @@
         "name": "Paris at Night LA: House Tuesday",
         "day": "Tue",
         "date": "2026-12-22",
-        "time": "11pm-2am",
+        "time": "23:00",
         "start": "23:00",
         "end": "02:00",
-        "area": "Los Angeles",
+        "area": "West Hollywood",
         "venue": "Keys Nightclub (West Hollywood)",
         "address": "9039 Sunset Boulevard, West Hollywood, CA 90069",
         "why": "",
@@ -1542,7 +1548,10 @@
         "price": "free w/rsvp b4 1115 / $70+ | 21+",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/paris-at-night-house-tuesdays-at-the-iconic-keys-los-angeles-tickets-2005167653429"
+          {
+            "url": "https://www.eventbrite.com/e/paris-at-night-house-tuesdays-at-the-iconic-keys-los-angeles-tickets-2005167653429",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/paris-at-night-house-tuesdays-at-the-iconic-keys-los-angeles-tickets-2005167653429"
@@ -2303,6 +2312,42 @@
             "name": "C3"
           }
         ]
+      },
+      {
+        "id": "2026-12-21-music-disco-christmas-w-shana-sarett-d3586c",
+        "eid": "disco-christmas-w-shana-7e56",
+        "track": "music",
+        "category": "",
+        "name": "Disco Christmas w/ Shana Sarett - Free Dance Party",
+        "day": "Wed",
+        "date": "2026-12-23",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Zebulon (Los Angeles)",
+        "address": "2478 Fletcher Dr, Los Angeles, CA 90039",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b185102385908000116fdeb"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039",
+          "apple": "https://maps.apple.com/?q=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-09/1db486d4-eb37-4781-a4b7-2e31b26debea.jpg?rect=0%2C361%2C1116%2C670",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
