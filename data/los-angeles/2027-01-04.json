@@ -2167,7 +2167,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "Los Angeles",
+        "area": "Long Beach",
         "venue": "Que Sera (Long Beach)",
         "address": "",
         "why": "",
@@ -2202,19 +2202,21 @@
         "date": "2027-01-08",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Zebulon (Los Angeles)",
         "address": "2478 Fletcher Dr, Los Angeles, CA 90039",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6b178ea3e14abe0001718062"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b178ea3e14abe0001718062"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039",
           "apple": "https://maps.apple.com/?q=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039"
@@ -2225,7 +2227,7 @@
         "image": "https://dice-media.imgix.net/attachments/2025-05-19/3560d3e9-3366-4b81-aa8d-7f485857ef81.jpg?rect=0%2C1300%2C4000%2C2400",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2238,8 +2240,8 @@
         "date": "2027-01-08",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Chica Bonita",
         "address": "840 S Spring St., Los Angeles, CA",
         "why": "",
@@ -2250,7 +2252,9 @@
         "sources": [
           "https://ra.co/events/2613633"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613633"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA",
           "apple": "https://maps.apple.com/?q=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA"
@@ -2261,7 +2265,7 @@
         "image": "https://images.ra.co/472ccd5f6d973af36c1343eb7d8a3743a2c7a38d.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2796,8 +2800,8 @@
         "date": "2027-01-08",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Los Angeles",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "",
@@ -2819,7 +2823,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/8/0/1/f/highres_533372799.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2832,8 +2836,8 @@
         "date": "2027-01-09",
         "time": "16:50",
         "start": "16:50",
-        "end": null,
-        "area": "",
+        "end": "18:20",
+        "area": "Los Angeles",
         "venue": "Exposition Park, 700 Exposition Park Dr",
         "address": "700 Exposition Park Dr, Los Angeles, CA",
         "why": "",
@@ -2855,7 +2859,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/9/e/5/9/highres_518560537.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2868,8 +2872,8 @@
         "date": "2027-01-09",
         "time": "09:45",
         "start": "09:45",
-        "end": null,
-        "area": "",
+        "end": "10:45",
+        "area": "Los Angeles",
         "venue": "Playa Vista",
         "address": "",
         "why": "",
@@ -2891,32 +2895,42 @@
         "image": "https://secure.meetupstatic.com/photos/event/1/5/6/7/highres_518585479.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-sports-grievances-gratitude-run-00a4eb",
         "eid": "grievances-gratitude-run-6deb",
         "track": "sports",
-        "category": "",
+        "category": "Running",
         "name": "Grievances & Gratitude Run",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "7:00 AM",
+        "start": "07:00",
+        "end": "10:30",
+        "area": "Long Beach",
         "venue": "Long Beach",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runningintheusa.com/race/list/los%20angeles-county-ca/january"
+        "address": "5400 E Ocean Blvd, Long Beach, CA 90803",
+        "why": "A low-pressure way to start the year with a flat beachfront run and a post-race affirmation theme.",
+        "summary": "A New Year reset 5K, 10K and half marathon along the Long Beach beach path, with a 9:00 AM awards ceremony. Half marathon starts at 7:00, 5K and 10K at 8:00.",
+        "promoter": "CaliFlow Runs",
+        "price": "$49–64",
+        "tags": [
+          "running",
+          "5k",
+          "10k",
+          "half-marathon",
+          "beach",
+          "new-year"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runningintheusa.com/race/list/los%20angeles-county-ca/january",
+          "https://runsignup.com/Race/CA/LongBeach/GrievancesGratitudeRun5K10KHalfMarathon"
+        ],
+        "tickets": [
+          "https://runsignup.com/Race/CA/LongBeach/GrievancesGratitudeRun5K10KHalfMarathon"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Long%20Beach",
           "apple": "https://maps.apple.com/?q=Long%20Beach"
@@ -2927,7 +2941,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2940,8 +2954,8 @@
         "date": "2027-01-09",
         "time": "08:30",
         "start": "08:30",
-        "end": null,
-        "area": "",
+        "end": "10:30",
+        "area": "Los Angeles",
         "venue": "2150 Dell Ave, 2150 Dell Ave, Venice, CA 90291, USA",
         "address": "2150 Dell Ave, Venice, CA 90291, USA, Los Angeles, CA",
         "why": "",
@@ -2963,7 +2977,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/b/e/c/e/highres_537528846.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]

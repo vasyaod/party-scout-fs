@@ -3685,16 +3685,22 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Civic Center",
         "venue": "Davies Symphony Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "201 Van Ness Ave, San Francisco, CA 94102",
+        "why": "A rare chance to hear one of the great living pianists in a solo recital, in SF's main concert hall.",
+        "summary": "Pianist Emanuel Ax gives a solo recital at Davies Symphony Hall on Sunday evening, January 10, with doors for a 7:30 PM start.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "classical",
+          "piano",
+          "recital",
+          "davies-symphony-hall"
+        ],
         "sources": [
-          "https://www.sfsymphony.org/calendar"
+          "https://www.sfsymphony.org/calendar",
+          "https://www.tickpick.com/buy-emanuel-ax-tickets-davies-symphony-hall-1-10-27-7pm/7847210/"
         ],
         "tickets": [],
         "maps": {
@@ -3707,8 +3713,16 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Emanuel Ax",
+            "instagram": null,
+            "role": "headliner",
+            "set_time": "19:30"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-foster-cat-co-quail-xing-and-t-6fc45c",
@@ -3721,13 +3735,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Catalyst",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10 at the door",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/10/foster-cat-co-quail-xing-and-the-dogwood-tickets"
@@ -3740,11 +3754,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/foster-cat-co-quail-xing-df21.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Foster Cat Co.",
+            "instagram": null
+          },
+          {
+            "name": "Quail Xing",
+            "instagram": null
+          },
+          {
+            "name": "The Dogwood",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
@@ -4680,8 +4708,8 @@
         "date": "2027-01-09",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "14:00",
+        "area": "SF",
         "venue": "Ocean Beach, Stairwell 17, just across from Beach Chalet, 1000 Great Hwy",
         "address": "1000 Great Hwy, San Francisco, CA",
         "why": "",
@@ -4704,7 +4732,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/9/0/5/a/highres_499116954.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4717,8 +4745,8 @@
         "date": "2027-01-10",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "SF",
         "venue": "Bill Graham Civic Auditorium",
         "address": "99 Grove Street, San Francisco, CA",
         "why": "",
@@ -4727,7 +4755,8 @@
         "price": "$30",
         "tags": [],
         "sources": [
-          "https://sf.funcheap.com/2027/01/10/"
+          "https://sf.funcheap.com/2027/01/10/",
+          "https://sf.funcheap.com/san-francisco-signal-sfs-pro-womens-volleyball-opening-night-bill-graham-civic/"
         ],
         "tickets": [],
         "maps": {
@@ -4740,7 +4769,7 @@
         "image": "https://cdn.funcheap.com/wp-content/uploads/2026/12/Atlanta.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4753,8 +4782,8 @@
         "date": "2027-01-10",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:00",
+        "area": "SF",
         "venue": "Panhandle",
         "address": "",
         "why": "",
@@ -4776,7 +4805,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/2/f/b/8/highres_527652216.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
