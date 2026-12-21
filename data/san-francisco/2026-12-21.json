@@ -3443,8 +3443,8 @@
         "date": "2026-12-24",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Monroe SF",
         "address": "473 Broadway, San Francisco, CA 94133",
         "why": "",
@@ -3455,7 +3455,9 @@
         "sources": [
           "https://www.eventbrite.com/e/dirty-santa-bollywood-xmas-party-monroe-sf-no-work-next-day-tickets-2006806064962"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/dirty-santa-bollywood-xmas-party-monroe-sf-no-work-next-day-tickets-2006806064962"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=473%20Broadway%2C%20San%20Francisco%2C%20CA%2094133",
           "apple": "https://maps.apple.com/?q=473%20Broadway%2C%20San%20Francisco%2C%20CA%2094133"
@@ -3466,7 +3468,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199793402%2F269068744492%2F1%2Foriginal.20261214-224311?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.746&fp-y=0.431&s=ca73dc4fa690d01abdcbed8cf48a3738",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3486,7 +3488,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Butter",
         "address": "354 11th Street, San Francisco, CA",
         "why": "",
@@ -3495,9 +3497,12 @@
         "price": "$13",
         "tags": [],
         "sources": [
-          "https://sf.funcheap.com/latke-butter-christmas-eve-dance-party-sf/"
+          "https://sf.funcheap.com/latke-butter-christmas-eve-dance-party-sf/",
+          "https://www.eventbrite.com/e/latke-butter-tickets-2006689003829"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/latke-butter-tickets-2006689003829"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=354%2011th%20Street%2C%20San%20Francisco%2C%20CA",
           "apple": "https://maps.apple.com/?q=354%2011th%20Street%2C%20San%20Francisco%2C%20CA"
@@ -3505,11 +3510,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/latke-butter-christmas-e-cfc1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Seth Finkin & Friends",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-litmas-spark-rave-sativanotsex-f858da",
@@ -3521,14 +3532,14 @@
         "date": "2026-12-25",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Bayview",
         "venue": "3rd & Army (San Francisco)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://www.instagram.com/raveologyinsession/p/Dg8eMiYThDS/"
@@ -3544,7 +3555,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3558,18 +3569,21 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "XeX (San Francisco)",
-        "address": "",
+        "address": "496 14th Street",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://www.instagram.com/harcourtrd/reel/DhCNWRXB8AU/"
+          "https://www.instagram.com/harcourtrd/reel/DhCNWRXB8AU/",
+          "https://ra.co/events/2612438"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612438"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=XeX%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=XeX%20%28San%20Francisco%29"
@@ -3577,11 +3591,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-21/boxing-day-rave-77c0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "MESA (DJ)",
+            "instagram": "mesa.wav"
+          },
+          {
+            "name": "Dennis Free",
+            "instagram": "dennisfreee"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-level-iii-boxing-day-mesa-denn-f3fbc4",
@@ -3593,8 +3617,8 @@
         "date": "2026-12-26",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:30",
+        "area": "SF",
         "venue": "Bar Part Time",
         "address": "496 14th Street",
         "why": "",
@@ -3605,7 +3629,9 @@
         "sources": [
           "https://ra.co/events/2612438"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612438"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=496%2014th%20Street",
           "apple": "https://maps.apple.com/?q=496%2014th%20Street"
@@ -3616,7 +3642,7 @@
         "image": "https://images.ra.co/0e80ae322b4c1875e134c5d61820e17a195b08d3.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4855,8 +4881,8 @@
         "date": "2026-12-21",
         "time": "18:30",
         "start": "18:30",
-        "end": null,
-        "area": "",
+        "end": "20:30",
+        "area": "SF",
         "venue": "Asiento",
         "address": "2730 21st St, San Francisco, CA 94110, USA, San Francisco, CA",
         "why": "",
@@ -4878,7 +4904,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/c/d/0/9/highres_537652489.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4891,8 +4917,8 @@
         "date": "2026-12-25",
         "time": "08:30",
         "start": "08:30",
-        "end": null,
-        "area": "",
+        "end": "10:30",
+        "area": "SF",
         "venue": "Rossi Playground, 600 Arguello Blvd",
         "address": "600 Arguello Blvd, San Francisco, CA",
         "why": "",
@@ -4914,7 +4940,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/5/b/d/d/highres_518063517.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
