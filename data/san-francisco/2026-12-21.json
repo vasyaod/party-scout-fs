@@ -3666,14 +3666,20 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Rumpus Room (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A free late-night 80s dance party the day after Christmas, with a three-DJ bill.",
+        "summary": "Mod 80s Disco returns to The Rumpus Room with Glen, XsonicwavesX and Little treasure spinning 80s new wave, synth-pop and disco from 9pm. Free entry.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "80s",
+          "disco",
+          "new-wave",
+          "free",
+          "dance"
+        ],
         "sources": [
           "https://www.instagram.com/mod80sdisco/p/Dg6pUAuOa_T/"
         ],
@@ -3688,8 +3694,22 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Glen",
+            "instagram": null
+          },
+          {
+            "name": "XsonicwavesX",
+            "instagram": null
+          },
+          {
+            "name": "Little treasure",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-porter-mr-washington-dr-bong-d-b3803c",
@@ -3702,13 +3722,13 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "Cat Club (San Francisco)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10 b4 10 / $15",
         "tags": [],
         "sources": [
           "https://www.facebook.com/events/1162953026593444/"
@@ -3724,7 +3744,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3737,8 +3757,8 @@
         "date": "2026-12-26",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Jolene's Sf",
         "address": "2700 16th St, San Francisco, CA 94103",
         "why": "",
@@ -3749,7 +3769,9 @@
         "sources": [
           "https://ra.co/events/2612225"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612225"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2700%2016th%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=2700%2016th%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -3760,7 +3782,7 @@
         "image": "https://images.ra.co/16a2f0ceee7acd6f5f274363657bb766d17beeda.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4953,8 +4975,8 @@
         "date": "2026-12-26",
         "time": "10:30",
         "start": "10:30",
-        "end": null,
-        "area": "",
+        "end": "12:30",
+        "area": "SF",
         "venue": "Alta Plaza Park, 2700 Clay Street,",
         "address": "2700 Clay Street,, San Francisco, CA",
         "why": "",
@@ -4976,7 +4998,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/3/1/6/2/highres_532692642.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4989,8 +5011,8 @@
         "date": "2026-12-27",
         "time": "11:30",
         "start": "11:30",
-        "end": null,
-        "area": "",
+        "end": "16:30",
+        "area": "SF",
         "venue": "Gott's Roadside, The Embarcadero S",
         "address": "The Embarcadero S, San Francisco, CA",
         "why": "",
@@ -5012,7 +5034,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/1/c/a/3/highres_537667331.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
