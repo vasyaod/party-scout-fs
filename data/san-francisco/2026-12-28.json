@@ -4959,20 +4959,22 @@
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "SF",
         "venue": "White Rabbit",
-        "address": "",
+        "address": "3138 Fillmore St, San Francisco, CA 94123, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$25",
         "tags": [],
         "sources": [
           "https://ra.co/events/2613603"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613603"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=White%20Rabbit",
           "apple": "https://maps.apple.com/?q=White%20Rabbit"
@@ -4980,10 +4982,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/midnight-meltdown-nye-ead9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5012,14 +5014,19 @@
         "time": "9pm",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Mission",
         "venue": "The Knockout",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A cheap, club-sized way to ring in the new year in the Mission with a stacked local bill.",
+        "summary": "New Year's Eve at The Knockout with Edgar, The Gallery, Xtcemi and Chaos, doors at 9pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "nye",
+          "dj",
+          "dance",
+          "mission"
+        ],
         "sources": [
           "https://www.instagram.com/theknockoutsf/p/Dg3bjQ7KAca/"
         ],
@@ -5034,8 +5041,26 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Edgar",
+            "instagram": null
+          },
+          {
+            "name": "The Gallery",
+            "instagram": null
+          },
+          {
+            "name": "Xtcemi",
+            "instagram": null
+          },
+          {
+            "name": "Chaos",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-recreation-14-ft-jordnmoody-kh-4f3fa7",
@@ -5054,7 +5079,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–$35",
         "tags": [],
         "sources": [
           "https://www.secretparty.io/events/recreation-014-nye"
@@ -5067,11 +5092,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/recreation-14-ft-jordnmo-a330.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "jordnmoody",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Khariszma",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Bing2Bong (Ratchaelbeats b2b Eklektik)",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "PJ Sleeps",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sarah-de-warren-nye-4da375",
@@ -5083,19 +5130,25 @@
         "date": "2026-12-31",
         "time": "10:00pm",
         "start": "22:00",
-        "end": null,
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "Halcyon SF",
-        "address": "",
+        "address": "314 11th St, San Francisco, California, 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$46",
         "tags": [],
         "sources": [
-          "https://link.dice.fm/Ca15f58ae26f?pid=d6c08999"
+          "https://link.dice.fm/Ca15f58ae26f?pid=d6c08999",
+          "https://ra.co/events/2571294",
+          "https://dice.fm/event/6adbdc6079b93500018375e3"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://link.dice.fm/Ca15f58ae26f?pid=d6c08999",
+          "https://ra.co/events/2571294",
+          "https://dice.fm/event/6adbdc6079b93500018375e3"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Halcyon%20SF%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Halcyon%20SF%2C%20San%20Francisco"
@@ -5103,11 +5156,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/sarah-de-warren-nye-fd18.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SARAH DE WARREN",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sf-s-20th-annual-kwanzaa-celeb-435e94",
@@ -5119,14 +5178,14 @@
         "date": "2026-12-31",
         "time": "6:00pm",
         "start": "18:00",
-        "end": null,
+        "end": "23:30",
         "area": "San Francisco",
         "venue": "All Over San Francisco",
-        "address": "",
+        "address": "San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$35",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027-5/"
@@ -5139,10 +5198,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/sf-s-20th-annual-kwanzaa-e9d0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5156,14 +5215,19 @@
         "time": "9:00pm",
         "start": "21:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "Bottom of the Hill",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A raucous, intimate room to see in the new year with one of the Bay Area's best rock and soul voices.",
+        "summary": "Shannon Shaw, the big-voiced garage-soul singer of Shannon & the Clams, plays a New Year's Eve show at Bottom of the Hill with Will Sprott.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live-music",
+          "nye",
+          "indie",
+          "rock"
+        ],
         "sources": [
           {
             "url": "https://www.bottomofthehill.com/calendar.html",
@@ -5181,7 +5245,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5197,17 +5261,18 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Emporium SF",
-        "address": "",
+        "address": "616 Divisadero St San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$12",
         "tags": [],
         "sources": [
           {
             "url": "https://sf.funcheap.com",
             "hidden": true
-          }
+          },
+          "https://sf.funcheap.com/y2k-nye-countdown-emporium-djs-10-free-video-game-tokens-sf/"
         ],
         "tickets": [],
         "maps": {
@@ -5217,10 +5282,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/y2k-nye-countdown-at-emp-6d78.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6379,17 +6444,18 @@
         "date": "2027-01-01",
         "time": "10:30am",
         "start": "10:30",
-        "end": null,
+        "end": "15:00",
         "area": "San Francisco",
         "venue": "Ocean Beach, Great Highway & Taraval",
         "address": "The Great Highway and Taraval Street, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked-bike-ride-beach-party-2027/"
+          "https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked-bike-ride-beach-party-2027/",
+          "https://www.meetup.com/cac-outings/events/317492881/"
         ],
         "tickets": [],
         "maps": {
@@ -6402,7 +6468,7 @@
         "image": "https://cdn.funcheap.com/wp-content/uploads/2026/12/polar_plunge_002.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "tracks": {
     "music": [
       {
@@ -1127,7 +1127,7 @@
         "start": "20:00",
         "end": "02:00",
         "area": "Los Angeles",
-        "venue": "Jameson's Irish Pub",
+        "venue": "Burgundy Room",
         "address": "6681 Hollywood Blvd, Los Angeles, CA 90028",
         "why": "One ticket grants access to multiple bars and lounges so you can hop between different atmospheres all evening.",
         "summary": "A multi-venue block party along Hollywood Boulevard that links a curated selection of bars, lounges and nightlife spots, with music, entertainment, drink specials and a midnight countdown; tickets let you move between participating venues to create your own night.",
@@ -1141,7 +1141,10 @@
           "countdown"
         ],
         "sources": [
-          "https://ra.co/events/2500017"
+          {
+            "url": "https://ra.co/events/2500017",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2500017"
@@ -1955,8 +1958,8 @@
         "name": "Lady Faith",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
         "area": "Los Angeles",
         "venue": "The Catwalk Club",
@@ -1970,7 +1973,11 @@
           "live"
         ],
         "sources": [
-          "https://edmtrain.com/tours/lady-faith-964"
+          "https://edmtrain.com/tours/lady-faith-964",
+          {
+            "url": "https://wl.eventim.us/event/LADY-FAITH-and-THE-PURGE-Los-Angeles/713488?afflky=SteveVerdugo",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2996,7 +3003,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": "02:00",
-        "area": "Arlington Heights",
+        "area": "Los Angeles",
         "venue": "TBA - Arlington Heights. ADDRESS SENT EXCLUSIVELY TO TICKET HOLDERS",
         "address": "",
         "why": "A small, sound-system-driven cibersonidero night that mixes tribal, guaracha and hard house, with tiered presale nearly sold out.",
@@ -3193,7 +3200,7 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "Mid-City",
+        "area": "Los Angeles",
         "venue": "The Teragram Ballroom (Los Angeles)",
         "address": "",
         "why": "A sweaty, nostalgic indie-dance way to ring in the new year with a crowd that knows every word.",
@@ -3246,7 +3253,10 @@
         "price": "$10–$20",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2606727"
+          {
+            "url": "https://ra.co/events/2606727",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2606727"
@@ -3433,7 +3443,10 @@
         "price": "10",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2605437"
+          {
+            "url": "https://ra.co/events/2605437",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2605437"
@@ -3563,7 +3576,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nye-groove-factory-clubv-7be7.jpg",
+        "image": "https://images.ra.co/32a364f9861770f0c3345fe2d7f6090a677fcec0.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3651,7 +3664,7 @@
         "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "Long Beach",
+        "area": "Los Angeles",
         "venue": "Altar Society Brewing Co (Long Beach)",
         "address": "",
         "why": "A club-style NYE with a deep local lineup in a brewery setting, at $10–$40 depending on ticket tier.",
@@ -3849,8 +3862,8 @@
         "time": "16:00",
         "start": "16:00",
         "end": "22:00",
-        "area": "Venice",
-        "venue": "Kassi Rooftop Venice Beach",
+        "area": "Los Angeles",
+        "venue": "Kassi Rooftop Venice Beach (Los Angeles)",
         "address": "",
         "why": "Start 2027 outdoors on a Venice Beach rooftop with a deep house and disco lineup, from afternoon into early evening.",
         "summary": "A New Year's Day rooftop party at Kassi in Venice Beach, 4–10pm, with Julie McKnight, Heidi Lawden, Freaky Deaky, Jon Besant b2b Jimmy Bell and more.",
@@ -3978,7 +3991,10 @@
         "price": "$0",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2605689"
+          {
+            "url": "https://ra.co/events/2605689",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2605689"
@@ -4147,6 +4163,1567 @@
         "popularity": 0,
         "enriched": 1,
         "active": true
+      },
+      {
+        "id": "2026-12-28-music-john-mulaney-mister-whatever-fb18ea",
+        "eid": "john-mulaney-mister-what-2042",
+        "track": "music",
+        "category": "",
+        "name": "John Mulaney: Mister Whatever",
+        "day": "Mon",
+        "date": "2026-12-28",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "Koreatown",
+        "venue": "The Wiltern",
+        "address": "",
+        "why": "A rare chance to see one of the biggest names in stand-up in a historic room, in the quiet week between Christmas and New Year's.",
+        "summary": "John Mulaney brings his Mister Whatever stand-up tour to the Wiltern, the Art Deco theater at Wilshire and Western.",
+        "promoter": "",
+        "price": "",
+        "tags": [
+          "comedy",
+          "stand-up",
+          "theater"
+        ],
+        "sources": [
+          "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-28-2026/event/0900652A0E921C15"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
+          "apple": "https://maps.apple.com/?q=The%20Wiltern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-john-mulaney-mister-whatever-c3f613",
+        "eid": "john-mulaney-mister-what-08fa",
+        "track": "music",
+        "category": "",
+        "name": "John Mulaney: Mister Whatever",
+        "day": "Tue",
+        "date": "2026-12-29",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "Koreatown",
+        "venue": "The Wiltern",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-29-2026/event/0900652A0E951C1B"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
+          "apple": "https://maps.apple.com/?q=The%20Wiltern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-john-mulaney-mister-whatever-a8a139",
+        "eid": "john-mulaney-mister-what-b562",
+        "track": "music",
+        "category": "",
+        "name": "John Mulaney: Mister Whatever",
+        "day": "Wed",
+        "date": "2026-12-30",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "Koreatown",
+        "venue": "The Wiltern",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-30-2026/event/0900652A0E991C22",
+          "https://www.livenation.com/artist/K8vZ917CjDV/john-mulaney-events"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
+          "apple": "https://maps.apple.com/?q=The%20Wiltern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/john-mulaney-mister-what-b562.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "John Mulaney",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-version-control-0066fb",
+        "eid": "version-control-b515",
+        "track": "music",
+        "category": "",
+        "name": "Version Control",
+        "day": "Wed",
+        "date": "2026-12-30",
+        "time": "20:00",
+        "start": "20:00",
+        "end": "00:00",
+        "area": "Los Angeles",
+        "venue": "The Airliner",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2610316"
+        ],
+        "tickets": [
+          "https://ra.co/events/2610316"
+        ],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
+          "apple": "https://maps.apple.com/?q=The%20Airliner"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/version-control-b515.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dru"
+          },
+          {
+            "name": "Motorist"
+          },
+          {
+            "name": "AboutNothing"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-amtrac-ardalan-club-tularosa-e-1d970b",
+        "eid": "amtrac-ardalan-club-tula-b9be",
+        "track": "music",
+        "category": "",
+        "name": "Amtrac, Ardalan, Club Tularosa, EDA, Eddie C, Kana Hishiya, Lubelski, Maddy Maia, Michelle Leshem, Thee Mike B",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": "07:00",
+        "area": "DTLA",
+        "venue": "TBA (DTLA/Los Angeles)",
+        "address": "",
+        "why": "A ten-act NYE lineup that runs past sunrise, with Amtrac and Ardalan headlining.",
+        "summary": "New Year's Eve techno and house all-nighter in DTLA with Amtrac, Ardalan, Club Tularosa and a deep bill of local DJs, 9pm to 7am; venue is revealed to ticket holders.",
+        "promoter": "",
+        "price": "$38–$51",
+        "tags": [
+          "nye",
+          "house",
+          "techno",
+          "all-night"
+        ],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2581974",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-bbc-x-dick-appointment-deluxxx-c65f5a",
+        "eid": "bbc-x-dick-appointment-d-bc22",
+        "track": "music",
+        "category": "",
+        "name": "BBC x Dick Appointment: DELUXXX",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2611445"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shaun Ross",
+            "instagram": "shaunross"
+          },
+          {
+            "name": "HYPERFEMME",
+            "instagram": "hyperfem.me"
+          },
+          {
+            "name": "Big Ace"
+          },
+          {
+            "name": "Brown Liquah"
+          },
+          {
+            "name": "DeFacto X"
+          },
+          {
+            "name": "Kenni Javon",
+            "instagram": "kennijavon"
+          },
+          {
+            "name": "Alxander Ivey"
+          },
+          {
+            "name": "Jash Jay",
+            "instagram": "thejashjay"
+          },
+          {
+            "name": "Kemyuh",
+            "instagram": "kemyuh"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-cirque-noir-af73cf",
+        "eid": "cirque-noir-73e1",
+        "track": "music",
+        "category": "",
+        "name": "Cirque Noir",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "B Studio (Burbank)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://shabanga.com/e/goldenwolf-new-years-eve-cirque-noir-dec-31-2026"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=B%20Studio%20%28Burbank%29",
+          "apple": "https://maps.apple.com/?q=B%20Studio%20%28Burbank%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-closer-x-tyf-present-moondance-417453",
+        "eid": "closer-x-tyf-present-moo-f369",
+        "track": "music",
+        "category": "",
+        "name": "CLOSER x TYF present MOONDANCE (NYE) with Facu Baez",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Closer Private Warehouse",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2611233"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Closer%20Private%20Warehouse",
+          "apple": "https://maps.apple.com/?q=Closer%20Private%20Warehouse"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Facu Baez"
+          },
+          {
+            "name": "Cam Jones"
+          },
+          {
+            "name": "DANNY G LUVS U"
+          },
+          {
+            "name": "Sirens"
+          },
+          {
+            "name": "Direslein b2b Ernny"
+          },
+          {
+            "name": "CHLO"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-daft-disko-new-year-s-eve-8ef9a9",
+        "eid": "daft-disko-new-year-s-ev-a0bf",
+        "track": "music",
+        "category": "",
+        "name": "Daft Disko: New Year's Eve",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Moroccan Lounge (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-los-angeles-tickets-2003636652163",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Moroccan%20Lounge%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Moroccan%20Lounge%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-fgbg-lemon-pepper-new-year-sti-967e70",
+        "eid": "fgbg-lemon-pepper-new-ye-a71d",
+        "track": "music",
+        "category": "",
+        "name": "FGBG & LEMON PEPPER: NEW YEAR, STILL GAY!",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2612504"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Euphorika"
+          },
+          {
+            "name": "Racewitchyna"
+          },
+          {
+            "name": "Azure",
+            "instagram": "azure.fm"
+          },
+          {
+            "name": "DJ Archives"
+          },
+          {
+            "name": "baby.com",
+            "instagram": "babygoinglobal"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-gothicumbia-c96b47",
+        "eid": "gothicumbia-d2fe",
+        "track": "music",
+        "category": "",
+        "name": "Gothicumbia",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Regent (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ticketmaster.evyy.net/c/253158/264167/4272",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Regent%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=The%20Regent%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-john-mulaney-mister-whatever-6249b1",
+        "eid": "john-mulaney-mister-what-163d",
+        "track": "music",
+        "category": "",
+        "name": "John Mulaney: Mister Whatever",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "The Wiltern",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-31-2026/event/0900652A0E9D1C2C"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
+          "apple": "https://maps.apple.com/?q=The%20Wiltern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-marmalade-jams-nye-6324a7",
+        "eid": "marmalade-jams-nye-25ee",
+        "track": "music",
+        "category": "",
+        "name": "Marmalade Jams NYE",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Bar Franca",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2612915"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Franca",
+          "apple": "https://maps.apple.com/?q=Bar%20Franca"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Hazy"
+          },
+          {
+            "name": "H.U.D.L",
+            "instagram": "h.u.d.lo"
+          },
+          {
+            "name": "Xica Soul",
+            "instagram": "xicasoul"
+          },
+          {
+            "name": "Earth Index"
+          },
+          {
+            "name": "Mungo Sound Machine",
+            "instagram": "mungosoundmachine"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-new-year-s-eve-at-vitello-s-ve-2957f9",
+        "eid": "new-year-s-eve-at-vitell-5ff1",
+        "track": "music",
+        "category": "",
+        "name": "New Year's Eve at Vitello's, Velvet Martini Lounge, and Rendition Room",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Vitello's Restaurant",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/new-years-eve-at-vitellos-velvet-martini-lounge-and-rendition-room-tickets-2005067460750"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Vitello%27s%20Restaurant",
+          "apple": "https://maps.apple.com/?q=Vitello%27s%20Restaurant"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-new-years-eve-2027-at-new-holl-4829c5",
+        "eid": "new-years-eve-2027-at-ne-4b7b",
+        "track": "music",
+        "category": "",
+        "name": "NEW YEARS EVE 2027 at new hollywood hotspot Say Yes",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Say Yes",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2610397"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Say%20Yes",
+          "apple": "https://maps.apple.com/?q=Say%20Yes"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "FrancesclaCloud"
+          },
+          {
+            "name": "AllieM"
+          },
+          {
+            "name": "ChadAroo"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-new-years-eve-2027-los-angeles-557b19",
+        "eid": "new-years-eve-2027-los-a-ded0",
+        "track": "music",
+        "category": "",
+        "name": "NEW YEARS EVE 2027 LOS ANGELES @ ELEVATE LOUNGE DTLA",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Elevate Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/new-years-eve-2027-los-angeles-elevate-lounge-dtla-tickets-2004843374502"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Elevate%20Lounge",
+          "apple": "https://maps.apple.com/?q=Elevate%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-no-tomorrow-new-year-s-eve-und-734f7c",
+        "eid": "no-tomorrow-new-year-s-e-78a6",
+        "track": "music",
+        "category": "",
+        "name": "No Tomorrow: New Year's Eve Underground Rave 2027",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "1926 East 7th Pl (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/e/2004616573133",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1926%20East%207th%20Pl%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=1926%20East%207th%20Pl%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-nye-2027-2cdadf",
+        "eid": "nye-2027-ce17",
+        "track": "music",
+        "category": "",
+        "name": "NYE 2027",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Mayan Music Venue",
+        "address": "1038 South Hill Street, Los Angeles, CA 90015",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$23.18-1922.57",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/nye-2027-tickets-2003032587389"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1038%20South%20Hill%20Street%2C%20Los%20Angeles%2C%20CA%2090015",
+          "apple": "https://maps.apple.com/?q=1038%20South%20Hill%20Street%2C%20Los%20Angeles%2C%20CA%2090015"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199505565%2F48766043378%2F1%2Foriginal.20261209-201241?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82fcde5cfe17ddd1e1a6862f9815c5ba",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-nye-at-zizou-with-in-sheep-s-c-eff967",
+        "eid": "nye-at-zizou-with-in-she-6023",
+        "track": "music",
+        "category": "",
+        "name": "NYE AT ZIZOU with in sheep's clothing & friends",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Zizou",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2612503"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Zizou",
+          "apple": "https://maps.apple.com/?q=Zizou"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "In Sheep's Clothing & friends"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-rooftop-party-disko-so-dirty-c-69aec0",
+        "eid": "rooftop-party-disko-so-d-27b6",
+        "track": "music",
+        "category": "",
+        "name": "Rooftop Party: Disko So Dirty, Ceelok, Blurr",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA (DTLA/Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/diskosodirty/reel/Dg0xTtuT5ui/"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-sila-nye-e-95-kaitlyn-natasha-469da6",
+        "eid": "sila-nye-e-95-kaitlyn-na-80df",
+        "track": "music",
+        "category": "",
+        "name": "Sila NYE: E-95, KAITLYN, Natasha Zadaar, $parrow, Venus The Fly Trap, Whynot",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Sila (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/sila-new-years-eve-tickets-2007047141027"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sila%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Sila%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-soul-source-nye-d52688",
+        "eid": "soul-source-nye-bcf2",
+        "track": "music",
+        "category": "",
+        "name": "Soul Source NYE",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "The Airliner",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2610169",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
+          "apple": "https://maps.apple.com/?q=The%20Airliner"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Patrick Wilson"
+          },
+          {
+            "name": "blksoap",
+            "instagram": "blksoap__"
+          },
+          {
+            "name": "Packrat"
+          },
+          {
+            "name": "January"
+          },
+          {
+            "name": "Mr. Choc"
+          },
+          {
+            "name": "Woes"
+          },
+          {
+            "name": "Jayski"
+          },
+          {
+            "name": "Mantron"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-young-hearts-a-strictly-30-new-f02304",
+        "eid": "young-hearts-a-strictly-601f",
+        "track": "music",
+        "category": "",
+        "name": "YOUNG HEARTS: A Strictly 30+ New Years Eve Party",
+        "day": "Thu",
+        "date": "2026-12-31",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Pacific Electric",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/young-hearts-a-strictly-30-new-years-eve-party-tickets-2004974946036"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Pacific%20Electric",
+          "apple": "https://maps.apple.com/?q=Pacific%20Electric"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-black-house-radio-new-year-s-d-f7716d",
+        "eid": "black-house-radio-new-ye-689b",
+        "track": "music",
+        "category": "",
+        "name": "Black House Radio: New Year's Day",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "428 S. Hewitt StLos Angeles, CA 90013",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2611338"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=428%20S.%20Hewitt%20StLos%20Angeles%2C%20CA%2090013",
+          "apple": "https://maps.apple.com/?q=428%20S.%20Hewitt%20StLos%20Angeles%2C%20CA%2090013"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/1a5175e28b65900563a74d2014f81b858ab679a8.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-the-morning-after-djruff-albin-006b90",
+        "eid": "the-morning-after-djruff-232c",
+        "track": "music",
+        "category": "",
+        "name": "The Morning After: DJruff, Albina Van, Jamie Narvaez, Lavenge, Chamou Baby, Emerj Music",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "High Tide (DTLA)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/organica_event/p/Dg_CtEvkqi6/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=High%20Tide%20%28DTLA%29",
+          "apple": "https://maps.apple.com/?q=High%20Tide%20%28DTLA%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-ray-kash-nelinae-91a70f",
+        "eid": "ray-kash-nelinae-8e75",
+        "track": "music",
+        "category": "",
+        "name": "Ray Kash, Nelinae",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA (DTLA/Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2607260",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-tokyo-love-song-city-pop-night-62c3fd",
+        "eid": "tokyo-love-song-city-pop-1eb3",
+        "track": "music",
+        "category": "",
+        "name": "Tokyo Love Song - City Pop Night In Little Tokyo",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Hello Stranger",
+        "address": "320 East 2nd Street Los Angeles, CA 90012",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$7.50-$15",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2609202"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012",
+          "apple": "https://maps.apple.com/?q=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/7314dc18d14aca116d0f53f1dbdf969be858512f.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "XL Middleton"
+          },
+          {
+            "name": "Kaistar"
+          },
+          {
+            "name": "Famous Lee"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-tokyo-love-song-xl-middleton-k-a04709",
+        "eid": "tokyo-love-song-xl-middl-abb3",
+        "track": "music",
+        "category": "",
+        "name": "Tokyo Love Song: XL Middleton, Kaistar, Famous Lee",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Hello Stranger (Los Angeles)",
+        "address": "320 E. 2nd St., Los Angeles, CA 90012",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$9.85-17.85",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/tokyo-love-song-city-pop-night-in-little-tokyo-tickets-2006770102397"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=320%20E.%202nd%20St.%2C%20Los%20Angeles%2C%20CA%2090012",
+          "apple": "https://maps.apple.com/?q=320%20E.%202nd%20St.%2C%20Los%20Angeles%2C%20CA%2090012"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199780403%2F1225198491033%2F1%2Foriginal.20261214-193729?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ef1aaf2bcc9d40b29650046f97d45f5",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-xii-afterdark-01-01-27-f37c7a",
+        "eid": "xii-afterdark-01-01-27-f497",
+        "track": "music",
+        "category": "",
+        "name": "XII AFTERDARK 01.01.27",
+        "day": "Fri",
+        "date": "2027-01-01",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Airliner",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "10",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2612384"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036",
+          "apple": "https://maps.apple.com/?q=2419%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090036"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/66f62e42c357126bf37f95cab496b1efd7a4a41a.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Korex"
+          },
+          {
+            "name": "GEEZUS"
+          },
+          {
+            "name": "OkiTheWizard"
+          },
+          {
+            "name": "Badman Ladi"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-berrylive-48a99e",
+        "eid": "berrylive-ded6",
+        "track": "music",
+        "category": "",
+        "name": "Berrylive!",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "20:30",
+        "start": "20:30",
+        "end": null,
+        "area": "",
+        "venue": "Catch One Jewel's Room (Los Angeles)",
+        "address": "4067 Pico Blvd, Los Angeles, CA 90019",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$26.01",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b17192a59ed1300018e0df8"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4067%20Pico%20Blvd%2C%20Los%20Angeles%2C%20CA%2090019",
+          "apple": "https://maps.apple.com/?q=4067%20Pico%20Blvd%2C%20Los%20Angeles%2C%20CA%2090019"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-07/3fc121a5-eb10-4db4-8e7a-2cca8f3af3d1.jpg?rect=0%2C216%2C1080%2C648",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "beccaberry",
+            "instagram": null
+          },
+          {
+            "name": "DØNTMAKEMEMAD",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-neurosis-69a97e",
+        "eid": "neurosis-9796",
+        "track": "music",
+        "category": "",
+        "name": "Neurosis",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Wiltern",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.ticketmaster.com/neurosis-los-angeles-california-01-02-2027/event/09006528A35372AA"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
+          "apple": "https://maps.apple.com/?q=The%20Wiltern"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-sugarush-the-body-night-round-782c8d",
+        "eid": "sugarush-the-body-night-d7bd",
+        "track": "music",
+        "category": "",
+        "name": "Sugarush: The Body Night (Round Two)r",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "El Cid (Los Angeles)",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$19.10",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b189664175d0400012e1db4"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029",
+          "apple": "https://maps.apple.com/?q=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-08/8749bc89-1b87-47f5-93d1-0d9af46d8227.jpg?rect=0%2C228%2C1042%2C625",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-voltique-new-year-sam-wolfe-bu-bf0ccb",
+        "eid": "voltique-new-year-sam-wo-4f86",
+        "track": "music",
+        "category": "",
+        "name": "Voltique: New Year - Sam Wolfe, BUCK/OFF, Laser Fox, Nic Jericho",
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA (DTLA/Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2610259",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sam Wolfe",
+            "instagram": "samwolfemusic"
+          },
+          {
+            "name": "BUCK/OFF"
+          },
+          {
+            "name": "Laser Fox"
+          },
+          {
+            "name": "Nic Jericho"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-the-night-in-la-2027-k-ballet-6adb7d",
+        "eid": "the-night-in-la-2027-k-b-a211",
+        "track": "music",
+        "category": "",
+        "name": "The Night in LA 2027: K-Ballet Gala",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "Wilshire Ebell Theatre",
+        "address": "4401 West 8th Street, Los Angeles, CA 90005",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$89.34-164.03",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/the-night-in-la-2027-k-ballet-gala-tickets-2004854040404"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4401%20West%208th%20Street%2C%20Los%20Angeles%2C%20CA%2090005",
+          "apple": "https://maps.apple.com/?q=4401%20West%208th%20Street%2C%20Los%20Angeles%2C%20CA%2090005"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198002002%2F885436902503%2F1%2Foriginal.20261115-030204?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fdac81e3fe2abd84b9517f95d46c792f",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-sunday-sessions-la-vinyl-only-8cd692",
+        "eid": "sunday-sessions-la-vinyl-9334",
+        "track": "music",
+        "category": "",
+        "name": "Sunday Sessions La (Vinyl Only) Open Air: Halo Varga",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0-35",
+        "tags": [],
+        "sources": [
+          "https://shotgun.live/en/events/sunday-sessions-la-08-24-106",
+          "https://ra.co/events/2611199"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/e1098f42a3da06a90ab84371f093e9793548219a.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Halo Varga"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-28-music-vampyro-rebeca-dues-veralexa-b-095ff2",
+        "eid": "vampyro-rebeca-dues-vera-7a2b",
+        "track": "music",
+        "category": "",
+        "name": "Vampyro, Rebeca Dues, Veralexa, Bruce G, Master Flynn, Sylknet, $parrow",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "TBA (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/sylknet/p/Dg_XxAvTDuz/"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-music-xxxl-mas-w-dj-matcha-tekit-wol-ccf6c7",
+        "eid": "xxxl-mas-w-dj-matcha-tek-916a",
+        "track": "music",
+        "category": "",
+        "name": "Xxxl-Mas w/ DJ Matcha, Tekit Wolf",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "Club Cobra (Los Angeles)",
+        "address": "10937 Burbank Blvd, North Hollywood, CA 91601, North Hollywood, CA 10937",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$12.51-17.85",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/furraveswap-thickfurs-xxxl-mas-tickets-2006482446009"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601%2C%20North%20Hollywood%2C%20CA%2010937",
+          "apple": "https://maps.apple.com/?q=10937%20Burbank%20Blvd%2C%20North%20Hollywood%2C%20CA%2091601%2C%20North%20Hollywood%2C%20CA%2010937"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199605745%2F3007276285788%2F1%2Foriginal.20261211-081222?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.439&fp-y=0.281&s=b3b812380623825fa6e8f571f811832c",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Matcha",
+            "instagram": null
+          },
+          {
+            "name": "Tekit Wolf",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
@@ -4967,7 +6544,7 @@
         "name": "Co-Ed Pickup Soccer Los Angeles (Playa Vista)",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "09:45",
+        "time": "10:45",
         "start": "09:45",
         "end": "10:45",
         "area": "Los Angeles",
@@ -4979,7 +6556,8 @@
         "price": "$10.99",
         "tags": [],
         "sources": [
-          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317812512/"
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317812512/",
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317813608/"
         ],
         "tickets": [],
         "maps": {
@@ -5044,7 +6622,7 @@
         "start": null,
         "end": null,
         "area": "Long Beach",
-        "venue": "Alamitos Beach",
+        "venue": "Long Beach",
         "address": "",
         "why": "A friendly, low-key way to start the year on the coast with a few hundred runners of every pace and distance.",
         "summary": "High Tide Runs kicks off 2027 with a coffee-themed beachside race in Long Beach: 5K, 10K, 10-miler and half marathon on the Alamitos Beach course.",
@@ -5152,6 +6730,150 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-2027-new-year-s-adventure-mulh-cc78a2",
+        "eid": "2027-new-year-s-adventur-b6be",
+        "track": "sports",
+        "category": "",
+        "name": "2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "08:30",
+        "start": "08:30",
+        "end": null,
+        "area": "",
+        "venue": "Trails Cafe, 2333 Fern Dell Drive, Griffith Park",
+        "address": "2333 Fern Dell Drive, Griffith Park, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/lascootergroup/events/317675900/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2333%20Fern%20Dell%20Drive%2C%20Griffith%20Park%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=2333%20Fern%20Dell%20Drive%2C%20Griffith%20Park%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/2/e/d/d/highres_500831997.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-cypress-park-to-the-la-river-5-8103fa",
+        "eid": "cypress-park-to-the-la-r-10e1",
+        "track": "sports",
+        "category": "",
+        "name": "Cypress Park to the LA River 5K + Coffee",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "",
+        "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
+        "address": "1206 Cypress Avenue, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317823258/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1206%20Cypress%20Avenue%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1206%20Cypress%20Avenue%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/e/5/3/6/highres_535858678.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-la-brunch-and-chill-meet-new-f-90cbb3",
+        "eid": "la-brunch-and-chill-meet-e568",
+        "track": "sports",
+        "category": "",
+        "name": "LA Brunch and Chill: Meet New Friends",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "12:30",
+        "start": "12:30",
+        "end": null,
+        "area": "",
+        "venue": "Secret Restaurant Location in Downtown/Central LA, Montana Ave #C, Santa Monica, CA 90403, United States",
+        "address": "Montana Ave #C, Santa Monica, CA 90403, United States, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/meetup-group-ijdndita/events/317874600/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Montana%20Ave%20%23C%2C%20Santa%20Monica%2C%20CA%2090403%2C%20United%20States%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=Montana%20Ave%20%23C%2C%20Santa%20Monica%2C%20CA%2090403%2C%20United%20States%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/7/3/c/a/highres_537629642.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2026-12-28-sports-pkla-tba-1429bb",
+        "eid": "pkla-tba-e318",
+        "track": "sports",
+        "category": "",
+        "name": "PKLA ~ TBA",
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/parkourla/events/317825781/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/7/e/a/0/highres_452012416.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
