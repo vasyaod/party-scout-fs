@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-21",
   "tracks": {
     "music": [
       {
@@ -173,7 +173,11 @@
             "url": "https://www.bluenotejazz.com/los-angeles/shows/",
             "hidden": true
           },
-          "https://www.bluenotejazz.com/la/tm-event/kota-the-friend-friends/"
+          {
+            "url": "https://www.bluenotejazz.com/la/tm-event/kota-the-friend-friends/",
+            "hidden": true
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -1371,7 +1375,10 @@
         "price": "10.00",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2608180"
+          {
+            "url": "https://ra.co/events/2608180",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2608180"
@@ -1406,7 +1413,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Wed",
         "date": "2027-01-06",
-        "time": "21:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "West Hollywood",
@@ -1427,7 +1434,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -1463,7 +1471,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "21:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1483,7 +1491,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -1518,7 +1527,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "21:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1539,7 +1548,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-marsha-ambrosius/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -1574,7 +1584,7 @@
         "name": "Robert Glasper with Common",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "21:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1593,7 +1603,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-common/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -1671,7 +1682,7 @@
         "name": "Robert Glasper with Common",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "21:30",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1691,7 +1702,8 @@
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/robert-glasper-with-common/",
             "hidden": true
-          }
+          },
+          "https://www.bluenotela.com/shows"
         ],
         "tickets": [
           "https://www.ticketweb.com/event/robert-glasper-with-common-blue-note-los-angeles-tickets/15108013?pl=bluenotela"
@@ -1877,7 +1889,7 @@
         "start": "18:30",
         "end": null,
         "area": "Koreatown",
-        "venue": "The Wiltern, 3790 Wilshire Blvd",
+        "venue": "The Wiltern",
         "address": "",
         "why": "",
         "summary": "",
@@ -1998,6 +2010,270 @@
           {
             "name": "Jason-Douglas",
             "instagram": "deejayjd"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-azar-lawrence-salutes-john-col-2b0b95",
+        "eid": "azar-lawrence-salutes-jo-2ed5",
+        "track": "music",
+        "category": "",
+        "name": "Azar Lawrence Salutes John Coltrane Featuring The Azar Lawrence Experience",
+        "day": "Mon",
+        "date": "2027-01-04",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Blue Note Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.bluenotela.com/shows",
+          "https://www.bluenotejazz.com/la/tm-event/azar-lawrence-salutes-john-coltrane-featuring-the-azar-lawrence-experience/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Blue%20Note%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://i.ticketweb.com/i/00/13/71/53/53_Original.jpg?v=4",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-call-the-sitter-19e779",
+        "eid": "call-the-sitter-d3a9",
+        "track": "music",
+        "category": "",
+        "name": "Call The Sitter!",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "18:00",
+        "start": "18:00",
+        "end": "21:30",
+        "area": "Los Angeles",
+        "venue": "El Cid (Los Angeles)",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp / $7",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b1c937ed8697c00012c0997"
+        ],
+        "tickets": [
+          "https://dice.fm/event/6b1c937ed8697c00012c0997"
+        ],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029",
+          "apple": "https://maps.apple.com/?q=4212%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090029"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-15/4b663a11-4e51-42ff-854a-f702b213f93a.jpg?rect=0%2C351%2C1080%2C648",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-dtla-art-night-sylknet-day-sea-1abff6",
+        "eid": "dtla-art-night-sylknet-d-4df3",
+        "track": "music",
+        "category": "",
+        "name": "DTLA Art Night: Sylknet, Day Sea Bliss, K1k1, Kixi, Master Flynn, Eddie B",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "19:00",
+        "start": "19:00",
+        "end": "23:00",
+        "area": "DTLA",
+        "venue": "Rizo Corp Gallery (Los Angeles)",
+        "address": "",
+        "why": "Gallery-night crowd plus a stacked local bill, on the first Thursday of the month.",
+        "summary": "A DTLA Art Night party at Rizo Corp Gallery with a six-act electronic lineup led by Sylknet, running 7 to 11 pm.",
+        "promoter": "",
+        "price": "",
+        "tags": [
+          "dtla",
+          "art-night",
+          "gallery",
+          "electronic"
+        ],
+        "sources": [
+          "https://www.instagram.com/sylknet/reel/Dg9olEyTtiT/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Rizo%20Corp%20Gallery%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Rizo%20Corp%20Gallery%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sylknet",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Day Sea Bliss",
+            "instagram": null
+          },
+          {
+            "name": "K1k1",
+            "instagram": null
+          },
+          {
+            "name": "Kixi",
+            "instagram": null
+          },
+          {
+            "name": "Master Flynn",
+            "instagram": null
+          },
+          {
+            "name": "Eddie B",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-shay-de-castro-solitaire-tolle-0de9d7",
+        "eid": "shay-de-castro-solitaire-24ac",
+        "track": "music",
+        "category": "",
+        "name": "Shay De Castro, Solitaire, Tollefson",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Que Sera (Long Beach)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/shay-de-castro-solitaire-562375"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Que%20Sera%20%28Long%20Beach%29",
+          "apple": "https://maps.apple.com/?q=Que%20Sera%20%28Long%20Beach%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-c-nty-classics-dance-party-sha-0d3f11",
+        "eid": "c-nty-classics-dance-par-6f3c",
+        "track": "music",
+        "category": "",
+        "name": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi DJs",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Zebulon (Los Angeles)",
+        "address": "2478 Fletcher Dr, Los Angeles, CA 90039",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b178ea3e14abe0001718062"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039",
+          "apple": "https://maps.apple.com/?q=2478%20Fletcher%20Dr%2C%20Los%20Angeles%2C%20CA%2090039"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2025-05-19/3560d3e9-3366-4b81-aa8d-7f485857ef81.jpg?rect=0%2C1300%2C4000%2C2400",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-picafruta-8b3d54",
+        "eid": "picafruta-4d95",
+        "track": "music",
+        "category": "",
+        "name": "PicaFruta",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Chica Bonita",
+        "address": "840 S Spring St., Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "0.00 - 10.00",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2613633"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=840%20S%20Spring%20St.%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://images.ra.co/472ccd5f6d973af36c1343eb7d8a3743a2c7a38d.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "R.O.B.I.N."
+          },
+          {
+            "name": "Xochii",
+            "instagram": "xochiimusic"
+          },
+          {
+            "name": "Zuri Adia",
+            "instagram": "zuri.adia"
           }
         ]
       }
@@ -2364,6 +2640,330 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-adult-4-v-4-indoor-co-ed-pick-6b6245",
+        "eid": "adult-4-v-4-indoor-co-ed-b178",
+        "track": "sports",
+        "category": "",
+        "name": "Adult 4 v 4 indoor Co-ed pick up",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "20:00",
+        "start": "20:00",
+        "end": "22:00",
+        "area": "Los Angeles",
+        "venue": "Evolve Project LA, 1921 Blake Avenue",
+        "address": "1921 Blake Avenue, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$12",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-pick-up-soccer-meetup/events/317869960/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1921%20Blake%20Avenue%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1921%20Blake%20Avenue%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/7/c/f/b/highres_495091995.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-wednesday-night-lights-b94ed7",
+        "eid": "wednesday-night-lights-67de",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday night lights.",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "18:00",
+        "start": "18:00",
+        "end": "19:00",
+        "area": "Los Angeles",
+        "venue": "Mount Vernon Parkway, 4400 Mount Vernon Dr Los Angeles CA 90043,",
+        "address": "4400 Mount Vernon Dr Los Angeles CA 90043,, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/walk-4-purpose/events/317868892/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=4400%20Mount%20Vernon%20Dr%20Los%20Angeles%20CA%2090043%2C%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=4400%20Mount%20Vernon%20Dr%20Los%20Angeles%20CA%2090043%2C%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/1/4/5/7/highres_514265207.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-wednesday-pickleball-c8c73d",
+        "eid": "wednesday-pickleball-1366",
+        "track": "sports",
+        "category": "",
+        "name": "Wednesday Pickleball",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "19:00",
+        "start": "19:00",
+        "end": "21:00",
+        "area": "Los Angeles",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317869523/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/9/f/5/9/highres_537280793.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-queer-crush-sender-one-playa-v-f455ee",
+        "eid": "queer-crush-sender-one-p-3390",
+        "track": "sports",
+        "category": "",
+        "name": "Queer Crush @ Sender One Playa Vista",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "19:00",
+        "start": "19:00",
+        "end": "21:00",
+        "area": "Los Angeles",
+        "venue": "Sender One - Playa Vista, 12775 W Millennium Suite 4-140A",
+        "address": "12775 W Millennium Suite 4-140A, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/queer-crush-la/events/317881945/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=12775%20W%20Millennium%20Suite%204-140A%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=12775%20W%20Millennium%20Suite%204-140A%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/d/6/6/e/highres_512574894.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-friday-pickleball-social-c7ce4b",
+        "eid": "friday-pickleball-social-ed27",
+        "track": "sports",
+        "category": "",
+        "name": "Friday Pickleball + Social",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317893642/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1350%20Sepulveda%20Blvd%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/8/0/1/f/highres_533372799.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-co-ed-pickup-soccer-los-angele-42e3cf",
+        "eid": "co-ed-pickup-soccer-los-8acf",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (Exposition Park)",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "16:50",
+        "start": "16:50",
+        "end": null,
+        "area": "",
+        "venue": "Exposition Park, 700 Exposition Park Dr",
+        "address": "700 Exposition Park Dr, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$11.99",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317903621/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=700%20Exposition%20Park%20Dr%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=700%20Exposition%20Park%20Dr%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/9/e/5/9/highres_518560537.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-co-ed-pickup-soccer-los-angele-3e2898",
+        "eid": "co-ed-pickup-soccer-los-81a4",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (Playa Vista)",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "09:45",
+        "start": "09:45",
+        "end": null,
+        "area": "",
+        "venue": "Playa Vista",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10.99",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317899739/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Playa%20Vista",
+          "apple": "https://maps.apple.com/?q=Playa%20Vista"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/1/5/6/7/highres_518585479.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-grievances-gratitude-run-00a4eb",
+        "eid": "grievances-gratitude-run-6deb",
+        "track": "sports",
+        "category": "",
+        "name": "Grievances & Gratitude Run",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Long Beach",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runningintheusa.com/race/list/los%20angeles-county-ca/january"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Long%20Beach",
+          "apple": "https://maps.apple.com/?q=Long%20Beach"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-saturday-morning-run-venice-be-cd155f",
+        "eid": "saturday-morning-run-ven-2366",
+        "track": "sports",
+        "category": "",
+        "name": "Saturday Morning Run 🏃‍♂️🇯🇵 Venice Beach",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "08:30",
+        "start": "08:30",
+        "end": null,
+        "area": "",
+        "venue": "2150 Dell Ave, 2150 Dell Ave, Venice, CA 90291, USA",
+        "address": "2150 Dell Ave, Venice, CA 90291, USA, Los Angeles, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/la-japanese-meetup-group/events/317898740/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2150%20Dell%20Ave%2C%20Venice%2C%20CA%2090291%2C%20USA%2C%20Los%20Angeles%2C%20CA",
+          "apple": "https://maps.apple.com/?q=2150%20Dell%20Ave%2C%20Venice%2C%20CA%2090291%2C%20USA%2C%20Los%20Angeles%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/b/e/c/e/highres_537528846.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]

@@ -3295,15 +3295,20 @@
         "date": "2027-01-09",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Oakland",
         "venue": "White Horse (Oakland)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A late-night club bill at one of Oakland's long-running queer bars, with Charles Hawthorne on the lineup.",
+        "summary": "Club Yearn takes over White Horse in Oakland on Saturday night with Felakutchii, Travie and Charles Hawthorne, 9pm to 2am.",
         "promoter": "",
         "price": "$10-15",
-        "tags": [],
+        "tags": [
+          "club",
+          "dj",
+          "oakland",
+          "queer"
+        ],
         "sources": [
           "https://www.instagram.com/club.yearn/p/Dg-4HIvElTz/"
         ],
@@ -3318,32 +3323,54 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Felakutchii",
+            "instagram": null
+          },
+          {
+            "name": "Travie",
+            "instagram": null
+          },
+          {
+            "name": "Charles Hawthorne",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-hardline-saint-triste-a3609e",
         "eid": "hardline-saint-triste-e64c",
         "track": "music",
-        "category": "",
+        "category": "techno",
         "name": "Hardline, Saint Triste",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–2am",
+        "start": "22:00",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "Monarch",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "101 6th Street, San Francisco, CA 94103, United States",
+        "why": "Two underground collectives, a five-act techno bill and a high-energy dance floor in SoMa.",
+        "summary": "House Call and Work In Progress team up for HARDLINE, a night of hard groove and techno at Monarch, with Hardline, DIMEZ, KRYPTONIK, MATTER TRIX and Saint Triste.",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/san-francisco-ca/hardline-saint-triste-562556"
+        "tags": [
+          "techno",
+          "house",
+          "underground",
+          "soma"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/hardline-saint-triste-562556",
+          "https://ra.co/events/2612389"
+        ],
+        "tickets": [
+          "https://ra.co/events/2612389"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Monarch",
           "apple": "https://maps.apple.com/?q=Monarch"
@@ -3351,11 +3378,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/hardline-saint-triste-e64c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Hardline",
+            "instagram": null
+          },
+          {
+            "name": "DIMEZ",
+            "instagram": null
+          },
+          {
+            "name": "KRYPTONIK",
+            "instagram": null
+          },
+          {
+            "name": "MATTER TRIX",
+            "instagram": null
+          },
+          {
+            "name": "Saint Triste",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-house-call-x-work-in-progress-e54c1b",
@@ -3367,19 +3416,26 @@
         "date": "2027-01-09",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "Monarch",
         "address": "101 6th Street, San Francisco, CA 94103, United States",
-        "why": "",
-        "summary": "",
+        "why": "Two underground collectives, a five-act bill and a hard-groove techno focus make this the Saturday pick for dancers in SoMa.",
+        "summary": "House Call and Work In Progress team up for Hardline, a night of hard groove and techno at Monarch, built on underground sounds and a high-energy dance floor.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "techno",
+          "hard groove",
+          "underground",
+          "house"
+        ],
         "sources": [
           "https://ra.co/events/2612389"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612389"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=101%206th%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
@@ -3390,7 +3446,7 @@
         "image": "https://images.ra.co/28bdd245e90c17928da1233768458fecd8df6b2d.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3420,8 +3476,8 @@
         "date": "2027-01-09",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Oakland",
         "venue": "Fluid510 (Oakland)",
         "address": "1544 Broadway, Oakland, CA 94612",
         "why": "",
@@ -3432,7 +3488,9 @@
         "sources": [
           "https://www.eventbrite.com/e/i-found-luv-w-djs-mr-v-jayvi-velasco-hannah-lee-at-fluid510-oakland-tickets-2007044319588"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/i-found-luv-w-djs-mr-v-jayvi-velasco-hannah-lee-at-fluid510-oakland-tickets-2007044319588"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1544%20Broadway%2C%20Oakland%2C%20CA%2094612",
           "apple": "https://maps.apple.com/?q=1544%20Broadway%2C%20Oakland%2C%20CA%2094612"
@@ -3443,7 +3501,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199948063%2F3877833139%2F1%2Foriginal.20261217-025346?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=db422bc3b7286f87a52020e4d443e27d",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3470,15 +3528,20 @@
         "date": "2027-01-09",
         "time": "16:00",
         "start": "16:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "SF",
         "venue": "TBA (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "why": "A daytime bass pop-up to kick off 2027 with a stacked lineup and a secret Headlands location.",
+        "summary": "Golden Gate Exchange's GGE 003 pop-up brings a bass-heavy afternoon of DJs to the Marin Headlands, headlined by Baum. The exact location is revealed on the day.",
+        "promoter": "Golden Gate Exchange",
         "price": "",
-        "tags": [],
+        "tags": [
+          "bass",
+          "pop-up",
+          "daytime",
+          "outdoor"
+        ],
         "sources": [
           "https://posh.vip/e/marin-basslands"
         ],
@@ -3487,11 +3550,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/marin-basslands-baum-jav-c345.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Baum",
+            "instagram": null
+          },
+          {
+            "name": "Javiien",
+            "instagram": null
+          },
+          {
+            "name": "Pouch",
+            "instagram": null
+          },
+          {
+            "name": "Marman",
+            "instagram": null
+          },
+          {
+            "name": "Rayner",
+            "instagram": null
+          },
+          {
+            "name": "Devaneaux",
+            "instagram": null
+          },
+          {
+            "name": "Windowlickerz",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-puss-boots-presents-first-cont-aa39e7",
@@ -3503,8 +3596,8 @@
         "date": "2027-01-09",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Mothership",
         "address": "3152 Mission Street San Francisco, CA 94110",
         "why": "",
@@ -3515,7 +3608,9 @@
         "sources": [
           "https://ra.co/events/2612938"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612938"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3152%20Mission%20Street%20San%20Francisco%2C%20CA%2094110",
           "apple": "https://maps.apple.com/?q=3152%20Mission%20Street%20San%20Francisco%2C%20CA%2094110"
@@ -3526,7 +3621,7 @@
         "image": "https://images.ra.co/a21a46c06027aaa9fc20846464a42addb168272e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3554,7 +3649,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "White Horse Inn (Oakland)",
         "address": "",
         "why": "",
@@ -3576,7 +3671,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4549,8 +4644,8 @@
         "date": "2027-01-09",
         "time": "09:30",
         "start": "09:30",
-        "end": null,
-        "area": "",
+        "end": "11:30",
+        "area": "SF",
         "venue": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129, USA",
         "address": "104 Montgomery St, San Francisco, CA 94129, USA, San Francisco, CA",
         "why": "",
@@ -4572,7 +4667,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/d/b/9/b/highres_537416219.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
