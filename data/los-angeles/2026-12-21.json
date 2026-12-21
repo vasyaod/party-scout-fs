@@ -2413,7 +2413,7 @@
         "image": "https://partiful.imgix.net/external/user/Wdw9zoaFpHbrhzbRxaZKFYYMbLI2/-gLUBt9UTLZ2WmWiHoC7t?w=1000&h=773&fit=clip",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2424,19 +2424,20 @@
         "name": "Techno Night Market",
         "day": "Wed",
         "date": "2026-12-23",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "Los Angeles",
+        "time": "21:00",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "Hollywood",
         "venue": "Jungle Hollywood",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free before 11 PM on guest list; paid at the door after",
         "tags": [],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca/techno-night-market-562522"
+          "https://edmtrain.com/los-angeles-ca/techno-night-market-562522",
+          "https://app.discotech.me/events/38322621-clinic-ugly-sweater-xmas-party-at-jungle-hollywood"
         ],
         "tickets": [],
         "maps": {
@@ -2446,10 +2447,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-21/techno-night-market-18c6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2485,7 +2486,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2498,7 +2499,7 @@
         "date": "2026-12-25",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "Melrose House (Los Angeles)",
         "address": "",
@@ -2521,7 +2522,7 @@
         "image": "https://partiful.imgix.net/external/user/dJmN4Q0jHXWp7UrUxGHsByrDPkx1/jFiD4Ki4BKLIkvYCW32OC?w=1000&h=1500&fit=clip",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2534,7 +2535,7 @@
         "date": "2026-12-26",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "Jungle Hollywood (Los Angeles)",
         "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
@@ -2546,7 +2547,9 @@
         "sources": [
           "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2006348308801"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/afro-jungle-saturdays-tickets-2006348308801"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1640%20North%20Cahuenga%20Boulevard%2C%20Los%20Angeles%2C%20CA%2090028",
           "apple": "https://maps.apple.com/?q=1640%20North%20Cahuenga%20Boulevard%2C%20Los%20Angeles%2C%20CA%2090028"
@@ -2557,7 +2560,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200123197%2F473461263511%2F1%2Foriginal.20261219-190248?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5a915484107a64343629d124df47733c",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2570,14 +2573,14 @@
         "date": "2026-12-26",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "01:30",
         "area": "Los Angeles",
         "venue": "The Slipper Clutch (Los Angeles)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.instagram.com/cagedinevents/p/Dg3s8gwyduA/"
@@ -2593,7 +2596,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4118,7 +4121,7 @@
         "date": "2026-12-25",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
+        "end": "11:00",
         "area": "Los Angeles",
         "venue": "Runyon Canyon North Entrance, 7317 Mulholland Drive",
         "address": "7317 Mulholland Drive, Los Angeles, CA",
@@ -4141,7 +4144,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/c/1/1/1/highres_529969425.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
