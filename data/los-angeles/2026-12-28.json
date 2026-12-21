@@ -5204,14 +5204,19 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "DTLA",
         "venue": "TBA (DTLA/Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "House music under the open sky on NYE, with the venue revealed closer to the date.",
+        "summary": "A New Year's Eve rooftop house party in downtown Los Angeles with Disko So Dirty, Ceelok and Blurr. 21+, starts 9pm; the exact venue is still to be announced.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "house",
+          "rooftop",
+          "nye",
+          "21+"
+        ],
         "sources": [
           "https://www.instagram.com/diskosodirty/reel/Dg0xTtuT5ui/"
         ],
@@ -5224,7 +5229,22 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Disko So Dirty",
+            "instagram": "diskosodirty",
+            "role": "headliner"
+          },
+          {
+            "name": "Ceelok",
+            "instagram": null
+          },
+          {
+            "name": "Blurr",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sila-nye-e-95-kaitlyn-natasha-469da6",
@@ -5236,19 +5256,21 @@
         "date": "2026-12-31",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Los Angeles",
         "venue": "Sila (Los Angeles)",
-        "address": "",
+        "address": "1204 San Julian Street, Los Angeles, CA 90015",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/sila-new-years-eve-tickets-2007047141027"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/sila-new-years-eve-tickets-2007047141027"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sila%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=Sila%20%28Los%20Angeles%29"
@@ -5256,11 +5278,37 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/sila-nye-e-95-kaitlyn-na-80df.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "E-95",
+            "instagram": "e_95__"
+          },
+          {
+            "name": "KɅITLYN",
+            "instagram": "kaitlynmorriss"
+          },
+          {
+            "name": "Natasha Zadaar",
+            "instagram": "natasha_zadaar"
+          },
+          {
+            "name": "$parrow",
+            "instagram": "sparrow_dontloveme"
+          },
+          {
+            "name": "Venus The Fly Trap",
+            "instagram": "venustheflytrap.dj"
+          },
+          {
+            "name": "Whynot",
+            "instagram": "whynotchristopher"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-soul-source-nye-d52688",
@@ -5272,14 +5320,14 @@
         "date": "2026-12-31",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "The Airliner",
-        "address": "",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           {
@@ -5287,7 +5335,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2610169"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
           "apple": "https://maps.apple.com/?q=The%20Airliner"
@@ -5295,10 +5345,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/soul-source-nye-bcf2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5338,19 +5388,25 @@
         "date": "2026-12-31",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "Pacific Electric",
-        "address": "",
+        "address": "901 E 1st St, Los Angeles, CA 90012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free–$109",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/young-hearts-a-strictly-30-new-years-eve-party-tickets-2004974946036"
+          "https://www.eventbrite.com/e/young-hearts-a-strictly-30-new-years-eve-party-tickets-2004974946036",
+          "https://ra.co/events/2585590",
+          "https://dice.fm/event/6b0dabe2092d87000125ad94"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/young-hearts-a-strictly-30-new-years-eve-party-tickets-2004974946036",
+          "https://ra.co/events/2585590",
+          "https://dice.fm/event/6b0dabe2092d87000125ad94"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Pacific%20Electric",
           "apple": "https://maps.apple.com/?q=Pacific%20Electric"
@@ -5358,11 +5414,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/young-hearts-a-strictly-601f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "JoelAtTheDisco",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-black-house-radio-new-year-s-d-f7716d",
@@ -5374,8 +5436,8 @@
         "date": "2027-01-01",
         "time": "14:00",
         "start": "14:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Los Angeles",
         "venue": "ANIMAL LA",
         "address": "428 S. Hewitt StLos Angeles, CA 90013",
         "why": "",
@@ -5386,7 +5448,9 @@
         "sources": [
           "https://ra.co/events/2611338"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2611338"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=428%20S.%20Hewitt%20StLos%20Angeles%2C%20CA%2090013",
           "apple": "https://maps.apple.com/?q=428%20S.%20Hewitt%20StLos%20Angeles%2C%20CA%2090013"
@@ -5397,7 +5461,7 @@
         "image": "https://images.ra.co/1a5175e28b65900563a74d2014f81b858ab679a8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5410,15 +5474,20 @@
         "date": "2027-01-01",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "16:00",
+        "area": "DTLA",
         "venue": "High Tide (DTLA)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare 10am start for a NYE comedown: go if you want to keep dancing into New Year's Day in daylight.",
+        "summary": "New Year's Day daytime after-party at High Tide in downtown LA, 10am to 4pm, with six DJs on the bill.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "afterhours",
+          "daytime",
+          "dtla",
+          "new-years-day"
+        ],
         "sources": [
           "https://www.instagram.com/organica_event/p/Dg_CtEvkqi6/"
         ],
@@ -5433,8 +5502,34 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJruff",
+            "instagram": null
+          },
+          {
+            "name": "Albina Van",
+            "instagram": null
+          },
+          {
+            "name": "Jamie Narvaez",
+            "instagram": null
+          },
+          {
+            "name": "Lavenge",
+            "instagram": null
+          },
+          {
+            "name": "Chamou Baby",
+            "instagram": null
+          },
+          {
+            "name": "Emerj Music",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-ray-kash-nelinae-91a70f",
@@ -5446,14 +5541,14 @@
         "date": "2027-01-01",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Los Angeles",
         "venue": "TBA (DTLA/Los Angeles)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–$25",
         "tags": [],
         "sources": [
           {
@@ -5461,15 +5556,17 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607260"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/ray-kash-nelinae-8e75.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5482,8 +5579,8 @@
         "date": "2027-01-01",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "Los Angeles",
         "venue": "Hello Stranger",
         "address": "320 East 2nd Street Los Angeles, CA 90012",
         "why": "",
@@ -5494,7 +5591,9 @@
         "sources": [
           "https://ra.co/events/2609202"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2609202"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012",
           "apple": "https://maps.apple.com/?q=320%20East%202nd%20Street%20Los%20Angeles%2C%20CA%2090012"
@@ -5505,7 +5604,7 @@
         "image": "https://images.ra.co/7314dc18d14aca116d0f53f1dbdf969be858512f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5529,8 +5628,8 @@
         "date": "2027-01-01",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "Los Angeles",
         "venue": "Hello Stranger (Los Angeles)",
         "address": "320 E. 2nd St., Los Angeles, CA 90012",
         "why": "",
@@ -5539,9 +5638,13 @@
         "price": "$9.85-17.85",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/tokyo-love-song-city-pop-night-in-little-tokyo-tickets-2006770102397"
+          "https://www.eventbrite.com/e/tokyo-love-song-city-pop-night-in-little-tokyo-tickets-2006770102397",
+          "https://ra.co/events/2609202"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/tokyo-love-song-city-pop-night-in-little-tokyo-tickets-2006770102397",
+          "https://ra.co/events/2609202"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=320%20E.%202nd%20St.%2C%20Los%20Angeles%2C%20CA%2090012",
           "apple": "https://maps.apple.com/?q=320%20E.%202nd%20St.%2C%20Los%20Angeles%2C%20CA%2090012"
@@ -5552,8 +5655,22 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199780403%2F1225198491033%2F1%2Foriginal.20261214-193729?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ef1aaf2bcc9d40b29650046f97d45f5",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "XL Middleton",
+            "instagram": null
+          },
+          {
+            "name": "Kaistar",
+            "instagram": null
+          },
+          {
+            "name": "Famous Lee",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-xii-afterdark-01-01-27-f37c7a",
