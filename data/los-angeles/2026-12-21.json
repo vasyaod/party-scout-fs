@@ -2616,7 +2616,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$13 pre",
         "tags": [],
         "sources": [
           "https://lodgeroomhlp.com/shows/utopia-tribe-presents-the-day-after-xmas-holiday-party/"
@@ -2629,10 +2629,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-21/the-day-after-xmas-holid-06f3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2668,7 +2668,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2681,15 +2681,19 @@
         "date": "2026-12-27",
         "time": "14:00",
         "start": "14:00",
-        "end": null,
+        "end": "20:00",
         "area": "Los Angeles",
         "venue": "TBA (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A seven-act daytime lineup of underground names on a Sunday, announced via Sylknet's Instagram.",
+        "summary": "Afternoon underground bill in Los Angeles on Sunday, Dec 27, 2–8 PM, with seven acts: Mndoff, Cashtronaut, Sno.oty, Sylknet, Master Flynn, Blerry and Di$Ko. Venue is still to be announced.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "underground",
+          "daytime",
+          "live"
+        ],
         "sources": [
           "https://www.instagram.com/sylknet/reel/Dg0rrT_zLVJ/"
         ],
@@ -2704,8 +2708,31 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mndoff"
+          },
+          {
+            "name": "Cashtronaut"
+          },
+          {
+            "name": "Sno.oty"
+          },
+          {
+            "name": "Sylknet"
+          },
+          {
+            "name": "Master Flynn"
+          },
+          {
+            "name": "Blerry"
+          },
+          {
+            "name": "Di$Ko"
+          }
+        ]
       },
       {
         "id": "2026-12-21-music-ravehaven-bass-afters-dubstep-41daeb",
@@ -2743,7 +2770,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2756,15 +2783,20 @@
         "date": "2026-12-27",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
+        "end": "00:00",
         "area": "Los Angeles",
         "venue": "630 South Anderson Street (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Rare chance to dance outdoors to all-vinyl sets the Sunday after Christmas, and it's free before 7pm.",
+        "summary": "A holiday edition of the weekly vinyl-only open-air session in an Arts District lot, with SSLA teaming up with trommel. Hank, Luke, Krane and Miro play records only, 5pm to midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "free b4 7pm / $23+",
+        "tags": [
+          "vinyl-only",
+          "open-air",
+          "house",
+          "sunday"
+        ],
         "sources": [
           "https://shotgun.live/en/events/sunday-sessions-la-08-24-105"
         ],
@@ -2776,11 +2808,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-21/sunday-sessions-la-vinyl-daa6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Hank",
+            "instagram": null
+          },
+          {
+            "name": "Luke",
+            "instagram": null
+          },
+          {
+            "name": "Krane",
+            "instagram": null
+          },
+          {
+            "name": "Miro",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
