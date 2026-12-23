@@ -3055,22 +3055,27 @@
         "time": "10pm–2:30am",
         "start": "22:00",
         "end": "02:30",
-        "area": "San Francisco",
+        "area": "SoMa",
         "venue": "DNA Lounge",
         "address": "",
         "why": "Two hardstyle heavyweights on one bill.",
-        "summary": "Hardstyle from Frontliner and Vertile, blending euphoric melodies, brutal kicks, and high-energy vocals. Expect an intense, crowd-moving set rooted in modern hardstyle.",
-        "promoter": "",
+        "summary": "Frontliner and Vertile play a hardstyle night from Vital at DNA Lounge. It's 21+ and listed from 10pm to 2:30am.",
+        "promoter": "Vital",
         "price": "$15-20 pre / $25",
         "tags": [
           "hardstyle",
           "edm",
           "dj",
-          "live"
+          "live",
+          "21+"
         ],
         "sources": [
           "https://www.dnalounge.com/calendar/2027/01-23.html",
-          "https://edmtrain.com/san-francisco-ca/frontliner-vertile-554365"
+          "https://edmtrain.com/san-francisco-ca/frontliner-vertile-554365",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -3084,13 +3089,23 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Frontliner",
+            "instagram": null
+          },
+          {
+            "name": "Vertile",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-gene-on-earth-gabbs-presented-1975d4",
         "eid": "gene-on-earth-gabbs-pres-550b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Gene On Earth & Gabbs presented by Texture Summit, hear + there, and Public Works",
         "day": "Sat",
         "date": "2027-01-23",
@@ -3101,10 +3116,15 @@
         "venue": "Public Works",
         "address": "161 Erie Street, San Francisco, CA 94103, United States",
         "why": "",
-        "summary": "",
+        "summary": "Full Space brings two rooms and an all-night club vibe with Gene On Earth, Gabbs, Louiv, and PNG (US) on the lineup.",
         "promoter": "",
         "price": "$25",
-        "tags": [],
+        "tags": [
+          "dj",
+          "dance",
+          "club",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2592236",
@@ -3113,7 +3133,9 @@
           "https://dothebay.com/events/2027/1/23/gene-on-earth-gabbs-presented-by-texture-summit-hear-there-and-public-works-tickets",
           "https://edmtrain.com/san-francisco-ca/gene-on-earth-gabbs-557543"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2592236"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Public%20Works",
           "apple": "https://maps.apple.com/?q=Public%20Works"
@@ -3124,7 +3146,7 @@
         "image": "https://images.ra.co/d19461b7c6248cd6fda2a01502b5469e5dcd82ed.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3147,21 +3169,26 @@
         "id": "2027-01-18-music-glee-night-0611d4",
         "eid": "glee-night-23d6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Glee Night",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Regency Ballroom",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Glee-themed singalong dance party from Club 90s.",
+        "summary": "Get ready to sing your heart out and relive all your favorite Glee moments with Club 90s!",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "pop",
+          "dance",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/23/glee-night-tickets",
           "https://www.axs.com/events/1695046/glee-night-tickets"
@@ -3177,7 +3204,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
