@@ -1105,7 +1105,8 @@
         "sources": [
           "https://www.axs.com/events/1649341",
           "https://dothebay.com/events/2027/1/21/alleycvt-sippy-machaki-tickets",
-          "https://edmtrain.com/san-francisco-ca/alleycvt-sippy-544249"
+          "https://edmtrain.com/san-francisco-ca/alleycvt-sippy-544249",
+          "https://www.thewarfieldtheatre.com/events/detail/1649341"
         ],
         "tickets": [],
         "maps": {
@@ -1115,35 +1116,67 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/alleycvt-sippy-machaki-b14b.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "ALLEYCVT",
+            "instagram": "alleycvt",
+            "role": "headliner"
+          },
+          {
+            "name": "Sippy",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "MACHAKI",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "SHRIKE",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-beth-hart-050412",
         "eid": "beth-hart-7e5d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Beth Hart",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Napa",
         "venue": "Uptown Theatre - Napa",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1350 Third Street, Napa, CA 94559",
+        "why": "A big, raw blues-rock voice in a downtown Napa theatre.",
+        "summary": "Blues-rock singer and songwriter Beth Hart plays the Uptown Theatre in downtown Napa. Doors at 7 pm, show at 8 pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/21/beth-hart-tickets"
+        "price": "Sold Out",
+        "tags": [
+          "live",
+          "blues",
+          "rock",
+          "soul",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/21/beth-hart-tickets",
+          "https://uptowntheatrenapa.com/events/",
+          "https://www.bethhart.com/tour-3-2/"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/event/1C0064F8EC4EDFE0"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Uptown%20Theatre%20-%20Napa",
           "apple": "https://maps.apple.com/?q=Uptown%20Theatre%20-%20Napa"
@@ -1151,31 +1184,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/beth-hart-7e5d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Beth Hart",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-dulce-de-leche-frisco-pink-moj-dc8766",
         "eid": "dulce-de-leche-frisco-pi-d9ca",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dulce de Leche, Frisco Pink, Mojo, Lambert",
         "day": "Thu",
         "date": "2027-01-21",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "El Rio",
         "address": "",
-        "why": "",
+        "why": "A drag lineup featuring Dulce de Leche among the performers.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "drag",
+          "live",
+          "lgbtq"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/21/karaokiki-with-your-hosts-dulce-de-leche-frisco-pink-mojo-lambert-free-tickets"
         ],
@@ -1190,7 +1234,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
