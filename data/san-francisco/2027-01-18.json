@@ -1887,27 +1887,34 @@
         "id": "2027-01-18-music-django-reinhardt-birthday-cele-09249f",
         "eid": "django-reinhardt-birthda-4c47",
         "track": "music",
-        "category": "Concert",
+        "category": "Gypsy Jazz",
         "name": "Django Reinhardt Birthday Celebration",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
+        "time": "7pm",
+        "start": "19:00",
         "end": null,
-        "area": "SF",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison St, Berkeley, CA 94704",
+        "why": "Three gypsy jazz acts in a dedicated listening room, honoring Django.",
+        "summary": "The Freight marks the life and music of Django Reinhardt with two nights of concerts; Friday brings Jimmy Grant and Eva Slongo, the Hot Club of San Francisco and Carington Swing.",
         "promoter": "",
         "price": "",
         "tags": [
-          "live"
+          "live",
+          "jazz",
+          "gypsy jazz",
+          "live music"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/1/22/django-reinhardt-birthday-celebration-tickets"
+          "https://dothebay.com/events/2027/1/22/django-reinhardt-birthday-celebration-tickets",
+          "https://www.visitberkeley.com/events/django-reinhardt-birthday-celebration-at-the-freight/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://thefreight.org/django/",
+          "https://www.axs.com/events/1728918/django-reinhardt-birthday-celebration-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -1915,36 +1922,60 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/django-reinhardt-birthda-4c47.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jimmy Grant and Eva Slongo",
+            "instagram": null
+          },
+          {
+            "name": "Hot Club of San Francisco",
+            "instagram": null
+          },
+          {
+            "name": "Carington Swing",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-electrik-seoul-yetep-b2b-johnn-209aa8",
         "eid": "electrik-seoul-yetep-b2b-2743",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Electrik Seoul: Yetep B2B Johnny Chay, Iznyrs, Ethan Ko | Yunify",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "9pm–1am",
+        "start": "21:00",
+        "end": "01:00",
         "area": "San Francisco",
         "venue": "The Midway",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "900 Marin St, San Francisco, CA 94124",
+        "why": "K-pop and EDM in one night, with a back-to-back headline set on a 360° stage.",
+        "summary": "Electrik Seoul brings its K-pop x EDM party to The Midway with a 360° stage. Yetep and Johnny Chay play back-to-back, joined by IZNYRS, Ethan Ko and Yunify. 21+.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "edm",
+          "k-pop",
+          "dj",
+          "live",
+          "future bass",
+          "21+"
+        ],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/electrik-seoul-k-pop-x-edm-360-stage--215721",
-          "https://edmtrain.com/san-francisco-ca/yetep-johnny-chay-558713"
+          "https://edmtrain.com/san-francisco-ca/yetep-johnny-chay-558713",
+          "https://www.insomniac.com/events/electrik-seoul-2027-01-22-san-francisco-ca/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/midwaysf/events/electrik-seoul-k-pop-x-edm-360-stage--215721"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
@@ -1952,11 +1983,30 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/electrik-seoul-yetep-b2b-2743.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Yetep b2b Johnny Chay",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "IZNYRS",
+            "instagram": null
+          },
+          {
+            "name": "Ethan Ko",
+            "instagram": null
+          },
+          {
+            "name": "Yunify",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-fakemink-f4400b",
