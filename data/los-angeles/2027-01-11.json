@@ -3230,11 +3230,11 @@
         "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "Exchange LA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "618 S Spring St, Los Angeles, CA 90014",
+        "why": "A Sunday reggaeton dance night at a DTLA club, with free entry on RSVP listed.",
+        "summary": "Exchange LA presents Reggaeton Rave, a 21+ Sunday night of reggaeton with doors at 10pm in Downtown LA.",
         "promoter": "",
         "price": "free w/rsvp b4 11pm / $15+",
         "tags": [
@@ -3242,7 +3242,8 @@
         ],
         "sources": [
           "https://edmtrain.com/los-angeles-ca/reggaeton-rave-560836",
-          "https://www.ticketweb.com/event/id/15113653"
+          "https://www.ticketweb.com/event/id/15113653",
+          "https://exchangela.com/event/reggaeton-rave-los-angeles-2027-january-17/"
         ],
         "tickets": [],
         "maps": {
@@ -3252,10 +3253,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/reggaeton-rave-1288.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3266,21 +3267,28 @@
         "name": "Snakehips",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm-3am",
+        "start": "22:00",
+        "end": "03:00",
+        "area": "Hollywood",
         "venue": "Sound Nightclub",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028",
+        "why": "A late Sunday club night with Snakehips as the one billed act.",
+        "summary": "Snakehips plays Sound Nightclub in Hollywood on Sunday night, from 10pm to 3am.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/snakehips-563515"
+        "price": "$36.26",
+        "tags": [
+          "dance",
+          "electronic"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/snakehips-563515",
+          "https://dice.fm/event/w8w5xv-snakehips-17th-jan-sound-nightclub-los-angeles-tickets",
+          "https://www.soundnightclub.com/"
+        ],
+        "tickets": [
+          "https://link.dice.fm/Tf937f35342b"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sound%20Nightclub",
           "apple": "https://maps.apple.com/?q=Sound%20Nightclub"
@@ -3288,11 +3296,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/snakehips-cb96.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Snakehips",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-sunday-sessions-la-vinyl-only-5ec879",
@@ -3305,7 +3320,7 @@
         "time": "6pm-12am",
         "start": "18:00",
         "end": "00:00",
-        "area": "",
+        "area": "Los Angeles",
         "venue": "TBA (Los Angeles)",
         "address": "",
         "why": "",
@@ -3324,15 +3339,17 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2611212"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/sunday-sessions-la-vinyl-708f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3352,17 +3369,21 @@
         "name": "Terrace Martin",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "",
+        "time": "7:00 PM & 9:30 PM (two shows; doors 5:00 / 9:00 PM)",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
+        "why": "A five-time Grammy nominee from Crenshaw with credits on Kendrick Lamar's To Pimp a Butterfly, playing a hometown jazz room.",
+        "summary": "Producer and multi-instrumentalist Terrace Martin plays two sets at Blue Note Los Angeles in Hollywood. $20 per-person minimum; table seating is all ages, the bar area is 21+.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "hip-hop",
+          "live music"
+        ],
         "sources": [
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/terrace-martin-15/",
@@ -3377,11 +3398,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/terrace-martin-0185.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Terrace Martin",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       }
     ],
     "sports": [
@@ -3700,21 +3728,31 @@
         "name": "Rose Bowl Half Marathon",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "",
-        "start": null,
+        "time": "7:00 AM",
+        "start": "07:00",
         "end": null,
         "area": "Pasadena",
-        "venue": "Pasadena",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "venue": "Rose Bowl Stadium",
+        "address": "1001 Rose Bowl Dr, Pasadena, CA 91103",
+        "why": "You get to finish on the field of the Rose Bowl, with a festival there afterwards and pace groups from 1:30 to 3 hours.",
+        "summary": "Half marathon and 5K in Pasadena, passing the Colorado Street Bridge, Old Town and Caltech before finishing on the Rose Bowl field.",
+        "promoter": "The McCourt Foundation",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/16941/rose-bowl-half-marathon"
+        "tags": [
+          "running",
+          "half marathon",
+          "5k",
+          "outdoors"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/16941/rose-bowl-half-marathon",
+          "https://www.racecenter.com/race-details/rose-bowl-half-marathon-and-5k",
+          "https://www.visitpasadena.com/events/rose-bowl-5k",
+          "https://www.mccourtfoundation.org/event/rose-bowl-half-5k/faqs/"
+        ],
+        "tickets": [
+          "https://www.mccourtfoundation.org/event/rose-bowl-half-5k/register/"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Pasadena%2C%20Pasadena",
           "apple": "https://maps.apple.com/?q=Pasadena%2C%20Pasadena"
@@ -3722,10 +3760,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/rose-bowl-half-marathon-861c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]

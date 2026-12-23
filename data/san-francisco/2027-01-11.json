@@ -3035,16 +3035,28 @@
         "end": null,
         "area": "Oakland",
         "venue": "Fox Theater",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1807 Telegraph Avenue, Oakland CA 94612",
+        "why": "A five-piece jamgrass band known for its live shows, playing a big historic room.",
+        "summary": "Greensky Bluegrass bring their Winter Tour 2027 to Oakland's Fox Theater, with Magoo opening. Doors 6:30pm, show 7:30pm, all ages.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/16/greensky-bluegrass-magoo-tickets"
+        "price": "$50–$173",
+        "tags": [
+          "bluegrass",
+          "jamgrass",
+          "jam-band",
+          "live-music",
+          "all-ages",
+          "live",
+          "jam band",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/16/greensky-bluegrass-magoo-tickets",
+          "https://thefoxoakland.com/events/greensky-bluegrass-270116"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/greensky-bluegrass-oakland-california-01-16-2027/event/1C006556F60D2C9B"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Fox%20Theater%2C%20Oakland",
           "apple": "https://maps.apple.com/?q=Fox%20Theater%2C%20Oakland"
@@ -3052,11 +3064,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/greensky-bluegrass-7311.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Greensky Bluegrass",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Magoo",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-la-reezy-d4e9b5",
@@ -3071,16 +3095,24 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Brick & Mortar Music Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/16/la-reezy-tickets"
+        "address": "1710 Mission Street, San Francisco, CA",
+        "why": "A tour stop in an intimate Mission Street room, open to all ages.",
+        "summary": "La Reezy brings the Skiddle Bandana Tour to Brick & Mortar Music Hall. Doors 8 PM, show 9 PM, all ages.",
+        "promoter": "Brick & Mortar Music Hall and Popscene",
+        "price": "$28.08",
+        "tags": [
+          "live music",
+          "concert",
+          "tour",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/16/la-reezy-tickets",
+          "https://www.brickandmortarmusic.com/tm-event/la-reezy-skiddle-bandana-tour/"
+        ],
+        "tickets": [
+          "https://www.ticketweb.com/event/la-reezy-skiddle-bandana-tour-brick-and-mortar-music-hall-tickets/14221534"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Brick%20%26%20Mortar%20Music%20Hall%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Brick%20%26%20Mortar%20Music%20Hall%2C%20San%20Francisco"
@@ -3088,11 +3120,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/la-reezy-b288.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "La Reezy",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-majorcrrush-617ed6",
@@ -3104,19 +3142,21 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Great Northern",
-        "address": "",
+        "address": "119 Utah St, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$5–$15",
         "tags": [],
         "sources": [
           "https://ra.co/events/2615295"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615295"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Great%20Northern",
           "apple": "https://maps.apple.com/?q=The%20Great%20Northern"
@@ -3124,10 +3164,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/majorcrrush-232c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3140,8 +3180,8 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Foundry (San Francisco)",
         "address": "1425 Folsom Street, San Francisco, CA 94103",
         "why": "",
@@ -3153,7 +3193,9 @@
           "https://www.eventbrite.com/e/malaa-at-the-foundry-tickets-2005060882073",
           "https://edmtrain.com/san-francisco-ca/malaa-557131"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/malaa-at-the-foundry-tickets-2005060882073"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1425%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1425%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103"
@@ -3164,7 +3206,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198285955%2F3007509996390%2F1%2Foriginal.20261118-235644?w=940&auto=format%2Ccompress&q=75&sharp=10&s=e2e716f8b6cdd63468ca7c2612b88e23",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4203,14 +4245,14 @@
         "date": "2027-01-16",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "16:30",
+        "area": "SF",
         "venue": "Great Highway & John F Kennedy Drive",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/bay-area-hiking-walking-wellness-club/events/316836465/"
@@ -4223,10 +4265,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/green-exercise-ocean-hik-3e31.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
