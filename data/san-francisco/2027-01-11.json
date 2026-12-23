@@ -747,11 +747,14 @@
         "area": "San Francisco",
         "venue": "Make-Out Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Free entry and an early start make it an easy midweek drop-in.",
+        "summary": "A free Wednesday night from CHERRYBOMB at the Make-Out Room, starting at 6pm. The listing names no performers.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "weeknight"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/13/cherrybomb-presents-tickets"
         ],
@@ -783,11 +786,16 @@
         "area": "San Francisco",
         "venue": "Make-Out Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A free weeknight DJ listing. Check with the venue before you go: its own calendar shows a Cherrybomb fundraiser in the 6-10pm slot and does not name Chopped T.",
+        "summary": "DJ Chopped T is listed at the Make-Out Room in the Mission on Wednesday, January 13, from 6pm, with free entry.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "dj",
+          "mission",
+          "weeknight"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/13/dj-chopped-t-tickets"
         ],
@@ -802,8 +810,14 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Chopped T",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-free-community-performance-ing-857ea6",
@@ -819,13 +833,20 @@
         "area": "San Francisco",
         "venue": "Davies Symphony Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "An hour of San Francisco Symphony musicians up close in a neighborhood library, at no cost.",
+        "summary": "Free SF Symphony chamber music at the Ingleside Branch Library, 1298 Ocean Ave, 5:30–6:30pm. BroadwayWorld lists cellist Amos Yang and bassist Charles Chandler.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "classical",
+          "chamber music",
+          "live music",
+          "free"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/13/free-community-performance-ingleside-library-tickets"
+          "https://dothebay.com/events/2027/1/13/free-community-performance-ingleside-library-tickets",
+          "https://www.sfsymphony.org/Buy-Tickets/2026-27/Free-Community",
+          "https://www.broadwayworld.com/san-francisco/regional/Chamber-Music-Concert-with-Amos-Yang-and-Charles-Chandler"
         ],
         "tickets": [],
         "maps": {
@@ -835,11 +856,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/free-community-performan-14bd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Amos Yang",
+            "instagram": null
+          },
+          {
+            "name": "Charles Chandler",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-guajiron-925432",

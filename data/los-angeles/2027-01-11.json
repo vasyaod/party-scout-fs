@@ -214,8 +214,14 @@
           "https://app.discotech.me/events/38225345-seth-david-at-the-roxy-theatre",
           "https://songkick.com/concerts/43282623-seth-david-at-roxy-theatre",
           "https://ra.co/events/2598874",
-          "https://edmtrain.com/los-angeles-ca/seth-david-jason-leech-528274",
-          "https://www.axs.com/events/1496227"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/seth-david-jason-leech-528274",
+            "hidden": true
+          },
+          {
+            "url": "https://www.axs.com/events/1496227",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -824,7 +830,7 @@
         "end": "02:00",
         "area": "",
         "venue": "The Circle OC (Huntington Beach)",
-        "address": "",
+        "address": "8901 Warner Avenue, Huntington Beach, CA 92647",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -844,11 +850,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199750527%2F159033129452%2F1%2Foriginal.20261214-105826?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f5c8e0eb31c80873f27aa4a761ae9219",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dead X",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-electric-feels-606a1c",
@@ -1456,7 +1468,7 @@
         "end": "04:00",
         "area": "",
         "venue": "TBA (Los Angeles)",
-        "address": "",
+        "address": "Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1474,7 +1486,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://dl43b1u9d34q5.cloudfront.net/events/6b116dcbc2d38cda503cd6f0/cover-1796943937951.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -1592,8 +1604,14 @@
         ],
         "sources": [
           "https://ra.co/events/2588843",
-          "https://edmtrain.com/los-angeles-ca/backrooms-rave-level-003-melissa-brooks-555542",
-          "https://www.eventbrite.com/e/backrooms-rave-los-angeles-tickets-2005033039796"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/backrooms-rave-level-003-melissa-brooks-555542",
+            "hidden": true
+          },
+          {
+            "url": "https://www.eventbrite.com/e/backrooms-rave-los-angeles-tickets-2005033039796",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1808,7 +1826,7 @@
         "end": "21:30",
         "area": "",
         "venue": "Heavy Manners Library",
-        "address": "",
+        "address": "2115 Sunset Blvd, Los Angeles, CA 90026, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1825,7 +1843,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://images.ra.co/b53c9154cf68977fbce8389a23c6c660f5be4251.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -2059,11 +2077,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197177217%2F556521938555%2F1%2Foriginal.20261103-152059?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.519&fp-y=0.832&s=db0859f3e61bda21c1df1699338193b8",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Flapjack",
+            "instagram": "flapjackthekandikid"
+          },
+          {
+            "name": "Metaroom",
+            "instagram": null
+          },
+          {
+            "name": "purityleech",
+            "instagram": null
+          },
+          {
+            "name": "Enable secret",
+            "instagram": null
+          },
+          {
+            "name": "4evrx",
+            "instagram": null
+          },
+          {
+            "name": "Sofpuppy",
+            "instagram": null
+          },
+          {
+            "name": "Z3R0GRRL",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-jenny-woo-731b6e",
@@ -2078,7 +2126,7 @@
         "end": "02:00",
         "area": "",
         "venue": "The Redwood Bar And Grill",
-        "address": "",
+        "address": "316 W. 2nd Street, Los Angeles, CA  90012",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2211,7 +2259,10 @@
         "sources": [
           "https://edmtrain.com/los-angeles-ca/origin-presents-armen-miran-556905",
           "https://ra.co/events/2597650",
-          "https://www.eventbrite.com/e/origin-presents-reborn-project-with-armen-miran-hraach-tickets-2005489436892"
+          {
+            "url": "https://www.eventbrite.com/e/origin-presents-reborn-project-with-armen-miran-hraach-tickets-2005489436892",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2589,7 +2640,10 @@
         ],
         "sources": [
           "https://ra.co/events/2589865",
-          "https://www.tixr.com/groups/academy/events/night-trip-presents-noizu-airwolf-paradise-and-galo-215712",
+          {
+            "url": "https://www.tixr.com/groups/academy/events/night-trip-presents-noizu-airwolf-paradise-and-galo-215712",
+            "hidden": true
+          },
           {
             "url": "https://edmtrain.com/los-angeles-ca/night-trip-presents-noizu-554771",
             "hidden": true
@@ -2721,7 +2775,10 @@
         ],
         "sources": [
           "https://shotgun.live/en/events/sunday-sessions-la-08-24-108",
-          "https://ra.co/events/2611212"
+          {
+            "url": "https://ra.co/events/2611212",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {},
@@ -2869,11 +2926,11 @@
         "end": null,
         "area": "",
         "venue": "Silver Lake Recreation Center, 1850 W Silver Lake Dr",
-        "address": "",
+        "address": "1850 W Silver Lake Dr, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Los Angeles Hiking Group",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-hiking-group/events/316569966/"
@@ -2886,7 +2943,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/b/f/7/8/highres_505969016.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -2905,11 +2962,11 @@
         "end": null,
         "area": "",
         "venue": "6333 W 3rd St, Los Angeles, CA 90036, 6333 W 3rd St, Los Angeles, CA 90036",
-        "address": "",
+        "address": "6333 W 3rd St, Los Angeles, CA 90036, Los Angeles, Ca",
         "why": "",
         "summary": "",
         "promoter": "LA Societal \"City of Angels\" \"Mix & Mingle!!\"",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/meetup-group-axugemky/events/317922547/"
@@ -2922,7 +2979,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/6/d/1/d/highres_534687933.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -2977,11 +3034,11 @@
         "end": null,
         "area": "",
         "venue": "Griffith Park Merry Go Round Lot 2, Merry Go Round Lot Two",
-        "address": "",
+        "address": "Merry Go Round Lot Two, LOS ANGELES, CA",
         "why": "",
         "summary": "",
         "promoter": "Los Angeles Hiking Group",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-hiking-group/events/317362845/"
@@ -2994,7 +3051,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/1/0/0/1/highres_525424097.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -3049,11 +3106,11 @@
         "end": null,
         "area": "",
         "venue": "Terasaki Budokan, 249 S Los Angeles St",
-        "address": "",
+        "address": "249 S Los Angeles St, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Los Angeles Volleyball Association",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-volleyball-association/events/317870425/"
@@ -3066,7 +3123,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/c/8/5/5/highres_511311285.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
