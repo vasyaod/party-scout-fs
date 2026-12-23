@@ -4159,8 +4159,8 @@
         "name": "Gripin",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
         "area": "SF",
         "venue": "Rickshaw Stop",
@@ -4168,16 +4168,19 @@
         "why": "Turkish rock band known for powerful vocals and anthemic alt-rock.",
         "summary": "Turkish rock band Gripin brings powerful vocals, alternative rock, and Turkish rock anthems.",
         "promoter": "",
-        "price": "",
+        "price": "$80 ($90.50 incl. fees)",
         "tags": [
           "rock",
           "alternative",
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/1/24/gripin-tickets"
+          "https://dothebay.com/events/2027/1/24/gripin-tickets",
+          "https://tickets.venuepilot.com/e/gripin-in-san-francisco-2027-01-24-rickshaw-stop-san-fransisco-5a358d"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://tickets.venuepilot.com/e/gripin-in-san-francisco-2027-01-24-rickshaw-stop-san-fransisco-5a358d"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Stop",
           "apple": "https://maps.apple.com/?q=Rickshaw%20Stop"
@@ -4185,35 +4188,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/gripin-3968.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gripin",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-klangkarussell-live-a9df16",
         "eid": "klangkarussell-live-7588",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Klangkarussell Live",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "San Francisco",
+        "time": "3–9pm",
+        "start": "15:00",
+        "end": "21:00",
+        "area": "SF",
         "venue": "The Midway",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "900 Marin St, San Francisco, CA 94124",
+        "why": "A live set rather than a DJ booking; the tour poster shows both members at their machines beside a geometric light piece.",
+        "summary": "House music played live by the duo, part of their Americas 2027 tour. The afternoon is 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$31+",
+        "tags": [
+          "electronic",
+          "live",
+          "dj",
+          "house",
+          "live electronic",
+          "day party",
+          "21+"
+        ],
         "sources": [
+          "https://www.tixr.com/groups/midwaysf/events/klangkarussell-live-americas-2027-tour-211350",
+          "https://themidwaysf.com/events/klangkarussell-kaleidoscope-live-tour-5c4b0713-99e"
+        ],
+        "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/klangkarussell-live-americas-2027-tour-211350"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
@@ -4221,11 +4241,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/klangkarussell-live-7588.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Klangkarussell",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-noche-de-exitos-los-terricolas-5974da",
@@ -5035,21 +5061,26 @@
         "id": "2027-01-18-sports-lindy-in-the-park-swing-dance-6940b4",
         "eid": "lindy-in-the-park-swing-bb8a",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "“Lindy in the Park” Swing Dance Party (Golden Gate Park)",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11am–2pm",
+        "start": "11:00",
+        "end": "14:00",
+        "area": "SF",
         "venue": "Golden Gate Park",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "JFK Dr. & Music Concourse Dr, San Francisco, CA",
+        "why": "Free lesson plus open-air social dancing",
+        "summary": "Free outdoor swing dancing in Golden Gate Park with a beginner-friendly swing lesson, then open dancing with the group until 2 pm. The streets close to traffic and dancers take over near the de Young Museum.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "swing",
+          "free",
+          "outdoor",
+          "live"
+        ],
         "sources": [
           "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-289/"
         ],
@@ -5061,10 +5092,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/lindy-in-the-park-swing-bb8a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
