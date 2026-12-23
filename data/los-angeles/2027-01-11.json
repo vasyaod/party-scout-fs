@@ -2957,21 +2957,28 @@
         "name": "Charly Jordan",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "22:00",
+        "start": "22:00",
+        "end": "03:00",
+        "area": "Hollywood",
         "venue": "The Spotlight",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/charly-jordan-561772"
+        "address": "1601 North Cahuenga Boulevard, Los Angeles, CA 90028",
+        "why": "A Sunday club night that runs until 3 AM, with tickets listed at $19.27 on DICE.",
+        "summary": "DJ Charly Jordan plays a late Sunday set at The Spotlight in Hollywood, 10 PM to 3 AM. 21+; limited door tickets may be available, subject to capacity.",
+        "promoter": "The Spotlight LA",
+        "price": "$19.27",
+        "tags": [
+          "electronic",
+          "club",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/charly-jordan-561772",
+          "https://dice.fm/event/69dvgb-charly-jordan-17th-jan-the-spotlight-los-angeles-tickets"
+        ],
+        "tickets": [
+          "https://dice.fm/event/69dvgb-charly-jordan-17th-jan-the-spotlight-los-angeles-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Spotlight",
           "apple": "https://maps.apple.com/?q=The%20Spotlight"
@@ -2979,11 +2986,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/charly-jordan-c63b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Charly Jordan",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-cure-for-youth-ef467f",
@@ -2996,18 +3010,25 @@
         "time": "20:00-02:00",
         "start": "20:00",
         "end": "02:00",
-        "area": "",
+        "area": "DTLA",
         "venue": "The Redwood Bar And Grill",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "316 W. 2nd Street, Los Angeles, CA  90012",
+        "why": "A cheap way to end the weekend downtown: $10 at the door for a multi-act bill, with doors at 8pm.",
+        "summary": "A 21+ Sunday band night at The Redwood Bar And Grill, presented by Machine With Teeth. The venue bills Le Mal, Public Pretender and Miss Trezz; RA lists the night as Cure For Youth with Le Mal, so check the lineup before going for Cure For Youth.",
         "promoter": "",
         "price": "$10",
-        "tags": [],
+        "tags": [
+          "live music",
+          "bands",
+          "21+"
+        ],
         "sources": [
+          "https://ra.co/events/2602639",
+          "https://theredwoodbar.com/shows/cure-for-youth-le-mal"
+        ],
+        "tickets": [
           "https://ra.co/events/2602639"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Redwood%20Bar%20And%20Grill",
           "apple": "https://maps.apple.com/?q=The%20Redwood%20Bar%20And%20Grill"
@@ -3015,10 +3036,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/cure-for-youth-e396.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3026,6 +3047,14 @@
           },
           {
             "name": "Le Mal"
+          },
+          {
+            "name": "Public Pretender",
+            "instagram": null
+          },
+          {
+            "name": "Miss Trezz",
+            "instagram": null
           }
         ]
       },
@@ -3040,7 +3069,7 @@
         "time": "20:00-03:30",
         "start": "20:00",
         "end": "03:30",
-        "area": "",
+        "area": "Los Angeles",
         "venue": "TBA",
         "address": "",
         "why": "",
@@ -3051,15 +3080,17 @@
         "sources": [
           "https://ra.co/events/2613370"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613370"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/jook-8f4c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3082,11 +3113,11 @@
         "time": "9pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Redondo Beach",
         "venue": "Deep End Live",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+        "why": "A holiday-weekend Sunday night of house on the pier, with most people off work on Monday for MLK Day.",
+        "summary": "Tropical MLK Sunday Showcase at Deep End Live on the Redondo Beach Pier, with Mark E Quark, Ben Annand and DJ Dazy. Doors 8pm, show 9pm, 21+.",
         "promoter": "",
         "price": "$22.50-45",
         "tags": [
@@ -3096,7 +3127,8 @@
         ],
         "sources": [
           "https://edmtrain.com/los-angeles-ca/mark-e-quark-ben-annand-549809",
-          "https://www.etix.com/ticket/p/51070493"
+          "https://www.etix.com/ticket/p/51070493",
+          "https://deependlive.com/event/tropical-mlk-sunday-showcase-with-mark-quark-ben-annand-and-dj-dazy/deep-end-live/redondo-beach-california/"
         ],
         "tickets": [],
         "maps": {
@@ -3106,11 +3138,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/mark-e-quark-ben-annand-4c54.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mark E Quark",
+            "instagram": null
+          },
+          {
+            "name": "Ben Annand",
+            "instagram": null
+          },
+          {
+            "name": "DJ Dazy",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-night-trip-noizu-airwolf-parad-40cc09",
@@ -3123,7 +3169,7 @@
         "time": "22:00-06:00",
         "start": "22:00",
         "end": "03:00",
-        "area": "",
+        "area": "Los Angeles",
         "venue": "Academy LA",
         "address": "6021 Hollywood Blvd.  Los Angeles, CA 90028, USA",
         "why": "",
@@ -3144,7 +3190,10 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2589865",
+          "https://www.tixr.com/groups/academy/events/night-trip-presents-noizu-airwolf-paradise-and-galo-215712"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=6021%20Hollywood%20Blvd.%20%20Los%20Angeles%2C%20CA%2090028%2C%20USA",
           "apple": "https://maps.apple.com/?q=6021%20Hollywood%20Blvd.%20%20Los%20Angeles%2C%20CA%2090028%2C%20USA"
@@ -3155,7 +3204,7 @@
         "image": "https://images.ra.co/b285e2e157ac1df6d2e17690e46b4cae91817dfe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
