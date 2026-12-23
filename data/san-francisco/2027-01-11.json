@@ -398,14 +398,14 @@
         "date": "2027-01-12",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "20:30",
+        "area": "SF",
         "venue": "Io Music Academy (San Francisco)",
-        "address": "",
+        "address": "430 Main Street, San Francisco, CA 91405, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -413,7 +413,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2580652"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Io%20Music%20Academy%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=Io%20Music%20Academy%20%28San%20Francisco%29"
@@ -421,10 +423,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/intro-to-djing-w-starfar-ddff.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -447,13 +449,22 @@
         "area": "San Francisco",
         "venue": "Make-Out Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A free Tuesday dance floor with deep, tech and Latin house at a 21+ Mission bar.",
+        "summary": "Paradiso is a monthly house night from an all-woman collective at the Make-Out Room in the Mission, playing deep, tech and Latin house. This Tuesday edition starts at 9pm and is listed as free.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "deep house",
+          "tech house",
+          "latin house",
+          "free",
+          "21+"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/12/paradiso-tickets"
+          "https://dothebay.com/events/2027/1/12/paradiso-tickets",
+          "https://ma.to/venue/paradisosf",
+          "https://oazis.app/en/event/paradiso-2026-12-08"
         ],
         "tickets": [],
         "maps": {
@@ -466,7 +477,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -483,16 +494,21 @@
         "area": "San Francisco",
         "venue": "August Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A chance to catch a Backstreet Boy on a solo tour in a club-sized room.",
+        "summary": "AJ McLean of the Backstreet Boys performs as Alexander James on The Better Man Tour at August Hall. Doors 7pm, show 8pm, ages 5 and up.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live music",
+          "pop",
+          "solo tour"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/2027/1/13/alexander-james-tickets",
             "hidden": true
-          }
+          },
+          "https://www.augusthallsf.com/tm-event/alexander-james-the-better-man-tour/"
         ],
         "tickets": [],
         "maps": {
@@ -502,11 +518,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/alexander-james-aj-mclea-6779.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alexander James",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-an-evening-with-karl-denson-s-27321e",
@@ -541,7 +563,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3292,13 +3314,18 @@
         "area": "San Francisco",
         "venue": "Chase Center",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Northern California rivalry game in the Warriors' home arena.",
+        "summary": "The Golden State Warriors host the Sacramento Kings at Chase Center, with an 8:00 PM start.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "nba",
+          "basketball",
+          "sports"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/12/golden-state-warriors-vs-sacramento-kings-tickets"
+          "https://dothebay.com/events/2027/1/12/golden-state-warriors-vs-sacramento-kings-tickets",
+          "https://chasecenter.com/events/20270112-gsw-vs-sac/"
         ],
         "tickets": [],
         "maps": {
@@ -3308,7 +3335,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/golden-state-warriors-vs-9db3.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
