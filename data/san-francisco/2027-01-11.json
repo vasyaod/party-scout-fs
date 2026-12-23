@@ -41,7 +41,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3904,21 +3904,24 @@
         "date": "2027-01-17",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Midway (San Francisco)",
         "address": "900 Marin Street, San Francisco, CA 94124",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$16–$25+",
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/joyhauser-214577",
           "https://edmtrain.com/san-francisco-ca/joyhauser-557644",
           "https://ra.co/events/2609015"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/midwaysf/events/joyhauser-214577",
+          "https://ra.co/events/2609015"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=900%20Marin%20Street%2C%20San%20Francisco%2C%20CA%2094124",
           "apple": "https://maps.apple.com/?q=900%20Marin%20Street%2C%20San%20Francisco%2C%20CA%2094124"
@@ -3929,7 +3932,7 @@
         "image": "https://images.ra.co/2a18928558ab099017ec5100c2ed59d4adceab9a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3946,16 +3949,16 @@
         "name": "Lindy in the Park Swing Dance Party",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11am–2pm",
+        "start": "11:00",
+        "end": "14:00",
+        "area": "SF",
         "venue": "Golden Gate Park",
-        "address": "",
+        "address": "JFK Dr. & Music Concourse Dr, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-288/"
@@ -3968,10 +3971,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/lindy-in-the-park-swing-3fc2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3988,16 +3991,24 @@
         "area": "San Francisco",
         "venue": "The Independent",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Club-sized Rave Spell set following the band's two nights at the Castro",
+        "summary": "STS9 plays The Independent on their Reverie Tour with a Rave Spell set. Doors 7:30pm, show 8pm, 18+; the venue lists it as sold out.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "livetronica",
+          "electronic",
+          "live band",
+          "sold-out"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/sts9-533203",
-          "https://dothebay.com/events/2027/1/17/sts9-tickets"
+          "https://dothebay.com/events/2027/1/17/sts9-tickets",
+          "https://www.theindependentsf.com/tm-event/sts9/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.theindependentsf.com/tm-event/sts9/"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Castro%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Castro%20Theatre"
@@ -4005,11 +4016,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sts9-8a59.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "STS9",
+            "instagram": "sts9",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-thomas-lennon-friends-sing-the-f2a104",
@@ -4025,15 +4043,24 @@
         "area": "San Francisco",
         "venue": "Great American Music Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Bob Odenkirk, David Cross, David Wain and more billed for one night of Smiths songs.",
+        "summary": "SF Sketchfest night: Thomas Lennon and comedian friends sing The Smiths with tribute band The Sweet and Tender Hooligans, marking 40 years of \"Strangeways, Here We Come\". Doors 6 pm, show 7 pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/17/thomas-lennon-friends-sing-the-smiths-tickets"
+        "price": "$45–$75",
+        "tags": [
+          "comedy",
+          "tribute",
+          "the smiths",
+          "sf sketchfest",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/thomas-lennon-friends-sing-the-smiths-tickets",
+          "https://wl.seetickets.us/event/thomas-lennon-and-friends-sing-the-smiths/710737?afflky=GreatAmericanMusicHall"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/thomas-lennon-and-friends-sing-the-smiths/710737?afflky=GreatAmericanMusicHall"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall%2C%20San%20Francisco"
@@ -4041,11 +4068,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/thomas-lennon-friends-si-5e1e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Thomas Lennon",
+            "instagram": "thomaspatricklennon",
+            "role": "headliner"
+          },
+          {
+            "name": "The Sweet and Tender Hooligans",
+            "instagram": "sweetandtenderhooligans"
+          },
+          {
+            "name": "Michael Ian Black",
+            "instagram": null
+          },
+          {
+            "name": "David Cross",
+            "instagram": null
+          },
+          {
+            "name": "Chris Gethard",
+            "instagram": null
+          },
+          {
+            "name": "Bob Odenkirk",
+            "instagram": null
+          },
+          {
+            "name": "Brian Posehn",
+            "instagram": null
+          },
+          {
+            "name": "Phoebe Robinson",
+            "instagram": null
+          },
+          {
+            "name": "David Wain",
+            "instagram": null
+          },
+          {
+            "name": "Cedric Yarbrough",
+            "instagram": null
+          },
+          {
+            "name": "DJ Omar Perez",
+            "instagram": null
+          }
+        ]
       }
     ],
     "sports": [
@@ -4769,14 +4843,14 @@
         "date": "2027-01-17",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "SF",
         "venue": "Great Highway",
-        "address": "",
+        "address": "Judah and Great Highway, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-great-highway-42/"
@@ -4789,10 +4863,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sundays-at-the-beach-tai-aa73.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
