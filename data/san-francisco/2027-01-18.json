@@ -1201,24 +1201,26 @@
         "id": "2027-01-18-music-dulce-de-leche-frisco-pink-moj-dc8766",
         "eid": "dulce-de-leche-frisco-pi-d9ca",
         "track": "music",
-        "category": "Nightclub",
+        "category": "Karaoke",
         "name": "Dulce de Leche, Frisco Pink, Mojo, Lambert",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "SF",
+        "time": "9pm–midnight",
+        "start": "21:00",
+        "end": "00:00",
+        "area": "Mission",
         "venue": "El Rio",
-        "address": "",
-        "why": "A drag lineup featuring Dulce de Leche among the performers.",
-        "summary": "",
+        "address": "3158 Mission St, San Francisco, CA 94110",
+        "why": "No-cover Thursday karaoke with a rotating crew of hosts in the front room.",
+        "summary": "KaraoKiki, El Rio's Thursday karaoke night in the front room, hosted by Dulce de Leche, Frisco Pink, Mojo and Lambert.",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [
           "drag",
           "live",
-          "lgbtq"
+          "lgbtq",
+          "karaoke",
+          "free"
         ],
         "sources": [
           "https://dothebay.com/events/2027/1/21/karaokiki-with-your-hosts-dulce-de-leche-frisco-pink-mojo-lambert-free-tickets"
@@ -1231,35 +1233,61 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/dulce-de-leche-frisco-pi-d9ca.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dulce de Leche",
+            "instagram": null
+          },
+          {
+            "name": "Frisco Pink",
+            "instagram": null
+          },
+          {
+            "name": "Mojo",
+            "instagram": null
+          },
+          {
+            "name": "Lambert",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-john-mccutcheon-ae09df",
         "eid": "john-mccutcheon-dd15",
         "track": "music",
-        "category": "",
+        "category": "Folk",
         "name": "John McCutcheon",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
+        "time": "19:00",
+        "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison Street, Berkeley, CA",
+        "why": "A seasoned folk performer the Washington Post called folk music's \"Rustic Renaissance Man\", in a Berkeley listening room.",
+        "summary": "Folk singer-songwriter John McCutcheon plays The Freight in Berkeley on Thursday, January 21, starting at 7 PM.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "folk",
+          "acoustic",
+          "live",
+          "singer-songwriter",
+          "live music"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/21/john-mccutcheon-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://secure.thefreight.org/16311/16312-john-mccutcheon-270121"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -1267,35 +1295,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/john-mccutcheon-dd15.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "John McCutcheon",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-the-stinkfoot-orchestra-a9ef9a",
         "eid": "the-stinkfoot-orchestra-fe2e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Stinkfoot Orchestra",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "NoPa",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco, CA 94117",
+        "why": "Hear Zappa's intricate material played by a large ensemble alongside Brock, who sang and played sax in Zappa's own band.",
+        "summary": "The Stinkfoot Orchestra, a San Jose big band devoted to Frank Zappa's music, plays The Independent with Zappa alum Napoleon Murphy Brock. 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$39.68",
+        "tags": [
+          "rock",
+          "live",
+          "concert",
+          "tribute",
+          "frank zappa",
+          "live band",
+          "21+"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/21/the-stinkfoot-orchestra-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/the-stinkfoot-orchestra-the-independent-tickets/14411184"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent",
           "apple": "https://maps.apple.com/?q=The%20Independent"
@@ -1303,11 +1348,22 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/the-stinkfoot-orchestra-fe2e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Stinkfoot Orchestra",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Napoleon Murphy Brock",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-three-dog-night-619215",
@@ -3891,23 +3947,28 @@
         "id": "2027-01-18-sports-golden-state-warriors-vs-los-a-7df061",
         "eid": "golden-state-warriors-vs-c698",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Golden State Warriors vs. Los Angeles Lakers",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "6:15–9:45pm",
+        "start": "18:15",
+        "end": "21:45",
+        "area": "Mission",
         "venue": "Chase Center",
-        "address": "",
-        "why": "",
+        "address": "1 Warriors Wy, San Francisco, CA 94158, USA, San Francisco, CA",
+        "why": "Western Conference rivalry game with Steph Curry and the Lakers in San Francisco",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "sports",
+          "live",
+          "free"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/21/golden-state-warriors-vs-los-angeles-lakers-tickets"
+          "https://dothebay.com/events/2027/1/21/golden-state-warriors-vs-los-angeles-lakers-tickets",
+          "https://www.meetup.com/desi-indian-f-r-i-e-n-d-s-bay-area-edition/events/317846093/"
         ],
         "tickets": [],
         "maps": {
@@ -3917,31 +3978,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/golden-state-warriors-vs-c698.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-sports-new-friends-social-country-lin-82aaa3",
         "eid": "new-friends-social-count-4aa2",
         "track": "sports",
-        "category": "",
+        "category": "Nightclub",
         "name": "New Friends Social: Country Line Dancing at Westwood",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "8–10pm",
+        "start": "20:00",
+        "end": "22:00",
+        "area": "SF",
         "venue": "San Francisco San Francisco, CA, San Francisco San Francisco, CA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "San Francisco San Francisco, CA, San Francisco, CA",
+        "why": "Icebreakers first, then guided line dancing with new partners.",
+        "summary": "An evening of app-paired icebreakers followed by small-group country line dancing lessons on the dance floor. Expect quick rotating conversations, then plenty of boot-scootin’ practice with new partners.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "country",
+          "dance",
+          "free",
+          "social"
+        ],
         "sources": [
           "https://www.meetup.com/gist-irl/events/317852437/"
         ],
@@ -3953,10 +4019,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/new-friends-social-count-4aa2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
