@@ -3897,25 +3897,34 @@
         "id": "2027-01-18-music-alien-ant-farm-3b693f",
         "eid": "alien-ant-farm-6e42",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Alien Ant Farm",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Menlo Park",
         "venue": "The Guild Theatre",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "949 El Camino Real, Menlo Park, CA 94025",
+        "why": "The band behind the hit cover of \"Smooth Criminal\", in a room with standing GA and a seated mezzanine, with San Jose's Strata on the bill.",
+        "summary": "The alt-rock band, whose latest album mAntras arrived in April 2024 after a nearly decade-long gap, brings support from Strata, an alternative rock band from San Jose, and Moon Fever. General admission is standing; the mezzanine is reserved seating.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/24/alien-ant-farm-tickets"
+        "price": "$41 GA / $93+ mezzanine / $510+ VIP table (incl. fees)",
+        "tags": [
+          "live",
+          "rock",
+          "alt-rock",
+          "all-ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/24/alien-ant-farm-tickets",
+          "https://www.guildtheatre.com/shows/alien-ant-farm-24-jan"
+        ],
+        "tickets": [
+          "https://www.guildtheatre.com/shows/alien-ant-farm-24-jan",
+          "https://app.opendate.io/confirms/799600/web_orders/new"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Guild%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Guild%20Theatre"
@@ -3923,35 +3932,61 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/alien-ant-farm-6e42.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alien Ant Farm",
+            "instagram": "alienantfarmofficial",
+            "role": "headliner"
+          },
+          {
+            "name": "Strata",
+            "instagram": "wearestrata",
+            "role": "support"
+          },
+          {
+            "name": "Moon Fever",
+            "instagram": "moonfeverofficial",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-balourdet-quartet-terra-string-8225fe",
         "eid": "balourdet-quartet-terra-7408",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Balourdet Quartet & Terra String Quartet",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
+        "time": "14:30",
+        "start": "14:30",
         "end": null,
-        "area": "",
+        "area": "Stanford",
         "venue": "Bing Concert Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "327 Lasuen Street, Stanford, CA 94305",
+        "why": "Two string quartets on one Sunday afternoon bill, ending with all eight players together on Enescu's Octet.",
+        "summary": "Terra String Quartet plays Debussy's String Quartet in G minor and Balourdet Quartet plays Bartók's String Quartet No. 6, then the two join for Enescu's String Octet.",
+        "promoter": "Stanford Live",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/24/balourdet-quartet-terra-string-quartet-tickets"
+        "tags": [
+          "classical",
+          "chamber",
+          "live",
+          "chamber music",
+          "string quartet"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/24/balourdet-quartet-terra-string-quartet-tickets",
+          "https://live.stanford.edu/events/26-27season/bing-concert-hall/balourdet-quartet-and-terra-string-quartet/"
+        ],
+        "tickets": [
+          "https://live.stanford.edu/s/event?EventID=34201"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bing%20Concert%20Hall",
           "apple": "https://maps.apple.com/?q=Bing%20Concert%20Hall"
@@ -3959,31 +3994,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/balourdet-quartet-terra-7408.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Balourdet Quartet",
+            "instagram": "balourdetquartet"
+          },
+          {
+            "name": "Terra String Quartet",
+            "instagram": "terrastringquartet"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-brandy-clark-take-flight-world-1a686b",
         "eid": "brandy-clark-take-flight-af95",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Brandy Clark: Take Flight World Tour",
         "day": "Sun",
         "date": "2027-01-24",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Felton Music Hall",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/24/brandy-clark-take-flight-world-tour-tickets"
         ],
@@ -3998,7 +4045,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
