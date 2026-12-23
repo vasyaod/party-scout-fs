@@ -2997,26 +2997,33 @@
         "name": "fakemink",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "8:00 PM (doors 7:00 PM)",
+        "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "Tenderloin / Mid-Market",
         "venue": "The Warfield",
-        "address": "",
-        "why": "",
-        "summary": "fakemink is a shape-shifting London-based rapper and producer whose music is a high-energy, DIY fusion of UK underground hyperpop and jerk-rap. He writes, records, releases, and art directs everything himself through his project EtnaVeraVela.",
-        "promoter": "",
+        "address": "982 Market Street, San Francisco, CA 94102",
+        "why": "An all-ages chance to see fakemink headline The Warfield on the Terrible Beauty tour.",
+        "summary": "Goldenvoice presents fakemink at The Warfield on Terrible Beauty: the Tour, part 2. Doors 7 PM, show 8 PM, all ages. Rescheduled from October 24, 2026.",
+        "promoter": "Goldenvoice",
         "price": "",
         "tags": [
           "rap",
           "uk rap",
           "hyperpop",
-          "dj"
+          "dj",
+          "live-music",
+          "concert",
+          "all-ages",
+          "tour"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/1/23/fakemink-tickets"
+          "https://dothebay.com/events/2027/1/23/fakemink-tickets",
+          "https://www.thewarfieldtheatre.com/events/detail/1518695"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.axs.com/events/1518695/fakemink-tickets?skin=warfield"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Warfield",
           "apple": "https://maps.apple.com/?q=The%20Warfield"
@@ -3024,31 +3031,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/fakemink-c755.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "fakemink",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-frontliner-vertile-e4b888",
         "eid": "frontliner-vertile-7095",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Frontliner, Vertile",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "10pm–2:30am",
+        "start": "22:00",
+        "end": "02:30",
         "area": "San Francisco",
         "venue": "DNA Lounge",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Two hardstyle heavyweights on one bill.",
+        "summary": "Hardstyle from Frontliner and Vertile, blending euphoric melodies, brutal kicks, and high-energy vocals. Expect an intense, crowd-moving set rooted in modern hardstyle.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15-20 pre / $25",
+        "tags": [
+          "hardstyle",
+          "edm",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.dnalounge.com/calendar/2027/01-23.html",
           "https://edmtrain.com/san-francisco-ca/frontliner-vertile-554365"
@@ -3064,7 +3083,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4431,21 +4450,26 @@
         "id": "2027-01-18-sports-founders-running-club-easy-5-1-d84261",
         "eid": "founders-running-club-ea-c4e5",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Founders Running Club :: Easy 5-10km Run + Talks",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9:30–11:30am",
+        "start": "09:30",
+        "end": "11:30",
+        "area": "SF",
         "venue": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129, USA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "104 Montgomery St, San Francisco, CA 94129, USA, San Francisco, CA",
+        "why": "A social run that blends networking with coffee afterward.",
+        "summary": "Founders Running Club brings founders, investors, operators and creators together for an easy 5–10km run and networking. The morning wraps with coffee and more conversation, and runners can choose their pace or follow a pacer.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "networking",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/founders-running-club/events/317871848/"
         ],
@@ -4457,10 +4481,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/founders-running-club-ea-c4e5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
