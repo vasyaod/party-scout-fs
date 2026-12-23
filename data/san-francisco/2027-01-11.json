@@ -3478,19 +3478,23 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Midway (San Francisco)",
-        "address": "",
+        "address": "900 Marin Street, San Francisco, CA 94124",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$40–$85",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/surge5-super-heroes-tickets-1995171338181"
+          "https://www.eventbrite.com/e/surge5-super-heroes-tickets-1995171338181",
+          "https://ra.co/events/2609001"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/surge5-super-heroes-tickets-1995171338181",
+          "https://ra.co/events/2609001"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=The%20Midway%20%28San%20Francisco%29"
@@ -3498,17 +3502,31 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/surge5-super-heroes-w-al-1cfd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Matroda",
+            "instagram": "matrodamusic"
+          },
+          {
+            "name": "slugg",
+            "instagram": null
+          },
+          {
+            "name": "Nat Kara",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-taper-s-choice-6b308d",
         "eid": "taper-s-choice-e63a",
         "track": "music",
-        "category": "",
+        "category": "Jam Band",
         "name": "Taper's Choice",
         "day": "Sat",
         "date": "2027-01-16",
@@ -3517,16 +3535,26 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco, CA 94117",
+        "why": "Indie-rock lifers from Vampire Weekend, Real Estate and Darkside jamming long-form.",
+        "summary": "Taper's Choice, the jam band of Alex Bleeker (Real Estate), Dave Harrington (Darkside), Chris Tomson (Vampire Weekend) and Zach Tenorio (Arc Iris), plays The Independent. Doors 8:30pm, show 9pm, 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/16/taper-s-choice-tickets"
+        "price": "$31.44",
+        "tags": [
+          "jam-band",
+          "rock",
+          "live-music",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/16/taper-s-choice-tickets",
+          "https://www.theindependentsf.com/tm-event/tapers-choice/",
+          "https://apeconcerts.com/events/tapers-choice-270116/",
+          "https://www.jambase.com/show/tapers-choice-the-independent-20270116"
+        ],
+        "tickets": [
+          "https://www.ticketweb.com/event/tapers-choice-the-independent-tickets/14376584"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Independent%2C%20San%20Francisco"
@@ -3534,11 +3562,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/taper-s-choice-e63a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Taper's Choice",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-worakls-raz-karisma-44d8e0",
@@ -3550,8 +3585,8 @@
         "date": "2027-01-16",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Audio (San Francisco)",
         "address": "316 11th St; San Francisco CA 94103; United States",
         "why": "",
@@ -3564,7 +3599,9 @@
           "https://edmtrain.com/san-francisco-ca/worakls-552176",
           "https://ra.co/events/2582972"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States"
@@ -3575,7 +3612,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZmVkNjM1OTktNjA3Ni00ZGE1LTgyZTQtYzczYTJjZjJjODNkIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3617,7 +3654,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4443,19 +4480,26 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "SF",
+        "area": "Outer Sunset",
         "venue": "Sunset Dunes",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A free, all-paces 5K along the ocean, if it resumes.",
+        "summary": "Reported cancelled for this date: check the official parkrun page before going. The parkrun is a free timed 5K run, jog or walk on the old Great Highway, meeting near Judah Street.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "running",
+          "5k",
+          "free",
+          "outdoors"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com/race/list/san%20francisco-ca/january",
             "hidden": true
-          }
+          },
+          "https://sunsetdunes.org/events/sunset-dunes-parkrun",
+          "https://www.athrecs.com/races/sunsetdunes-parkrun"
         ],
         "tickets": [],
         "maps": {
