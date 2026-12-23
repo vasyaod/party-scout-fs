@@ -4257,25 +4257,35 @@
         "id": "2027-01-18-music-noche-de-exitos-los-terricolas-5974da",
         "eid": "noche-de-exitos-los-terr-fddc",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Noche de Exitos: Los Terricolas, Los Freddys y Grupo Yndio",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
+        "time": "7pm",
+        "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "San Jose",
         "venue": "San Jose Civic",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "135 West San Carlos Street, San Jose, CA 95113",
+        "why": "Three groups behind classic Spanish-language love and heartbreak songs on a single Sunday bill.",
+        "summary": "An evening of nostalgia and romance, with classic love and heartbreak songs that have marked generations, sung by three veteran groups. Doors open at 6pm.",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/24/noche-de-exitos-los-terricolas-los-freddys-y-grupo-yndio-tickets"
+        "tags": [
+          "live",
+          "latin",
+          "concert",
+          "romantica",
+          "live-music",
+          "nostalgia"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/24/noche-de-exitos-los-terricolas-los-freddys-y-grupo-yndio-tickets",
+          "https://www.sanjose.org/theaters/events/noche-de-exitos-grupo-yndio-freddys-y-terricolas"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/noche-de-exitos-los-terricolas-los-san-jose-california-01-24-2027/event/1C00656EC341B4CA"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Jose%20Civic",
           "apple": "https://maps.apple.com/?q=San%20Jose%20Civic"
@@ -4283,11 +4293,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/noche-de-exitos-los-terr-fddc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Los Terrícolas de Néstor Daniel",
+            "instagram": null
+          },
+          {
+            "name": "Los Freddy's de Arturo Cisneros",
+            "instagram": null
+          },
+          {
+            "name": "Grupo Yndio",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-one-song-all-night-van-halen-s-8b2020",
@@ -5102,21 +5126,24 @@
         "id": "2027-01-18-sports-ocean-beach-stroll-bad23e",
         "eid": "ocean-beach-stroll-c77a",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Ocean Beach Stroll",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "1–3pm",
+        "start": "13:00",
+        "end": "15:00",
+        "area": "SF",
         "venue": "2650 Sloat Blvd, 2650 Sloat Blvd",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2650 Sloat Blvd, San Francisco, CA",
+        "why": "Easy, conversational group walk with a dog-friendly route.",
+        "summary": "A social, conversational 4-mile walking group outing from Java Beach at the Zoo Cafe up the Great Highway to Judah Street and back. It’s an easy, flat walk with a dog-friendly route and a casual pace.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/sf-55-neighborhood-walking-groups/events/312107784/"
         ],
@@ -5128,10 +5155,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/ocean-beach-stroll-c77a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
