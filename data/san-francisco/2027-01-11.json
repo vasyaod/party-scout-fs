@@ -2627,8 +2627,8 @@
         "date": "2027-01-16",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Stud (San Francisco)",
         "address": "1123 Folsom St, San Francisco, CA 94103",
         "why": "",
@@ -2640,7 +2640,10 @@
           "https://www.eventbrite.com/e/afro-habibi-tickets-2006818482102",
           "https://ra.co/events/2613071"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/afro-habibi-tickets-2006818482102",
+          "https://ra.co/events/2613071"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1123%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1123%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2651,7 +2654,7 @@
         "image": "https://images.ra.co/437f1295bf4c607a496399be3cad183cfe2cf0bb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2673,21 +2676,23 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "SF",
         "venue": "Madarae SF",
         "address": "46 Minna St, San Francisco, CA 94105, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$12 b4 11 w rsvp / $14-23+",
         "tags": [],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-hotlap-558951",
           "https://posh.vip/f/10373b?t=19hz",
           "https://ra.co/events/2603650"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603650"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Madarae%20SF",
           "apple": "https://maps.apple.com/?q=Madarae%20SF"
@@ -2698,7 +2703,7 @@
         "image": "https://images.ra.co/22c40e6a2bed63f5f943eea85d0cab1662ab85bc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2716,19 +2721,21 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:30",
+        "area": "SF",
         "venue": "The Rink Studios (Sacramento)",
-        "address": "",
+        "address": "1031 Del Paso Boulevard, Sacramento, California 95815",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$27",
         "tags": [],
         "sources": [
           "https://dice.fm/event/bbqe5k-artifakts-x-parkbreezy-16th-jan-the-rink-studios-sacramento-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/bbqe5k-artifakts-x-parkbreezy-16th-jan-the-rink-studios-sacramento-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Rink%20Studios%20%28Sacramento%29",
           "apple": "https://maps.apple.com/?q=The%20Rink%20Studios%20%28Sacramento%29"
@@ -2736,11 +2743,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/artifakts-x-parkbreezy-e8cc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Artifakts",
+            "instagram": null
+          },
+          {
+            "name": "parkbreezy",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-assembly-w-four-color-zack-mil-76915f",
@@ -2752,14 +2769,14 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "SF",
         "venue": "Lowbrau (Sacramento)",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$12+",
         "tags": [],
         "sources": [
           "https://posh.vip/e/assembly-w-four-color-zack-miles-medina-lowbrau"
@@ -2775,7 +2792,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4052,14 +4069,14 @@
         "date": "2027-01-16",
         "time": "12:00",
         "start": "12:00",
-        "end": null,
-        "area": "",
+        "end": "17:00",
+        "area": "SF",
         "venue": "Buena Vista Park, Buena Vista &, Haight St, San Francisco, CA 94117, USA",
-        "address": "",
+        "address": "Buena Vista &, Haight St, San Francisco, CA 94117, USA, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/san-francisco-urban-explorers/events/317726885/"
@@ -4072,10 +4089,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/49-hills-challenge-4-the-2e24.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
