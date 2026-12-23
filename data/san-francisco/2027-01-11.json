@@ -649,13 +649,18 @@
         "area": "Albany",
         "venue": "Ivy Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Three punk bands in a small East Bay room on a Wednesday: the Briefs' hook-heavy punk, the Drowns' melodic street punk and a local opener.",
+        "summary": "Seattle punk bands The Briefs and The Drowns play the Ivy Room in Albany with Oakland's Loud Graves. Doors 7pm, show 7:30pm, 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$23.48",
+        "tags": [
+          "punk",
+          "live music",
+          "21+"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/13/the-briefs-the-drowns-loud-graves-tickets"
+          "https://dothebay.com/events/2027/1/13/the-briefs-the-drowns-loud-graves-tickets",
+          "https://tickets.venuepilot.com/e/the-briefs-403c3d"
         ],
         "tickets": [],
         "maps": {
@@ -665,11 +670,26 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/the-briefs-the-drowns-lo-0755.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Briefs",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "The Drowns",
+            "instagram": null
+          },
+          {
+            "name": "Loud Graves",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-cake-9fed15",
@@ -886,13 +906,19 @@
         "area": "San Francisco",
         "venue": "Make-Out Room",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A $5 midweek night of live Cuban music from a band that lists a second-Wednesday residency at this room.",
+        "summary": "Guajirón, a Bay Area Cuban band, plays the Make-Out Room with vintage Cuban pop and tropical jazz.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$5",
+        "tags": [
+          "live music",
+          "cuban",
+          "salsa",
+          "latin jazz"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/13/guajiron-tickets"
+          "https://dothebay.com/events/2027/1/13/guajiron-tickets",
+          "https://guajiron.com/"
         ],
         "tickets": [],
         "maps": {
@@ -906,7 +932,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Guajirón",
+            "instagram": "guajironmusic"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-la-danse-afa7cb",
@@ -919,14 +951,18 @@
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Mission",
         "venue": "Make-Out Room",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3225 22nd St, San Francisco",
+        "why": "A no-cover, late-start option for a midweek night out in the Mission.",
+        "summary": "La Danse is a free Wednesday night at the Make-Out Room, starting at 10pm on January 13. The listing names no DJs or music style.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "late night",
+          "bar"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/13/la-danse-tickets"
         ],
@@ -941,7 +977,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -977,7 +1013,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3487,15 +3523,23 @@
         "area": "San Jose",
         "venue": "SAP Center",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A chance to catch two new PWHL teams in San Jose's inaugural season without giving up a weekend.",
+        "summary": "Women's pro hockey at SAP Center: the San Jose Sea Lions host the Vegas Vanguards in a Wednesday night PWHL game, puck drop 7pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/13/pwhl-san-jose-vs-pwhl-las-vegas-tickets"
+        "price": "$41",
+        "tags": [
+          "hockey",
+          "pwhl",
+          "womens-sports",
+          "arena"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/13/pwhl-san-jose-vs-pwhl-las-vegas-tickets",
+          "https://www.rateyourseats.com/tickets/events/vegas-vanguards-at-san-jose-sea-lions-tickets-sap-center-january-13-2027-7643243"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/pwhl-san-jose-vs-pwhl-las-san-jose-california-01-13-2027/event/1C006539D4E2CC69"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SAP%20Center%2C%20San%20Jose",
           "apple": "https://maps.apple.com/?q=SAP%20Center%2C%20San%20Jose"
@@ -3506,7 +3550,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3517,16 +3561,16 @@
         "name": "Rivals On Ice: Hockey-Themed Ice Skate Night",
         "day": "Wed",
         "date": "2027-01-13",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "8:30–9:30pm",
+        "start": "20:30",
+        "end": "21:30",
+        "area": "SF",
         "venue": "Union Square",
-        "address": "",
+        "address": "333 Post Street, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$22",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/rivals-ice-hockeythemed-ice-skate-night-union-square/"
@@ -3539,10 +3583,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/rivals-on-ice-hockey-the-f2cf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
