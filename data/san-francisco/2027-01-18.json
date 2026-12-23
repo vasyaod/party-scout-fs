@@ -3173,27 +3173,33 @@
         "name": "Glee Night",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
-        "area": "SF",
+        "area": "Lower Nob Hill",
         "venue": "The Regency Ballroom",
-        "address": "",
-        "why": "A Glee-themed singalong dance party from Club 90s.",
-        "summary": "Get ready to sing your heart out and relive all your favorite Glee moments with Club 90s!",
-        "promoter": "",
+        "address": "1290 Sutter Street, San Francisco, CA 94109",
+        "why": "A night built around the TV show Glee, for anyone who wants to spend a Saturday with fellow fans.",
+        "summary": "A Glee-themed night at The Regency Ballroom, presented by Goldenvoice and Club 90s. Doors open at 8 PM and the show starts at 9 PM; 18+.",
+        "promoter": "Club 90s",
         "price": "",
         "tags": [
           "pop",
           "dance",
           "dj",
-          "live"
+          "live",
+          "glee",
+          "theme night",
+          "18+"
         ],
         "sources": [
           "https://dothebay.com/events/2027/1/23/glee-night-tickets",
+          "https://www.axs.com/events/1695046/glee-night-tickets",
+          "https://www.theregencyballroom.com/events/detail/?event_id=1695046"
+        ],
+        "tickets": [
           "https://www.axs.com/events/1695046/glee-night-tickets"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Regency%20Ballroom",
           "apple": "https://maps.apple.com/?q=The%20Regency%20Ballroom"
@@ -3201,7 +3207,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/glee-night-23d6.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3211,26 +3217,40 @@
         "id": "2027-01-18-music-got-milk-a-cow-disco-dj-shi-sh-c0eb65",
         "eid": "got-milk-a-cow-disco-dj-84bf",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Got Milk? A Cow Disco - DJ Shi Shi, Nomes, Slippy Devin",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "9pm–3am",
+        "start": "21:00",
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "Public Works Loft",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Cow-themed disco with funky house until 3am in the Loft",
+        "summary": "Got Milk? A Cow Disco is a 21+ funky house night at Public Works Loft with DJ Shi Shi, Nomes and Slippy Devin, running 9pm to 3am.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$14–$18",
+        "tags": [
+          "house",
+          "disco",
+          "tech house",
+          "dj",
+          "funky-house",
+          "21+"
+        ],
         "sources": [
           "https://www.tixr.com/groups/publicsf/events/got-milk-a-cow-disco-215356",
-          "https://edmtrain.com/san-francisco-ca/got-milk-a-cow-disco-shi-shi-556654"
+          "https://edmtrain.com/san-francisco-ca/got-milk-a-cow-disco-shi-shi-556654",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          },
+          "https://publicsf.com/calendar/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/publicsf/events/got-milk-a-cow-disco-215356"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Public%20Works%20Loft%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Public%20Works%20Loft%2C%20San%20Francisco"
@@ -3238,11 +3258,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/got-milk-a-cow-disco-dj-84bf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Shi Shi",
+            "instagram": null
+          },
+          {
+            "name": "Nomes",
+            "instagram": null
+          },
+          {
+            "name": "Slippy Devin",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-hol-vktm-onara-e25d57",
@@ -4518,26 +4552,37 @@
         "id": "2027-01-18-sports-golden-gate-trail-classic-spar-ff4487",
         "eid": "golden-gate-trail-classi-2568",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Golden Gate Trail Classic - Spartan Trail",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "5:30am",
+        "start": "05:30",
         "end": null,
-        "area": "",
+        "area": "Presidio",
         "venue": "San Francisco",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "The courses cross the Golden Gate Bridge and climb into the Headlands above the Pacific, with distances from 15K to 50 miles.",
+        "summary": "Two days of obstacle-free trail racing through the Marin Headlands. Saturday's 50-mile (5:30am) and 50K (7am) start from Crissy Field; Sunday's 25K (8am) and 15K (9am) start from the Palace of Fine Arts.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "From $97.65",
+        "tags": [
+          "outdoor",
+          "sports",
+          "trail",
+          "trail running",
+          "ultramarathon",
+          "race",
+          "outdoors"
+        ],
         "sources": [
           "https://www.runguides.com/event/27346/golden-gate-trail-classic-spartan-trail",
-          "https://www.runningintheusa.com/classic/list/map/all-dates/san%20francisco-ca"
+          "https://www.runningintheusa.com/classic/list/map/all-dates/san%20francisco-ca",
+          "https://www.spartan.com/en/race/detail/10790/overview"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.spartan.com/en/race/detail/10790/overview"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco"
@@ -4545,10 +4590,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/golden-gate-trail-classi-2568.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
