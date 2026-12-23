@@ -100,21 +100,26 @@
         "id": "2027-01-18-music-motown-on-mondays-dj-night-mad-001a6a",
         "eid": "motown-on-mondays-dj-nig-c1f6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "“Motown On Mondays” DJ Night (Madrone Art Bar)",
         "day": "Mon",
         "date": "2027-01-18",
-        "time": "",
-        "start": null,
+        "time": "7pm",
+        "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Madrone Art Bar",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "500 Divisadero Street, San Francisco, CA 94117",
+        "why": "Weekly Motown-centered DJ party with hosts and guest selectors.",
+        "summary": "Dance to Motown originals, exclusive remixes, and close relatives of your favorite Motown songs, hosted by DJ Gordo Cabeza with guest DJs.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "soul",
+          "motown"
+        ],
         "sources": [
           "https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-bar-297/"
         ],
@@ -126,35 +131,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/motown-on-mondays-dj-nig-c1f6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-tara-clerkin-trio-2466fb",
         "eid": "tara-clerkin-trio-9480",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Tara Clerkin Trio",
         "day": "Mon",
         "date": "2027-01-18",
-        "time": "",
-        "start": null,
+        "time": "8:00 PM",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Hayes Valley",
         "venue": "Rickshaw Stop",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/18/tara-clerkin-trio-tickets"
+        "address": "155 Fell St, San Francisco, CA 94102",
+        "why": "Catch Bristol's dubby psych-pop trio in an intimate, all-ages Monday room.",
+        "summary": "Bristol three-piece Tara Clerkin Trio play Rickshaw Stop with their blend of psych-pop, washed-out breakbeats and dubby balladry. All ages, doors at 7pm.",
+        "promoter": "KALW-FM, Live Nation",
+        "price": "$22 advance / $25 door",
+        "tags": [
+          "indie",
+          "psych-pop",
+          "live",
+          "experimental",
+          "dub",
+          "all-ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/18/tara-clerkin-trio-tickets",
+          "https://wl.eventim.us/event/tara-clerkin-trio/706437"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/tara-clerkin-trio/706437?afflky=RickshawStop"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Stop",
           "apple": "https://maps.apple.com/?q=Rickshaw%20Stop"
@@ -162,31 +177,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/tara-clerkin-trio-9480.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tara Clerkin Trio",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-beth-hart-771fbf",
         "eid": "beth-hart-f17e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Beth Hart",
         "day": "Tue",
         "date": "2027-01-19",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Golden State Theatre",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Grammy-nominated blues-rock vocalist with a powerhouse live reputation",
+        "summary": "Beth Hart is a Grammy-nominated singer-songwriter whose music draws on blues, gospel, soul and rock. Her acclaimed, powerful live shows center on that celebrated burnt-honey voice and a career built with major collaborators like Joe Bonamassa, Jeff Beck and Slash.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "blues",
+          "rock",
+          "soul",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/19/beth-hart-tickets"
         ],
@@ -201,7 +228,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3395,25 +3422,35 @@
         "id": "2027-01-18-sports-san-jose-sharks-vs-utah-mammot-de2081",
         "eid": "san-jose-sharks-vs-utah-6350",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "San Jose Sharks vs. Utah Mammoth",
         "day": "Mon",
         "date": "2027-01-18",
-        "time": "",
-        "start": null,
+        "time": "13:00",
+        "start": "13:00",
         "end": null,
-        "area": "",
+        "area": "San Jose",
         "venue": "SAP Center",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "525 W Santa Clara St, San Jose, CA 95113",
+        "why": "A Monday matinee on the MLK Day holiday, paired with the Sharks' Black Excellence Celebration.",
+        "summary": "The San Jose Sharks host the Utah Mammoth in an NHL regular-season game at SAP Center, with a 1 p.m. puck drop on Monday, January 18. The team lists it as its Black Excellence Celebration game.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/18/san-jose-sharks-vs-utah-mammoth-tickets"
+        "price": "From $48 (resale)",
+        "tags": [
+          "sports",
+          "live",
+          "hockey",
+          "nhl",
+          "daytime"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/18/san-jose-sharks-vs-utah-mammoth-tickets",
+          "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027",
+          "https://www.rateyourseats.com/tickets/events/utah-mammoth-at-san-jose-sharks-tickets-january-18-2027-7301995"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/event/1C0064E79B459CEA?brand=sharks"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SAP%20Center",
           "apple": "https://maps.apple.com/?q=SAP%20Center"
@@ -3424,7 +3461,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
