@@ -2202,29 +2202,35 @@
         "id": "2027-01-18-music-joe-nichols-live-at-hot-countr-5fcfcf",
         "eid": "joe-nichols-live-at-hot-f53e",
         "track": "music",
-        "category": "Concert",
+        "category": "Country",
         "name": "Joe Nichols Live at “Hot Country Nights” at Graton (Rohnert Park)",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "8–9:30pm",
         "start": "20:00",
         "end": "21:30",
-        "area": "SF",
+        "area": "Rohnert Park",
         "venue": "Graton Resort & Casino",
         "address": "288 Golf Course Dr W, Rohnert Park, CA",
-        "why": "A country headliner in a reserved-seating concert format.",
-        "summary": "Joe Nichols performs live as part of Hot Country Nights at Graton. The evening is a country concert with reserved seating.",
+        "why": "Seated, 21+ country night with its own bars inside the concert venue",
+        "summary": "Country singer Joe Nichols plays the Hot Country Nights series in The Event at Graton Resort & Casino. Doors open at 7pm; reserved seating, 21+.",
         "promoter": "",
         "price": "$49",
         "tags": [
           "country",
           "live",
-          "21+"
+          "21+",
+          "live music",
+          "seated",
+          "casino"
         ],
         "sources": [
-          "https://sf.funcheap.com/joe-nichols-live-hot-country-nights-graton-rohnert-park/"
+          "https://sf.funcheap.com/joe-nichols-live-hot-country-nights-graton-rohnert-park/",
+          "https://graton.com/events-shows/joe-nichols"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://graton.com/events-shows/joe-nichols"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Graton%20Resort%20%26%20Casino",
           "apple": "https://maps.apple.com/?q=Graton%20Resort%20%26%20Casino"
@@ -2232,35 +2238,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/joe-nichols-live-at-hot-f53e.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joe Nichols",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-jus-dance-1703d2",
         "eid": "jus-dance-9c0f",
         "track": "music",
-        "category": "",
+        "category": "House",
         "name": "Jus Dance",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–1:30am",
+        "start": "22:00",
+        "end": "01:30",
+        "area": "Campbell",
         "venue": "Cardiff Lounge",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "260 E Campbell Ave, Campbell, CA 95008, United States",
+        "why": "A full night of soulful house from Mr. V with no cover charge.",
+        "summary": "Sole Channel Events presents Jus Dance, a house music night at Cardiff Lounge in downtown Campbell, with Mr. V playing open to close. No cover, 21+ with ID.",
+        "promoter": "Sole Channel Events",
+        "price": "Free",
+        "tags": [
+          "house",
+          "dj",
+          "live",
+          "dance",
+          "free",
+          "21+"
+        ],
         "sources": [
+          "https://ra.co/events/2612333",
+          "https://cardifflounge.com/"
+        ],
+        "tickets": [
           "https://ra.co/events/2612333"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cardiff%20Lounge",
           "apple": "https://maps.apple.com/?q=Cardiff%20Lounge"
@@ -2268,15 +2291,16 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/jus-dance-9c0f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Mr. V",
-            "instagram": "djmrv"
+            "instagram": "djmrv",
+            "role": "headliner"
           }
         ]
       },
@@ -2284,26 +2308,34 @@
         "id": "2027-01-18-music-planet-synth-david-harness-bla-4e926c",
         "eid": "planet-synth-david-harne-d6c4",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Planet Synth: David Harness, Black Panda",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm–2am",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "Monarch SF",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "101 6th Street, San Francisco, CA 94103, United States",
+        "why": "A chance to hear one half of the Kings of Tomorrow record \"Finally\" behind the decks in a SoMa club.",
+        "summary": "Sandy Rivera, the house DJ and producer behind the 2000 Kings of Tomorrow track \"Finally\" (as one half of the act), joins David Harness and Black Panda for Planet Synth, 9pm to 2am.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "house",
+          "disco",
+          "dj",
+          "nightclub",
+          "club night"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/planet-synth-david-harness-562557",
           "https://ra.co/events/2612380"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612380"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Monarch%20SF",
           "apple": "https://maps.apple.com/?q=Monarch%20SF"
@@ -2311,10 +2343,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/planet-synth-david-harne-d6c4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2332,21 +2364,25 @@
         "id": "2027-01-18-music-song-dongye-357205",
         "eid": "song-dongye-38b8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Song Dongye",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Warfield",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare world-tour stop centered on his first full-length album in thirteen years.",
+        "summary": "Beijing singer-songwriter Song Dongye brings songs from his long-awaited second album Take Another Moment, performed alongside old favorites. The music is presented with more than twenty instruments and sound sources, blending folk with jazz-inflected textures and a quietly expansive sound.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "folk",
+          "live",
+          "concert"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/22/song-dongye-tickets"
         ],
@@ -2361,7 +2397,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
