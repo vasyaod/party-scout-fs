@@ -1896,20 +1896,25 @@
         "time": "21:30",
         "start": "21:30",
         "end": "02:00",
-        "area": "SF",
+        "area": "SoMa",
         "venue": "Audio (San Francisco)",
         "address": "316 11th St; San Francisco CA 94103; United States",
-        "why": "",
-        "summary": "",
+        "why": "One act has the room all night, so you hear the whole arc of their set from doors to 2am.",
+        "summary": "Black Rave Culture plays an open-to-close set at Audio on 11th Street. 21+.",
         "promoter": "",
         "price": "$17 pre",
-        "tags": [],
+        "tags": [
+          "open to close",
+          "club night",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2588847",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/black-rave-culture-554808"
+          "https://edmtrain.com/san-francisco-ca/black-rave-culture-554808",
+          "https://audiosf.com/event/black-rave-culture-01-15/"
         ],
         "tickets": [
           "https://ra.co/events/2588847"
@@ -1921,7 +1926,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/black-rave-culture-bafb.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1944,18 +1949,27 @@
         "time": "20:30",
         "start": "20:30",
         "end": null,
-        "area": "San Francisco",
+        "area": "Mission",
         "venue": "The Chapel",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/15/book-of-love-40th-anniversary-tour-tickets"
+        "address": "777 Valencia St, San Francisco, CA",
+        "why": "All four original members playing a limited anniversary run, with hits like \"Boy\" and \"I Touch Roses\".",
+        "summary": "NYC synth-pop pioneers Book of Love reunite all four original members for the 40th anniversary of their debut album. DJ Shindog of New Wave City supports. All ages; doors 7:30, show 8:30. Sold out.",
+        "promoter": "(((folkYEAH!))) & New Wave City",
+        "price": "$40 (sold out)",
+        "tags": [
+          "synth-pop",
+          "new wave",
+          "live music",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/15/book-of-love-40th-anniversary-tour-tickets",
+          "https://wl.seetickets.us/event/book-of-love-40th-anniversary-tour/689091?afflky=TheChapel",
+          "https://www.thechapelsf.com/calendar"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/book-of-love-40th-anniversary-tour/689091?afflky=TheChapel"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Chapel%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Chapel%2C%20San%20Francisco"
@@ -1963,11 +1977,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/book-of-love-40th-annive-af2b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Book of Love",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "DJ Shindog",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-chris-young-country-concert-fb2e56",
@@ -1977,16 +2003,16 @@
         "name": "Chris Young Country Concert",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "8–9:30pm",
+        "start": "20:00",
+        "end": "21:30",
+        "area": "SF",
         "venue": "Graton Resort",
-        "address": "",
+        "address": "288 Golf Course Dr W, Rohnert Park, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$49",
         "tags": [],
         "sources": [
           "https://sf.funcheap.com/chris-young-country-concert-graton-resort-rohnert-park/"
@@ -1999,10 +2025,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/chris-young-country-conc-4465.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2015,14 +2041,14 @@
         "date": "2027-01-15",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "1015 Folsom",
         "address": "1015 Folsom Street, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20–$25",
         "tags": [],
         "sources": [
           "https://1015.com/events/j-worra-942260fd-488/",
@@ -2033,7 +2059,9 @@
           },
           "https://edmtrain.com/san-francisco-ca/j-worra-shiba-san-553918"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2591056"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1015%20Folsom%20Street%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2044,7 +2072,7 @@
         "image": "https://1015.com/artwork/s-98fddc33b5fe0fbc9bc5c03a20cccdd64c617c962db7075e2b264e54348c087b.webp",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2067,8 +2095,8 @@
         "date": "2027-01-15",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "SF",
         "venue": "Halcyon (San Francisco)",
         "address": "314 11th St, San Francisco, California, 94103",
         "why": "",
@@ -2082,7 +2110,11 @@
           "https://link.dice.fm/T655b8f0dc26?pid=d6c08999",
           "https://ra.co/events/2571306"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6aee747180664100018c5996",
+          "https://link.dice.fm/T655b8f0dc26?pid=d6c08999",
+          "https://ra.co/events/2571306"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103"
@@ -2093,7 +2125,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-11-07/2526d7d2-c3f2-44e9-b8c7-fd1a80ff4316.jpg?rect=0%2C216%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2112,14 +2144,14 @@
         "date": "2027-01-15",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "SoMa",
         "venue": "F8 1192 Folsom (San Francisco)",
         "address": "1192 Folsom St, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15.01 b4 11 / $20 b4 12 / $25",
         "tags": [],
         "sources": [
           {
@@ -2128,7 +2160,9 @@
           },
           "https://edmtrain.com/san-francisco-ca/mike-servito-557928"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2597736"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2139,7 +2173,7 @@
         "image": "https://images.ra.co/5fc352406458cd5b5b1a318f9b2df54ecea1e42c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2181,7 +2215,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$42–$60",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/15/mph-tickets",
@@ -2203,7 +2237,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
