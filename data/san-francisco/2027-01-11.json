@@ -3219,21 +3219,24 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "The Midway (San Francisco)",
         "address": "900 Marin Street, San Francisco, CA 94124",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$36–$70+",
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/matroda-215113",
           "https://edmtrain.com/san-francisco-ca/matroda-nat-kara-553584",
           "https://ra.co/events/2609001"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/midwaysf/events/matroda-215113",
+          "https://ra.co/events/2609001"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=900%20Marin%20Street%2C%20San%20Francisco%2C%20CA%2094124",
           "apple": "https://maps.apple.com/?q=900%20Marin%20Street%2C%20San%20Francisco%2C%20CA%2094124"
@@ -3244,7 +3247,7 @@
         "image": "https://images.ra.co/a83e364465ae83f5798aa366a716ea51e5f8229d.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3269,14 +3272,14 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Underground SF",
-        "address": "",
+        "address": "424 Haight St, San Francisco, CA 94117, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–$20",
         "tags": [],
         "sources": [
           {
@@ -3284,7 +3287,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600717"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Underground%20SF",
           "apple": "https://maps.apple.com/?q=Underground%20SF"
@@ -3292,10 +3297,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/moulton-music-young-bloo-1340.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3344,7 +3349,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4279,25 +4284,35 @@
         "name": "MLK Jr. Freedom Run 5K/10K/13.1 San Francisco",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "San Francisco",
-        "venue": "San Francisco",
+        "time": "07:30–10:30",
+        "start": "07:30",
+        "end": "10:30",
+        "area": "San Mateo",
+        "venue": "Seal Point Park",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "why": "A relaxed, capped-wave race honoring Dr. King that works for first-timers, families and half-marathoners alike.",
+        "summary": "A small-field MLK Day weekend run at Seal Point Park in San Mateo, with 5K, 10K, half marathon and 1-mile family fun run options for runners and walkers.",
+        "promoter": "The Best Races",
+        "price": "$33–$65",
+        "tags": [
+          "running",
+          "5k",
+          "10k",
+          "half-marathon",
+          "family-friendly",
+          "mlk-day"
+        ],
         "sources": [
           "https://www.runguides.com/event/36234/mlk-jr-freedom-run-5k-10k-131-san-francisco",
           {
             "url": "https://runningintheusa.com/race/list/san%20francisco-ca/january",
             "hidden": true
-          }
+          },
+          "https://runsignup.com/Race/CA/SanFrancisco/MLKJrFreedomRun5K10KSANFRANCISCO"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://runsignup.com/Race/CA/SanFrancisco/MLKJrFreedomRun5K10KSANFRANCISCO"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco%2C%20San%20Francisco"
@@ -4305,10 +4320,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/mlk-jr-freedom-run-5k-10-6473.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
