@@ -275,13 +275,21 @@
         "area": "Oakland",
         "venue": "Fox Theater",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A benefit bill that pairs CAKE's deadpan alt-rock with Tune-Yards and Ukraine's DakhaBrakha.",
+        "summary": "CAKE headlines United for Ukraine, an all-ages benefit concert at Oakland's Fox Theater with Tune-Yards and DakhaBrakha. Doors 6 pm, show 7 pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$94.15-$270",
+        "tags": [
+          "live-music",
+          "alternative",
+          "rock",
+          "benefit",
+          "all-ages"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/12/cake-tune-yards-dakhabrakha-tickets"
+          "https://dothebay.com/events/2027/1/12/cake-tune-yards-dakhabrakha-tickets",
+          "https://thefoxoakland.com/events/cake-270112",
+          "https://www.jambase.com/show/cake-fox-theater-20270112"
         ],
         "tickets": [],
         "maps": {
@@ -291,11 +299,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/cake-1b98.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "CAKE",
+            "instagram": "thebandcake",
+            "role": "headliner"
+          },
+          {
+            "name": "Tune-Yards",
+            "instagram": "tuneyards",
+            "role": "support"
+          },
+          {
+            "name": "DakhaBrakha",
+            "instagram": "dakhabrakha",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-dvt-the-traveling-shoes-experi-1fbeb3",
@@ -310,16 +335,24 @@
         "end": null,
         "area": "Oakland",
         "venue": "Yoshi's Oakland",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "510 Embarcadero West, Oakland, CA 94607",
+        "why": "A one-night-only set pairing live jazz and soul with Tongo Eisen-Martin, San Francisco's 8th Poet Laureate and an American Book Award winner.",
+        "summary": "DVT, a collaboration between producer-composer Damani Rhodes, vocalist VADIA and poet Tongo Eisen-Martin, brings The Traveling Shoes Experience to Yoshi's for one night, blending jazz, poetry and soul.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/12/dvt-the-traveling-shoes-experience-tickets"
+        "price": "$25 - $39",
+        "tags": [
+          "jazz",
+          "soul",
+          "poetry",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/12/dvt-the-traveling-shoes-experience-tickets",
+          "https://yoshis.com/events/buy-tickets/damani-rhodes-vadia-tongo-eisen-martin-dvt-the-traveling-shoes-experience/detail"
+        ],
+        "tickets": [
+          "https://www.etix.com/ticket/p/30135040/damani-rhodesvadiatongo-eisenmartindvtthe-traveling-shoes-experience-tues11227-oakland-yoshis"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland%2C%20Oakland",
           "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland%2C%20Oakland"
@@ -327,11 +360,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/dvt-the-traveling-shoes-e65b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Damani Rhodes",
+            "instagram": null
+          },
+          {
+            "name": "VADIA",
+            "instagram": null
+          },
+          {
+            "name": "Tongo Eisen-Martin",
+            "instagram": null
+          },
+          {
+            "name": "Christian Moore",
+            "instagram": null
+          },
+          {
+            "name": "Samadi",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-intro-to-djing-w-starfari-1f773a",
@@ -3256,7 +3311,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
