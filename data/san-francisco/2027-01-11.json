@@ -991,18 +991,26 @@
         "time": "19:45",
         "start": "19:45",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "Rickshaw Stop",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/13/wyatt-smith-tickets"
+        "why": "A cheap midweek bill of three Bay Area acts in an all-ages room.",
+        "summary": "Wyatt Smith of the San Francisco five-piece Cage World headlines Rickshaw Stop, with Town Bully and Oakland's Plummet. All ages, doors at 7pm.",
+        "promoter": "Throwin' Bo's",
+        "price": "$18 adv / $20 door",
+        "tags": [
+          "live music",
+          "rock",
+          "local bands",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/13/wyatt-smith-tickets",
+          "https://wl.eventim.us/event/wyatt-smith/714575"
+        ],
+        "tickets": [
+          "https://wl.eventim.us/event/wyatt-smith/714575"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Stop%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Rickshaw%20Stop%2C%20San%20Francisco"
@@ -1010,11 +1018,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/wyatt-smith-287d.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Wyatt Smith",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Town Bully",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Plummet",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-amber-autry-happy-holler-tour-9c6b73",
@@ -1030,13 +1055,20 @@
         "area": "Sacramento",
         "venue": "Channel 24",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A high-energy Second City alum now headlining her own theater tour. This night is sold out, so look to the added Jan 15 show.",
+        "summary": "Nashville-based stand-up comedian Amber Autry brings the Happy Holler Tour to Channel 24. Doors at 6 PM, show at 7 PM, all ages. The venue lists this date as sold out; a second show is set for Jan 15.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Sold Out",
+        "tags": [
+          "comedy",
+          "stand-up",
+          "all ages",
+          "sold out"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/14/amber-autry-happy-holler-tour-tickets"
+          "https://dothebay.com/events/2027/1/14/amber-autry-happy-holler-tour-tickets",
+          "https://channel24sac.com/events/amber-autry-270114",
+          "https://www.livenation.com/event/G5vYZ_KeB2rsm/amber-autry-happy-holler-tour"
         ],
         "tickets": [],
         "maps": {
@@ -1046,11 +1078,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/amber-autry-happy-holler-4cb6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Amber Autry",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-angst-hase-pfeffer-nase-jenny-665692",
@@ -1062,20 +1101,22 @@
         "date": "2027-01-14",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "SF",
         "venue": "Peacock Lounge (San Francisco)",
-        "address": "",
+        "address": "552 Haight Street",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$5–$15",
         "tags": [],
         "sources": [
           "https://www.bayimproviser.com/EventView.aspx",
           "https://ra.co/events/2612304"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612304"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Peacock%20Lounge%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=Peacock%20Lounge%20%28San%20Francisco%29"
@@ -1086,7 +1127,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
