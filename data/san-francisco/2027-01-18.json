@@ -2864,25 +2864,36 @@
         "id": "2027-01-18-music-the-brothers-comatose-4ff523",
         "eid": "the-brothers-comatose-503e",
         "track": "music",
-        "category": "",
+        "category": "concert",
         "name": "The Brothers Comatose",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "8:30 PM doors, 9 PM show",
+        "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "NoPa",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco, CA 94117",
+        "why": "Banjo, mandolin and fiddle in a Divisadero club room.",
+        "summary": "West Coast string band The Brothers Comatose play The Independent, with banjo, guitar, mandolin, violin and upright bass.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/23/the-brothers-comatose-tickets"
+        "price": "$44.83",
+        "tags": [
+          "americana",
+          "bluegrass",
+          "folk",
+          "live",
+          "live music",
+          "string band"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/23/the-brothers-comatose-tickets",
+          "https://www.jambase.com/show/the-brothers-comatose-the-independent-20270123",
+          "https://www.thebrotherscomatose.com/"
+        ],
+        "tickets": [
+          "https://www.ticketweb.com/event/the-brothers-comatose-the-independent-tickets/14393624"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent",
           "apple": "https://maps.apple.com/?q=The%20Independent"
@@ -2890,11 +2901,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/the-brothers-comatose-503e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Brothers Comatose",
+            "instagram": "broscomatose"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-electric-feels-08cbd8",
@@ -3711,26 +3728,31 @@
         "name": "Tape B, GetterKill the NoiseClaybrook b2b Dr. Ushūu",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "6:30 PM (doors)",
+        "start": "18:30",
         "end": null,
-        "area": "SF",
+        "area": "Civic Center",
         "venue": "Bill Graham Civic Auditorium",
-        "address": "",
-        "why": "A prominent bass headliner with a distinctive old-school x new-school sound.",
-        "summary": "Tape B blends old-school dubstep with contemporary bass music and hip-hop, bringing a nostalgic-yet-modern sound to the stage. Expect dynamic live bass music with the energy that has made his mixes and performances a standout in club and festival culture.",
-        "promoter": "",
+        "address": "99 Grove St, San Francisco, CA 94102",
+        "why": "A big-room bass night: Tape B's dubstep and hip-hop blend, backed by Getter and Kill the Noise.",
+        "summary": "Tape B, a Turkish-born, US-raised producer, mixes old-school dubstep with contemporary bass music and hip-hop. Getter, Kill the Noise and a Claybrook b2b Dr. Ushūu set join the bill.",
+        "promoter": "Another Planet Entertainment",
         "price": "",
         "tags": [
           "bass",
           "dubstep",
           "electronic",
-          "live"
+          "live",
+          "concert",
+          "18+"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/1/23/tape-b-getterkill-the-noiseclaybrook-b2b-dr-ushuu-tickets"
+          "https://dothebay.com/events/2027/1/23/tape-b-getterkill-the-noiseclaybrook-b2b-dr-ushuu-tickets",
+          "https://billgrahamcivic.com/events/tape-b-270123/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/tape-b-18-san-francisco-california-01-23-2027/event/1C006555CA265242"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bill%20Graham%20Civic%20Auditorium",
           "apple": "https://maps.apple.com/?q=Bill%20Graham%20Civic%20Auditorium"
@@ -3738,31 +3760,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/tape-b-getterkill-the-no-b373.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tape B",
+            "instagram": "tapebbeats",
+            "role": "headliner"
+          },
+          {
+            "name": "Getter",
+            "instagram": "getter",
+            "role": "support"
+          },
+          {
+            "name": "Kill the Noise",
+            "instagram": "killthenoise",
+            "role": "support"
+          },
+          {
+            "name": "Claybrook b2b Dr. Ushūu",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-world-premiere-vox-lumina-inte-b2c703",
         "eid": "world-premiere-vox-lumin-0084",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "World Premiere: Vox Lumina Intermedia Opera (Mission)",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "8pm",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Mission",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2781 24th St, San Francisco, CA",
+        "why": "World premiere of an intermedia opera with installation components",
+        "summary": "Other Minds presents the world premiere of Theresa Wong’s Vox Lumina, an intermedia opera and installation that combines sculpture, video projections, visual art, and musical composition. The live performance is an hour-long opera with vocal soloists, choral singers, and a small chamber ensemble, blending chamber and vocal music with alternative tunings and intermedia elements.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "opera",
+          "experimental",
+          "live",
+          "art"
+        ],
         "sources": [
           "https://sf.funcheap.com/world-premiere-vox-lumina-intermedia-opera-mission/"
         ],
@@ -3774,38 +3823,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/world-premiere-vox-lumin-0084.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-yung-bae-db30aa",
         "eid": "yung-bae-bea4",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Yung Bae",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "9:30pm–2am",
+        "start": "21:30",
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Audio",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "316 11th St; San Francisco CA 94103; United States",
+        "why": "Dance-night headliner with support from LeeCo and Adam Star.",
+        "summary": "YUNG BAE brings a dance-focused set to Audio with support from LeeCo and Adam Star.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$17 pre",
+        "tags": [
+          "dj",
+          "dance",
+          "live",
+          "21+",
+          "club night"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2582978",
             "hidden": true
-          }
+          },
+          "https://audiosf.com/event/yung-bae-01-23/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582978"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Audio%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Audio%2C%20San%20Francisco"
@@ -3813,14 +3871,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/yung-bae-bea4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "YUNG BAE"
+            "name": "YUNG BAE",
+            "role": "headliner"
+          },
+          {
+            "name": "LeeCo",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "ADAM STAR",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -4717,25 +4786,37 @@
         "id": "2027-01-18-sports-the-wildcat-mile-c8cc28",
         "eid": "the-wildcat-mile-44d5",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "The Wildcat Mile",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "15:00",
+        "start": "15:00",
+        "end": "18:00",
+        "area": "Woodside",
         "venue": "Woodside",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Four laps in a heat matched to your goal time, and proceeds go to Woodside's Athletic Boosters.",
+        "summary": "A USATF-sanctioned, professionally timed mile on the track at Bradley Field, Woodside High School. Heats run slowest to fastest, ending with the elite championship races; walkers are welcome and there is a teen/kid mile.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/34322/the-wildcat-mile"
+        "price": "$20.36–$30.04",
+        "tags": [
+          "sports",
+          "outdoor",
+          "live",
+          "running",
+          "track",
+          "mile race",
+          "all ages",
+          "fundraiser"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/34322/the-wildcat-mile",
+          "https://www.movemint.cc/events/the_wildcat_mile_2027"
+        ],
+        "tickets": [
+          "https://www.movemint.cc/events/the_wildcat_mile_2027"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Woodside",
           "apple": "https://maps.apple.com/?q=Woodside"
@@ -4743,10 +4824,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/the-wildcat-mile-44d5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
