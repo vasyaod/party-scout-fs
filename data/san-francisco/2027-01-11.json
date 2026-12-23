@@ -1164,16 +1164,24 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Kilowatt",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3160 16th Street, San Francisco, CA 94103",
+        "why": "No cover for a bill led by jam-leaning bands, and the flyer bills it as a birthday extravaganza.",
+        "summary": "A free three-band night at Kilowatt with Northern California's Blü Egyptian, San Francisco jamband Pabsy and Airplug. Doors 7pm, show 7:30pm, 21+.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/14/blu-egyptian-pabsy-airplug-tickets"
+        "price": "Free",
+        "tags": [
+          "live music",
+          "jam band",
+          "free",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/14/blu-egyptian-pabsy-airplug-tickets",
+          "https://dice.fm/event/vv3oxv-bl-egyptian-pabsy-and-airplug-14th-jan-kilowatt-san-francisco-tickets"
+        ],
+        "tickets": [
+          "https://dice.fm/event/vv3oxv-bl-egyptian-pabsy-and-airplug-14th-jan-kilowatt-san-francisco-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Kilowatt%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Kilowatt%2C%20San%20Francisco"
@@ -1181,11 +1189,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/blu-egyptian-pabsy-airpl-841d.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Blü Egyptian",
+            "instagram": "bluegyptianband"
+          },
+          {
+            "name": "Pabsy",
+            "instagram": null
+          },
+          {
+            "name": "Airplug",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-the-briefs-the-drowns-afd254",
@@ -1233,20 +1255,22 @@
         "date": "2027-01-14",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
-        "area": "",
+        "end": "23:59",
+        "area": "Mission",
         "venue": "Gray Area (San Francisco)",
-        "address": "",
+        "address": "2665 Mission St; San Francisco, CA 94110; USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$25",
         "tags": [],
         "sources": [
           "https://tickets.grayarea.org/events/01a0c58e-0ee3-7914-227b-3d642e80225c",
           "https://ra.co/events/2607649"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607649"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Gray%20Area%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=Gray%20Area%20%28San%20Francisco%29"
@@ -1254,14 +1278,15 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/immersion-malka-spigel-a-13e1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Doors"
+            "name": "Doors",
+            "set_time": "19:30"
           }
         ]
       },
