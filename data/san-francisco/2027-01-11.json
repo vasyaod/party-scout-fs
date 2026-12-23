@@ -905,7 +905,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3442,16 +3442,22 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "SF",
         "venue": "Chase Center",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A midweek NBA night in the Warriors' home arena, with upper-level resale seats listed from about $38.",
+        "summary": "The Golden State Warriors host the Charlotte Hornets at Chase Center on Wednesday night, with tip-off at 7 PM and doors at 5:30.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$38+",
+        "tags": [
+          "sports",
+          "basketball",
+          "nba"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/13/golden-state-warriors-vs-charlotte-hornets-tickets"
+          "https://dothebay.com/events/2027/1/13/golden-state-warriors-vs-charlotte-hornets-tickets",
+          "https://www.nba.com/warriors/game/0022600583-hornets-vs-warriors-san-francisco-ca-01-13-2027",
+          "https://www.ticketsmarter.com/e/charlotte-hornets-at-golden-state-warriors-tickets-san-francisco-1-13-2027-chase-center/3466046"
         ],
         "tickets": [],
         "maps": {
@@ -3464,7 +3470,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
