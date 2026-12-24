@@ -1179,26 +1179,31 @@
         "name": "Dark Sparkle",
         "day": "Fri",
         "date": "2027-02-05",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "SF",
+        "time": "9:30 PM - 2:30 AM",
+        "start": "21:30",
+        "end": "02:30",
+        "area": "SoMa",
         "venue": "DNA Lounge",
-        "address": "",
-        "why": "A long-running dark music dance party with a broad, rediscovery-focused mix.",
-        "summary": "Goth, glam, darkwave, and post-punk dance night with DJs spinning a mix of classic and contemporary dark music, plus deep cuts and underplayed artists. The vibe is all about dancing, hanging out with friends, or finding a dark corner to yourself.",
+        "address": "375 11th St, San Francisco, CA 94103",
+        "why": "Classics sit next to new, underplayed or forgotten dark music.",
+        "summary": "A night running since 1999 that mixes goth, glam, new wave, punk, post-punk, electronics, darkwave and darker rock.",
         "promoter": "",
-        "price": "",
+        "price": "$10 advance / $15 door",
         "tags": [
           "goth",
           "darkwave",
           "post-punk",
-          "dj"
+          "dj",
+          "new wave",
+          "18+"
         ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/dark-sparkle-556624"
+          "https://edmtrain.com/san-francisco-ca/dark-sparkle-556624",
+          "https://dothebay.com/events/2027/2/5/dark-sparkle-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.dnalounge.com/calendar/2027/02-05d.html"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge",
           "apple": "https://maps.apple.com/?q=DNA%20Lounge"
@@ -1206,7 +1211,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/dark-sparkle-2086.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1216,27 +1221,33 @@
         "id": "2027-02-01-music-devault-5f50c8",
         "eid": "devault-5b90",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Devault",
         "day": "Fri",
         "date": "2027-02-05",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "The Great Northern",
         "address": "119 Utah St, San Francisco, CA 94103",
-        "why": "",
+        "why": "Electronic artist with a moody, remix-heavy sound.",
         "summary": "",
         "promoter": "",
         "price": "$34.76-40.91",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/devault-tickets-2005437292928",
           "https://dothebay.com/events/2027/2/5/devault-tickets",
           "https://edmtrain.com/tours/devault-8279"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/devault-tickets-2005437292928"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -1247,7 +1258,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198661849%2F2938822116541%2F1%2Foriginal.20261125-051913?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e51f29b782e4ddbbe20697b82f116835",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1260,21 +1271,25 @@
         "id": "2027-02-01-music-dubfire-c7d5ce",
         "eid": "dubfire-086a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dubfire",
         "day": "Fri",
         "date": "2027-02-05",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "Halcyon",
         "address": "314 11th St, San Francisco, California, 94103",
-        "why": "",
-        "summary": "",
+        "why": "A rare solo set from a major techno innovator.",
+        "summary": "Dubfire brings his forward-thinking techno and electronic sound, shaped by decades of global club and festival work. The event highlights his solo artistry and boundary-pushing approach to audio and visual performance.",
         "promoter": "",
         "price": "25",
-        "tags": [],
+        "tags": [
+          "techno",
+          "electronic",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2571309",
           "https://edmtrain.com/tours/dubfire-237",
@@ -1283,7 +1298,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2571309"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103"
@@ -1294,7 +1311,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
