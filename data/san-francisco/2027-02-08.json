@@ -2168,9 +2168,12 @@
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/12/mania-the-abba-tribute-tickets"
+          "https://dothebay.com/events/2027/2/12/mania-the-abba-tribute-tickets",
+          "https://www.palaceoffinearts.org/event/mania-the-abba-tribute"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/event/1C0064E2A0C3A920"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Palace%20Of%20Fine%20Arts%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Palace%20Of%20Fine%20Arts%2C%20San%20Francisco"
@@ -2188,27 +2191,34 @@
         "id": "2027-02-08-music-mesto-35ce79",
         "eid": "mesto-b58d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Mesto",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "Halcyon SF",
         "address": "314 11th St, San Francisco, CA 94103",
-        "why": "",
-        "summary": "",
+        "why": "Support acts join a rising Dutch electronic headliner.",
+        "summary": "MESTO, the Dutch DJ, producer and remixer, returns with a set of genre-bending electronic production. SATO and JTVK provide support on deck.",
         "promoter": "",
         "price": "$19-30",
-        "tags": [],
+        "tags": [
+          "dj",
+          "electronic",
+          "live"
+        ],
         "sources": [
           "https://edmtrain.com/tours/mesto-21053",
           "https://link.dice.fm/Y5f59da2bda6?pid=d6c08999",
           "https://dice.fm/event/992q39-mesto-12th-feb-halcyon-sf-san-francisco-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://link.dice.fm/Y5f59da2bda6?pid=d6c08999",
+          "https://dice.fm/event/992q39-mesto-12th-feb-halcyon-sf-san-francisco-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2219,7 +2229,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-12-14/2b12d03c-4a2f-45a9-8796-14a26fc981da.jpg?rect=0%2C216%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2232,23 +2242,31 @@
         "id": "2027-02-08-music-michael-shannon-jason-narducy-f0cdfe",
         "eid": "michael-shannon-jason-na-486a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Michael Shannon & Jason Narducy and Friends Play R.E.M.'s Document",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "8pm",
         "start": "20:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Western Addition",
         "venue": "The Fillmore",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1805 Geary Boulevard, San Francisco, CA 94115",
+        "why": "The band includes Jon Wurster on drums and John Stirratt on bass, with Dag Juhlin on guitar and Vijay Tellis-Nayak on keyboards.",
+        "summary": "Michael Shannon and Jason Narducy mark the 40th anniversary of R.E.M.'s Document, playing the album in full along with other R.E.M. songs.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "indie",
+          "live",
+          "alternative",
+          "tribute",
+          "live music"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/12/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-document-tickets"
+          "https://dothebay.com/events/2027/2/12/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-document-tickets",
+          "https://consequence.net/2026/09/michael-shannon-jason-narducy-2027-rem-document-tour/"
         ],
         "tickets": [],
         "maps": {
@@ -2258,35 +2276,68 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/michael-shannon-jason-na-486a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Michael Shannon",
+            "instagram": null
+          },
+          {
+            "name": "Jason Narducy",
+            "instagram": null
+          },
+          {
+            "name": "Dag Juhlin",
+            "instagram": null
+          },
+          {
+            "name": "John Stirratt",
+            "instagram": null
+          },
+          {
+            "name": "Vijay Tellis-Nayak",
+            "instagram": null
+          },
+          {
+            "name": "Jon Wurster",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-mostly-cloudy-felipe-d-julia-r-4e1e2d",
         "eid": "mostly-cloudy-felipe-d-j-52ce",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Mostly Cloudy: felipe d. + Julia Rose",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "21:00-02:00",
-        "start": null,
-        "end": null,
+        "start": "21:00",
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "El Rio",
         "address": "3158 Mission St, San Francisco, CA 94110, USA",
-        "why": "",
-        "summary": "",
+        "why": "A rare club bill built around felipe d’s cross-genre bass sound.",
+        "summary": "A high-energy club night with felipe d and Julia Rose, centered on percussive dance-floor sounds. felipe d’s style blends Latin bass, techno, and baile funk into a syncopated, low-end-heavy set.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "dance",
+          "club",
+          "latin"
+        ],
         "sources": [
           "https://ra.co/events/2600061"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600061"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3158%20Mission%20St%2C%20San%20Francisco%2C%20CA%2094110%2C%20USA",
           "apple": "https://maps.apple.com/?q=3158%20Mission%20St%2C%20San%20Francisco%2C%20CA%2094110%2C%20USA"
@@ -2297,7 +2348,7 @@
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/mostly-cloudy-felipe-d-j-52ce.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
