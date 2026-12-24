@@ -2656,9 +2656,9 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "SF",
+        "area": "Sacramento",
         "venue": "Ace Of Spades",
-        "address": "",
+        "address": "1417 R St., Sacramento, CA 95811",
         "why": "Headlining duo known for an unpredictable, high-energy live set.",
         "summary": "",
         "promoter": "",
@@ -2667,12 +2667,16 @@
           "hip-hop",
           "indie",
           "live",
-          "dj"
+          "dj",
+          "concert",
+          "all-ages"
         ],
         "sources": [
           "https://dothebay.com/events/2027/2/6/little-stranger-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/little-stranger-sacramento-california-02-06-2027/event/1C00654C863E6294"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Ace%20Of%20Spades",
           "apple": "https://maps.apple.com/?q=Ace%20Of%20Spades"
@@ -2680,31 +2684,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/little-stranger-6fe5.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Little Stranger",
+            "instagram": null
+          },
+          {
+            "name": "Shwayze",
+            "instagram": null
+          },
+          {
+            "name": "Damn Skippy",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-mau-p-cff7ba",
         "eid": "mau-p-f826",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Mau P",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
+        "end": "01:00",
         "area": "San Francisco",
         "venue": "Cow Palace",
         "address": "2600 Geneva Ave, Daly City, CA 94014, United States",
-        "why": "",
-        "summary": "",
+        "why": "Breakout tech-house headliner with a strong dancefloor focus.",
+        "summary": "Dutch DJ and producer Mau P brings his tech-house sound, with Open 2 Close also on the bill. Expect a high-energy club night built around his breakout dance tracks and peak-time set style.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$80",
+        "tags": [
+          "house",
+          "tech-house",
+          "dj"
+        ],
         "sources": [
           "https://www.axs.com/events/1674898",
           {
@@ -2712,9 +2734,12 @@
             "hidden": true
           },
           "https://edmtrain.com/tours/mau-p-42075",
+          "https://ra.co/events/2575306",
+          "https://sf.funcheap.com/mau-cow-palace/"
+        ],
+        "tickets": [
           "https://ra.co/events/2575306"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2600%20Geneva%20Ave%2C%20Daly%20City%2C%20CA%2094014%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=2600%20Geneva%20Ave%2C%20Daly%20City%2C%20CA%2094014%2C%20United%20States"
@@ -2725,7 +2750,7 @@
         "image": "https://images.ra.co/053a4ca721418909c184e23306661d6e6f756597.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2741,25 +2766,34 @@
         "id": "2027-02-01-music-oakland-interfaith-gospel-choi-9e8806",
         "eid": "oakland-interfaith-gospe-ce52",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Oakland Interfaith Gospel Choir",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison St, Berkeley, CA 94704",
+        "why": "An annual fan favorite in an intimate room, and the organizers say it fills up fast.",
+        "summary": "The Oakland Interfaith Gospel Choir holds its 12th annual Black History Month concert at The Freight, a program of traditional and contemporary gospel and Negro spirituals rarely heard outside the South.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/6/oakland-interfaith-gospel-choir-tickets"
+        "price": "$39 / $44",
+        "tags": [
+          "gospel",
+          "live",
+          "community",
+          "choir",
+          "black history month"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/6/oakland-interfaith-gospel-choir-tickets",
+          "https://thefreight.org/shows/"
+        ],
+        "tickets": [
+          "https://secure.thefreight.org/16371/16372-oigc-270206"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -2767,38 +2801,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/oakland-interfaith-gospe-ce52.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Oakland Interfaith Gospel Choir",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-purity-ring-dj-set-0f990a",
         "eid": "purity-ring-dj-set-7b08",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Purity Ring DJ Set",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "Public Works",
         "address": "161 Erie Street, San Francisco, CA 94103, United States",
         "why": "",
-        "summary": "",
+        "summary": "Purity Ring takes over the Main Room with a special DJ set, bringing their electronic-pop world and euphoric, otherworldly sound into a dance-floor setting.",
         "promoter": "",
         "price": "$35",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "pop",
+          "dj"
+        ],
         "sources": [
           "https://www.tixr.com/groups/publicsf/events/purity-ring-dj-set-presented-by-public-works-213548",
           "https://dothebay.com/events/2027/2/6/purity-ring-dj-set-presented-by-public-works-tickets",
           "https://edmtrain.com/tours/purity-ring-1626",
           "https://ra.co/events/2577711"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/publicsf/events/purity-ring-dj-set-presented-by-public-works-213548",
+          "https://ra.co/events/2577711"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=161%20Erie%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=161%20Erie%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
@@ -2809,7 +2857,7 @@
         "image": "https://images.ra.co/9b3cf18b3c1d966db9fdbb85ffefb8e1674e50bc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2821,28 +2869,34 @@
         "id": "2027-02-01-music-romare-live-dj-820a62",
         "eid": "romare-live-dj-2d03",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Romare (Live + DJ)",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
+        "end": "01:00",
         "area": "San Francisco",
         "venue": "The Independent",
         "address": "628 Divisadero Street, San Francisco, CA, United States",
         "why": "",
-        "summary": "",
+        "summary": "Romare brings a live set and DJ performance, drawing on his collage-based electronic approach and richly sourced sample work. His music blends deep research, vivid textures, and a wide range of influences into something playful and immediate.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$40",
+        "tags": [
+          "electronic",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.ticketweb.com/event/id/14330644",
           "https://dothebay.com/events/2027/2/6/romare-live-dj-tickets",
           "https://edmtrain.com/tours/romare-5923",
           "https://ra.co/events/2546222"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2546222"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=628%20Divisadero%20Street%2C%20San%20Francisco%2C%20CA%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=628%20Divisadero%20Street%2C%20San%20Francisco%2C%20CA%2C%20United%20States"
@@ -2853,7 +2907,7 @@
         "image": "https://images.ra.co/c493c66e74a579ff1c66ff1e24dfb837279f5194.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2866,28 +2920,38 @@
         "id": "2027-02-01-music-rooleh-244b45",
         "eid": "rooleh-4ff7",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "ROOLEH",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "Halcyon",
         "address": "314 11th St, San Francisco, California, 94103",
-        "why": "",
-        "summary": "",
+        "why": "US debut from the Amsterdam artist on the rise.",
+        "summary": "ROOLEH makes his US debut with high-energy, groove-driven loop house layered with soulful afro, funk, and disco textures. CLOOPEZ and Corbin Mason support.",
         "promoter": "",
         "price": "$12",
-        "tags": [],
+        "tags": [
+          "house",
+          "disco",
+          "funk",
+          "afro",
+          "dj"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/rooleh-553321",
           "https://link.dice.fm/d315f9af0714?pid=d6c08999",
           "https://ra.co/events/2571310",
           "https://dice.fm/event/bvlnpx-rooleh-6th-feb-halcyon-sf-san-francisco-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://link.dice.fm/d315f9af0714?pid=d6c08999",
+          "https://ra.co/events/2571310",
+          "https://dice.fm/event/bvlnpx-rooleh-6th-feb-halcyon-sf-san-francisco-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103",
           "apple": "https://maps.apple.com/?q=314%2011th%20St%2C%20San%20Francisco%2C%20California%2C%2094103"
@@ -2898,7 +2962,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-11-16/a60cbd61-d0c3-4e01-992f-005749f64dee.jpg?rect=0%2C216%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
