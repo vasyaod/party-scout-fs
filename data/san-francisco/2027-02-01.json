@@ -213,23 +213,28 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "SF",
+        "area": "Menlo Park",
         "venue": "The Guild Theatre",
-        "address": "",
-        "why": "Reunion-era rock set from a band long off the road",
-        "summary": "Dogstar brings its alternative rock and grunge-influenced sound to the stage, with the trio playing songs from across their catalog on tour. The night is framed as a live rock show with a sold-out, intimate-venue feel.",
+        "address": "949 El Camino Real, Menlo Park, CA 94025",
+        "why": "A 1990s alt-rock band with Keanu Reeves on bass, with standing general admission or a reserved seat on the mezzanine.",
+        "summary": "Dogstar is an American alternative rock group formed in the 1990s, with guitarist and vocalist Bret Domrose, bassist Keanu Reeves and drummer Rob Mailhouse.",
         "promoter": "",
-        "price": "",
+        "price": "$79",
         "tags": [
           "rock",
           "alternative",
           "grunge",
-          "live"
+          "live",
+          "alternative rock",
+          "live band"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/2/dogstar-tickets"
+          "https://dothebay.com/events/2027/2/2/dogstar-tickets",
+          "https://www.guildtheatre.com/shows/dogstar-02-feb"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.guildtheatre.com/shows/dogstar-02-feb"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Guild%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Guild%20Theatre"
@@ -237,35 +242,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/dogstar-9a49.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dogstar",
+            "instagram": "dogstarband",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-jon-cleary-absolute-monster-ge-a11d16",
         "eid": "jon-cleary-absolute-mons-2985",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Jon Cleary & Absolute Monster Gentlemen",
         "day": "Tue",
         "date": "2027-02-02",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "London-born pianist who has toured with Bonnie Raitt and Taj Mahal",
+        "summary": "Two-time Grammy winner Jon Cleary brings his Absolute Monster Gentlemen to Yoshi's for New Orleans funk and R&B, played by musicians who are New Orleanians by birth or by choice.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/2/jon-cleary-absolute-monster-gentlemen-tickets"
+        "price": "$39-$74",
+        "tags": [
+          "funk",
+          "live",
+          "jazz",
+          "r&b",
+          "new orleans"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/2/jon-cleary-absolute-monster-gentlemen-tickets",
+          "https://yoshis.com/events/buy-tickets/jon-cleary-absolute-monster-gentlemen-1/detail"
+        ],
+        "tickets": [
+          "https://www.etix.com/ticket/p/79018040/jon-cleary-absolute-monster-gentlemen-tue2227-oakland-yoshis"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland",
           "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland"
@@ -273,31 +294,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/jon-cleary-absolute-mons-2985.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jon Cleary & Absolute Monster Gentlemen",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-lotus-with-michael-wilbur-636358",
         "eid": "lotus-with-michael-wilbu-7bcb",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Lotus with Michael Wilbur",
         "day": "Tue",
         "date": "2027-02-02",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Catalyst",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dance",
+          "electronic",
+          "live",
+          "dj"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/2/lotus-with-michael-wilbur-of-moon-hooch-tickets"
         ],
@@ -312,7 +345,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
