@@ -1998,25 +1998,32 @@
         "id": "2027-02-01-music-supernova-913cb4",
         "eid": "supernova-438a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Supernova",
         "day": "Fri",
         "date": "2027-02-05",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "Audio SF",
-        "address": "",
-        "why": "",
+        "address": "316 11th St; San Francisco CA 94103; United States",
+        "why": "House DJs with local support on the bill.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2611436"
+        "tags": [
+          "house",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2611436",
+          "https://audiosf.com/event/supernova-02-05/"
+        ],
+        "tickets": [
+          "https://ra.co/events/2611436",
+          "https://eventim.us/event/supernova/715131"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Audio%20SF",
           "apple": "https://maps.apple.com/?q=Audio%20SF"
@@ -2024,15 +2031,26 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/supernova-438a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Supernova",
-            "instagram": "supernovaitaly"
+            "instagram": "supernovaitaly",
+            "role": "headliner"
+          },
+          {
+            "name": "Marcello Dellaccio b2b Aaron Marc",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Kasey Koehler",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -2040,26 +2058,36 @@
         "id": "2027-02-01-music-toxic-winter-50b230",
         "eid": "toxic-winter-1a21",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Toxic Winter",
         "day": "Fri",
         "date": "2027-02-05",
-        "time": "",
-        "start": null,
+        "time": "8pm",
+        "start": "20:00",
         "end": null,
         "area": "San Francisco",
         "venue": "The Midway",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Heavy-bass electronic festival format over two nights",
+        "summary": "Two nights of hard-hitting electronic music centered on hard dance, dubstep, and riddim, with heavy bass, aggressive drops, and nonstop dancing. The event is built for fans of the harder side of underground dance music, with powerful production and an intense atmosphere.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$130+",
+        "tags": [
+          "electronic",
+          "dubstep",
+          "riddim",
+          "hard dance",
+          "dj",
+          "bass music"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/toxic-winter-539902",
+          "https://www.tixr.com/groups/midwaysf/events/toxic-winter-2027-208331",
+          "https://themidwaysf.com/events/toxic-winter-2027-d79c130c-25c"
+        ],
+        "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/toxic-winter-2027-208331"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=The%20Midway%2C%20San%20Francisco"
@@ -2067,17 +2095,63 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/toxic-winter-1a21.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Codd Dubz",
+            "instagram": null
+          },
+          {
+            "name": "Dr Donk",
+            "instagram": null
+          },
+          {
+            "name": "Dual Damage",
+            "instagram": null
+          },
+          {
+            "name": "Finnuh",
+            "instagram": null
+          },
+          {
+            "name": "Hostage Situation",
+            "instagram": null
+          },
+          {
+            "name": "Infekt",
+            "instagram": null
+          },
+          {
+            "name": "MISH",
+            "instagram": null
+          },
+          {
+            "name": "OG Nixin",
+            "instagram": null
+          },
+          {
+            "name": "Vieze Asbak",
+            "instagram": null
+          },
+          {
+            "name": "Xotix",
+            "instagram": null
+          },
+          {
+            "name": "Yosuf",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-twinsick-ca6fe7",
         "eid": "twinsick-05a0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "TWINSICK",
         "day": "Fri",
         "date": "2027-02-05",
@@ -2087,11 +2161,15 @@
         "area": "San Francisco",
         "venue": "Regency Ballroom",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Remix-heavy duo with a dance-music focus.",
+        "summary": "TWINSICK is a melodic, dance-music duo known for remix and mashup-driven sets, with original tracks that have also gained traction online. Their sound leans energetic and club-friendly.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$42–$60",
+        "tags": [
+          "dance",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.axs.com/events/1601209/twinsick-tickets?cid=afffboea",
           "https://dothebay.com/events/2027/2/5/twinsick-tickets",
@@ -2112,34 +2190,40 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-01-music-19-26-anastasiia-shell-robinso-672305",
         "eid": "19-26-anastasiia-shell-r-f72a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "19:26, Anastasiia, Shell Robinson",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "9:30pm",
         "start": "21:30",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Audio",
         "address": "316 11th St; San Francisco CA 94103; United States",
-        "why": "",
-        "summary": "",
+        "why": "A headlining electronic act with local support and a club-night format.",
+        "summary": "19:26 takes control of Audio, with support from Anastasiia and Shell Robinson.",
         "promoter": "",
         "price": "$18-49.76",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://wl.eventim.us/event/1926/710864?afflky=AudioSF",
           "https://edmtrain.com/tours/19-26-68124",
           "https://ra.co/events/2582983"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582983"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States"
@@ -2150,7 +2234,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZTJkZmJmZWYtOTlmYS00MzVjLWI2YTUtOWE0OGIwZjBkMDllIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2163,21 +2247,26 @@
         "id": "2027-02-01-music-after-life-f351b5",
         "eid": "after-life-8ea3",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "After Life",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "DNA Lounge",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Heavy dark electronic lineup with DJs across multiple rooms.",
+        "summary": "A night dedicated to the heavier side of dark electronic music, with a focus on new music across witch house, darkwave, industrial bass, dark techno, and more. It’s built around DJs creating a seamless dancefloor trip into the underworld.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "darkwave",
+          "industrial",
+          "dj",
+          "electronic"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/after-life-556625"
         ],
@@ -2192,7 +2281,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
