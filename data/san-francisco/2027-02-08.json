@@ -205,21 +205,25 @@
         "id": "2027-02-08-music-parisian-french-cafe-songs-gyp-3328da",
         "eid": "parisian-french-cafe-son-6614",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Parisian French Café Songs + Gypsy Jazz",
         "day": "Mon",
         "date": "2027-02-08",
         "time": "5pm",
         "start": "17:00",
-        "end": null,
+        "end": "20:00",
         "area": "San Francisco",
         "venue": "Scopo Divino",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2800 California Street San Francisco, California 94115",
+        "why": "French-language vocals and a broad Parisian café repertoire make this a distinctive gypsy-jazz set.",
+        "summary": "Bistro Moustache plays French café music blending Manouche, gypsy jazz, musette, swing, and dance tunes, all sung in French by Olivier. The set is meant to transport you to a Paris bistro, guinguette, or bal musette.",
         "promoter": "",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "gypsy jazz",
+          "live"
+        ],
         "sources": [
           "https://sf.funcheap.com/parisian-french-caf-songs-gypsy-jazz-scopo-divino/"
         ],
@@ -231,17 +235,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/parisian-french-cafe-son-6614.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-carnaval-sf-fat-tuesday-kick-o-3c687c",
         "eid": "carnaval-sf-fat-tuesday-72c2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Carnaval SF Fat Tuesday Kick Off Party",
         "day": "Tue",
         "date": "2027-02-09",
@@ -250,12 +254,18 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Make-Out Room",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3225 22nd St., San Francisco, CA 94110",
+        "why": "Costumes, dancers, and a samba-heavy Carnaval-style celebration.",
+        "summary": "Come enjoy live samba drummers, dancers winding their way through the party, and lively music from salsa and soca to cumbia and rumba. Wear your costumes, masks and beads and celebrate Fat Tuesday in true Carnaval San Francisco style.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "live",
+          "dj",
+          "salsa",
+          "soca",
+          "cumbia"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/9/carnaval-sf-fat-tuesday-kick-off-party-tickets"
         ],
@@ -267,17 +277,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/carnaval-sf-fat-tuesday-72c2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-charlie-starr-acoustic-tour-81fc13",
         "eid": "charlie-starr-acoustic-t-b0cd",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Charlie Starr Acoustic Tour",
         "day": "Tue",
         "date": "2027-02-09",
@@ -286,16 +296,25 @@
         "end": null,
         "area": "Felton",
         "venue": "Felton Music Hall",
-        "address": "",
-        "why": "",
+        "address": "6275 HWY 9, Felton, CA 95018",
+        "why": "Acoustic Southern rock in a stripped-down format with a notable frontman",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/9/charlie-starr-acoustic-tour-2027-tickets"
+        "price": "$30–$130",
+        "tags": [
+          "southern rock",
+          "acoustic",
+          "live",
+          "live music",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/9/charlie-starr-acoustic-tour-2027-tickets",
+          "https://www.prekindle.com/event/63247-charlie-starr-acoustic-tour-2027-felton"
+        ],
+        "tickets": [
+          "https://www.prekindle.com/event/63247-charlie-starr-acoustic-tour-2027-felton"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Felton%20Music%20Hall%2C%20Felton",
           "apple": "https://maps.apple.com/?q=Felton%20Music%20Hall%2C%20Felton"
@@ -303,17 +322,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/charlie-starr-acoustic-t-b0cd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Charlie Starr",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Benji Shanks",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-fat-tuesday-celebration-with-r-a99ecb",
         "eid": "fat-tuesday-celebration-7360",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Fat Tuesday Celebration with Rebirth Brass Band",
         "day": "Tue",
         "date": "2027-02-09",
@@ -322,12 +352,17 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Chapel",
-        "address": "",
-        "why": "",
+        "address": "777 Valencia Street, San Francisco, CA 94110",
+        "why": "Grammy-winning New Orleans brass band with a high-energy live show",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$48–$53",
+        "tags": [
+          "live",
+          "jazz",
+          "funk",
+          "soul"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/9/fat-tuesday-celebration-with-rebirth-brass-band-tickets"
         ],
@@ -339,10 +374,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/fat-tuesday-celebration-7360.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
