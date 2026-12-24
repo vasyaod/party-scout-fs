@@ -3611,7 +3611,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "Napa",
         "venue": "Uptown Theatre - Napa",
         "address": "",
         "why": "Rare chance to catch two Motown legends on one stage.",
@@ -3625,7 +3625,8 @@
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/the-temptations-tickets"
+          "https://dothebay.com/events/2027/2/7/the-temptations-tickets",
+          "https://uptowntheatrenapa.com/tm-event/the-temptations/"
         ],
         "tickets": [],
         "maps": {
@@ -3635,33 +3636,46 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/the-temptations-10e6.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Temptations",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-tower-of-power-residency-ed4edd",
         "eid": "tower-of-power-residency-fb6e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Tower of Power Residency",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "The band's window-rattling grooves and raucous party spirit, from the group behind \"What Is Hip?\" and \"So Very Hard to Go\".",
+        "summary": "Tower of Power, delivering funk and soul for 58 years, plays a residency at Yoshi's in Oakland, the city where the band celebrated its 50th anniversary in 2018.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$119-$199",
+        "tags": [
+          "funk",
+          "soul",
+          "live",
+          "live band"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/tower-of-power-residency-tickets"
+          "https://dothebay.com/events/2027/2/7/tower-of-power-residency-tickets",
+          "https://yoshis.com/events/buy-tickets/tower-of-power-residency-12/detail"
         ],
         "tickets": [],
         "maps": {
@@ -3671,11 +3685,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/tower-of-power-residency-fb6e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tower of Power",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-wolf-parade-568401",
