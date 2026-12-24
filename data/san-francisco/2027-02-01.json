@@ -828,21 +828,25 @@
         "id": "2027-02-01-music-chuyin-rehabilitado-tour-0aad17",
         "eid": "chuyin-rehabilitado-tour-c9fd",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Chuyin: Rehabilitado Tour",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "San Jose Civic",
         "address": "",
-        "why": "",
+        "why": "Tour stop featuring Chuyin’s debut-album era",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "latin",
+          "concert"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/4/chuyin-rehabilitado-tour-tickets"
         ],
@@ -857,7 +861,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -900,27 +904,34 @@
         "id": "2027-02-01-music-dahi-live-9a950b",
         "eid": "dahi-live-4ea9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dahi (Live)",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "1015 Folsom",
         "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
-        "why": "",
-        "summary": "",
+        "why": "A live set from Grammy-winning producer-artist Dahi centered on his debut album.",
+        "summary": "Dahi brings a live show built around his debut album, Black Boy (Alternative), turning the record and the career behind it into a communal experience.",
         "promoter": "",
         "price": "20-30",
-        "tags": [],
+        "tags": [
+          "live",
+          "hip-hop",
+          "producer",
+          "21+"
+        ],
         "sources": [
           "https://1015.com/events/dahi-live-6dd975a1-171/",
           "https://dothebay.com/events/2027/2/4/dahi-live-tickets",
           "https://ra.co/events/2613572"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613572"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1015%20Folsom%20Street%3B%20San%20Francisco%2C%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=1015%20Folsom%20Street%3B%20San%20Francisco%2C%20CA%2094103%3B%20United%20States"
@@ -931,7 +942,7 @@
         "image": "https://images.ra.co/54851daf07a26283da4cff6ae4c79293921c350d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -943,25 +954,35 @@
         "id": "2027-02-01-music-kenshi-yonezu-world-tour-ghost-321bbc",
         "eid": "kenshi-yonezu-world-tour-950f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Kenshi Yonezu World Tour / Ghost",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Oakland Arena",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "7000 Coliseum Way, Oakland, CA 94621",
+        "why": "First world tour stop in the Bay Area",
+        "summary": "Kenshi Yonezu brings his first world tour to the Bay Area, with his J-pop songwriting blending electronic and rock influences. He’s known for hit songs like “KICK BACK” and “Chikyuugi - Spinning Globe.”",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/4/kenshi-yonezu-2026-2027-world-tour-ghost-tickets"
+        "tags": [
+          "j-pop",
+          "electronic",
+          "rock",
+          "live",
+          "pop",
+          "concert"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/4/kenshi-yonezu-2026-2027-world-tour-ghost-tickets",
+          "https://www.livenation.com/event/G5vYZ_fhQd0-P/kenshi-yonezu-2026-2027-world-tour-ghost"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/event/1C006546DA0E4865"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Oakland%20Arena",
           "apple": "https://maps.apple.com/?q=Oakland%20Arena"
@@ -969,11 +990,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/kenshi-yonezu-world-tour-950f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kenshi Yonezu",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-lotus-46c204",
@@ -992,7 +1020,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$45",
         "tags": [],
         "sources": [
           "https://www.ticketweb.com/event/id/14371534",
@@ -1013,7 +1041,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
