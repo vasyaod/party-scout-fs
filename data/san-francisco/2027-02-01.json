@@ -3702,23 +3702,28 @@
         "id": "2027-02-01-music-wolf-parade-568401",
         "eid": "wolf-parade-c2d9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Wolf Parade",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Castro",
         "venue": "The Castro",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Known for a distinctive two-vocalist indie rock sound and energetic live performances.",
+        "summary": "Wolf Parade is a Canadian indie rock band known for soaring choruses, rousing anthems, sprawling guitars, chaotic keys, and the distinctive interplay of its two frontmen. Their live shows are described as engaging and energetic, with a blend of glam, prog, and synth-rock influences.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie rock",
+          "live",
+          "concert"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/wolf-parade-prairie-princess-tickets"
+          "https://dothebay.com/events/2027/2/7/wolf-parade-prairie-princess-tickets",
+          "https://thecastro.com/events/wolf-parade"
         ],
         "tickets": [],
         "maps": {
@@ -3728,11 +3733,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/wolf-parade-c2d9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Wolf Parade",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Prairie Princess",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-wolves-in-the-throne-room-af7506",
@@ -4200,21 +4217,25 @@
         "id": "2027-02-01-sports-unicycle-club-practice-at-circ-e6cc3a",
         "eid": "unicycle-club-practice-a-206a",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Unicycle Club Practice at Circus Center",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "SF",
         "venue": "Circus Center",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "755 Frederick St, San Francisco, CA",
+        "why": "Open practice format for all levels",
+        "summary": "Any skill level is welcome, even if you’ve never been on a unicycle before. The practice is free, and Circus Center can provide a unicycle if you don’t bring one.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/san-francisco-unicycle-meetup-group/events/317924294/"
         ],
@@ -4226,10 +4247,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/unicycle-club-practice-a-206a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
