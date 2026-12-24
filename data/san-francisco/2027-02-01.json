@@ -621,21 +621,25 @@
         "id": "2027-02-01-music-the-cold-stares-3ec686",
         "eid": "the-cold-stares-bb15",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Cold Stares",
         "day": "Wed",
         "date": "2027-02-03",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Almost Famous Wine Lounge",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Blues-rock power trio with a hard-hitting live sound.",
+        "summary": "The Cold Stares are a modern blues-rock power trio, known for their heavy, riff-driven sound and high-energy playing. Their bio describes them as a band that expanded from a duo into a louder, bigger live force.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "blues-rock",
+          "live",
+          "rock"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/3/the-cold-stares-tickets"
         ],
@@ -650,7 +654,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -664,22 +668,27 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "SF",
+        "area": "Marina",
         "venue": "Palace Of Fine Arts Theatre",
-        "address": "",
-        "why": "A live British Invasion set from one of the era’s most recognizable voices.",
-        "summary": "Peter Noone brings the iconic songs of the British Invasion to life, with classics like \"I'm Into Something Good,\" \"Mrs. Brown, You've Got a Lovely Daughter,\" \"There's a Kind of Hush,\" and \"I'm Henry the VIII, I Am.\"",
-        "promoter": "",
+        "address": "3301 Lyon St, San Francisco, CA 94123",
+        "why": "A live run through 1960s hits from a band the venue credits with more than 80 million records sold.",
+        "summary": "Peter Noone leads Herman's Hermits through British Invasion songs including \"I'm Into Something Good,\" \"Mrs. Brown, You've Got a Lovely Daughter,\" \"There's a Kind of Hush\" and \"I'm Henry the VIII, I Am.\"",
+        "promoter": "PCI Concerts",
         "price": "",
         "tags": [
           "rock",
           "pop",
-          "live"
+          "live",
+          "british invasion",
+          "60s"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/3/herman-s-hermits-starring-peter-noone-tickets"
+          "https://dothebay.com/events/2027/2/3/herman-s-hermits-starring-peter-noone-tickets",
+          "https://www.palaceoffinearts.org/event/herman-s-hermits-starring-peter-noone/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.purplepass.com/events/388885-herman-s-hermits-starring-peter-noone-feb-3rd-2027"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Palace%20Of%20Fine%20Arts%20Theatre",
           "apple": "https://maps.apple.com/?q=Palace%20Of%20Fine%20Arts%20Theatre"
@@ -687,33 +696,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/herman-s-hermits-starrin-e3a1.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Herman's Hermits Starring Peter Noone",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-nero-s-day-at-disneyland-cf2911",
         "eid": "nero-s-day-at-disneyland-cca2",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Nero's Day at Disneyland",
         "day": "Wed",
         "date": "2027-02-03",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Tenderloin",
         "venue": "Great American Music Hall",
         "address": "",
-        "why": "",
+        "why": "Lauren Bousfield’s project is the draw, with a rare live set under the Nero’s Day at Disneyland name.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20-$35",
+        "tags": [
+          "electronic",
+          "experimental",
+          "live"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/3/nero-s-day-at-disneyland-tickets"
+          "https://dothebay.com/events/2027/2/3/nero-s-day-at-disneyland-tickets",
+          "https://wl.eventim.us/event/neros-day-at-disneyland/713123"
         ],
         "tickets": [],
         "maps": {
@@ -723,11 +744,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/nero-s-day-at-disneyland-cca2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nero's Day at Disneyland",
+            "instagram": "laurenneverever",
+            "role": "headliner"
+          },
+          {
+            "name": "Switch Angel",
+            "instagram": "_switch_angel",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-ajj-0e2bd8",
