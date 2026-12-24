@@ -1017,18 +1017,23 @@
         "area": "San Francisco",
         "venue": "The Independent",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Their sets move from high-flying guitar solos to modular synth workouts, mixing tightly composed songs with free-ranging group improvisation.",
+        "summary": "Lotus is a four-piece band that blends electronic dance music with jamband-style improvisation, drawing on psychedelic rock, krautrock, post-rock, disco and funk. Michael Wilbur of Moon Hooch is also on the bill.",
         "promoter": "",
         "price": "$45",
-        "tags": [],
+        "tags": [
+          "jamband",
+          "electronic",
+          "live band"
+        ],
         "sources": [
           "https://www.ticketweb.com/event/id/14371534",
           {
             "url": "https://dothebay.com/events",
             "hidden": true
           },
-          "https://edmtrain.com/tours/lotus-390"
+          "https://edmtrain.com/tours/lotus-390",
+          "https://www.theindependentsf.com/tm-event/lotus/"
         ],
         "tickets": [],
         "maps": {
@@ -1038,31 +1043,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/lotus-5f17.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lotus",
+            "instagram": "lotusinstagram",
+            "role": "headliner"
+          },
+          {
+            "name": "Michael Wilbur",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-montana-700-a0c8e6",
         "eid": "montana-700-4dd8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Montana 700",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Brick & Mortar Music Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Rapper on a touring hip-hop bill.",
+        "summary": "Montana 700 is a rapper from Oak Cliff, Dallas, associated with Southern hip-hop and the New Dallas rap movement. His live show is billed as The Reminiscing Tour.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "hip-hop",
+          "rap",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/4/montana-700-tickets"
         ],
@@ -1077,7 +1098,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
