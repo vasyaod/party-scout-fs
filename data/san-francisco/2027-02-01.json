@@ -2975,21 +2975,25 @@
         "id": "2027-02-01-music-steve-poltz-335151",
         "eid": "steve-poltz-3f99",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Steve Poltz",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Felton Music Hall",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Quirky singer-songwriter with a playful folk-rock set.",
+        "summary": "Steve Poltz is a singer-songwriter known for witty lyrics, wild stories, and a folk-rock style. He brings his upbeat, good-humored songs and likely some music from his album \"JoyRide\" to the stage.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "folk",
+          "singer-songwriter",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/6/steve-poltz-tickets"
         ],
@@ -3004,32 +3008,41 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-01-music-toxic-winter-42b14a",
         "eid": "toxic-winter-ada9",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Toxic Winter",
         "day": "Sat",
         "date": "2027-02-06",
-        "time": "",
-        "start": null,
+        "time": "8pm",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Dogpatch",
         "venue": "The Midway",
-        "address": "",
+        "address": "900 Marin St, San Francisco, CA 94124",
         "why": "",
         "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/san-francisco-ca/toxic-winter-539903"
+        "promoter": "Insomniac + Vital",
+        "price": "From $52.59",
+        "tags": [
+          "electronic",
+          "dubstep",
+          "riddim",
+          "bass music",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/toxic-winter-539903",
+          "https://themidwaysf.com/events/toxic-winter-2027-d79c130c-25c"
+        ],
+        "tickets": [
+          "https://www.tixr.com/e/208331"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
           "apple": "https://maps.apple.com/?q=The%20Midway"
@@ -3037,38 +3050,93 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/toxic-winter-ada9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alyssa Jolee",
+            "instagram": null
+          },
+          {
+            "name": "Automhate presents: Vyle",
+            "instagram": null
+          },
+          {
+            "name": "BEAUZ",
+            "instagram": null
+          },
+          {
+            "name": "DAZZLE$",
+            "instagram": null
+          },
+          {
+            "name": "FuntCase",
+            "instagram": null
+          },
+          {
+            "name": "GRAVEDGR",
+            "instagram": null
+          },
+          {
+            "name": "MUST DIE!",
+            "instagram": null
+          },
+          {
+            "name": "Riot Ten",
+            "instagram": null
+          },
+          {
+            "name": "roi*",
+            "instagram": null
+          },
+          {
+            "name": "Sanzu b2b 7L",
+            "instagram": null
+          },
+          {
+            "name": "Warlord",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-what-s-luv-feat-keyshia-cole-b-73b307",
         "eid": "what-s-luv-feat-keyshia-7357",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "What's Luv feat. Keyshia Cole, Bow Wow, Keri Hilson",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Oakland Arena",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "7000 Coliseum Way, Oakland, CA 94621",
+        "why": "R&B and hip-hop lineup with recognizable crossover names",
+        "summary": "A concert centered on R&B and hip-hop voices, led by Keyshia Cole, Bow Wow, and Keri Hilson. The billed artists bring a mix of soulful singing and rap nostalgia.",
+        "promoter": "Live Nation / Cabana Life Concerts",
         "price": "",
-        "tags": [],
+        "tags": [
+          "r&b",
+          "hip-hop",
+          "live",
+          "all-ages"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events",
             "hidden": true
-          }
+          },
+          "https://www.theoaklandarena.com/events/detail/whats-love-keyshia-cole",
+          "https://events.extrachill.com/events/whats-luv-keyshia-cole-bow-wow-keri-hilson-at-oakland-arena"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/event/1C00658CB2FD9CD2"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Oakland%20Arena",
           "apple": "https://maps.apple.com/?q=Oakland%20Arena"
@@ -3076,11 +3144,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/what-s-luv-feat-keyshia-7357.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Keyshia Cole",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Bow Wow",
+            "instagram": null
+          },
+          {
+            "name": "Keri Hilson",
+            "instagram": null
+          },
+          {
+            "name": "Kid Ink",
+            "instagram": null
+          },
+          {
+            "name": "Yung Bleu",
+            "instagram": null
+          },
+          {
+            "name": "Dej Loaf",
+            "instagram": null
+          },
+          {
+            "name": "Malaynah",
+            "instagram": null
+          },
+          {
+            "name": "Nueve Lio",
+            "instagram": null
+          },
+          {
+            "name": "DJ Vision",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-andy-falco-travis-book-a6bf40",
