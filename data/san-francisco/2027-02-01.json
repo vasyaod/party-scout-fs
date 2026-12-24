@@ -3193,23 +3193,29 @@
         "id": "2027-02-01-music-andy-falco-travis-book-a6bf40",
         "eid": "andy-falco-travis-book-d3e9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Andy Falco & Travis Book",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Felton",
         "venue": "Felton Music Hall",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$26.55–$29.50",
+        "tags": [
+          "bluegrass",
+          "americana",
+          "live",
+          "duo"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/andy-falco-travis-book-jerry-garcia-tickets"
+          "https://dothebay.com/events/2027/2/7/andy-falco-travis-book-jerry-garcia-tickets",
+          "https://www.prekindle.com/event/62717-andy-falco-and-travis-book-jerry-garcia-felton"
         ],
         "tickets": [],
         "maps": {
@@ -3219,36 +3225,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/andy-falco-travis-book-d3e9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Andy Falco & Travis Book",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-castro-art-mart-75fb31",
         "eid": "castro-art-mart-8e1a",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Castro Art Mart",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "",
+        "end": "17:00",
+        "area": "Castro",
         "venue": "Market & Noe",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "Market and Castro, San Francisco, CA",
+        "why": "LGBTQ artists plus live music and drag in an open-air block party format.",
+        "summary": "A free, family-friendly mini block party featuring LGBTQ artists, live music, and drag performances, with local artists, musicians, and small businesses on the street.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "live",
+          "drag"
+        ],
         "sources": [
           {
             "url": "https://sf.funcheap.com",
             "hidden": true
-          }
+          },
+          "https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-55/"
         ],
         "tickets": [],
         "maps": {
@@ -3258,31 +3277,34 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/castro-art-mart-8e1a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-01-music-dimensions-w-dj-2nite-60c88d",
         "eid": "dimensions-w-dj-2nite-f869",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dimensions w/ DJ 2nite",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Make-Out Room",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/7/dimensions-w-dj-2nite-tickets"
         ],
@@ -3297,7 +3319,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
