@@ -3293,20 +3293,22 @@
         "date": "2027-02-07",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "SF",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Make-Out Room",
-        "address": "",
+        "address": "3225 22nd St, San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [
           "dj",
-          "live"
+          "live",
+          "free"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/dimensions-w-dj-2nite-tickets"
+          "https://dothebay.com/events/2027/2/7/dimensions-w-dj-2nite-tickets",
+          "https://www.makeoutroom.com/events"
         ],
         "tickets": [],
         "maps": {
@@ -3316,11 +3318,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/dimensions-w-dj-2nite-f869.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ 2nite",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-dopamine-drive-odds-ends-and-t-9c7d5c",
