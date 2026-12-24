@@ -875,7 +875,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Death From Above 1979",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-dj-chopped-t-b9b6b9",
@@ -890,12 +896,15 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Make-Out Room",
-        "address": "",
+        "address": "3225 22nd St., San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/10/dj-chopped-t-tickets"
         ],
@@ -907,17 +916,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/dj-chopped-t-703f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-dropkick-murphys-spiritual-cra-7ac469",
         "eid": "dropkick-murphys-spiritu-747a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dropkick Murphys, Spiritual Cramp, Home Front",
         "day": "Wed",
         "date": "2027-02-10",
@@ -926,14 +935,20 @@
         "end": null,
         "area": "Sacramento",
         "venue": "Channel 24",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1800 24th St, Sacramento, CA 95816",
+        "why": "Dropkick Murphys make music meant to be chanted at last call and in packed arenas, including \"I'm Shipping Up To Boston\".",
+        "summary": "Boston rock 'n' roll band Dropkick Murphys bring their St. Patrick's Day 2027 tour, with San Francisco punk experimentalists Spiritual Cramp and Edmonton's Home Front, who mix punk edges with vintage drum machines and analog synths.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "punk",
+          "rock",
+          "live",
+          "live music"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/10/dropkick-murphys-spiritual-cramp-home-front-tickets"
+          "https://dothebay.com/events/2027/2/10/dropkick-murphys-spiritual-cramp-home-front-tickets",
+          "https://channel24sac.com/events/dropkick-murphys-270210"
         ],
         "tickets": [],
         "maps": {
@@ -943,11 +958,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/dropkick-murphys-spiritu-747a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dropkick Murphys",
+            "role": "headliner"
+          },
+          {
+            "name": "Spiritual Cramp",
+            "role": "support"
+          },
+          {
+            "name": "Home Front",
+            "role": "support"
+          },
+          {
+            "name": "Nate Bergman",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-edgar-tea-eater-and-jasno-116fac",
