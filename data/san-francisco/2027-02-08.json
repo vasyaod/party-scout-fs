@@ -1586,7 +1586,8 @@
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/11/two-gallants-tickets"
+          "https://dothebay.com/events/2027/2/11/two-gallants-tickets",
+          "https://www.theindependentsf.com/tm-event/two-gallants-2/"
         ],
         "tickets": [],
         "maps": {
@@ -1600,13 +1601,19 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Two Gallants",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-vincen-garcia-8bbe00",
         "eid": "vincen-garcia-ee30",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Vincen Garcia",
         "day": "Thu",
         "date": "2027-02-11",
@@ -1615,12 +1622,17 @@
         "end": null,
         "area": "Oakland",
         "venue": "Yoshi's",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "510 Embarcadero West, Oakland, CA 94607",
+        "why": "A rising Spanish bassist known for pushing modern funk and fusion forward.",
+        "summary": "Vincen García brings a modern mix of funk, jazz, fusion and rock, driven by virtuosity and contemporary energy. His instrumental sound aims for immediacy and high-energy musicianship.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35–$59",
+        "tags": [
+          "funk",
+          "jazz",
+          "fusion",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/11/vincen-garcia-tickets"
         ],
@@ -1632,17 +1644,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/vincen-garcia-ee30.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-dark-star-orchestra-63a1ec",
         "eid": "dark-star-orchestra-23e5",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dark Star Orchestra",
         "day": "Fri",
         "date": "2027-02-12",
@@ -1651,14 +1663,20 @@
         "end": null,
         "area": "Oakland",
         "venue": "Fox Theater",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1807 Telegraph Ave, Oakland, CA 94612",
+        "why": "The band has had guest performances from six original Grateful Dead members, including Phil Lesh and Bob Weir.",
+        "summary": "Dark Star Orchestra, a seven-piece band, continues the Grateful Dead live concert experience, performing shows based on actual Dead set lists or building its own sets from the catalog.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$56.25+",
+        "tags": [
+          "rock",
+          "live",
+          "tribute"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/12/dark-star-orchestra-tickets"
+          "https://dothebay.com/events/2027/2/12/dark-star-orchestra-tickets",
+          "https://thefoxoakland.com/events/dark-star-orchestra-270212",
+          "https://www.jambase.com/show/dark-star-orchestra-fox-theater-20270212"
         ],
         "tickets": [],
         "maps": {
@@ -1668,11 +1686,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/dark-star-orchestra-23e5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dark Star Orchestra",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-ely-oaks-north-america-tour-e0ed13",
@@ -3710,21 +3735,26 @@
         "id": "2027-02-08-sports-east-bay-bike-party-d67bb1",
         "eid": "east-bay-bike-party-e027",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "East Bay Bike Party",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "7:30pm",
         "start": "19:30",
-        "end": null,
+        "end": "22:30",
         "area": "Oakland",
         "venue": "East Bay",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A large community ride with a different costume theme each month.",
+        "summary": "A monthly mobile bike party for riders of all ages, experience levels, and bike types to meet, ride, and play together in the streets on the second Friday of the month. Each month has a different costume theme, with the route and stops posted 24 hours before the ride.",
         "promoter": "",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "free",
+          "bike",
+          "community"
+        ],
         "sources": [
           "https://sf.funcheap.com/east-bay-bike-party-every-second-friday-50/"
         ],
@@ -3736,10 +3766,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/east-bay-bike-party-e027.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
