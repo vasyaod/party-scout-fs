@@ -3460,22 +3460,25 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "SF",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
+        "address": "2020 Addison Street, Berkeley, CA 94704",
         "why": "Rich vocal arrangements and song-centered folk-soul from a long-running touring quartet.",
         "summary": "MaMuse is a nationally touring folk-soul group known for rich harmonies, exceptional songwriting, and performances that blend folk and gospel traditions. Their songs explore belonging, resilience, wonder, grief, joy, and the beauty of being alive.",
         "promoter": "",
-        "price": "",
+        "price": "$39/$44",
         "tags": [
           "folk",
           "soul",
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/7/mamuse-tickets"
+          "https://dothebay.com/events/2027/2/7/mamuse-tickets",
+          "https://thefreight.org/shows/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://secure.thefreight.org/16433/16434"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -3483,31 +3486,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/mamuse-33cb.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "MaMuse",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-sgt-splendor-kate-vargas-eric-835296",
         "eid": "sgt-splendor-kate-vargas-3163",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sgt. Splendor (Kate Vargas + Eric McFadden)",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Ivy Room",
         "address": "",
-        "why": "",
+        "why": "Dual-fronted blues-rock set from two veteran players.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "blues",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/7/sgt-splendor-kate-vargas-eric-mcfadden-tickets"
         ],
@@ -3522,7 +3536,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4002,21 +4016,25 @@
         "id": "2027-02-01-sports-ocean-beach-stroll-664f36",
         "eid": "ocean-beach-stroll-a1d0",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Ocean Beach Stroll",
         "day": "Sun",
         "date": "2027-02-07",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "15:00",
+        "area": "SF",
         "venue": "2650 Sloat Blvd",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2650 Sloat Blvd, San Francisco, CA",
+        "why": "Easy, social group walk with a set route by the beach.",
+        "summary": "A 55+ San Francisco Walking Group meetup for an easy, flat Ocean Beach walk along the Upper Great Highway and back. The route is conversational and dog-friendly, with a turnaround at Judah Street.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "free",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/sf-55-neighborhood-walking-groups/events/312107786/"
         ],
@@ -4028,36 +4046,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/ocean-beach-stroll-a1d0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-01-sports-san-francisco-half-marathon-10-36e61b",
         "eid": "san-francisco-half-marat-db30",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "San Francisco Half Marathon, 10K & 5K",
         "day": "Sun",
         "date": "2027-02-07",
-        "time": "",
-        "start": null,
+        "time": "7:45 AM",
+        "start": "07:45",
         "end": null,
-        "area": "",
+        "area": "Golden Gate Park",
         "venue": "San Francisco",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A long-running Bay Area race with ocean views, and proceeds go to local charities.",
+        "summary": "Half marathon and 5K starting and finishing in Golden Gate Park, with courses past the park's sights and, on the longer route, along the Pacific Ocean. Entry includes a long-sleeve shirt, a finisher's medal and a post-race festival.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$70.45–$160.50",
+        "tags": [
+          "sports",
+          "outdoor",
+          "running",
+          "half marathon",
+          "5K",
+          "Golden Gate Park"
+        ],
         "sources": [
           "https://www.runningintheusa.com/race/list/san%20francisco-county-ca/page-2",
-          "https://www.runguides.com/event/1776/san-francisco-half-marathon-5k----"
+          "https://www.runguides.com/event/1776/san-francisco-half-marathon-5k----",
+          "https://sanfranciscohalfmarathon.org/race-information/",
+          "https://sanfranciscohalfmarathon.org/registration/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://register.hakuapp.com/?event=919716339f157cc1196f"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco"
@@ -4065,10 +4094,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/san-francisco-half-marat-db30.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
