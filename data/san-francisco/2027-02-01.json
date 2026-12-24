@@ -318,23 +318,27 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "SF",
+        "area": "Santa Cruz",
         "venue": "The Catalyst",
-        "address": "",
+        "address": "1011 Pacific Ave, Santa Cruz, CA 95060",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$40.02",
         "tags": [
           "dance",
           "electronic",
           "live",
-          "dj"
+          "dj",
+          "post-rock",
+          "live band"
         ],
         "sources": [
           "https://dothebay.com/events/2027/2/2/lotus-with-michael-wilbur-of-moon-hooch-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.etix.com/ticket/p/74734058/lotus-with-michael-wilbur-of-moon-hooch-santa-cruz-the-catalyst"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Catalyst",
           "apple": "https://maps.apple.com/?q=The%20Catalyst"
@@ -342,35 +346,54 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/lotus-with-michael-wilbu-7bcb.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lotus",
+            "instagram": null
+          },
+          {
+            "name": "Michael Wilbur",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-opal-in-sky-c73675",
         "eid": "opal-in-sky-d464",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Opal in Sky",
         "day": "Tue",
         "date": "2027-02-02",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Hayes Valley",
         "venue": "Rickshaw Stop",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "155 Fell Street, San Francisco, CA 94102",
+        "why": "The headliners say they write music meant to inspire and encourage people who may be feeling lost.",
+        "summary": "Opal in Sky, led by twin brothers Dylon and Tyson, play Rickshaw Stop with Cyborg Octopus, an experimental metal act from the Bay Area, and Fervence, a progressive metal band based in Texas.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/2/opal-in-sky-tickets"
+        "price": "$20-$25",
+        "tags": [
+          "metal",
+          "live",
+          "progressive metal",
+          "experimental metal",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/2/opal-in-sky-tickets",
+          "https://wl.eventim.us/event/opal-in-sky/709725"
+        ],
+        "tickets": [
+          "https://wl.eventim.us/event/opal-in-sky/709725"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Stop",
           "apple": "https://maps.apple.com/?q=Rickshaw%20Stop"
@@ -378,31 +401,53 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/opal-in-sky-d464.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Opal In Sky",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Cyborg Octopus",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Fervence",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-pete-swanson-2767a0",
         "eid": "pete-swanson-8e4c",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Pete Swanson",
         "day": "Tue",
         "date": "2027-02-02",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Thee Stork Club",
         "address": "",
-        "why": "",
+        "why": "Noise and experimental sets from a cult underground artist.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "noise",
+          "techno",
+          "experimental",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/2/pete-swanson-tickets"
         ],
@@ -417,7 +462,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
