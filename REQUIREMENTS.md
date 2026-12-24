@@ -250,7 +250,7 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
     `image`. Order of preference: (1) a flyer the **user provided** in the conversation →
     use it; (2) a **real flyer** found for the event (`og:image` from the ticket/listing
     page, rule 20a); (3) otherwise **generate a cheap placeholder immediately** (rule 20b,
-    `gen_images.py` neon-city recipe, ~1–2¢). Hosted in-repo at `img/gen/<eid>.jpg` works
+    `gen_images.py` neon-city recipe, ~0.6¢). Hosted in-repo at `img/gen/<eid>.jpg` works
     without the upload token. The point: a freshly-added card must never ship with the bare
     stub when a real or generated image was one step away.
 
@@ -277,7 +277,7 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
     `party-scout-code/gen_images.py`). See
     `party-scout-code/IMAGE_GEN_PROMPT_HISTORY.md` for the prompt version history and why
     the earlier neon-city-reference recipe was dropped.
-    - **Model + endpoint:** `gpt-image-1-mini`, `quality=low`, via the **image *generations***
+    - **Model + endpoint:** `gpt-image-2.5-flare`, `quality=low`, via the **image *generations***
       endpoint (`POST https://api.openai.com/v1/images/generations`). **No style-reference
       image** — the neon look is carried by the prompt.
     - **Prompt = a TEXT-FREE atmospheric scene** evoked from `category`/genre + vibe `tags`.
@@ -292,7 +292,7 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
     - **Output:** downscale to **≤512px JPEG**, save to **`img/gen/<eid>.jpg`** in this
       repo (Pages serves it; no upload token needed), set
       `image = https://party-scout.app/img/gen/<eid>.jpg`, and mark **`image_generated: true`**.
-    - **Cost:** ~1–2¢ each (≈ \$1 for a full ~80-event pass). The script is
+    - **Cost:** ~0.6¢ each (≈ \$0.50 for a full ~80-event pass). The script is
       idempotent/incremental — it only touches events with an empty `image` and writes
       each result immediately, so it's safe to re-run/resume.
     - **Route: use `gen_images.py` directly (the paid OpenAI API).** This is the
