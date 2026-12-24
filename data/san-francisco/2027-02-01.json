@@ -549,35 +549,54 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/smith-myers-712e.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Smith & Myers",
+            "instagram": null
+          },
+          {
+            "name": "Brian Dunne",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-april-monroe-grisman-and-beaut-971259",
         "eid": "april-monroe-grisman-and-06f4",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "April & Monroe Grisman and Beautiful Hang Gang",
         "day": "Wed",
         "date": "2027-02-03",
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Sebastopol",
         "venue": "Hopmonk Tavern - Sebastopol",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/3/april-monroe-grisman-and-beautiful-hang-gang-peacetown-tickets"
+        "address": "230 Petaluma Ave, Sebastopol, CA 95472",
+        "why": "Powerful vocals and rich harmonies from a seven-piece band, with songs from the forthcoming debut album Beautiful Day, including \"Yellow Brick Road\" and \"My Blood.\"",
+        "summary": "April & Monroe Grisman and The Beautiful Hang Gang play a Peacetown Showcase at HopMonk Sebastopol, mixing original Americana, soul, reggae and rock n' roll.",
+        "promoter": "Peacetown",
+        "price": "$5 cash at the door",
+        "tags": [
+          "americana",
+          "soul",
+          "reggae",
+          "rock",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/3/april-monroe-grisman-and-beautiful-hang-gang-peacetown-tickets",
+          "https://wl.eventim.us/event/April-and-Monroe-Grisman-The-Beautiful-Hang-Gang-Peacetown/713630"
+        ],
+        "tickets": [
+          "https://wl.eventim.us/event/April-and-Monroe-Grisman-The-Beautiful-Hang-Gang-Peacetown/713630"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hopmonk%20Tavern%20-%20Sebastopol",
           "apple": "https://maps.apple.com/?q=Hopmonk%20Tavern%20-%20Sebastopol"
@@ -585,11 +604,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/april-monroe-grisman-and-06f4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "April & Monroe Grisman and The Beautiful Hang Gang",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-the-cold-stares-3ec686",
@@ -631,21 +657,25 @@
         "id": "2027-02-01-music-herman-s-hermits-starring-pete-62344f",
         "eid": "herman-s-hermits-starrin-e3a1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Herman's Hermits Starring Peter Noone",
         "day": "Wed",
         "date": "2027-02-03",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Palace Of Fine Arts Theatre",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A live British Invasion set from one of the era’s most recognizable voices.",
+        "summary": "Peter Noone brings the iconic songs of the British Invasion to life, with classics like \"I'm Into Something Good,\" \"Mrs. Brown, You've Got a Lovely Daughter,\" \"There's a Kind of Hush,\" and \"I'm Henry the VIII, I Am.\"",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "pop",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/3/herman-s-hermits-starring-peter-noone-tickets"
         ],
@@ -660,7 +690,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
