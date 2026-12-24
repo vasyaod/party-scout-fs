@@ -868,25 +868,32 @@
         "id": "2027-02-01-music-the-cookers-b774f1",
         "eid": "the-cookers-7e94",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Cookers",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "These are veterans of bands led by Herbie Hancock, Lee Morgan, Charles Lloyd and Art Blakey, playing together as one unit.",
+        "summary": "An all-star jazz septet playing expansive post-bop originals with a mid-'60s edge, with players including Billy Harper, Cecil McBee, George Cables, Eddie Henderson and Billy Hart.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/4/the-cookers-tickets"
+        "price": "$36-$75",
+        "tags": [
+          "jazz",
+          "live",
+          "post-bop"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/4/the-cookers-tickets",
+          "https://yoshis.com/events/buy-tickets/the-cookers-4/detail"
+        ],
+        "tickets": [
+          "https://yoshis.com/events/buy-tickets/the-cookers-4/detail"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland",
           "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland"
@@ -894,11 +901,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/the-cookers-7e94.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Cookers",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-dahi-live-9a950b",
@@ -1078,14 +1092,15 @@
         "why": "Rapper on a touring hip-hop bill.",
         "summary": "Montana 700 is a rapper from Oak Cliff, Dallas, associated with Southern hip-hop and the New Dallas rap movement. His live show is billed as The Reminiscing Tour.",
         "promoter": "",
-        "price": "",
+        "price": "$30.04",
         "tags": [
           "hip-hop",
           "rap",
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/4/montana-700-tickets"
+          "https://dothebay.com/events/2027/2/4/montana-700-tickets",
+          "https://www.brickandmortarmusic.com/tm-event/montana-700-the-reminiscing-tour/"
         ],
         "tickets": [],
         "maps": {
@@ -1095,35 +1110,48 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/montana-700-4dd8.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Montana 700",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-steve-poltz-89c2e8",
         "eid": "steve-poltz-d771",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Steve Poltz",
         "day": "Thu",
         "date": "2027-02-04",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
+        "address": "2020 Addison Street, Berkeley",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/2/4/steve-poltz-tickets"
+        "price": "$39–$44",
+        "tags": [
+          "live",
+          "folk"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/2/4/steve-poltz-tickets",
+          "https://thefreight.org/shows/"
+        ],
+        "tickets": [
+          "https://secure.thefreight.org/16199/16200"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -1131,31 +1159,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/steve-poltz-d771.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Steve Poltz",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-dark-sparkle-ee2239",
         "eid": "dark-sparkle-2086",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dark Sparkle",
         "day": "Fri",
         "date": "2027-02-05",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "DNA Lounge",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A long-running dark music dance party with a broad, rediscovery-focused mix.",
+        "summary": "Goth, glam, darkwave, and post-punk dance night with DJs spinning a mix of classic and contemporary dark music, plus deep cuts and underplayed artists. The vibe is all about dancing, hanging out with friends, or finding a dark corner to yourself.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "goth",
+          "darkwave",
+          "post-punk",
+          "dj"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/dark-sparkle-556624"
         ],
@@ -1170,7 +1209,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
