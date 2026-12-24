@@ -2336,25 +2336,32 @@
         "id": "2027-02-01-music-bay-area-renegade-trax-vol-4-r-066c19",
         "eid": "bay-area-renegade-trax-v-2892",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "BAY AREA RENEGADE TRAX VOL 4 RELEASE PARTY",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "SoMa",
         "venue": "F8 1192 Folsom",
-        "address": "",
-        "why": "",
+        "address": "1192 Folsom St, San Francisco, CA 94103",
+        "why": "release party for the fourth Bay Area Renegade Trax compilation",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live",
+          "electronic",
+          "club"
+        ],
         "sources": [
           "https://ra.co/events/2613311"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613311"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom",
           "apple": "https://maps.apple.com/?q=F8%201192%20Folsom"
@@ -2365,7 +2372,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2444,7 +2451,7 @@
         "id": "2027-02-01-music-camoufly-cd8e8a",
         "eid": "camoufly-1efc",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Camoufly",
         "day": "Sat",
         "date": "2027-02-06",
@@ -2455,10 +2462,13 @@
         "venue": "The Regency Ballroom",
         "address": "",
         "why": "",
-        "summary": "",
+        "summary": "Italian genre-blender camoufly takes the chandelier-lit Regency Ballroom for his first San Francisco show.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$39–$53",
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.axs.com/events/1695061/camoufly-tickets?cid=afffboea",
           "https://dothebay.com/events/2027/2/6/camoufly-tickets",
@@ -2476,31 +2486,44 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/camoufly-1efc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "camoufly",
+            "instagram": "camouflybeats",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-01-music-gemini-5th-anniversary-dj-aya-1fbfb8",
         "eid": "gemini-5th-anniversary-d-c79c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Gemini 5th Anniversary: DJ Aya, Loka, Mason Tm B2B Smb8, Peer Pressure",
         "day": "Sat",
         "date": "2027-02-06",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "Club Six",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "60 6th St, San Francisco, CA 94103, United States",
+        "why": "DJ Aya’s US debut anchors the anniversary bill, alongside a rare global queer lineup.",
+        "summary": "Gemini’s 5th anniversary brings a lineup of queer selectors from across the globe, including DJ Aya’s US debut, a closing set from LOKA, Mason TM b2b SMB8, and resident Peer Pressure. Expect techno kicks, grime vocals, reggaeton, and bass-heavy underground dance music, plus a new-and-improved dark room and FLINTA-focused play space.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30–$70",
+        "tags": [
+          "queer",
+          "techno",
+          "dj",
+          "bass",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2608037",
@@ -2508,7 +2531,9 @@
           },
           "https://edmtrain.com/san-francisco-ca/peer-pressure-aya-561197"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608037"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Club%20Six%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Club%20Six%2C%20San%20Francisco"
@@ -2516,10 +2541,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-01/gemini-5th-anniversary-d-c79c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3549,7 +3574,7 @@
         "id": "2027-02-01-sports-golden-gate-trail-run-winter-c7adf0",
         "eid": "golden-gate-trail-run-wi-173d",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Golden Gate Trail Run (Winter)",
         "day": "Sat",
         "date": "2027-02-06",
@@ -3559,11 +3584,15 @@
         "area": "Sausalito",
         "venue": "Sausalito",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Trail race format with multiple distances and a free kids’ run",
+        "summary": "A trail race through the Marin Headlands with 8K, half marathon, 30K, marathon, and 50K distances, plus a free kids’ dash for ages 6 and under. It offers views of the Pacific Coast, Tiburon, San Francisco, and the Golden Gate Bridge.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "sports",
+          "free"
+        ],
         "sources": [
           "https://www.runguides.com/event/3197/golden-gate-trail-run-winter-"
         ],
@@ -3578,7 +3607,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
