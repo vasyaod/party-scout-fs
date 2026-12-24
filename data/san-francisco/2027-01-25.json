@@ -280,21 +280,27 @@
         "id": "2027-01-25-music-motown-on-mondays-dj-night-9dea7c",
         "eid": "motown-on-mondays-dj-nig-f40d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Motown On Mondays DJ Night",
         "day": "Mon",
         "date": "2027-01-25",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Madrone Art Bar",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "500 Divisadero Street, San Francisco, CA 94117",
+        "why": "DJ-led Motown and soul remixes keep the dance floor moving",
+        "summary": "A Motown-focused DJ night with hosts DJ Gordo Cabeza and guest DJs spinning originals, exclusive remixes, and close relatives of classic Motown songs. Expect a dance-heavy set built around soul and Motown-inspired grooves.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "dj",
+          "soul",
+          "motown",
+          "dance"
+        ],
         "sources": [
           "https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-bar-298/"
         ],
@@ -306,31 +312,39 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/motown-on-mondays-dj-nig-f40d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-salsa-mondays-salsa-bachata-cl-e31cb7",
         "eid": "salsa-mondays-salsa-bach-44e7",
         "track": "music",
-        "category": "",
+        "category": "Latin",
         "name": "Salsa Mondays: Salsa & Bachata Classes + Social Dancing",
         "day": "Mon",
         "date": "2027-01-25",
         "time": "18:30",
         "start": "18:30",
-        "end": null,
-        "area": "",
+        "end": "23:30",
+        "area": "Inner Richmond",
         "venue": "Neck Of The Woods",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "406 Clement St, San Francisco",
+        "why": "Lessons and social dancing in one night, and no partner or experience is needed.",
+        "summary": "SalsaCrazy's weekly Monday salsa and bachata night: doors 6:30, beginner class 7:00, intermediate class 8:00, social dancing 9:00-11:30 PM. 21+.",
+        "promoter": "SalsaCrazy",
+        "price": "$10 dancing only; $40 early bird classes + dancing",
+        "tags": [
+          "salsa",
+          "bachata",
+          "dj",
+          "live",
+          "latin",
+          "dance-class",
+          "21+"
+        ],
         "sources": [
           "https://dothebay.com/events/weekly/mon/salsa-mondays-salsa-bachata-classes-social-dancing-tickets"
         ],
@@ -342,38 +356,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/salsa-mondays-salsa-bach-44e7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-bad-suns-disappear-here-a-ten-6c273a",
         "eid": "bad-suns-disappear-here-2d19",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Bad Suns: Disappear Here, A Ten Year Celebration",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Union Square",
         "venue": "August Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "420 Mason Street, San Francisco, CA 94102",
+        "why": "An anniversary show built around one album, in a mid-size room near Union Square.",
+        "summary": "Bad Suns mark ten years of their album Disappear Here at August Hall. Doors 7pm, show 8pm. This Jan 26 date is listed as sold out; the tour poster also shows a Jan 25 show.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie",
+          "rock",
+          "live",
+          "indie rock",
+          "live music",
+          "anniversary tour",
+          "sold out"
+        ],
         "sources": [
           {
             "url": "https://dothebay.com/events/2027/1/26/bad-suns-disappear-here-a-ten-year-celebration-tickets",
             "hidden": true
-          }
+          },
+          "https://www.augusthallsf.com/tm-event/disappear-here-a-ten-year-celebration/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-san-francisco-california-01-26-2027/event/1C0065291C169683"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=August%20Hall",
           "apple": "https://maps.apple.com/?q=August%20Hall"
@@ -381,35 +406,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/bad-suns-disappear-here-2d19.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Bad Suns",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-death-valley-girls-f7c5c8",
         "eid": "death-valley-girls-bc15",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Death Valley Girls",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Thee Stork Club",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Psych-punk born from Eaton Fire loss, with surf-pop and East Bay punk openers",
+        "summary": "LA psych-rockers touring Welcome to Earth, an album songwriter Bonnie Bloomgarden wrote after losing her home in the Eaton Fire. Queer surf-pop quartet L.A. Exes and East Bay punks Street Eaters open.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/26/death-valley-girls-tickets"
+        "price": "$18 adv / $20 door",
+        "tags": [
+          "rock",
+          "live",
+          "live-music",
+          "21+",
+          "oakland"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/26/death-valley-girls-tickets",
+          "https://theestorkclub.com/calendar/"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/death-valley-girls-la-exes-street-eaters/711177?afflky=TheeStorkClub"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Thee%20Stork%20Club",
           "apple": "https://maps.apple.com/?q=Thee%20Stork%20Club"
@@ -417,33 +458,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/death-valley-girls-bc15.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Death Valley Girls",
+            "instagram": "deathvalleygirls",
+            "role": "headliner"
+          },
+          {
+            "name": "L.A. Exes",
+            "instagram": "laexes",
+            "role": "support"
+          },
+          {
+            "name": "Street Eaters",
+            "instagram": "streeteatersofficial",
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-the-flatliners-761ea7",
         "eid": "the-flatliners-5530",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Flatliners",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "NoPa",
         "venue": "The Independent",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A punk band with the same lineup since 2002, in a room on Divisadero. Plan for October 17, not the January date.",
+        "summary": "Rescheduled: the venue now lists this show for Sunday, October 17, not January 26. Toronto punk band The Flatliners play The Independent, 18+.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "punk",
+          "live",
+          "rock",
+          "live music",
+          "18+",
+          "rescheduled"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/26/the-flatliners-tickets"
+          "https://dothebay.com/events/2027/1/26/the-flatliners-tickets",
+          "https://www.theindependentsf.com/tm-event/the-flatliners/"
         ],
         "tickets": [],
         "maps": {
@@ -453,33 +519,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/the-flatliners-5530.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Flatliners",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-flo-therapy-at-the-club-tour-b4930f",
         "eid": "flo-therapy-at-the-club-16ec",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Flo - Therapy At The Club Tour",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Nob Hill",
         "venue": "The Masonic",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1111 California St, San Francisco, CA",
+        "why": "A chance to hear the new album live on what FLO call their biggest tour to date.",
+        "summary": "British R&B trio FLO play The Masonic on their Therapy at the Club Tour, which follows their second album of the same name.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "r&b",
+          "pop",
+          "soul",
+          "live",
+          "R&B",
+          "live music",
+          "concert"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/26/flo-therapy-at-the-club-tour-tickets"
+          "https://dothebay.com/events/2027/1/26/flo-therapy-at-the-club-tour-tickets",
+          "https://www.ticketnews.com/2026/10/flo-therapy-at-the-club-tour-2027/",
+          "https://app.discotech.me/events/38292406-flo-therapy-at-the-club-tour-at-the-masonic"
         ],
         "tickets": [],
         "maps": {
@@ -489,35 +572,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/flo-therapy-at-the-club-16ec.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "FLO",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-gadan-fcfe61",
         "eid": "gadan-8cf4",
         "track": "music",
-        "category": "",
+        "category": "Celtic",
         "name": "Gadan",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison Street, Berkeley, CA 94704",
+        "why": "A strings-only attack with banjos out front, in a seated listening room in downtown Berkeley.",
+        "summary": "Italian string band Gadan plays Irish traditional music crossed with bluegrass and Appalachian folk at The Freight. Doors 6 PM, show 7 PM; $39/$44 including fees.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/26/gadan-tickets"
+        "price": "$39/$44",
+        "tags": [
+          "folk",
+          "bluegrass",
+          "live",
+          "celtic",
+          "irish trad",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/26/gadan-tickets",
+          "https://thefreight.org/shows/"
+        ],
+        "tickets": [
+          "https://secure.thefreight.org/16250/16251"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
           "apple": "https://maps.apple.com/?q=The%20Freight"
@@ -525,35 +625,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/gadan-8cf4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gadan",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-jon-b-e9ec19",
         "eid": "jon-b-b9a9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Jon B",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Night two of a multi-night run in an intimate Jack London Square room",
+        "summary": "R&B singer, songwriter and producer Jon B plays Yoshi's in Oakland; doors at 7 PM, show at 7:30 PM.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/26/jon-b-tickets"
+        "price": "$59–125",
+        "tags": [
+          "r&b",
+          "soul",
+          "live",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/26/jon-b-tickets",
+          "https://yoshis.com/events/buy-tickets/jon-b-26/detail"
+        ],
+        "tickets": [
+          "https://yoshis.com/events/buy-tickets/jon-b-26/detail"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland",
           "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland"
@@ -561,35 +676,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/jon-b-b9a9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jon B",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-live-music-morgan-garrett-lucy-c42c84",
         "eid": "live-music-morgan-garret-8b85",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Live Music: Morgan Garrett, Lucy Liyou",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Richmond",
         "venue": "4 Star Theater",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2200 Clement St, San Francisco, CA 94121",
+        "why": "A rare neighborhood-cinema night for underground music: Garrett's set starts in darkness and builds into strobe-lit live vocals and effected acoustic guitar.",
+        "summary": "Throwin' Bo's presents experimental musician Morgan Garrett at 4 Star Theater, with Christian Molenaar on the venue's current bill. Doors 7 PM, music 8 PM, all ages.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/26/live-music-morgan-garrett-lucy-liyou-tickets"
+        "price": "$16 - $20",
+        "tags": [
+          "experimental",
+          "electronic",
+          "live",
+          "live music",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/26/live-music-morgan-garrett-lucy-liyou-tickets",
+          "https://four-star-theater.squarespace.com/calendar-of-events/live-music-morgan-garrett"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/2004340001901"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=4%20Star%20Theater",
           "apple": "https://maps.apple.com/?q=4%20Star%20Theater"
@@ -597,33 +728,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/live-music-morgan-garret-8b85.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Morgan Garrett",
+            "instagram": "morgangarrett"
+          },
+          {
+            "name": "Christian Molenaar",
+            "instagram": "cdmolenaar"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-youth-fountain-relate-cf64b4",
         "eid": "youth-fountain-relate-5e29",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Youth Fountain, Relate",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Castro",
         "venue": "Cafe Du Nord",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Raw, anthemic emo in an intimate room, from a band that has toured with Four Year Strong, Knuckle Puck and Senses Fail.",
+        "summary": "Youth Fountain, the pop-punk and emo project led by singer-songwriter Tyler Zanon, plays Cafe du Nord with support from Relate. Doors 7 PM, show 8 PM, all ages.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$28.30",
+        "tags": [
+          "rock",
+          "live",
+          "pop-punk",
+          "emo",
+          "live music",
+          "all ages"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/26/youth-fountain-relate-tickets"
+          "https://dothebay.com/events/2027/1/26/youth-fountain-relate-tickets",
+          "https://cafedunord.com/shows/2027-01-26-youth-fountain"
         ],
         "tickets": [],
         "maps": {
@@ -633,35 +782,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/youth-fountain-relate-5e29.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Youth Fountain",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Relate",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-atlanta-rhythm-section-pure-pr-b42561",
         "eid": "atlanta-rhythm-section-p-2ce0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Atlanta Rhythm Section & Pure Prairie League",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Napa",
         "venue": "Uptown Theatre - Napa",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1350 3rd St, Napa, CA 94559",
+        "why": "Two long-running bands in one night, with songs like \"So Into You\" and \"Amie\" in their catalogs.",
+        "summary": "Southern rock's Atlanta Rhythm Section and country-rock mainstays Pure Prairie League share a bill at Napa's Uptown Theatre. Doors 6 pm, show 7 pm, ages 12 and up (under 16 with an adult).",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/atlanta-rhythm-section-pure-prairie-league-tickets"
+        "tags": [
+          "rock",
+          "classic rock",
+          "live",
+          "southern rock",
+          "country rock",
+          "concert"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/atlanta-rhythm-section-pure-prairie-league-tickets",
+          "https://uptowntheatrenapa.com/tm-event/atlanta-rhythm-section-pure-prairie-league/",
+          "https://www.livenation.com/event/G5vYZ_4ulT7xO/atlanta-rhythm-section-pure-prairie-league"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/atlanta-rhythm-section-pure-prairie-league-napa-california-01-27-2027/event/1C0065536BFC48A0"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Uptown%20Theatre%20-%20Napa",
           "apple": "https://maps.apple.com/?q=Uptown%20Theatre%20-%20Napa"
@@ -669,35 +841,57 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/atlanta-rhythm-section-p-2ce0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Atlanta Rhythm Section",
+            "instagram": null
+          },
+          {
+            "name": "Pure Prairie League",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-christina-s-trip-e1a34a",
         "eid": "christina-s-trip-2a2a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Christina's Trip",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:45",
         "start": "20:45",
         "end": null,
-        "area": "",
+        "area": "Hayes Valley",
         "venue": "Rickshaw Stop",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/christina-s-trip-tickets"
+        "address": "155 Fell Street, San Francisco, CA 94102",
+        "why": "Three local underground rock bands on one all-ages midweek bill, curated by the venue's door person and Friends on the Internet.",
+        "summary": "Bay Area distortion pop band Christina's Trip headlines Rickshaw Stop with Luna Ivy and Starbelliedbug. Doors 8pm, show 8:45pm, all ages.",
+        "promoter": "Friends on the Internet",
+        "price": "$15 advance / $18 doors",
+        "tags": [
+          "indie",
+          "alternative",
+          "rock",
+          "live",
+          "indie rock",
+          "distortion pop",
+          "live music",
+          "all ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/christina-s-trip-tickets",
+          "https://wl.eventim.us/event/christinas-trip/713888"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/christinas-trip/713888?afflky=RickshawStop"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Stop",
           "apple": "https://maps.apple.com/?q=Rickshaw%20Stop"
@@ -705,35 +899,63 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/christina-s-trip-2a2a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Christina's Trip",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Luna Ivy",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Starbelliedbug",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-ibeyi-e8edb9",
         "eid": "ibeyi-1375",
         "track": "music",
-        "category": "",
+        "category": "Alt-Soul",
         "name": "Ibeyi",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Western Addition",
         "venue": "The Fillmore",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1805 Geary Blvd, San Francisco, CA 94115",
+        "why": "Twin voices and batá drums, live in the Fillmore's ballroom as the tour opens.",
+        "summary": "Ibeyi, the French-Cuban twin sisters Lisa-Kaindé and Naomi Díaz, mix Yoruba chant, soul and electronic beats with piano, cajón and batá.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/ibeyi-tickets"
+        "price": "$48",
+        "tags": [
+          "soul",
+          "electronic",
+          "live",
+          "live-music",
+          "afro-cuban",
+          "concert"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/ibeyi-tickets",
+          "https://www.livenation.com/event/G5vYZ_GwN1r12/ibeyi",
+          "https://kpcr.org/events/2027-01-27-ibeyi-fillmore"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/ibeyi-san-francisco-california-01-27-2027/event/1C0064CCA329E28F"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Fillmore",
           "apple": "https://maps.apple.com/?q=The%20Fillmore"
@@ -741,35 +963,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/ibeyi-1375.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ibeyi",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-jon-b-20e46a",
         "eid": "jon-b-94ee",
         "track": "music",
-        "category": "",
+        "category": "R&B",
         "name": "Jon B",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Yoshi's Oakland",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "510 Embarcadero West, Oakland, CA 94607",
+        "why": "Platinum-selling '90s R&B voice in a supper-club room",
+        "summary": "R&B singer, songwriter and producer Jon B plays Yoshi's Oakland. Doors are at 7pm for the 7:30pm show; a separate 9:30pm show is listed at $54.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/jon-b-tickets"
+        "price": "$59-$125",
+        "tags": [
+          "r&b",
+          "soul",
+          "live",
+          "live-music",
+          "concert"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/jon-b-tickets",
+          "https://yoshis.com/events/buy-tickets/jon-b-25/detail"
+        ],
+        "tickets": [
+          "https://yoshis.com/events/buy-tickets/jon-b-25/detail",
+          "https://www.etix.com/ticket/p/30205003/jon-b-wed12727-oakland-yoshis"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland",
           "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland"
@@ -777,35 +1016,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/jon-b-94ee.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jon B",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-mollie-elizabeth-a8b6c3",
         "eid": "mollie-elizabeth-fde1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Mollie Elizabeth",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "NoPa",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero St, San Francisco, CA 94117",
+        "why": "Theatrical, fairy-tale pop with a vintage big-band streak, in a club room.",
+        "summary": "Los Angeles pop singer Mollie Elizabeth brings People Pleaser Live to The Independent. Her EP People Pleaser mixes orchestral, doo-wop and cabaret-style pop. Doors 7:30pm, show 8pm, all ages.",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/mollie-elizabeth-tickets"
+        "tags": [
+          "live",
+          "pop",
+          "orchestral pop",
+          "cabaret pop",
+          "live music",
+          "concert",
+          "all-ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/mollie-elizabeth-tickets",
+          "https://www.theindependentsf.com/tm-event/mollie-elizabeth/"
+        ],
+        "tickets": [
+          "https://www.ticketweb.com/event/mollie-elizabeth-the-independent-tickets/14378904"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Independent",
           "apple": "https://maps.apple.com/?q=The%20Independent"
@@ -813,35 +1069,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/mollie-elizabeth-fde1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mollie Elizabeth",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-nat-alex-wolff-c444bc",
         "eid": "nat-alex-wolff-0fbe",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Nat & Alex Wolff",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Brick & Mortar Music Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/nat-alex-wolff-tickets"
+        "address": "1710 Mission Street, San Francisco, CA 94103",
+        "why": "A small Mission room for a duo who opened Billie Eilish's 2024 tour",
+        "summary": "Brothers Nat and Alex Wolff bring The Soon Tour to Brick & Mortar Music Hall, playing songs shaped by vintage folk-rock and modern pop. Doors 6:30 pm, show 7:30 pm.",
+        "promoter": "Popscene",
+        "price": "$33.74",
+        "tags": [
+          "pop",
+          "indie",
+          "live",
+          "live-music",
+          "folk-rock",
+          "concert"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/nat-alex-wolff-tickets",
+          "https://www.brickandmortarmusic.com/tm-event/nat-alex-wolff/"
+        ],
+        "tickets": [
+          "https://www.ticketweb.com/event/nat-alex-wolff-brick-and-mortar-music-hall-tickets/15082303?theme=bnm"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Brick%20%26%20Mortar%20Music%20Hall",
           "apple": "https://maps.apple.com/?q=Brick%20%26%20Mortar%20Music%20Hall"
@@ -849,35 +1121,55 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/nat-alex-wolff-0fbe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nat & Alex Wolff",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-satsang-elohim-tour-2027-91b754",
         "eid": "satsang-elohim-tour-2027-c0a1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Satsang - Elohim Tour 2027",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Novato",
         "venue": "Hopmonk Tavern - Novato",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/27/satsang-band-elohim-tour-2027-tickets"
+        "address": "224 Vintage Way, Novato, CA 94945",
+        "why": "A chance to hear the new album Elohim, McManus's songs of struggle and faith, in a small tavern room.",
+        "summary": "Satsang, the roots project of songwriter Drew McManus, brings the Elohim Tour to HopMonk Novato's Session Room with Brian Ernst. Doors 7pm, show 8pm, 21+, mostly standing.",
+        "promoter": "KC Turner Presents",
+        "price": "$37.99 (incl. fees); VIP $116.06",
+        "tags": [
+          "reggae",
+          "folk",
+          "hip hop",
+          "live",
+          "indie",
+          "spiritual",
+          "live music",
+          "roots",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/27/satsang-band-elohim-tour-2027-tickets",
+          "https://wl.seetickets.us/event/satsang-band-elohim-tour-2027/704459?afflky=HopMonkNovato"
+        ],
+        "tickets": [
+          "https://wl.seetickets.us/event/satsang-band-elohim-tour-2027/704459?afflky=HopMonkNovato"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hopmonk%20Tavern%20-%20Novato",
           "apple": "https://maps.apple.com/?q=Hopmonk%20Tavern%20-%20Novato"
@@ -885,31 +1177,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/satsang-elohim-tour-2027-c0a1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Satsang",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Brian Ernst",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-the-california-honeydrops-89f29a",
         "eid": "the-california-honeydrop-2e37",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The California Honeydrops",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Fillmore",
         "venue": "The Fillmore",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A hometown band built for dancing, on the first of three Fillmore nights with guests.",
+        "summary": "Oakland's California Honeydrops open a three-night run at The Fillmore with their mix of Southern soul, Bay Area R&B and New Orleans second-line.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$59.50",
+        "tags": [
+          "blues",
+          "soul",
+          "live",
+          "dj",
+          "r&b",
+          "new-orleans",
+          "live-band"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/28/the-california-honeydrops-ticket"
         ],
@@ -921,33 +1233,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/the-california-honeydrop-2e37.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The California Honeydrops",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Lindsay Lou",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Jimmy James",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-conducta-6ffc6d",
         "eid": "conducta-6aea",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Conducta",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "The Foundry SF",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1425 Folsom St, San Francisco, CA 94103",
+        "why": "A UK garage name in a SoMa club room, but confirm the date with the venue before planning around it.",
+        "summary": "Check the date: The Foundry's calendar lists Conducta on Friday, March 12, 2027, not January 28. Bristol-born DJ and producer, behind the production of AJ Tracey's \"Ladbroke Grove\".",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "ukg",
+          "garage",
+          "dj",
+          "club",
+          "uk garage",
+          "bassline"
+        ],
         "sources": [
-          "https://edmtrain.com/tours/conducta-22819"
+          "https://edmtrain.com/tours/conducta-22819",
+          "https://www.thefoundry.club/shows/conducta-at-the-foundry-2027-03-12"
         ],
         "tickets": [],
         "maps": {
@@ -960,32 +1297,49 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Conducta",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-rooler-1ca685",
         "eid": "rooler-04e5",
         "track": "music",
-        "category": "",
+        "category": "Club Night",
         "name": "Rooler",
         "day": "Thu",
         "date": "2027-01-28",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9:00 PM – 2:00 AM",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "City Nights",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/tours/rooler-22370"
+        "address": "715 Harrison Street, San Francisco, CA 94107",
+        "why": "A full hardstyle night on a Thursday, open to 18+, with Rooler bringing the AR Gang sound to San Francisco.",
+        "summary": "Hardstyle DJ Rooler plays City Nights in SoMa, presented by WA$TED and TRINITY. Thursday night, 9 PM to 2 AM, 18+.",
+        "promoter": "Wasted Presents x Trinity",
+        "price": "$20.05–$46.70, 18+",
+        "tags": [
+          "hardstyle",
+          "dj",
+          "live",
+          "hardcore",
+          "rave",
+          "18+",
+          "soma"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/tours/rooler-22370",
+          "https://www.eventbrite.com/e/san-francisco-wated-x-trinity-present-rooler-715-harrison-18-tickets-2007709024739"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/san-francisco-wated-x-trinity-present-rooler-715-harrison-18-tickets-2007709024739"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=City%20Nights",
           "apple": "https://maps.apple.com/?q=City%20Nights"
@@ -993,31 +1347,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/rooler-04e5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Rooler",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-1-drink-fridays-battle-of-the-21dcf3",
         "eid": "1-drink-fridays-battle-o-3a4b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "$1 Drink Fridays: Battle of the Decades DJ Party",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "North Beach",
         "venue": "Monroe, North Beach",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "473 Broadway Street, San Francisco, CA",
+        "why": "The decade-by-decade drink-and-music concept sets it apart.",
+        "summary": "A live DJ spins progressive tunes across two rooms and an outdoor patio, with each hour set to a different decade and drink prices that match the era. It’s a happy hour-into-late-night party moving from ’60s music through current hits.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "outdoor"
+        ],
         "sources": [
           "https://sf.funcheap.com/1-drink-fridays-battle-of-the-decades-dj-party-north-beach-274/"
         ],
@@ -1029,10 +1394,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/1-drink-fridays-battle-o-3a4b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1043,19 +1408,24 @@
         "name": "Astral Break",
         "day": "Fri",
         "date": "2027-01-29",
-        "time": "",
-        "start": null,
+        "time": "7:30pm–late",
+        "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "DNA Lounge",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "375 11th St, San Francisco, CA 94103",
+        "why": "An anime-scene club night pairing AniClover with Heaven's Gate; buying in advance is the cheapest way in.",
+        "summary": "AniClover presents Astral Break with Heaven's Gate at DNA Lounge, 7:30pm till late. 18+ with photo ID.",
+        "promoter": "AniClover",
+        "price": "$20 advance / $28 after / $40 door",
+        "tags": [
+          "anime",
+          "club night",
+          "18+"
+        ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/astral-break-563429"
+          "https://edmtrain.com/san-francisco-ca/astral-break-563429",
+          "https://events.akiba.party/event/heavens-gate-astral-break-aniclover"
         ],
         "tickets": [],
         "maps": {
@@ -1065,34 +1435,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/astral-break-8cd3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Heaven's Gate",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-baby-jane-winter-forever-tour-84790b",
         "eid": "baby-jane-winter-forever-d643",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Baby Jane + Winter Forever Tour",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Mission",
         "venue": "Brick And Mortar Music Hall (San Francisco)",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "1710 Mission Street, San Francisco, CA 94103",
+        "why": "A tour stop in a small club room, with collectible trading cards as a fan extra around the meet & greet.",
+        "summary": "Baby Jane plays the Winter Forever Tour, presented by Goldenvoice. Meet & greet guests are invited to take an archetype quiz at terem.xyz — The Cowboy, The Warrior or The Goddess — to learn which exclusive Baby Jane trading card is theirs.",
+        "promoter": "Goldenvoice",
         "price": "$36-108",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live",
+          "live-music",
+          "concert",
+          "indoor"
+        ],
         "sources": [
           "https://www.ticketweb.com/event/id/14433424",
-          "https://edmtrain.com/san-francisco-ca/winter-forever-tour-baby-jane-551864"
+          "https://edmtrain.com/san-francisco-ca/winter-forever-tour-baby-jane-551864",
+          "https://www.brickandmortarmusic.com/tm-event/baby-jane-winter-forever-tour/"
         ],
         "tickets": [],
         "maps": {
@@ -1102,11 +1485,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/baby-jane-winter-forever-d643.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Baby Jane",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-the-california-honeydrops-ee1e33",
@@ -1148,26 +1538,33 @@
         "id": "2027-01-25-music-calling-all-ravers-rayreck-mar-6e8dd0",
         "eid": "calling-all-ravers-rayre-e25d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Calling All Ravers: Rayreck, Mars Kasei, mf mama, Rivs, Olly Junglist",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Underground (San Francisco)",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "424 Haight St, San Francisco, CA 94117, United States",
+        "why": "A stacked lineup built around juke, footwork, jungle, and rave sounds.",
+        "summary": "Juke, footwork, jungle, and rave from Rayreck, Mars Kasei, Mf Mama, Rivs, and Olly Junglist.",
         "promoter": "",
         "price": "$5-25",
-        "tags": [],
+        "tags": [
+          "jungle",
+          "footwork",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.secretparty.io/events/calling-all-ravers-san-francis",
           "https://ra.co/events/2604575"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2604575"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Underground%20%28San%20Francisco%29",
           "apple": "https://maps.apple.com/?q=Underground%20%28San%20Francisco%29"
@@ -1175,10 +1572,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/calling-all-ravers-rayre-e25d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1204,21 +1601,25 @@
         "id": "2027-01-25-music-carly-pearce-live-at-hot-count-7fe3c8",
         "eid": "carly-pearce-live-at-hot-ccf0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Carly Pearce Live at Hot Country Nights",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "21:30",
+        "area": "SF",
         "venue": "Graton Resort & Casino, Rohnert Park",
-        "address": "",
+        "address": "288 Golf Course Dr W, Rohnert Park, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$49",
+        "tags": [
+          "country",
+          "live",
+          "21+"
+        ],
         "sources": [
           "https://sf.funcheap.com/carly-pearce-live-hot-country-nights-graton-rohnert-park/"
         ],
@@ -1230,35 +1631,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/carly-pearce-live-at-hot-ccf0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-circuit-papi-jerac-ec76a3",
         "eid": "circuit-papi-jerac-d743",
         "track": "music",
-        "category": "",
+        "category": "club night",
         "name": "Circuit Papi: Jerac",
         "day": "Fri",
         "date": "2027-01-29",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "Castro",
         "venue": "Beaux SF",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/san-francisco-ca/circuit-papi-jerac-562888"
+        "address": "2344 Market Street, San Francisco, CA 94114",
+        "why": "An anniversary edition of a Latin circuit night in the Castro, with a guest DJ from Colombia.",
+        "summary": "Club Papi marks three years of Circuit Papi SF with Colombian DJ/producer Jerac playing live at Beaux, 9pm to 2am. 21+ with ID.",
+        "promoter": "Club Papi",
+        "price": "$12.51-23.18",
+        "tags": [
+          "latin",
+          "tribal",
+          "dj",
+          "live",
+          "circuit",
+          "lgbtq",
+          "dance",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/circuit-papi-jerac-562888",
+          "https://www.eventbrite.com/e/circuit-papi-sf-3-yr-anniversary-w-djproducer-jerac-live-beaux-tickets-2006013088147"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/circuit-papi-sf-3-yr-anniversary-w-djproducer-jerac-live-beaux-tickets-2006013088147"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Beaux%20SF",
           "apple": "https://maps.apple.com/?q=Beaux%20SF"
@@ -1266,37 +1679,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/circuit-papi-jerac-d743.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jerac",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-derrick-carter-dj-colette-home-6e4b68",
         "eid": "derrick-carter-dj-colett-ec65",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Derrick Carter & DJ Colette, Homero Espinosa",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "SF",
         "venue": "The Great Northern",
         "address": "119 Utah St, San Francisco, CA 94103",
-        "why": "",
-        "summary": "",
+        "why": "Chicago house and Bay Area deep house on one bill.",
+        "summary": "Chicago house meets Bay Area deep house. Derrick Carter and Colette come at the dance floor from different angles, with Carter bringing the swing and Colette a singer’s ear, while Homero Espinosa adds a West Coast touch and Mustache Disko holds down the Loft.",
         "promoter": "",
         "price": "$10-40",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "dance"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/29/derrick-carter-dj-colette-homero-espinosa-tickets",
           "https://ra.co/events/2612440",
           "https://edmtrain.com/san-francisco-ca/derrick-carter-colette-562651"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612440"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -1307,7 +1733,7 @@
         "image": "https://images.ra.co/3a117f73c0d463893adbc130297b72e9f01ec4e1.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2824,21 +3250,24 @@
         "id": "2027-01-25-sports-squash-in-the-mission-tuesday-fea66e",
         "eid": "squash-in-the-mission-tu-3f38",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Squash in the Mission (Tuesday)",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "18:30",
         "start": "18:30",
-        "end": null,
-        "area": "",
+        "end": "20:30",
+        "area": "Mission",
         "venue": "Mission Recreation Center, 2450 Harrison St",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2450 Harrison St, San Francisco, CA",
+        "why": "free court access and a recurring squash meetup format",
+        "summary": "An active squash group gathers at the courts in the Mission Rec Center for open play.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "sports",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/san-francisco-racquet-sports/events/317933804/"
         ],
@@ -2850,10 +3279,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-25/squash-in-the-mission-tu-3f38.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
