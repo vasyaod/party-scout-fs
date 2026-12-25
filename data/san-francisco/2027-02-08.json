@@ -2364,7 +2364,7 @@
         "id": "2027-02-08-music-mustache-harbor-1f437c",
         "eid": "mustache-harbor-c445",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Mustache Harbor",
         "day": "Fri",
         "date": "2027-02-12",
@@ -2373,12 +2373,14 @@
         "end": null,
         "area": "Petaluma",
         "venue": "Mystic Theatre",
-        "address": "",
+        "address": "21 Petaluma Blvd N, Petaluma, CA 94952",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25–$30",
+        "tags": [
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/12/mustache-harbor-tickets"
         ],
@@ -2390,17 +2392,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/mustache-harbor-c445.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-northlane-the-anemoia-tour-d64b75",
         "eid": "northlane-the-anemoia-to-7f6b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Northlane: The Anemoia Tour",
         "day": "Fri",
         "date": "2027-02-12",
@@ -2409,14 +2411,21 @@
         "end": null,
         "area": "Sacramento",
         "venue": "Ace Of Spades",
-        "address": "",
-        "why": "",
+        "address": "1417 R St., Sacramento, CA 95811",
+        "why": "A stacked metal package with Northlane joined by three support acts.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "metal",
+          "live",
+          "all-ages",
+          "live music",
+          "all ages"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/12/northlane-the-anemoia-tour-tickets"
+          "https://dothebay.com/events/2027/2/12/northlane-the-anemoia-tour-tickets",
+          "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
         ],
         "tickets": [],
         "maps": {
@@ -2426,11 +2435,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/northlane-the-anemoia-to-7f6b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Northlane",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Allt",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Aviana",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Reliqa",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-omar-5de77a",
