@@ -2008,7 +2008,8 @@
           "jam"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/12/the-hip-abduction-surf-hat-tickets"
+          "https://dothebay.com/events/2027/2/12/the-hip-abduction-surf-hat-tickets",
+          "https://thecastro.com/events/the-hip-abduction-270212"
         ],
         "tickets": [],
         "maps": {
@@ -2022,7 +2023,17 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Hip Abduction",
+            "instagram": null
+          },
+          {
+            "name": "Surf Hat",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-lael-neale-fc83fe",
@@ -2662,29 +2673,36 @@
         "id": "2027-02-08-music-toman-6b77da",
         "eid": "toman-17a2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Toman",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "21:30-02:00",
-        "start": null,
-        "end": null,
+        "start": "21:30",
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Audio SF",
-        "address": "",
-        "why": "",
+        "address": "316 11th St; San Francisco CA 94103; United States",
+        "why": "TOMAN’s Audio debut with support from Freddy M and Dilation.",
         "summary": "",
         "promoter": "",
         "price": "$22",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2610078",
             "hidden": true
           },
-          "https://edmtrain.com/tours/toman-44240"
+          "https://edmtrain.com/tours/toman-44240",
+          "https://dothebay.com/events/2027/2/12/toman-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2610078"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Audio%20SF%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Audio%20SF%2C%20San%20Francisco"
@@ -2693,9 +2711,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/toman-17a2.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2708,7 +2726,7 @@
         "id": "2027-02-08-music-beauz-d214af",
         "eid": "beauz-5d7c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Beauz",
         "day": "Sat",
         "date": "2027-02-13",
@@ -2718,15 +2736,21 @@
         "area": "Sacramento",
         "venue": "The Rink Studios",
         "address": "1031 Del Paso Blvd, Sacramento, CA 95815",
-        "why": "",
-        "summary": "",
+        "why": "Hard techno set with a high-energy vibe.",
+        "summary": "Catch Beauz for a night of hard techno and high energy.",
         "promoter": "",
         "price": "$27-39+",
-        "tags": [],
+        "tags": [
+          "techno",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/beauz-tickets-2004921967576"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/beauz-tickets-2004921967576"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1031%20Del%20Paso%20Blvd%2C%20Sacramento%2C%20CA%2095815",
           "apple": "https://maps.apple.com/?q=1031%20Del%20Paso%20Blvd%2C%20Sacramento%2C%20CA%2095815"
@@ -2737,7 +2761,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198121640%2F16647789455%2F1%2Foriginal.20261117-000547?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.963&fp-y=0.543&s=f566970eaaa5e648d421030d8f481ab2",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2750,28 +2774,35 @@
         "id": "2027-02-08-music-boofmania-queer-wrestling-rave-d63be9",
         "eid": "boofmania-queer-wrestlin-a337",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "BOOFMANIA (queer wrestling + rave)",
         "day": "Sat",
         "date": "2027-02-13",
         "time": "21:00-03:00",
-        "start": null,
-        "end": null,
+        "start": "21:00",
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "Public Works",
         "address": "161 Erie Street, San Francisco, CA 94103, United States",
-        "why": "",
-        "summary": "",
+        "why": "Wrestling ring inside the club with drag and rave energy.",
+        "summary": "BOOFMANIA returns as a full-contact experiment with a wrestling ring built in the club, where you can dance and watch drag queens and twinks rustle and tustle alongside an iconic lineup. Full venue takeover with two dance floors.",
         "promoter": "",
         "price": "29.99 - 49.99",
-        "tags": [],
+        "tags": [
+          "queer",
+          "rave",
+          "drag",
+          "live"
+        ],
         "sources": [
           "https://shotgun.live/en/events/boofmania27",
           "https://dothebay.com/events/2027/2/13/boofmania-queer-wrestling-rave-tickets",
           "https://ra.co/events/2608161",
           "https://edmtrain.com/san-francisco-ca/boofmania-560899"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608161"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=161%20Erie%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States",
           "apple": "https://maps.apple.com/?q=161%20Erie%20Street%2C%20San%20Francisco%2C%20CA%2094103%2C%20United%20States"
@@ -2782,7 +2813,7 @@
         "image": "https://images.ra.co/799f5cd68637b15e11a95520ac529e2229fbd97b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3955,23 +3986,32 @@
         "id": "2027-02-08-sports-bay-breeze-half-marathon-10k-5-31fe11",
         "eid": "bay-breeze-half-marathon-8b34",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Bay Breeze Half Marathon, 10k & 5k",
         "day": "Sat",
         "date": "2027-02-13",
-        "time": "",
-        "start": null,
+        "time": "7:30–8:30am",
+        "start": "07:30",
         "end": null,
         "area": "San Leandro",
         "venue": "San Leandro",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A flat course right along the bay on Valentine's weekend, suited to a personal record, and hikers and walkers are welcome.",
+        "summary": "Brazen Racing's half marathon, 10K and 5K start and finish at San Leandro Marina Park, on a mostly flat bayside trail that rarely strays more than a few feet from the water, with views of San Francisco.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$68–$105",
+        "tags": [
+          "running",
+          "outdoor",
+          "live",
+          "half marathon",
+          "10k",
+          "5k"
+        ],
         "sources": [
-          "https://www.runguides.com/event/30663/bay-breeze-half-marathon-10k-5k"
+          "https://www.runguides.com/event/30663/bay-breeze-half-marathon-10k-5k",
+          "https://brazenracing.com/baybreeze/race-info/",
+          "https://brazenracing.com/baybreeze/register/"
         ],
         "tickets": [],
         "maps": {
@@ -3981,10 +4021,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/bay-breeze-half-marathon-8b34.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
