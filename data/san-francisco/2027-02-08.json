@@ -3822,12 +3822,15 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Make-Out Room",
-        "address": "",
+        "address": "3225 22nd St., San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "dj"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/14/dimensions-tickets"
         ],
@@ -3839,17 +3842,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/dimensions-a487.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-ikkimel-2f7bf3",
         "eid": "ikkimel-4aaf",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Ikkimel",
         "day": "Sun",
         "date": "2027-02-14",
@@ -3858,12 +3861,16 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Independent",
-        "address": "",
+        "address": "628 Divisadero Street, San Francisco, CA 94117",
         "why": "",
-        "summary": "",
+        "summary": "IKKIMEL brings her first-ever US headline tour, led by her latest album POPPSTAR. Expect her fearless, boundary-pushing hip-hop sound and high-energy performance.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35",
+        "tags": [
+          "hip-hop",
+          "rap",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/14/ikkimel-tickets"
         ],
@@ -3875,17 +3882,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/ikkimel-4aaf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-jonathan-richman-featuring-tom-a73819",
         "eid": "jonathan-richman-featuri-87b1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Jonathan Richman featuring Tommy Larkins",
         "day": "Sun",
         "date": "2027-02-14",
@@ -3894,12 +3901,16 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Great American Music Hall",
-        "address": "",
-        "why": "",
+        "address": "859 O'farrell Street, San Francisco, CA 94109",
+        "why": "Rare appearance by a protopunk legend with his longtime drummer",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30–$55",
+        "tags": [
+          "live",
+          "rock",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/14/jonathan-richman-featuring-tommy-larkins-on-the-drums-tickets"
         ],
@@ -3911,17 +3922,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/jonathan-richman-featuri-87b1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-ladysmith-black-mambazo-5f52b5",
         "eid": "ladysmith-black-mambazo-bf02",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Ladysmith Black Mambazo",
         "day": "Sun",
         "date": "2027-02-14",
@@ -3930,14 +3941,23 @@
         "end": null,
         "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison St, Berkeley, CA 94704",
+        "why": "Five-time Grammy winners whose harmonies reached a worldwide audience through Paul Simon's Graceland.",
+        "summary": "The South African vocal group sings isicathamiya, a harmony style that grew up among mine workers. Joseph Shabalala formed the group, and his sons now lead it.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$64-$79",
+        "tags": [
+          "live",
+          "music",
+          "world",
+          "vocal",
+          "isicathamiya",
+          "a cappella",
+          "south african"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/14/ladysmith-black-mambazo-tickets"
+          "https://dothebay.com/events/2027/2/14/ladysmith-black-mambazo-tickets",
+          "https://thefreight.org/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -3947,17 +3967,22 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/ladysmith-black-mambazo-bf02.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ladysmith Black Mambazo"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-natalia-jimenez-la-jimenez-202-30e58c",
         "eid": "natalia-jimenez-la-jimen-f5c3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Natalia Jimenez: La Jimenez 2027",
         "day": "Sun",
         "date": "2027-02-14",
@@ -3966,12 +3991,16 @@
         "end": null,
         "area": "San Jose",
         "venue": "San Jose Civic",
-        "address": "",
-        "why": "",
+        "address": "135 West San Carlos St, San Jose, CA 95113",
+        "why": "A tour built around ranchera tributes and her biggest career songs.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "latin",
+          "regional mexican",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/14/natalia-jimenez-la-jimenez-2027-tickets"
         ],
@@ -3983,10 +4012,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/natalia-jimenez-la-jimen-f5c3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
