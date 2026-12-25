@@ -3993,7 +3993,7 @@
         "venue": "San Jose Civic",
         "address": "135 West San Carlos St, San Jose, CA 95113",
         "why": "A tour built around ranchera tributes and her biggest career songs.",
-        "summary": "",
+        "summary": "Spanish singer Natalia Jiménez brings her La Jiménez tour to San Jose Civic, with hits from her La Quinta Estación years, her solo pop successes and Mexican regional classics.",
         "promoter": "",
         "price": "",
         "tags": [
@@ -4002,7 +4002,8 @@
           "live"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/2/14/natalia-jimenez-la-jimenez-2027-tickets"
+          "https://dothebay.com/events/2027/2/14/natalia-jimenez-la-jimenez-2027-tickets",
+          "https://www.sanjose.org/theaters/events/natalia-jimenez-la-jimenez"
         ],
         "tickets": [],
         "maps": {
@@ -4016,13 +4017,20 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Natalia Jimenez",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-pancho-barraza-2b18ae",
         "eid": "pancho-barraza-8d3b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Pancho Barraza",
         "day": "Sun",
         "date": "2027-02-14",
@@ -4031,14 +4039,18 @@
         "end": null,
         "area": "San Jose",
         "venue": "SAP Center",
-        "address": "",
+        "address": "525 West Santa Clara Street, San Jose, CA 95113",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "latin"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/14/pancho-barraza-tickets"
+          "https://dothebay.com/events/2027/2/14/pancho-barraza-tickets",
+          "https://www.livenation.com/event/G5vYZ_pOcKncF/pancho-barraza"
         ],
         "tickets": [],
         "maps": {
@@ -4048,11 +4060,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/pancho-barraza-8d3b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Pancho Barraza",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-polyphia-be-not-afraid-world-t-43bdaf",
@@ -4425,21 +4444,24 @@
         "id": "2027-02-08-sports-ocean-beach-stroll-ca8a9f",
         "eid": "ocean-beach-stroll-94bb",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Ocean Beach Stroll",
         "day": "Sun",
         "date": "2027-02-14",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
+        "end": "15:00",
         "area": "San Francisco",
         "venue": "2650 Sloat Blvd, 2650 Sloat Blvd",
-        "address": "",
+        "address": "2650 Sloat Blvd, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor"
+        ],
         "sources": [
           "https://www.meetup.com/sf-55-neighborhood-walking-groups/events/312107787/"
         ],
@@ -4451,10 +4473,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/ocean-beach-stroll-94bb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
