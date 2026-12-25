@@ -2820,26 +2820,32 @@
         "id": "2027-02-08-music-daniel-avery-0c8f4c",
         "eid": "daniel-avery-3497",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Daniel Avery",
         "day": "Sat",
         "date": "2027-02-13",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
+        "start": "22:00",
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "TBA",
         "address": "",
         "why": "",
-        "summary": "",
+        "summary": "SQUISH brings a late-night DJ session with Daniel Avery, with more TBA, and a dancefloor-focused vibe. The organizers frame it as an inclusive night of deejayzzz.",
         "promoter": "",
         "price": "$20-$40",
-        "tags": [],
+        "tags": [
+          "dj",
+          "electronic",
+          "dance"
+        ],
         "sources": [
           "https://edmtrain.com/tours/daniel-avery-1096",
           "https://ra.co/events/2612481"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612481"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco",
           "apple": "https://maps.apple.com/?q=San%20Francisco"
@@ -2847,10 +2853,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/daniel-avery-3497.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2863,7 +2869,7 @@
         "id": "2027-02-08-music-dark-star-orchestra-583650",
         "eid": "dark-star-orchestra-8cf6",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dark Star Orchestra",
         "day": "Sat",
         "date": "2027-02-13",
@@ -2872,14 +2878,19 @@
         "end": null,
         "area": "Oakland",
         "venue": "Fox Theater",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "1807 Telegraph Ave, Oakland, CA 94612",
+        "why": "The band has had guest performances from six original Grateful Dead members, including Phil Lesh and Bob Weir.",
+        "summary": "Dark Star Orchestra, a seven-piece band, continues the Grateful Dead live concert experience, performing shows based on actual Dead set lists or building its own sets from the catalog.",
+        "promoter": "Another Planet Entertainment",
+        "price": "$56.25+",
+        "tags": [
+          "rock",
+          "live",
+          "tribute"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/13/dark-star-orchestra-tickets"
+          "https://dothebay.com/events/2027/2/13/dark-star-orchestra-tickets",
+          "https://www.jambase.com/show/dark-star-orchestra-fox-theater-20270213"
         ],
         "tickets": [],
         "maps": {
@@ -2890,10 +2901,17 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/dark-star-orchestra-8cf6.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dark Star Orchestra",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-the-emo-night-tour-7df9b9",
@@ -2935,7 +2953,7 @@
         "id": "2027-02-08-music-firstclass-departure-dj-saturd-cc97b1",
         "eid": "firstclass-departure-dj-8e2b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "FirstClass: Departure DJ Saturday Nights",
         "day": "Sat",
         "date": "2027-02-13",
@@ -2943,13 +2961,16 @@
         "start": "21:00",
         "end": null,
         "area": "Oakland",
-        "venue": "",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "venue": "The Miranda",
+        "address": "1739 Broadway, Oakland, CA",
+        "why": "Resident DJ-led with an opening set and a curated monthly format.",
+        "summary": "A monthly DJ series on second Saturdays at The Miranda, with curated nights built around specific genres, sounds, moods, artists, and more. The set is led by resident DJ Methods, with an opening set by Jpeezoe.",
         "promoter": "",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "dj",
+          "free"
+        ],
         "sources": [
           "https://sf.funcheap.com/firstclass-departure-dj-saturday-nights-oakland-96/"
         ],
@@ -2961,33 +2982,38 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/firstclass-departure-dj-8e2b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-forever-grey-a-silence-like-et-28dc53",
         "eid": "forever-grey-a-silence-l-bb9e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Forever Grey - A Silence Like Eternity Tour",
         "day": "Sat",
         "date": "2027-02-13",
-        "time": "",
-        "start": null,
+        "time": "9pm",
+        "start": "21:00",
         "end": null,
         "area": "San Francisco",
         "venue": "Brick & Mortar Music Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1710 Mission Street, San Francisco, CA 94103",
+        "why": "Tour stop for a darkwave/post-punk act with a bleak, atmospheric live set.",
+        "summary": "Darkwave/post-punk project Forever Grey brings its A Silence Like Eternity material to the stage, with a moody, brooding sound shaped by synths and shadowy melodies.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "darkwave",
+          "post-punk",
+          "live"
+        ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/a-silence-like-eternity-tour-forever-grey-558331"
+          "https://edmtrain.com/san-francisco-ca/a-silence-like-eternity-tour-forever-grey-558331",
+          "https://dothebay.com/events/2027/2/13/forever-grey-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -2997,10 +3023,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/forever-grey-a-silence-l-bb9e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
