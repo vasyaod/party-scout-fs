@@ -2917,7 +2917,7 @@
         "id": "2027-02-08-music-the-emo-night-tour-7df9b9",
         "eid": "the-emo-night-tour-7273",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "The Emo Night Tour",
         "day": "Sat",
         "date": "2027-02-13",
@@ -2926,12 +2926,17 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Independent",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "628 Divisadero Street, San Francisco, CA 94117",
+        "why": "Traveling emo-pop-punk scream-along party with DJ-led sing-alongs and a cover band.",
+        "summary": "A traveling “scream-along” party centered on early 2000s emo, pop-punk, and post-hardcore, with Emo Night DJs and a special guest cover band leading an all-night sing-along. Expect nonstop anthems, nostalgic hits, and high-energy crowd sing-alongs.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$31",
+        "tags": [
+          "emo",
+          "pop-punk",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/13/the-emo-night-tour-tickets"
         ],
@@ -2944,9 +2949,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/the-emo-night-tour-7273.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3472,7 +3477,7 @@
         "id": "2027-02-08-music-richard-thompson-band-ba6573",
         "eid": "richard-thompson-band-6f7f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Richard Thompson & Band",
         "day": "Sat",
         "date": "2027-02-13",
@@ -3481,14 +3486,23 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Castro",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "429 Castro St, San Francisco, CA 94114",
+        "why": "Rolling Stone has named Thompson one of the Top 100 Guitarists of All Time, and he plays both acoustic and electric.",
+        "summary": "Richard Thompson plays The Castro with his band on the Hippies, Thugs and Heroes Tour, with special guests Clayton Linthicum and Quinn Bachand. A co-founder of Fairport Convention, he helped invent British Folk Rock.",
+        "promoter": "Another Planet Entertainment",
         "price": "",
-        "tags": [],
+        "tags": [
+          "folk",
+          "rock",
+          "live",
+          "folk rock",
+          "live band",
+          "guitar",
+          "all ages"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/13/richard-thompson-band-clayton-linthicum-and-quinn-bachand-tickets"
+          "https://dothebay.com/events/2027/2/13/richard-thompson-band-clayton-linthicum-and-quinn-bachand-tickets",
+          "https://thecastro.com/events/richard-thompson-270213"
         ],
         "tickets": [],
         "maps": {
@@ -3498,31 +3512,54 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/richard-thompson-band-6f7f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Richard Thompson & Band",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Clayton Linthicum",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Quinn Bachand",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-sweet-relief-benefit-a-night-t-066272",
         "eid": "sweet-relief-benefit-a-n-e94f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sweet Relief Benefit: A Night to Honor Elvis Costello",
         "day": "Sat",
         "date": "2027-02-13",
         "time": "7pm",
         "start": "19:00",
         "end": null,
-        "area": "San Francisco",
+        "area": "Nob Hill",
         "venue": "The Masonic",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1111 California St., San Francisco, CA 94108",
+        "why": "Costello himself joins performers and guests including Ben Gibbard, Rufus Wainwright, Nick Lowe, Tina Fey and Stephen Colbert.",
+        "summary": "Sweet Relief Musicians Fund and Harper House Music Foundation present a benefit concert celebrating the music and legacy of Elvis Costello, with Costello appearing and Joe Henry as musical director.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "benefit",
+          "rock",
+          "indie",
+          "tribute"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/13/sweet-relief-benefit-a-night-to-honor-elvis-costello-tickets"
         ],
@@ -3534,11 +3571,94 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/sweet-relief-benefit-a-n-e94f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Elvis Costello",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Taylor Momsen",
+            "instagram": null
+          },
+          {
+            "name": "Tina Fey",
+            "instagram": null
+          },
+          {
+            "name": "Fred Armisen",
+            "instagram": null
+          },
+          {
+            "name": "Stephen Colbert",
+            "instagram": null
+          },
+          {
+            "name": "Taylor Goldsmith",
+            "instagram": null
+          },
+          {
+            "name": "Ben Gibbard",
+            "instagram": null
+          },
+          {
+            "name": "T-Bone Burnett",
+            "instagram": null
+          },
+          {
+            "name": "Margaret Glaspy",
+            "instagram": null
+          },
+          {
+            "name": "Suki Waterhouse",
+            "instagram": null
+          },
+          {
+            "name": "Nick Lowe",
+            "instagram": null
+          },
+          {
+            "name": "Joe Henry",
+            "instagram": null
+          },
+          {
+            "name": "Jakob Dylan",
+            "instagram": null
+          },
+          {
+            "name": "Marcus King",
+            "instagram": null
+          },
+          {
+            "name": "Adrian Young",
+            "instagram": null
+          },
+          {
+            "name": "Rufus Wainwright",
+            "instagram": null
+          },
+          {
+            "name": "Martha Wainwright",
+            "instagram": null
+          },
+          {
+            "name": "Jesse Malin",
+            "instagram": null
+          },
+          {
+            "name": "Charlie Sexton",
+            "instagram": null
+          },
+          {
+            "name": "Victoria Williams",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-tom-collins-103b87",
