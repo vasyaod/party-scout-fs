@@ -3033,27 +3033,33 @@
         "id": "2027-02-08-music-greg-99-f7e08e",
         "eid": "greg-99-a9a8",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Greg 99",
         "day": "Sat",
         "date": "2027-02-13",
         "time": "21:30-02:00",
-        "start": null,
-        "end": null,
+        "start": "21:30",
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Audio SF",
         "address": "316 11th St; San Francisco CA 94103; United States",
         "why": "",
-        "summary": "",
+        "summary": "Greg 99 makes his Audio debut.",
         "promoter": "",
         "price": "$18.37",
-        "tags": [],
+        "tags": [
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2582987",
           "https://www.eventbrite.com/e/greg-99-tickets-2004728820869",
           "https://edmtrain.com/san-francisco-ca/greg-99-552180"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2582987",
+          "https://www.eventbrite.com/e/greg-99-tickets-2004728820869"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=316%2011th%20St%3B%20San%20Francisco%20CA%2094103%3B%20United%20States"
@@ -3064,7 +3070,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197790199%2F8507892257%2F1%2Foriginal.20261111-191248?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=49d58d7103f07b21c74948e8ba78eac9",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3112,21 +3118,24 @@
         "id": "2027-02-08-music-interplanetary-criminal-f04081",
         "eid": "interplanetary-criminal-3279",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Interplanetary Criminal",
         "day": "Sat",
         "date": "2027-02-13",
         "time": "20:00-12:00",
-        "start": null,
-        "end": null,
+        "start": "20:00",
+        "end": "12:00",
         "area": "San Francisco",
         "venue": "The Regency Ballroom",
         "address": "1290 Sutter St, San Francisco, CA 94109, USA",
-        "why": "",
+        "why": "DJ-led bill centered on a standout club act with support from RIRIA.",
         "summary": "",
         "promoter": "",
         "price": "$49",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/13/interplanetary-criminal-tickets",
           "https://ra.co/events/2560759",
@@ -3137,7 +3146,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2560759"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1290%20Sutter%20St%2C%20San%20Francisco%2C%20CA%2094109%2C%20USA",
           "apple": "https://maps.apple.com/?q=1290%20Sutter%20St%2C%20San%20Francisco%2C%20CA%2094109%2C%20USA"
@@ -3148,7 +3159,7 @@
         "image": "https://images.ra.co/f6d09c9cde3f392056606e6b6741e083d54cb5e9.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3164,7 +3175,7 @@
         "id": "2027-02-08-music-jonathan-richman-featuring-tom-a6607c",
         "eid": "jonathan-richman-featuri-1be3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Jonathan Richman featuring Tommy Larkins",
         "day": "Sat",
         "date": "2027-02-13",
@@ -3173,12 +3184,14 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Great American Music Hall",
-        "address": "",
+        "address": "859 O'farrell Street, San Francisco, CA 94109",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30–$55",
+        "tags": [
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/13/jonathan-richman-featuring-tommy-larkins-on-the-drums-tickets"
         ],
@@ -3191,16 +3204,16 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/jonathan-richman-featuri-1be3.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-02-08-music-ladysmith-black-mambazo-b17b0c",
         "eid": "ladysmith-black-mambazo-fd2a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Ladysmith Black Mambazo",
         "day": "Sat",
         "date": "2027-02-13",
@@ -3209,14 +3222,23 @@
         "end": null,
         "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison St, Berkeley, CA 94704",
+        "why": "Five-time Grammy winners whose harmonies reached a worldwide audience through Paul Simon's Graceland.",
+        "summary": "The South African vocal group sings isicathamiya, a harmony style that grew up among mine workers. Joseph Shabalala formed the group, and his sons now lead it.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$64-$79",
+        "tags": [
+          "live",
+          "world",
+          "music",
+          "isicathamiya",
+          "a cappella",
+          "south african",
+          "world music"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/2/13/ladysmith-black-mambazo-tickets"
+          "https://dothebay.com/events/2027/2/13/ladysmith-black-mambazo-tickets",
+          "https://thefreight.org/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -3227,10 +3249,15 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/ladysmith-black-mambazo-fd2a.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ladysmith Black Mambazo"
+          }
+        ]
       },
       {
         "id": "2027-02-08-music-level-up-costa-st-mary-izadi-b4fcda",
