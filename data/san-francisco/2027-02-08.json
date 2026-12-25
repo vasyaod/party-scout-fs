@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "tracks": {
     "music": [
       {
@@ -1987,7 +1987,7 @@
         "id": "2027-02-08-music-the-hip-abduction-ab2caf",
         "eid": "the-hip-abduction-f4e4",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Hip Abduction",
         "day": "Fri",
         "date": "2027-02-12",
@@ -1996,12 +1996,17 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Castro",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "429 Castro St, San Francisco, CA 94114",
+        "why": "Genre-blending live band with an especially energetic set.",
+        "summary": "The Hip Abduction’s live show blends African rhythms, reggae, and American jam/electronic/indie influences into a versatile, genre-crossing set. Their performance is described as an energized musical expedition with a wide, travel-worn sound.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "reggae",
+          "afrobeat",
+          "jam"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/12/the-hip-abduction-surf-hat-tickets"
         ],
@@ -2013,10 +2018,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/the-hip-abduction-f4e4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2467,21 +2472,26 @@
         "id": "2027-02-08-music-omar-5de77a",
         "eid": "omar-ffb8",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Omar+",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "1015 Folsom",
         "address": "1015 Folsom Street, San Francisco, CA 94103",
-        "why": "",
+        "why": "R&B-laced UK house with a local support set.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35–$40",
+        "tags": [
+          "house",
+          "uk garage",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://1015.com/events/omar-76d2f065-d39/",
           "https://www.axs.com/events/1696805",
@@ -2499,7 +2509,7 @@
         "image": "https://1015.com/artwork/s-d73cc63ede282dda39f7d55516d8074e8c85288e05d5f00c9c1505488bbc9a80.webp",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2511,8 +2521,8 @@
         "day": "Fri",
         "date": "2027-02-12",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
+        "start": "22:00",
+        "end": "04:00",
         "area": "San Francisco",
         "venue": "F8 1192 Folsom",
         "address": "1192 Folsom St, San Francisco, CA 94103",
@@ -2524,7 +2534,9 @@
         "sources": [
           "https://ra.co/events/2599943"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2599943"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=1192%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2535,7 +2547,7 @@
         "image": "https://api.party-scout.app/img/san-francisco/2027-02-08/program-audio-brenda-b57e.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2547,26 +2559,33 @@
         "id": "2027-02-08-music-safada-carnaval-69592a",
         "eid": "safada-carnaval-62e3",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Safada: Carnaval",
         "day": "Fri",
         "date": "2027-02-12",
         "time": "22:00-03:00",
-        "start": null,
-        "end": null,
+        "start": "22:00",
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "The Great Northern",
         "address": "119 Utah St, San Francisco, CA 94103",
-        "why": "",
-        "summary": "",
+        "why": "Carnaval edition with samba dancers and live percussion in both rooms",
+        "summary": "Two rooms of Brazilian sounds, from baile funk and Brazilian bass to house, plus samba and live percussion. In the main room, Kevin Karrera, Leandro Morais and P. Leal move between Brazilian Carnaval hits, baile funk, Latin favorites and pop, with samba dancers and live percussion from Bloco Ginga Brasil; upstairs, MARÏSUN and Profesito keep the Safadinha Room going with baile funk, Brazilian bass, house, techno and guaracha.",
         "promoter": "",
         "price": "$15.00 - 40.00",
-        "tags": [],
+        "tags": [
+          "baile funk",
+          "brazilian bass",
+          "house",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/2/12/safada-carnaval-tickets",
           "https://ra.co/events/2613000"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613000"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103",
           "apple": "https://maps.apple.com/?q=119%20Utah%20St%2C%20San%20Francisco%2C%20CA%2094103"
@@ -2577,7 +2596,7 @@
         "image": "https://images.ra.co/49144a38ce36c82c9e50ed85f46d093349a4bc73.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2602,7 +2621,7 @@
         "id": "2027-02-08-music-spag-highsociety-dobie-lumoh-f11b2a",
         "eid": "spag-highsociety-dobie-l-0914",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "SPAG, HIGHSOCIETY, dobie, Lumoh",
         "day": "Fri",
         "date": "2027-02-12",
@@ -2612,11 +2631,16 @@
         "area": "San Francisco",
         "venue": "The Foundry SF",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Heavy bass bill led by SPAG with support from HIGHSOCIETY and local talent.",
+        "summary": "A night of heavy bass and underground energy with SPAG (fka Spag Heddy), alongside HIGHSOCIETY and local support. Expect hard-hitting dubstep and melodic bass from the Dutch producer plus additional bass sets.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "bass",
+          "dubstep",
+          "live",
+          "dj"
+        ],
         "sources": [
           "https://edmtrain.com/san-francisco-ca/spag-highsociety-547827"
         ],
@@ -2631,7 +2655,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
