@@ -14,7 +14,7 @@ tree it leaves behind, for every `data/<city>/<week>.json`:
 
   - `<city>/<week>/index.html` must exist, for every week, past ones included;
   - while the week is current or upcoming (its end, `week + 6 days`, is today
-    or later in Pacific time), every published card — `enriched >= 1`
+    or later on the city's own clock), every published card — `enriched >= 1`
     (int-coerced; missing or null counts as 0) with an `eid` that is a valid
     slug — must have `<city>/<week>/<eid>/index.html`.
 
@@ -23,10 +23,12 @@ upcoming weeks first, and a rolled-off week's index is what its links fall
 back to.
 
 Usage:
-    tools/check_static_pages.py [--root <dir>] [--today YYYY-MM-DD]
+    tools/check_static_pages.py [--root <dir>] [--today YYYY-MM-DD | --now <ISO instant>]
 
-`--root` defaults to the repository root; `--today` defaults to today in
-America/Los_Angeles and exists for the self-test.
+`--root` defaults to the repository root. "Today" is each city's own: the date in
+the `tz` of its `data/cities.json` entry, Pacific without one, as the service's
+`static_pages.py` reads it. `--today` pins one date for every city and `--now` pins
+the instant; both exist for the self-test.
 """
 
 import argparse
@@ -35,6 +37,7 @@ import json
 import os
 import re
 import sys
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -45,16 +48,29 @@ EID = re.compile(r"^[a-z0-9][a-z0-9-]{0,99}$")
 SHOW = 50
 
 
-def pacific_today():
-    try:
-        from zoneinfo import ZoneInfo
+# The zone of a city whose cities.json entry names none.
+DEFAULT_TZ = "America/Los_Angeles"
 
-        tz = ZoneInfo("America/Los_Angeles")
-    except Exception:  # no tz database on this machine
-        # PST, the earlier of the two offsets: at worst "today" lags by an hour
-        # in summer, which only keeps a just-ended week on the strict side.
-        tz = datetime.timezone(datetime.timedelta(hours=-8))
-    return datetime.datetime.now(tz).date()
+
+def zone(name):
+    for key in (name, DEFAULT_TZ):
+        try:
+            return ZoneInfo(key)
+        except Exception:  # absent, not a zone, or no tz database on this machine
+            continue
+    # PST: behind every city we list, so at worst "today" lags by a few hours,
+    # which only keeps a just-ended week on the strict side.
+    return datetime.timezone(datetime.timedelta(hours=-8))
+
+
+def city_zones(root):
+    """slug -> `tz` out of data/cities.json. Whether that file is right is
+    scripts/validate_data.py's job: anything unreadable here means Pacific."""
+    try:
+        with open(os.path.join(root, "data", "cities.json"), encoding="utf-8") as fh:
+            return {c["slug"]: c.get("tz") for c in json.load(fh)["cities"]}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {}
 
 
 def enriched(card):
@@ -111,20 +127,28 @@ def main():
     parser.add_argument(
         "--today",
         type=datetime.date.fromisoformat,
-        help="the date to judge current weeks by (default: today, Pacific)",
+        help="one date to judge every city's weeks by (default: each city's own today)",
+    )
+    parser.add_argument(
+        "--now",
+        type=datetime.datetime.fromisoformat,
+        help="the instant to take each city's today from, with an offset (default: now)",
     )
     args = parser.parse_args()
     root = args.root
-    today = args.today or pacific_today()
+    now = args.now or datetime.datetime.now(datetime.timezone.utc)
+    zones = city_zones(root)
 
     weeks = week_files(root)
     if not weeks:
         print(f"no data/<city>/<week>.json under {root} — nothing to check")
         return 0
 
-    missing = []
+    missing, days = [], set()
     current = pages = 0
     for city, week in weeks:
+        today = args.today or now.astimezone(zone(zones.get(city))).date()
+        days.add(str(today))
         index = f"{city}/{week}/index.html"
         if not os.path.isfile(os.path.join(root, index)):
             missing.append(index)
@@ -145,7 +169,7 @@ def main():
                 missing.append(page)
 
     summary = (
-        f"{len(weeks)} week file(s), {current} current or upcoming as of {today}"
+        f"{len(weeks)} week file(s), {current} current or upcoming as of {' / '.join(sorted(days))}"
         f" with {pages} published card(s)"
     )
     if not missing:

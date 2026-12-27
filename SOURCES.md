@@ -152,6 +152,29 @@ Lodge, on TicketWeb and Songkick but on no LA anchor). Collect harvests a
 the city's anchors — so registering one buys a real fetch, and a venue that
 yields nothing over many runs should be parked like any other dead source.
 
+**Chicago (`chicago`) = the city and its suburbs**: Evanston, Skokie, Oak Park,
+Rosemont, Schaumburg, Naperville, Aurora, and the northwest Indiana towns next to the
+city (Hammond, Highland). Not Milwaukee, Rockford, Peoria or Madison, which the race
+calendars and 19hz sometimes list beside it. 19hz has a Chicago listing. Bike clubs
+nearly stop in winter; races and Meetup carry the sports track until spring.
+
+**New York (`new-york`) = the five boroughs and the nearby metro**: Jersey City,
+Hoboken, Newark, Yonkers, and the near side of Long Island. Not Philadelphia, Asbury
+Park, Atlantic City, the Hudson Valley (Bethel Woods) or the Hamptons, which DoNYC,
+EDMtrain and The Bowery Presents list beside it. A club ride that starts in the city
+and leaves it still counts. **19hz has no New York listing**: Resident Advisor is the
+anchor for electronic music, and NYC Noise finds the small rooms RA misses.
+
+Not registered for these two cities, with what was tried on 2026-12-27:
+
+- ohmyrockness.com and White Eagle Hall (Jersey City): a bot check over plain HTTP and
+  in the remote browser alike.
+- House of Blues Chicago, Irving Plaza, Brooklyn Paramount, Brooklyn Bowl, Knockdown
+  Center, Kings Theatre: a bot check over plain HTTP; the remote browser was not tried.
+- Nowadays and Teksupport: no listing in the page, in the remote browser either.
+
+Their bigger nights reach us through RA, DoNYC, NYC Noise and Do312.
+
 ---
 
 > Keep the registry current: when a site changes, dies, or a new ticketer or handle
