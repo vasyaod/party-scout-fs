@@ -138,9 +138,25 @@ CASES = [
 ]
 
 
-def check(root, today=TODAY):
+# Each city on its own clock (issue #52). `PAST` ended on Sunday Nov 1, and both
+# instants are around the midnight after it, so only the clock decides whether a
+# city's cards of that week still need their pages.
+ZONES = {
+    "los-angeles": None,  # no `tz`: Pacific
+    "chicago": "America/Chicago",
+    "new-york": "America/New_York",
+    "san-francisco": "Not/AZone",  # unknown: Pacific
+}
+CLOCK_CASES = [
+    ("Monday 05:30Z", "2026-11-02T05:30:00+00:00", ["chicago", "los-angeles", "san-francisco"]),
+    ("Monday 06:30Z", "2026-11-02T06:30:00+00:00", ["los-angeles", "san-francisco"]),
+    ("Monday 08:30Z", "2026-11-02T08:30:00+00:00", []),
+]
+
+
+def check(root, *when):
     return subprocess.run(
-        [sys.executable, CHECKER, "--root", root, "--today", today],
+        [sys.executable, CHECKER, "--root", root, *(when or ("--today", TODAY))],
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
@@ -164,13 +180,31 @@ def main():
             else:
                 print(f"  ok   {name}")
 
+        weeks = {(city, PAST): CARDS[:1] for city in ZONES}
+        root = build(tmp, "clocks", weeks, [f"{city}/{PAST}/index.html" for city in ZONES])
+        with open(os.path.join(root, "data", "cities.json"), "w", encoding="utf-8") as fh:
+            json.dump({"cities": [
+                {"slug": slug, "label": slug, **({"tz": tz} if tz else {})}
+                for slug, tz in ZONES.items()
+            ]}, fh)
+        for name, now, current in CLOCK_CASES:
+            name = f"{name}: the week is still on in {', '.join(current) or 'no city'}"
+            result = check(root, "--now", now)
+            got = [c for c in sorted(ZONES) if f"  {c}/{PAST}/{CARDS[0]['eid']}/" in result.stdout]
+            if got != current or result.returncode != bool(current):
+                failures.append(f"{name}: got {got}, exit={result.returncode}\n{result.stdout}")
+                print(f"  FAIL {name}")
+            else:
+                print(f"  ok   {name}")
+
+    total = len(CASES) + len(CLOCK_CASES)
     print()
     if failures:
         for failure in failures:
             print(failure)
-        print(f"{len(failures)}/{len(CASES)} case(s) FAILED")
+        print(f"{len(failures)}/{total} case(s) FAILED")
         return 1
-    print(f"{len(CASES)}/{len(CASES)} case(s) passed")
+    print(f"{total}/{total} case(s) passed")
     return 0
 
 

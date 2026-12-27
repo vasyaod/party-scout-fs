@@ -124,7 +124,10 @@ def _copy_week_as(stem):
 CASES = [
     ("json-parse", _truncate),
     ("cities-unlisted-partition", _new_partition),
-    ("cities-missing-partition", _cities(lambda d: d["cities"].append({"slug": "atlantis", "label": "Atlantis"}))),
+    ("cities-bad-tz", _cities(lambda d: d["cities"][0].__setitem__("tz", "America/Gotham"))),
+    ("cities-bad-tz", _cities(lambda d: d["cities"][0].__setitem__("tz", None))),
+    # A city that had weeks and lost its partition (a listed city without one is fine).
+    ("stats-unknown-city", lambda root: shutil.rmtree(os.path.join(root, "data", CITY))),
     ("cities-shape", _cities(lambda d: d.__setitem__("cities", [{"slug": "x"}]))),
     ("week-missing-field", _week(lambda w: w.pop("title"))),
     ("week-field-type", _week(lambda w: w.__setitem__("title", 5))),
@@ -317,6 +320,22 @@ def main() -> int:
         expect(
             "draft: empty eid on an enriched=0 event is still reported",
             result.returncode != 0 and "event-empty-field" in failed_codes(result.stdout),
+            result.stdout + result.stderr,
+        )
+        shutil.rmtree(root)
+
+        # Issue #52: a new city is listed before its first card creates data/<city>/,
+        # and `tz` is optional.
+        root = os.path.join(tmp, "new-city")
+        shutil.copytree(pristine, root)
+        _cities(lambda d: d["cities"].extend([
+            {"slug": "atlantis", "label": "Atlantis"},
+            {"slug": "el-dorado", "label": "El Dorado", "tz": "America/Bogota"},
+        ]))(root)
+        result = run(root)
+        expect(
+            "new city: listed with no data/<city>/ yet is not reported",
+            result.returncode == 0,
             result.stdout + result.stderr,
         )
         shutil.rmtree(root)

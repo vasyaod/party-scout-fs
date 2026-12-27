@@ -8,21 +8,45 @@ generates or edits the data must honor these. (Field shapes live in
 
 Data is partitioned **by city**. Each city is a kebab-case `slug` with a display
 `label`, and its weeks live under **`data/<slug>/`** (`index.json` + the per-week
-`<week>.json`/`.md`). The top-level **`data/cities.json`** lists the offered cities,
-in order (first = site default). Each week input carries `city` + `city_label`;
-`generate.py` writes to `data/<city>/` and keeps `cities.json` in sync.
+`<week>.json`/`.md`). The top-level **`data/cities.json`** lists the cities, in order
+(first = site default). Each week file carries `city` + `city_label`.
+
+**A city runs on its own clock.** The `tz` of its `cities.json` entry decides what
+"today" is there, when a week turns over and when an event has ended. `date`, `start`
+and `end` on a card are always the city's local time.
+
+**Listed is not yet offered.** `GET /events/cities`, which the site and the app read,
+leaves a listed city out until it has 20 enriched events in its current week and later
+(party-scout-service#285), so nobody can pick an empty city.
 
 **Current city list:**
 
 | slug | label | location | sources |
 |------|-------|----------|---------|
 | `san-francisco` | San Francisco | San Francisco & Bay Area | 19hz Bay Area, RA SF, EDMtrain SF, … (see SOURCES.md) |
-| `los-angeles` | Los Angeles | Los Angeles & SoCal | 19hz LA, RA LA, EDMtrain LA, Funcheap LA, … |
+| `los-angeles` | Los Angeles | Los Angeles & SoCal | 19hz LA, RA LA, EDMtrain LA, Insomniac, … |
+| `chicago` | Chicago | Chicago and its suburbs | 19hz Chicago, RA Chicago, EDMtrain Chicago, Do312, … |
+| `new-york` | New York | The five boroughs and the nearby metro (Jersey City, Hoboken) | RA New York, EDMtrain New York, DoNYC, NYC Noise, … |
 
-Add a city by: scanning its weeks into `weeks/<slug>/<week>.input.json` (with `city`
-+ `city_label` set), running `generate.py`, and adding it to this list. Every city
-follows ALL the rules below (per-week, per-track). Week files are still Monday-dated
-within each city.
+Every city follows ALL the rules below (per-week, per-track). Week files are
+Monday-dated within each city.
+
+**To add a city**, in one PR here:
+
+1. Add its entry to `data/cities.json`, after the existing ones, with every field
+   MODEL.md lists, `tz` included.
+2. Add its sources to `data/sources.json`: its own general listings, venues and
+   promoters, for both tracks, each one opened and seen to list events in the coming
+   weeks. An `active` source must be in a listed city, so 1 and 2 go together.
+3. Say what belongs to the metro, and what does not, in SOURCES.md ("What the cities
+   mean"), and add the city to the table above.
+4. Add its emblem: `city-<slug>.png` in the site root and `icons/<slug>/`
+   (`icons/README.md`). party-scout-ui needs the same file and the slug.
+
+Do **not** create `data/<slug>/`. The service does, with its `index.json` and its
+`stats.json` entry, in the commit that carries the first card. Then the service has to
+scan it: party-scout-service's scan window (`SCAN_CITIES`) names its cities itself, and
+party-scout-agent has per-city tables of its own (RA area, Meetup and RunGuides places).
 
 On the site, default city selection should be: hash deep-link -> saved city choice ->
 browser geolocation if the user already granted it -> IP-based geolocation fallback

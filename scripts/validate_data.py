@@ -63,6 +63,7 @@ import tempfile
 from collections import Counter
 from datetime import date, timedelta
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -536,8 +537,26 @@ def check_stats(rep: Report, per_city: dict) -> None:
         rep.add("stats-missing-city", where, city)
 
 
+def is_zone(name) -> bool:
+    """Is `name` an IANA time zone? Without a tz database here, any string passes."""
+    if not isinstance(name, str):
+        return False
+    for key in (name, "America/Los_Angeles"):
+        try:
+            ZoneInfo(key)
+        except Exception:  # unknown, or not a zone name at all ("", "../x", "America")
+            continue
+        return key == name
+    return True
+
+
 def check_cities(rep: Report) -> dict:
-    """data/cities.json vs the data/<city>/ partitions. Returns slug -> label."""
+    """data/cities.json vs the data/<city>/ partitions. Returns slug -> label.
+
+    A listed city may have no partition yet: a new city is listed first, and
+    party-scout-service creates `data/<city>/` with the first card (issue #52).
+    One that had weeks and lost them is still caught, by `stats-unknown-city`.
+    """
     path = os.path.join(DATA, "cities.json")
     where = rel(path)
     labels: dict = {}
@@ -555,8 +574,8 @@ def check_cities(rep: Report) -> dict:
             rep.add("cities-shape", at, "want {slug, label} strings")
             continue
         labels[entry["slug"]] = entry["label"]
-        if not os.path.isdir(os.path.join(DATA, entry["slug"])):
-            rep.add("cities-missing-partition", at, entry["slug"])
+        if "tz" in entry and not is_zone(entry["tz"]):
+            rep.add("cities-bad-tz", at, f"tz={entry['tz']!r} is not an IANA time zone")
     for name in sorted(os.listdir(DATA)):
         if os.path.isdir(os.path.join(DATA, name)) and name not in labels:
             rep.add("cities-unlisted-partition", where, name)

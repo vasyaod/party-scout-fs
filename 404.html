@@ -14,22 +14,29 @@
   // /{city}/{week}[/{event}] path is not a dead end, it is a hash route we have
   // not prerendered. Hand those to the app; keep the card for everything else.
   (function () {
-    // Cities the SPA can render. Keep in sync with the card's links below; an
-    // unlisted city simply falls through to the dead-end card, never to a
-    // redirect the app would answer with the wrong city.
-    var CITIES = ['san-francisco', 'los-angeles'];
+    // The cities are the ones data/cities.json lists; an unlisted one falls through
+    // to the dead-end card, never to a redirect the app would answer with the wrong
+    // city. So does every path of another shape, without asking.
     var m = /^\/([a-z0-9-]+)\/(\d{4}-\d{2}-\d{2})(\/[^/]+)?\/?$/.exec(location.pathname);
-    if (!m || CITIES.indexOf(m[1]) < 0) return;
-    // The target is always "/" plus a fragment, so it can never land back on a
-    // 404; replace() keeps the dead link out of history, so Back goes where the
-    // visitor came from. Any query string is dropped — the SPA reads none.
-    location.replace('/#/' + m[1] + '/' + m[2] + (m[3] || ''));
+    if (!m) return;
+    var root = document.documentElement;
+    var show = function () { root.className = ''; };
+    root.className = 'asking';         // no flash of the card before a redirect
+    setTimeout(show, 3000);
+    fetch('/data/cities.json').then(function (r) { return r.json(); }).then(function (doc) {
+      if (!doc.cities.some(function (c) { return c.slug === m[1]; })) return show();
+      // The target is always "/" plus a fragment, so it can never land back on a
+      // 404; replace() keeps the dead link out of history, so Back goes where the
+      // visitor came from. Any query string is dropped — the SPA reads none.
+      location.replace('/#/' + m[1] + '/' + m[2] + (m[3] || ''));
+    }).catch(show);
   })();
 </script>
 <style>
   body{font:16px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
        min-height:100vh;margin:0;display:flex;align-items:center;justify-content:center;
        text-align:center;color:#16181d;background:#faf9fe;padding:24px}
+  .asking body{visibility:hidden}
   .card{max-width:520px}
   img.owl{width:120px;height:120px;margin:0 auto .6em;display:block}
   h1{font-size:1.7rem;margin:.2em 0}
@@ -56,5 +63,20 @@
       <a href="/los-angeles/">Los Angeles</a>
     </div>
   </div>
+  <script>
+    // The other cities, once the API offers them. A city is in data/cities.json
+    // before it has any events, and a link to an empty one would be a dead end too.
+    fetch('https://api.party-scout.app/events/cities').then(function (r) { return r.json(); }).then(function (doc) {
+      var links = document.querySelector('.links');
+      doc.cities.forEach(function (c) {
+        var href = '/' + c.slug + '/';
+        if (!/^\/[a-z0-9-]+\/$/.test(href) || links.querySelector('a[href="' + href + '"]')) return;
+        var a = document.createElement('a');
+        a.href = href;
+        a.textContent = c.label;
+        links.append(' · ', a);
+      });
+    }).catch(function () {});          // the two links above stand on their own
+  </script>
 </body>
 </html>

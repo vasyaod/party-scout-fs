@@ -5,14 +5,32 @@
       "label": "San Francisco",
       "abbr": "SF",
       "lat": 37.7749,
-      "lon": -122.4194
+      "lon": -122.4194,
+      "tz": "America/Los_Angeles"
     },
     {
       "slug": "los-angeles",
       "label": "Los Angeles",
       "abbr": "LA",
       "lat": 34.0522,
-      "lon": -118.2437
+      "lon": -118.2437,
+      "tz": "America/Los_Angeles"
+    },
+    {
+      "slug": "chicago",
+      "label": "Chicago",
+      "abbr": "CHI",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "tz": "America/Chicago"
+    },
+    {
+      "slug": "new-york",
+      "label": "New York",
+      "abbr": "NYC",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "tz": "America/New_York"
     }
   ]
 }
