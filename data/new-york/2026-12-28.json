@@ -10428,7 +10428,7 @@
         "time": "7:30pm",
         "start": "19:30",
         "end": null,
-        "area": "New York",
+        "area": "Midtown",
         "venue": "Madison Square Garden",
         "address": "7th Ave & 32nd St, New York, NY 10001",
         "why": "A long-form improv jam set from one of the genre’s defining bands.",
@@ -10438,7 +10438,9 @@
         "tags": [
           "jam",
           "rock",
-          "live"
+          "live",
+          "jam band",
+          "new year's eve"
         ],
         "sources": [
           "https://donyc.com/events/2026/12/31/phish-tickets"
@@ -10455,31 +10457,45 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Phish",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-playoffs-sports-lounge-new-yea-e4bb07",
         "eid": "playoffs-sports-lounge-n-d966",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "PLAYOFFS SPORTS LOUNGE NEW YEARS EVE PARTY 2027",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-05:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "05:00",
+        "area": "Bronx",
         "venue": "Playoffs Sports Lounge",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "5668 Broadway, Bronx, NY 10463, USA",
+        "why": "Late-night NYE celebration with DJs and a long dancefloor run.",
+        "summary": "A high-energy New Year’s Eve party with music by guest DJs, bringing NYC partygoers together for a celebration from 9 PM to 5 AM.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "dj",
+          "21+",
+          "dance",
+          "party"
+        ],
         "sources": [
           "https://ra.co/events/2608797"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608797"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Playoffs%20Sports%20Lounge",
           "apple": "https://maps.apple.com/?q=Playoffs%20Sports%20Lounge"
@@ -10487,10 +10503,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/playoffs-sports-lounge-n-d966.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10538,58 +10554,77 @@
         "id": "2026-12-28-music-port-au-play-5c7aed",
         "eid": "port-au-play-75b3",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Port-au-Play",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "Brooklyn",
         "venue": "TBA",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "why": "New Year's Eve turns into Haitian Independence Day at midnight, and the organizers ask guests to dress in blue and red.",
+        "summary": "Life Itself's New Year's Eve party in Brooklyn: Haitian and West Indies sounds across multiple stages, with DJs, performances, installations, a vendor village, games and a midnight countdown, plus regulated Play Spaces.",
+        "promoter": "Life Itself Events",
+        "price": "$40",
+        "tags": [
+          "haitian",
+          "west indies",
+          "dj",
+          "live",
+          "party",
+          "nye",
+          "caribbean",
+          "play party"
+        ],
         "sources": [
+          "https://ra.co/events/2591173",
+          "https://lifeitselfevents.org/events/port-au-play/"
+        ],
+        "tickets": [
           "https://ra.co/events/2591173"
         ],
-        "tickets": [],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/port-au-play-75b3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "helloitsdjaj @arriquelife"
           },
           {
-            "name": "symmetrythomas"
+            "name": "symmetrythomas",
+            "instagram": "symmetrythomas"
           },
           {
-            "name": "helloitsdjaj"
+            "name": "helloitsdjaj",
+            "instagram": "helloitsdjaj"
           },
           {
-            "name": "houndcircus"
+            "name": "houndcircus",
+            "instagram": "houndcircus"
           },
           {
-            "name": "onekarimprime"
+            "name": "onekarimprime",
+            "instagram": "onekarimprime"
           },
           {
-            "name": "9niight9"
+            "name": "9niight9",
+            "instagram": "9niight9"
           },
           {
-            "name": "hazmatlive"
+            "name": "hazmatlive",
+            "instagram": "hazmatlive"
           },
           {
-            "name": "djsmokedagazz"
+            "name": "djsmokedagazz",
+            "instagram": "djsmokedagazz"
           }
         ]
       },
@@ -10597,25 +10632,35 @@
         "id": "2026-12-28-music-ravel-penthouse-new-year-s-eve-770b63",
         "eid": "ravel-penthouse-new-year-ecc6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Ravel Penthouse New Year's Eve Party 2027",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "SF",
         "venue": "Ravel Hotel",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "808 Queenz Plaza South; New York, NY 11101; United States",
+        "why": "Skyline-view penthouse party with DJs, open bar, and midnight spectacle",
+        "summary": "New Year’s Eve at Ravel Hotel Penthouse features NYC DJs spinning Top 40, hip-hop, house, and mashups, with a 5-hour open bar, midnight champagne toast, immersive visuals, live aerialists, and a balloon drop. The party is built around panoramic Manhattan skyline views from the penthouse.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2608779"
+        "price": "$90–$120",
+        "tags": [
+          "dj",
+          "house",
+          "hip-hop",
+          "free",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2608779",
+          "https://ra.co/events/2537041"
+        ],
+        "tickets": [
+          "https://ra.co/events/2608779",
+          "https://ra.co/events/2537041"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Ravel%20Hotel",
           "apple": "https://maps.apple.com/?q=Ravel%20Hotel"
@@ -10623,10 +10668,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/ravel-penthouse-new-year-ecc6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10638,25 +10683,36 @@
         "id": "2026-12-28-music-recreation-lounge-at-the-moxy-d205ab",
         "eid": "recreation-lounge-at-the-1050",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Recreation Lounge at The Moxy Hotel Downtown NYE27",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "20:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "02:00",
+        "area": "Financial District",
         "venue": "Recreation Lounge @ The Moxy Hotel Downtown",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "26 Ann St, New York, NY 10038",
+        "why": "An open-bar alternative to the usual New Year's Eve nightclub, in a more laid-back hotel lounge.",
+        "summary": "A New Year's Eve party in a Downtown Manhattan hotel lounge with a five-hour premium open bar, light bites during the first hour, live DJs and a midnight countdown.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2597039"
+        "price": "From $46.17",
+        "tags": [
+          "dj",
+          "21+",
+          "free",
+          "nye",
+          "open bar",
+          "nightlife"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2597039",
+          "https://www.eventbrite.com/e/2005488726768"
+        ],
+        "tickets": [
+          "https://ra.co/events/2597039",
+          "https://www.eventbrite.com/e/2005488726768"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Recreation%20Lounge%20%40%20The%20Moxy%20Hotel%20Downtown",
           "apple": "https://maps.apple.com/?q=Recreation%20Lounge%20%40%20The%20Moxy%20Hotel%20Downtown"
@@ -10664,35 +10720,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/recreation-lounge-at-the-1050.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-recreation-new-years-eve-party-cf0a6e",
         "eid": "recreation-new-years-eve-0860",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Recreation New Years Eve Party 2027",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "20:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Recreation Lounge @ The Moxy Hotel Downtown",
-        "address": "",
+        "address": "26 Ann St, New York, NY 10038",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2608784"
+        "price": "$79–$105",
+        "tags": [
+          "dj",
+          "nightlife",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2608784",
+          "https://ra.co/events/2603167"
+        ],
+        "tickets": [
+          "https://ra.co/events/2608784",
+          "https://ra.co/events/2603167"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Recreation%20Lounge%20%40%20The%20Moxy%20Hotel%20Downtown",
           "apple": "https://maps.apple.com/?q=Recreation%20Lounge%20%40%20The%20Moxy%20Hotel%20Downtown"
@@ -10700,10 +10764,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/recreation-new-years-eve-0860.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10715,25 +10779,32 @@
         "id": "2026-12-28-music-reggaeton-on-39th-street-new-y-29d4b0",
         "eid": "reggaeton-on-39th-street-cc43",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Reggaeton on 39th Street NEW YEARS EVE 2027 - Balldrop Midtown NYC Parrty",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "Midtown Manhattan",
         "venue": "The Addison NY",
-        "address": "",
-        "why": "",
+        "address": "214 West 39th Street New York, NY 10018 United States",
+        "why": "New Year's Eve reggaeton party with a midnight champagne toast and VIP bottle service",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "reggaeton",
+          "nightclub",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2602498"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2602498"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Addison%20NY",
           "apple": "https://maps.apple.com/?q=The%20Addison%20NY"
@@ -10741,10 +10812,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/reggaeton-on-39th-street-cc43.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

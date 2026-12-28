@@ -6380,15 +6380,20 @@
         "date": "2026-12-31",
         "time": "10pm-2am",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Destapas (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Madrid-style New Year's night on the dance floor, if you have an invite.",
+        "summary": "A New Year's Eve party at Destapas with DJs Aisin Gioro and Marie G bringing late-night Madrid energy to San Francisco, from the last hours of 2026 into 2027. It is a private, invite-only party.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live",
+          "nye",
+          "private party"
+        ],
         "sources": [
           "https://partiful.com/e/UKdqELDuSXq66hvJN3RP"
         ],
@@ -6400,35 +6405,55 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/aisin-gioro-marie-g-8f43.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Aisin Gioro",
+            "instagram": "dj_aisingioro"
+          },
+          {
+            "name": "Marie G",
+            "instagram": "mariegsound"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-all-white-nye-2027-bollywood-n-90e75c",
         "eid": "all-white-nye-2027-bolly-2834",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "All White Nye 2027 | Bollywood New Year's Eve",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm-2am",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Jose",
         "venue": "The Continental Bar Lounge & Patio (San Jose)",
-        "address": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
         "why": "",
-        "summary": "",
+        "summary": "San Jose’s biggest Bollywood NYE nightclub party, with all-white glamour, immersive holiday decor, and an epic countdown to 2027.",
         "promoter": "",
         "price": "$18+",
-        "tags": [],
-        "sources": [
-          "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807"
+        "tags": [
+          "bollywood",
+          "dj",
+          "nightclub",
+          "new year's eve"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/sober-years-eve-party-2027-sf/"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807",
+          "https://ra.co/events/2600972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Continental%20Bar%20Lounge%20%26%20Patio%20%28San%20Jose%29%2C%20San%20Jose",
           "apple": "https://maps.apple.com/?q=The%20Continental%20Bar%20Lounge%20%26%20Patio%20%28San%20Jose%29%2C%20San%20Jose"
@@ -6436,35 +6461,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/all-white-nye-2027-bolly-2834.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-bass-drop-nye-bear-grillz-dion-cb80d9",
         "eid": "bass-drop-nye-bear-grill-1edd",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Bass Drop NYE: Bear Grillz, Dion Timmer",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm-1:30am",
         "start": "21:00",
-        "end": null,
+        "end": "01:30",
         "area": "Sacramento",
         "venue": "The Rink Studios (Sacramento)",
-        "address": "",
+        "address": "1031 Del Paso Boulevard, Sacramento, CA 95815",
         "why": "",
-        "summary": "",
+        "summary": "New Year’s Eve bass event featuring Bear Grillz and Dion Timmer, with dubstep and bass music all night.",
         "promoter": "",
         "price": "$34.92-56.27",
-        "tags": [],
+        "tags": [
+          "dubstep",
+          "bass",
+          "dj"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/bass-drop-nye-w-bear-grillz-dion-timmer-tickets-2004671695004"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/bass-drop-nye-w-bear-grillz-dion-timmer-tickets-2004671695004"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Rink%20Studios%20%28Sacramento%29%2C%20Sacramento",
           "apple": "https://maps.apple.com/?q=The%20Rink%20Studios%20%28Sacramento%29%2C%20Sacramento"
@@ -6472,31 +6509,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/bass-drop-nye-bear-grill-1edd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-chango-c6426d",
         "eid": "chango-bc5d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Chango",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm-1am",
         "start": "21:00",
-        "end": null,
+        "end": "01:00",
         "area": "Sacramento",
         "venue": "Lowbrau (Sacramento)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "genre-blending DJ set",
+        "summary": "A New Year's Eve party inside LowBrau with Chango on the decks from open to close. 21+.",
         "promoter": "",
         "price": "$12-17",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live",
+          "NYE",
+          "21+"
+        ],
         "sources": [
           "https://posh.vip/e/nye-w-chango-at-lowbrau"
         ],
@@ -6508,17 +6550,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/chango-bc5d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chango",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-club-necromancy-goth-new-year-33797f",
         "eid": "club-necromancy-goth-new-da46",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Club Necromancy - Goth New Year's Eve",
         "day": "Thu",
         "date": "2026-12-31",
@@ -6527,16 +6575,26 @@
         "end": null,
         "area": "Sacramento",
         "venue": "Harlow's (Sacramento)",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
+        "why": "Late-night countdown with a house-to-disco journey and no cover",
+        "summary": "DJ Lillyfield keeps the floor moving with a New Year’s Eve set that travels from funk and soul into disco and house, with a four-on-the-floor kick carrying the night past midnight. Expect a warm, dancey countdown and a room that stays up into the first hour of the new year.",
         "promoter": "",
         "price": "$33-51",
-        "tags": [],
-        "sources": [
-          "https://www.etix.com/ticket/p/67516195/club-necromancya-goth-new-years-eve-sacramento-harlows"
+        "tags": [
+          "house",
+          "disco",
+          "funk",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.etix.com/ticket/p/67516195/club-necromancya-goth-new-years-eve-sacramento-harlows",
+          "https://ra.co/events/2600972",
+          "https://dothebay.com/events/2026/12/31/above-beyond-new-years-eve-1015-folsom-tickets",
+          "https://sf.funcheap.com/sober-years-eve-party-2027-sf/"
+        ],
+        "tickets": [
+          "https://ra.co/events/2600972"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Harlow%27s%20%28Sacramento%29%2C%20Sacramento",
           "apple": "https://maps.apple.com/?q=Harlow%27s%20%28Sacramento%29%2C%20Sacramento"
@@ -6544,31 +6602,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/club-necromancy-goth-new-da46.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-dj-checo-624a72",
         "eid": "dj-checo-e28c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "DJ Checo",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "10pm-2am",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "Berkeley",
         "venue": "Kip's (Berkeley)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "DJ-led New Year’s Eve club set.",
+        "summary": "Hip-hop and reggaeton set, with house, latin and top 40 also mentioned in the listing.",
         "promoter": "",
         "price": "free",
-        "tags": [],
+        "tags": [
+          "hip-hop",
+          "reggaeton",
+          "dj"
+        ],
         "sources": [
           "https://www.instagram.com/p/DhSP3q2SBov/"
         ],
@@ -6583,7 +6651,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
