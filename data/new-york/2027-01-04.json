@@ -2940,20 +2940,24 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "New York",
+        "area": "Lower East Side",
         "venue": "Bowery Ballroom",
         "address": "6 Delancey St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20–25",
         "tags": [
-          "live"
+          "live",
+          "live music"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/7/olth-tickets"
+          "https://donyc.com/events/2027/1/7/olth-tickets",
+          "https://mercuryeastpresents.com/tm-event/olth/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/olth-new-york-new-york-01-07-2027/event/00006570DA0CC526"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bowery%20Ballroom",
           "apple": "https://maps.apple.com/?q=Bowery%20Ballroom"
@@ -2965,31 +2969,58 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Olth",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Since my Beloved",
+            "instagram": null
+          },
+          {
+            "name": "Cash Only Tony's",
+            "instagram": null
+          },
+          {
+            "name": "LORRAINE",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-outer-heaven-presents-sasta-3c4037",
         "eid": "outer-heaven-presents-sa-e2df",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Outer Heaven presents: Sasta",
         "day": "Thu",
         "date": "2027-01-07",
         "time": "20:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "04:00",
+        "area": "Lower East Side",
         "venue": "Outer Heaven",
-        "address": "",
+        "address": "191 Chrystie Street, New York, NY 10002",
         "why": "",
-        "summary": "",
+        "summary": "A late-night microclub set geared toward dancing to house, disco, and techno in a small, minimalist club space with a DJ booth and arcade-game side room.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$50",
+        "tags": [
+          "house",
+          "disco",
+          "techno",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2612105"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612105"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outer%20Heaven",
           "apple": "https://maps.apple.com/?q=Outer%20Heaven"
@@ -2997,10 +3028,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/outer-heaven-presents-sa-32f7.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3016,23 +3047,31 @@
         "id": "2027-01-04-music-oystermen-brett-horton-cohorts-9920cb",
         "eid": "oystermen-brett-horton-c-54cc",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Oystermen, Brett Horton & Cohorts, Whippoorwill",
         "day": "Thu",
         "date": "2027-01-07",
         "time": "6 pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Mercury Lounge",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "217 E Houston St, New York, NY 10002",
+        "why": "Three country- and Americana-rooted acts sharing a club bill.",
+        "summary": "A club bill bringing together Oystermen, Brett Horton & Cohorts, and Whippoorwill, with rock/pop, country, and Americana-leaning songwriting in the mix. The night has a small-room, genre-blurring feel.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$12",
+        "tags": [
+          "country",
+          "americana",
+          "rock",
+          "live",
+          "live music",
+          "21+"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/7/oystermen-brett-horton-cohorts-whippoorwill-tickets"
+          "https://donyc.com/events/2027/1/7/oystermen-brett-horton-cohorts-whippoorwill-tickets",
+          "https://mercuryeastpresents.com/mercurylounge/"
         ],
         "tickets": [],
         "maps": {
@@ -3042,33 +3081,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/oystermen-brett-horton-c-54cc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Oystermen"
+          },
+          {
+            "name": "Brett Horton & Cohorts"
+          },
+          {
+            "name": "Whippoorwill"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-portugal-the-man-anthony-green-3c6a51",
         "eid": "portugal-the-man-anthony-ee53",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Portugal. The Man - Anthony Green",
         "day": "Thu",
         "date": "2027-01-07",
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Asbury Park",
         "venue": "The Stone Pony",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "913 Ocean Avenue, Asbury Park, NJ 07712",
+        "why": "The tour marks the 15-year anniversary of In the Mountain in the Cloud.",
+        "summary": "Portugal. The Man perform In the Mountain in the Cloud in its entirety, plus the album SHISH, with special guest Anthony Green.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "rock",
+          "indie",
+          "indie rock",
+          "live music"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/7/portugal-the-man-anthony-green-tickets"
+          "https://donyc.com/events/2027/1/7/portugal-the-man-anthony-green-tickets",
+          "https://www.stoneponyonline.com/events/portugal-the-man-2/"
         ],
         "tickets": [],
         "maps": {
@@ -3078,11 +3135,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/portugal-the-man-anthony-ee53.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Portugal. The Man",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Anthony Green",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-ravagers-mala-vista-metalleg-521304",
