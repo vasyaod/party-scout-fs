@@ -2169,7 +2169,7 @@
         "time": "22:00-04:00",
         "start": "22:00",
         "end": "04:00",
-        "area": "Brooklyn",
+        "area": "Bushwick",
         "venue": "Bossa Nova Civic Club",
         "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
         "why": "",
@@ -2179,7 +2179,9 @@
         "tags": [
           "dj",
           "21+",
-          "nightclub"
+          "nightclub",
+          "bass",
+          "club"
         ],
         "sources": [
           "https://ra.co/events/2612978"
@@ -2204,21 +2206,25 @@
         "id": "2026-12-28-music-djr-16113e",
         "eid": "djr-4920",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Djr",
         "day": "Wed",
         "date": "2026-12-30",
-        "time": "",
-        "start": null,
+        "time": "6pm",
+        "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "East Village",
         "venue": "Mercury Lounge",
-        "address": "",
+        "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$12",
+        "tags": [
+          "live",
+          "dj",
+          "pop"
+        ],
         "sources": [
           "https://donyc.com/events/2026/12/30/djr-tickets"
         ],
@@ -2230,37 +2236,61 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/djr-4920.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJR",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Circle Drive",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "2/14",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-dylan-brady-nick-leon-monica-c-466ae0",
         "eid": "dylan-brady-nick-leon-mo-e66f",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Dylan Brady, Nick León, monica.com",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "22:30-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:30",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Elsewhere",
         "address": "599 Johnson Ave, Brooklyn, NY 11237 USA",
         "why": "",
-        "summary": "",
+        "summary": "Club night with Dylan Brady and Nick León on the decks, plus monica.com and HALL. An electronic-focused late-night party at Elsewhere.",
         "promoter": "",
         "price": "$33.59-94.35",
-        "tags": [],
+        "tags": [
+          "electronic",
+          "dj",
+          "club"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/dylan-brady-nick-leon-monicacom-tickets-2004655022135",
           "https://ra.co/events/2588787",
           "https://edmtrain.com/new-york-city-ny/dylan-brady-of-100-gecs-nick-leon-553672"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/dylan-brady-nick-leon-monicacom-tickets-2004655022135",
+          "https://ra.co/events/2588787"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=599%20Johnson%20Ave%2C%20Brooklyn%2C%20NY%2011237%20USA",
           "apple": "https://maps.apple.com/?q=599%20Johnson%20Ave%2C%20Brooklyn%2C%20NY%2011237%20USA"
@@ -2271,7 +2301,7 @@
         "image": "https://images.ra.co/75f3626200d5dc0cda60eac1ed3ba56519e7ffda.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2346,29 +2376,39 @@
         "id": "2026-12-28-music-hand-to-phone-974bb3",
         "eid": "hand-to-phone-14e1",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Hand to Phone",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "20:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "02:00",
+        "area": "Brooklyn",
         "venue": "Mood Ring",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1260 Myrtle Ave, Brooklyn, NY 11221, USA",
+        "why": "Free no-cover party with a clubby New Year’s warm-up DJ lineup.",
+        "summary": "House, electroclash, darkwave, dark disco, body music and rave bangers from special guests Nadine + Rider alongside resident DJs Ivy Oh and Alex English.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "electroclash",
+          "darkwave",
+          "dj",
+          "free"
+        ],
         "sources": [
           "https://ra.co/events/2612270",
           {
             "url": "https://theskint.com/",
             "hidden": true
-          }
+          },
+          "https://ra.co/events/2612145"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612270",
+          "https://ra.co/events/2612145"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Mood%20Ring",
           "apple": "https://maps.apple.com/?q=Mood%20Ring"
@@ -2376,10 +2416,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/hand-to-phone-14e1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -17865,26 +17905,33 @@
         "id": "2026-12-28-sports-fashion-new-year-s-eve-eve-e233a0",
         "eid": "fashion-new-year-s-eve-e-d502",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "Fashion New Year's Eve Eve",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "06:20 AM",
         "start": "06:20",
-        "end": null,
-        "area": "",
+        "end": "07:25",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A yearly club tradition that swaps plain kit for holiday outfits and ends the year with goal-sharing.",
+        "summary": "NYCC's annual fashion ride laps Central Park in holiday dress: 3 laps, 18 miles, A level, rotating paceline, no drop. Riders share their 2026 cycling achievements and 2027 goals.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "outdoor",
+          "cycling",
+          "group ride",
+          "holiday dress"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/jOyZbY"
         ],
         "tickets": [],
         "maps": {
@@ -17894,31 +17941,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/fashion-new-year-s-eve-e-d676.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-guided-mindful-walking-in-natu-7df148",
         "eid": "guided-mindful-walking-i-e46c",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Guided Mindful Walking in Nature - Fort Greene Park Edition with Museum Visit",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "",
+        "end": "14:30",
+        "area": "Brooklyn",
         "venue": "Target Atlantic Center, 139 Flatbush Ave",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "139 Flatbush Ave, Brooklyn, NY",
+        "why": "Hands-on mindfulness workshop with guided practice walks.",
+        "summary": "A guided mindful walking workshop in Fort Greene Park, with a breathing and exercise session followed by practice walks focused on present-moment awareness of each step and the surrounding sights, sounds, and smells.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/shorewalkers-members-only/events/317947269/"
         ],
@@ -17930,10 +17981,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/guided-mindful-walking-i-e46c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

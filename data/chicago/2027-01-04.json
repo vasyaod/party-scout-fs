@@ -371,18 +371,20 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "Chicago",
+        "area": "Evanston",
         "venue": "SPACE",
         "address": "1245 Chicago Avenue, Evanston, IL 60202",
-        "why": "Annual Bowie tribute with a funky, surprise-filled setlist",
-        "summary": "The True Believers return for their annual celebration of the music of David Bowie, mixing funky 70s material with plenty of surprises.",
+        "why": "An annual Bowie celebration timed to what would have been his 80th year, with lots of surprises promised this time.",
+        "summary": "The True Believers return for their annual celebration of David Bowie's music, marking what would have been his 80th year, with funky 70s material and plenty of surprises.",
         "promoter": "",
         "price": "",
         "tags": [
           "live",
           "rock",
           "tribute",
-          "funk"
+          "funk",
+          "david bowie",
+          "live music"
         ],
         "sources": [
           "https://do312.com/events/2027/1/6/john-mead-s-true-believers-play-bowie-tickets"
@@ -399,29 +401,40 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "John Mead's True Believers"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-katseye-the-wildworld-tour-4e6628",
         "eid": "katseye-the-wildworld-to-4e63",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Katseye: The Wildworld Tour",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "West Loop",
         "venue": "United Center",
-        "address": "",
+        "address": "1901 W. Madison Street, Chicago, IL 60612",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "From ~$350 (resale)",
+        "tags": [
+          "live",
+          "k-pop",
+          "pop",
+          "arena"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/6/katseye-the-wildworld-tour-tickets"
+          "https://do312.com/events/2027/1/6/katseye-the-wildworld-tour-tickets",
+          "https://www.rateyourseats.com/tickets/events/katseye-tickets-chicago-united-center-january-6-2027-7027955"
         ],
         "tickets": [],
         "maps": {
@@ -431,35 +444,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/katseye-the-wildworld-to-4e63.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "KATSEYE",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-open-source-e2701-1916c3",
         "eid": "open-source-e2701-164b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "OPEN-SOURCE-e2701",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "21:00-02:30",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "02:30",
+        "area": "Chicago",
         "venue": "Bourbon On Division",
-        "address": "",
-        "why": "",
+        "address": "2050 W Division St, Chicago, IL 60622, USA",
+        "why": "Genre-diverse DJ party with a flexible, anything-goes dancefloor approach",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "dj",
+          "house",
+          "techno",
+          "bass",
+          "drum-and-bass"
+        ],
         "sources": [
           "https://ra.co/events/2609164"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2609164"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bourbon%20On%20Division",
           "apple": "https://maps.apple.com/?q=Bourbon%20On%20Division"
@@ -467,10 +494,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/open-source-e2701-164b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -492,21 +519,25 @@
         "id": "2027-01-04-music-organic-music-quartet-smooie-m-2e0ba3",
         "eid": "organic-music-quartet-sm-183a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Organic Music Quartet / Smooie / Mr. Yipeman",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Empty Bottle",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1035 N. Western Ave., Chicago, IL 60622",
+        "why": "Improvised, shape-shifting quartet set.",
+        "summary": "Chicago-based group Organic Music Quartet blurs the line between composition and improvisation, creating spontaneous melodies and rhythms that fit the energy of the room in the moment. The quartet promises an immersive, singular experience.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$16",
+        "tags": [
+          "live",
+          "jazz",
+          "improv"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/6/organic-music-quartet-smooie-mr-yipeman-tickets"
         ],
@@ -518,33 +549,40 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/organic-music-quartet-sm-183a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-music-simone-green-c74ca3",
         "eid": "simone-green-af55",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Simone Green",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "West Loop",
         "venue": "City Winery",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1200 W Randolph St, Chicago, IL 60607",
+        "why": "A soulful show celebrating strength, resilience and identity from the singer behind the independent radio hit “We Could Be” and the group Soul Sanctuary.",
+        "summary": "Chicago vocalist and songwriter Simone Green brings the Black Queen experience to the stage, blending soul, R&B, gospel and contemporary music around her recent album of the same name.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35–$55",
+        "tags": [
+          "soul",
+          "r&b",
+          "gospel",
+          "live",
+          "live music"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/6/simone-green-tickets"
+          "https://do312.com/events/2027/1/6/simone-green-tickets",
+          "https://tickets.citywinery.com/event/simone-green-vongvp"
         ],
         "tickets": [],
         "maps": {
@@ -554,31 +592,40 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/simone-green-af55.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Simone Green",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-soup-bread-997bd7",
         "eid": "soup-bread-e4a5",
         "track": "music",
-        "category": "",
+        "category": "Market",
         "name": "Soup & Bread",
         "day": "Wed",
         "date": "2027-01-06",
         "time": "5 pm",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "The Hideout",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1354 W Wabansia Ave, Chicago, IL 60642",
+        "why": "A community food-and-music-adjacent gathering built around shared soup",
+        "summary": "Soup & Bread returns to the Hideout for an evening of soup and sociability, with soups from 6-8 cooks plus donations of bread and baked goods.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/6/soup-bread-tickets"
         ],
@@ -590,10 +637,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/soup-bread-e4a5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
