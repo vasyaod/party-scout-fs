@@ -48,7 +48,9 @@ merge/never-delete, JSON-only-but-actionable links, verification — are in
 CI (`.github/workflows/data-integrity.yml`) refuses a pull request or a push to
 `main` that removes an event from a week file — REQUIREMENTS.md rule 7 says an
 event that drops out of view is kept and flagged `active: false`, never deleted.
-Additions, `active` flips and re-keyed `id`s all pass. To run it by hand against
+Additions, `active` flips and re-keyed `id`s all pass. So do the two removals
+rule 7 allows, a duplicate folded into its keeper and a spectator game on the
+`sports` track, when the commit message declares them. To run it by hand against
 whatever you are about to push:
 
 ```

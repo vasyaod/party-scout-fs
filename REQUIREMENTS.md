@@ -172,7 +172,9 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    that aren't club-DJ nightlife), **skateboarding** (skate sessions/meets), plus
    hiking, climbing, swim/surf, yoga/fitness crews, and the like. If it's people moving
    their bodies together, it's an activity — file it here (rule 3), verified (rule 1).
-   Only pure spectator/nightlife stuff stays off this track. When unsure whether
+   Only pure spectator/nightlife stuff stays off this track: a pro or college game
+   people buy a ticket to watch is not an activity, but a group's own outing to one is
+   (rule 3d). A spectator game already published comes out under rule 7. When unsure whether
    something is "sporty enough," default to **in** — breadth is wanted (rule 4).
 3e. **The weekly scan uses WEBSITES / APIs only — Instagram is a SEPARATE process.**
    The scheduled scan pulls from the web/API sources in SOURCES.md (19hz, RA,
@@ -210,13 +212,20 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    never wiped by a later run that lacks it). Tags are unioned.
 7. **Never delete events.** A party can drop out of view but still exist — an event
    missing from the latest scan is kept and flagged `active: false` ("carried
-   over"); it flips back to `active: true` if it reappears. The one exception is a
+   over"); it flips back to `active: true` if it reappears. There are two exceptions,
+   and each must be declared in the commit message. The first is a
    rule 1b **fold**: when a dedupe verdict merges two cards that were *both* already
-   published, the loser is orphaned and comes out — but only declared, with a
+   published, the loser is orphaned and comes out, declared with a
    `Fold: <removed-id> -> <keeper-id>` trailer on its own line in the commit message,
    one per retracted card, and only when that keeper is still in the same week file.
-   `tools/check_no_event_deletions.py` enforces both halves; an undeclared removal,
-   or one whose named keeper isn't there, still fails.
+   The second is a card rule 3d-i **excludes**: a game people only watch, published on
+   the `sports` track. It has no keeper to fold into, and `active: false` would tell
+   search engines the game is cancelled, so it comes out, declared with an
+   `Off-track: <removed-id> (spectator-game)` trailer on its own line, one per card.
+   `spectator-game` is the only accepted reason, and only for a `sports` card.
+   `tools/check_no_event_deletions.py` enforces all of this; an undeclared removal, or
+   a declaration that does not qualify, still fails. `tools/remove_off_track.py` makes
+   the edit and prints the trailers.
 
 ## Links & buttons (site)
 

@@ -12,12 +12,21 @@ at a base commit and fails if an event that was present there is gone. Additions
 are free; so is `active: true` -> `active: false` (that IS the carried-over
 form rule 7 asks for).
 
-The one legitimate removal is a *fold*: rule 1b says the same real-world event
+Two removals are legitimate, and both have to be declared in a commit message.
+
+The first is a *fold*: rule 1b says the same real-world event
 gets one card, so when a dedupe verdict merges two already-published duplicates
 the loser's card is orphaned and belongs out of the file. That is declared in the
 commit message with a `Fold: <removed-id> -> <keeper-id>` trailer, and it is only
 honoured when `<keeper-id>` is actually present in the same week file at head —
 so a fold cannot quietly become a deletion by naming a keeper that isn't there.
+
+The second is a card rule 3d-i keeps off the `sports` track: a game people only
+watch. It has no keeper to fold into, and `active: false` would publish it as
+cancelled. It is declared with an `Off-track: <removed-id> (spectator-game)`
+trailer, honoured only when the card was on the `sports` track at the base commit
+and the reason is one of `OFF_TRACK_REASONS`.
+
 Every commit in `<base>..<head>` is read, because one push can carry several.
 
 Usage:
@@ -41,6 +50,15 @@ WEEK_FILE = re.compile(r"^data/[^/]+/\d{4}-\d{2}-\d{2}\.json$")
 # A whole line of its own, so the prose above it ("… -> …" shorthand in the body
 # of 1bf1f30, say) cannot be mistaken for a declaration.
 FOLD_TRAILER = re.compile(r"^Fold:[ \t]*(\S+)[ \t]*->[ \t]*(\S+)[ \t]*$", re.MULTILINE)
+
+# The id is one token and the reason is required, so a bare id or a free-text
+# excuse is not a declaration.
+OFF_TRACK_TRAILER = re.compile(
+    r"^Off-track:[ \t]*(\S+)[ \t]+\(([^()\n]*)\)[ \t]*$", re.MULTILINE
+)
+OFF_TRACK_REASONS = ("spectator-game",)
+# Rule 3d-i is about this track only; a music card is never "off" it.
+OFF_TRACK_FROM = "sports"
 
 
 def git(*args):
@@ -116,8 +134,16 @@ def removed_events(before, after):
     ]
 
 
-def fold_declarations(base, head):
-    """`{removed-id: {keeper-id, …}}` declared by the commits in `base..head`.
+def commit_messages(base, head):
+    """The text of every commit message in `base..head`."""
+    out = git("log", "--format=%B", f"{base}..{head}")
+    if out is None:
+        sys.exit(f"error: cannot read commit messages for {base}..{head}")
+    return out.decode("utf-8", "replace")
+
+
+def fold_declarations(messages):
+    """`{removed-id: {keeper-id, …}}` declared by the commits in the range.
 
     Read across the whole range, not just the tip: a single push can carry
     several folds, and the range is exactly the set of commits this run is
@@ -125,13 +151,49 @@ def fold_declarations(base, head):
     its declared keepers survives — the check below is "the event went
     somewhere", and one surviving keeper is that somewhere.
     """
-    out = git("log", "--format=%B", f"{base}..{head}")
-    if out is None:
-        sys.exit(f"error: cannot read commit messages for {base}..{head}")
     folds = {}
-    for removed, keeper in FOLD_TRAILER.findall(out.decode("utf-8", "replace")):
+    for removed, keeper in FOLD_TRAILER.findall(messages):
         folds.setdefault(removed, set()).add(keeper)
     return folds
+
+
+def off_track_declarations(messages):
+    """`{removed-id: {reason, …}}` declared by the commits in the range."""
+    declared = {}
+    for removed, reason in OFF_TRACK_TRAILER.findall(messages):
+        declared.setdefault(removed, set()).add(reason)
+    return declared
+
+
+def track_ids(raw, track):
+    """The ids filed under `track` in a week file `events` has already accepted."""
+    listing = json.loads(raw)["tracks"].get(track, [])
+    return {e["id"] for e in listing if isinstance(e, dict) and e.get("id")}
+
+
+def split_off_track(unaccounted, on_track, declared):
+    """Partition `split_folds`' leftovers into (off-track removals, still unaccounted).
+
+    `on_track` is the ids that were on `OFF_TRACK_FROM` at the base commit. A
+    declaration that does not qualify stays a failure, and says why.
+    """
+    removed, left = [], []
+    for event, note in unaccounted:
+        eid = event.get("id")
+        reasons = declared.get(eid) if eid else None
+        if not reasons:
+            left.append((event, note))
+        elif eid not in on_track:
+            left.append(
+                (event, f"declared `Off-track:`, but it was not on `{OFF_TRACK_FROM}`")
+            )
+        elif not reasons.intersection(OFF_TRACK_REASONS):
+            given = ", ".join(sorted(reasons))
+            left.append((event, f"declared `Off-track:` for an unknown reason: {given}"))
+        else:
+            reason = sorted(reasons.intersection(OFF_TRACK_REASONS))[0]
+            removed.append((event, reason))
+    return removed, left
 
 
 def split_folds(gone, head_events, folds):
@@ -195,10 +257,13 @@ def main():
         print(f"no week files changed between {base[:12]} and {head} — nothing to check")
         return 0
 
-    folds = fold_declarations(base, head)
+    messages = commit_messages(base, head)
+    folds = fold_declarations(messages)
+    off_track = off_track_declarations(messages)
 
     failures = []
     honoured = []
+    excluded = []
     for path in paths:
         before = blob(base, path)
         if before is None:
@@ -226,6 +291,11 @@ def main():
             folded, unaccounted = split_folds(gone, head_events, folds)
             if folded:
                 honoured.append((path, folded))
+            taken_off, unaccounted = split_off_track(
+                unaccounted, track_ids(before, OFF_TRACK_FROM), off_track
+            )
+            if taken_off:
+                excluded.append((path, taken_off))
             if unaccounted:
                 failures.append((path, unaccounted, None))
 
@@ -236,6 +306,15 @@ def main():
             print(f"\n  {path}")
             for event, keeper in folded:
                 print(f"    - {describe(event)}\n      folded into {keeper}")
+        print()
+
+    if excluded:
+        total_off = sum(len(e) for _, e in excluded)
+        print(f"{total_off} declared off-track removal(s) honoured:")
+        for path, taken_off in excluded:
+            print(f"\n  {path}")
+            for event, reason in taken_off:
+                print(f"    - {describe(event)}\n      off-track: {reason}")
         print()
 
     total = sum(len(gone) for _, gone, _ in failures)
@@ -257,6 +336,9 @@ def main():
         "\nthat stays in the same week file — declare it in the commit message with a"
         "\n`Fold: <removed-id> -> <keeper-id>` trailer on a line of its own, one per"
         "\nretracted card. The keeper must be present at head for it to count."
+        "\n\nIf it is a rule 3d-i exclusion — a game people only watch, published on the"
+        "\n`sports` track — declare it with an `Off-track: <removed-id> (spectator-game)`"
+        "\ntrailer on a line of its own, one per card."
     )
     return 1
 

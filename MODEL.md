@@ -162,7 +162,7 @@ Jun 25–28 2026 weekend → `2026-06-22.json`). Carries `city` + `city_label` t
 | `image_generated` | boolean | `true` when `image` is an **AI-generated placeholder** (no real flyer could be found) — so it can be **replaced** if a real flyer turns up later. `false` for a real found flyer (or no image). Set by the enrichment, preserved across re-generation. |
 | `popularity` | integer 0–10 | **Hidden** heuristic popularity/hype score (NOT shown on the site) — a ranking signal. Blended from RA interest count, headliner/marquee fame, festival/block-party scale, and price tier. |
 | `enriched` | integer ≥ 0 | How many **completed enrichment passes** the event has had. `0` = no pass on record (an event we harvested but never worked); `1`/`2`/`3` = how many times. A pass that ran and filled nothing still counts — some gaps exist nowhere, so counting improvements would leave those events reading as permanently neglected; pair it with the pool's `missing` to see whether a pass helped. Written by `candidate_pool.py record`, **merged upward only** (a re-scan re-derives it from 0 and must never lower it), and **never a publish gate**. Defaults to `0`. See REQUIREMENTS rule 23. |
-| `active` | boolean | `true` if present in the latest scan; `false` = "carried over" (kept from a prior scan, dimmed on the site). Never deleted. |
+| `active` | boolean | `true` if present in the latest scan; `false` = "carried over" (kept from a prior scan, dimmed on the site). Never deleted, apart from the two declared exceptions in REQUIREMENTS.md rule 7. |
 
 ### Link rules (summary — see REQUIREMENTS.md)
 
