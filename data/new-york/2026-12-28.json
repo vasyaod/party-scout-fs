@@ -908,21 +908,26 @@
         "time": "9:30pm",
         "start": "21:30",
         "end": null,
-        "area": "New York",
+        "area": "Greenwich Village",
         "venue": "Blue Note Jazz Club",
         "address": "131 West Third Street, New York, NY 10012",
-        "why": "late-show set from a returning jazz trumpeter",
-        "summary": "Trumpeter Chris Botti returns to Blue Note for his 22nd Annual Holiday Residency. Settle in for the evening's second set.",
+        "why": "Botti has played the Blue Note every December since 2005, and this set is part of that four-week holiday run.",
+        "summary": "Trumpeter Chris Botti returns to Blue Note for his 22nd Annual Holiday Residency. This is the evening's second set.",
         "promoter": "",
         "price": "",
         "tags": [
           "jazz",
-          "live"
+          "live",
+          "trumpet",
+          "residency"
         ],
         "sources": [
-          "https://donyc.com/events/2026/12/29/chris-botti-tickets-1zeqjn8"
+          "https://donyc.com/events/2026/12/29/chris-botti-tickets-1zeqjn8",
+          "https://www.bluenotejazz.com/nyc/tm-event/chris-botti-57/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14238074?theme=bluenoteny"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Blue%20Note%20Jazz%20Club",
           "apple": "https://maps.apple.com/?q=Blue%20Note%20Jazz%20Club"
@@ -934,7 +939,34 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chris Botti",
+            "role": "headliner"
+          },
+          {
+            "name": "Lee Pearson"
+          },
+          {
+            "name": "Barry Stephenson"
+          },
+          {
+            "name": "Gilad Hekselman"
+          },
+          {
+            "name": "Taylor Eigsti"
+          },
+          {
+            "name": "Anastasiia Mazurok"
+          },
+          {
+            "name": "Veronica Swift"
+          },
+          {
+            "name": "John Splithoff"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-chris-botti-f03580",
@@ -979,21 +1011,26 @@
         "id": "2026-12-28-music-dar-williams-03ac75",
         "eid": "dar-williams-34b8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dar Williams",
         "day": "Tue",
         "date": "2026-12-29",
-        "time": "",
-        "start": null,
+        "time": "8pm",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Gowanus",
         "venue": "The Bell House",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "149 7th St, Brooklyn, NY 11205",
+        "why": "Singer-songwriter folk set with an intimate club show.",
+        "summary": "Dar Williams plays folk and indie folk.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "folk",
+          "indie folk",
+          "live",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://donyc.com/events/2026/12/29/dar-williams-tickets"
         ],
@@ -1005,11 +1042,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/dar-williams-34b8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dar Williams",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-dmg-free-tues-e0a801",
@@ -1022,14 +1065,20 @@
         "time": "6:30pm-9:30pm",
         "start": "18:30",
         "end": "21:30",
-        "area": "",
+        "area": "Chinatown",
         "venue": "downtown music gallery",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "13 Monroe St",
+        "why": "Free admission to an in-store concert on the east side of Chinatown.",
+        "summary": "Part of Downtown Music Gallery’s free weekly Tuesday performance series, held in the record store’s basement space. Donations are welcome.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "music",
+          "dj",
+          "live music",
+          "in-store"
+        ],
         "sources": [
           {
             "url": "https://www.downtownmusicgallery.com/shows.php",
@@ -1044,35 +1093,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/dmg-free-tues-961b.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-free-range-jodi-al-menne-h-pru-e2e614",
         "eid": "free-range-jodi-al-menne-5159",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Free Range, Jodi & Al Menne, h. pruz, Red PK, Cameron Wisch",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "7pm",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "New York",
         "venue": "cassette",
-        "address": "",
+        "address": "68-38 Forest Avenue, Storefront B, Ridgewood, New York 11385",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "indie",
+          "live",
+          "songwriter"
+        ],
         "sources": [
           "https://dice.fm/event/69dpb7-free-range-jodi-al-menne-h-pruz-red-pk-cameron-wisch-29th-dec-cassette-new-york-city-tickets?lng=en-US"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/69dpb7-free-range-jodi-al-menne-h-pruz-red-pk-cameron-wisch-29th-dec-cassette-new-york-city-tickets?lng=en-US"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=cassette",
           "apple": "https://maps.apple.com/?q=cassette"
@@ -1080,11 +1135,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/free-range-jodi-al-menne-5159.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "H. Pruz",
+            "instagram": null
+          },
+          {
+            "name": "Free Range",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-gov-t-mule-with-audley-freed-fbeb1a",
