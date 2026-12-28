@@ -3439,7 +3439,7 @@
         "time": "7:30pm",
         "start": "19:30",
         "end": null,
-        "area": "New York",
+        "area": "Midtown",
         "venue": "Madison Square Garden",
         "address": "7th Ave & 32nd St, New York, NY 10001",
         "why": "Four-night New Year’s run with a milestone show at MSG.",
@@ -3449,7 +3449,8 @@
         "tags": [
           "live",
           "jam",
-          "rock"
+          "rock",
+          "jam band"
         ],
         "sources": [
           "https://donyc.com/events/2026/12/30/phish-tickets"
@@ -3466,7 +3467,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Phish",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-residents-db9e00",
@@ -3477,20 +3484,26 @@
         "day": "Wed",
         "date": "2026-12-30",
         "time": "17:00-00:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "17:00",
+        "end": "00:00",
+        "area": "Brooklyn",
         "venue": "MAD Radio NYC",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "395 WYTHE AVE, BROOKLYN, NEW YORK",
+        "why": "Listening-bar format centered on intentional sound.",
+        "summary": "MAD Radio is a listening bar and cultural platform based in New York City, dedicated to sound with intention.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://ra.co/events/2614396"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614396"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=MAD%20Radio%20NYC",
           "apple": "https://maps.apple.com/?q=MAD%20Radio%20NYC"
@@ -3498,31 +3511,37 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/residents-e562.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-ripe-3aa5c8",
         "eid": "ripe-9a68",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Ripe",
         "day": "Wed",
         "date": "2026-12-30",
-        "time": "",
-        "start": null,
+        "time": "9pm",
+        "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Williamsburg",
         "venue": "Brooklyn Bowl",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "61 Wythe Avenue, Brooklyn, NY 11249",
+        "why": "The live show has always been at the core of who Ripe is, and the band has played festivals including Bonnaroo, Firefly and Bottlerock.",
+        "summary": "Boston quartet Ripe plays sleek grooves and bold melodies, with a high-energy, freewheeling stage show and songs from their Glassnote album Bright Blues.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie",
+          "live",
+          "rock",
+          "funk",
+          "live band"
+        ],
         "sources": [
           "https://donyc.com/events/2026/12/30/ripe-tickets"
         ],
@@ -3534,31 +3553,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/ripe-9a68.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ripe",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-set-session-anthony-pearlman-w-5c8d54",
         "eid": "set-session-anthony-pear-f85d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Set & Session: Anthony Pearlman (w/ Caleb Wheeler Curtis, Thorbjørn Stefansson, Angus Mason)",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "10:30pm",
         "start": "22:30",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "New York",
         "venue": "close up jazz",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "154 Orchard St, New York 10002",
+        "why": "Session format with a pianist-led quartet.",
+        "summary": "Pianist and composer Anthony Pearlman leads a session with Caleb Wheeler Curtis on saxophone, Thorbjorn Stefansson on bass, and Angus Mason on drums. The music leans bluesy and rough around the edges, with a structure you can still latch on to — muddy, serene, patient, and delicate.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$22",
+        "tags": [
+          "jazz",
+          "live",
+          "dj"
+        ],
         "sources": [
           "https://www.viewcy.com/event/anthony_pearlman__ne_1"
         ],
@@ -3570,10 +3600,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/set-session-anthony-pear-f85d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -18372,19 +18402,24 @@
         "time": "09:00 AM",
         "start": "09:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "New York",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Level B paceline ride of 39 miles with 2,050 ft of climbing at 18 mph; it is a drop ride and joining requires signing in with NYCC.",
+        "summary": "New York Cycle Club road ride to Piermont via River Road, the \"back\" way through New Jersey and the Erie Rail Trail, with a coffee stop at Bunbury's and a climb through the Columbia Lamont campus back to 9W.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "cycling",
+          "group ride",
+          "road ride"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/vygANJ"
         ],
         "tickets": [],
         "maps": {
@@ -18394,10 +18429,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/piermont-the-back-way-adba.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
