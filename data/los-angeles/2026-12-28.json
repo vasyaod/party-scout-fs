@@ -6654,9 +6654,9 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
         "why": "A rare Blue Note appearance centered on archives and new work.",
         "summary": "yasiin bey brings his hip-hop to the Blue Note, drawing on archives and new work from a career that began in the 1990s. The set blends his longstanding music with fresh material in an intimate club setting.",
         "promoter": "",
@@ -6682,66 +6682,86 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "yasiin bey",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-6am-x-industryhours-present-on-da84da",
         "eid": "6am-x-industryhours-pres-fdb5",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "6AM x IndustryHours present: One For The Books (Fundraiser Event)",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "12:00-22:00",
         "start": "12:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "DTLA",
         "venue": "TBA - The Last Bookstore DTLA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A fundraiser built around a live DJ livestream inside a beloved independent bookstore.",
+        "summary": "A free day-to-evening livestream of DJs while The Last Bookstore keeps normal operations and spotlights its vinyl record selection. Community group Ground Game LA is a partner, and net proceeds benefit the store’s GoFundMe campaign.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "outdoor"
+        ],
         "sources": [
           "https://ra.co/events/2618184"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2618184"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/6am-x-industryhours-pres-fdb5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-afters-tooneyverse-dca670",
         "eid": "afters-tooneyverse-5b1a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Afters @ Tooneyverse",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
-        "why": "",
-        "summary": "",
+        "why": "After-hours format with a cross-genre soundtrack.",
+        "summary": "Keep the night going at Tooneyverse Afters, where house, EDM, hip-hop and pop come together in a space where music, art and nightlife meet.",
         "promoter": "",
         "price": "$15+",
-        "tags": [],
+        "tags": [
+          "house",
+          "edm",
+          "hip-hop",
+          "pop",
+          "dj"
+        ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2026-12-29",
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564477",
           "https://ra.co/events/2617900"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617900"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -6752,28 +6772,33 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-nightshift-after-hours-421959",
         "eid": "nightshift-after-hours-5a98",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nightshift After Hours",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "11pm-5am",
         "start": "23:00",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "The Lexington (Los Angeles)",
         "address": "129 E 3rd St, Los Angeles, CA 90013, USA",
         "why": "",
-        "summary": "",
+        "summary": "Open after hours in a real DTLA speakeasy, with an underground house music soundtrack and a secret DJ lineup curated by Blind Tiger artist collective. Doors open late and the night is built for dancing well past midnight.",
         "promoter": "",
         "price": "free-25",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "after-hours",
+          "underground"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2615400",
@@ -6781,7 +6806,9 @@
           },
           "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-562876"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615400"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA",
           "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA"
@@ -6790,9 +6817,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nightshift-after-hours-5a98.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6804,25 +6831,37 @@
         "id": "2026-12-28-music-seek-one-big-foot-jon-william-5e0c29",
         "eid": "seek-one-big-foot-jon-wi-8008",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Seek-One, Big Foot, Jon William",
         "day": "Tue",
         "date": "2026-12-29",
-        "time": "",
+        "time": "21:30-02:00",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Pomona",
         "venue": "The Basement Pomona",
         "address": "300 S Thomas St, Pomona, CA 91766, USA",
-        "why": "",
-        "summary": "",
+        "why": "It is the final Space Taco of the year, a send-off for the crew's community on the dance floor.",
+        "summary": "Space Taco's end-of-year party: one last dance of 2026 with a family lineup of Seek-One, Big Foot, Güzzi and Jon William.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/seek-one-big-foot-564369"
+        "price": "Free with RSVP, $10 after | 21+",
+        "tags": [
+          "dj",
+          "party",
+          "live",
+          "house",
+          "electronic",
+          "free",
+          "dance",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/seek-one-big-foot-564369",
+          "https://www.eventbrite.com/e/space-taco-end-of-year-party-w-seek-one-big-foot-guzzi-jon-william-tickets-2007886656039"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/space-taco-end-of-year-party-w-seek-one-big-foot-guzzi-jon-william-tickets-2007886656039"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=300%20S%20Thomas%20St%2C%20Pomona%2C%20CA%2091766%2C%20USA",
           "apple": "https://maps.apple.com/?q=300%20S%20Thomas%20St%2C%20Pomona%2C%20CA%2091766%2C%20USA"
@@ -6830,10 +6869,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/seek-one-big-foot-jon-wi-8008.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6844,6 +6883,9 @@
           },
           {
             "name": "Jon William"
+          },
+          {
+            "name": "Güzzi"
           }
         ]
       },
@@ -6851,27 +6893,35 @@
         "id": "2026-12-28-music-afters-tooneyverse-251d91",
         "eid": "afters-tooneyverse-a76d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Afters @ Tooneyverse",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
-        "why": "",
-        "summary": "",
+        "why": "After-hours party with a broad crossover soundtrack.",
+        "summary": "Keep the night going at Tooneyverse Afters, with house, EDM, hip-hop and pop in a space where music, art and nightlife come together.",
         "promoter": "",
         "price": "$15+",
-        "tags": [],
+        "tags": [
+          "house",
+          "edm",
+          "hip-hop",
+          "pop",
+          "dj"
+        ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2026-12-30",
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564478",
           "https://ra.co/events/2617901"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617901"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -6882,7 +6932,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
