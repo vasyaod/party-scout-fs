@@ -9725,7 +9725,7 @@
         "date": "2027-01-03",
         "time": "11pm-5am",
         "start": "23:00",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "The Lexington (Los Angeles)",
         "address": "129 E 3rd St, Los Angeles, CA 90013, USA",
@@ -9741,7 +9741,9 @@
           },
           "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-562881"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615405"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA",
           "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA"
@@ -9750,9 +9752,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nightshift-after-hours-2a9f.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9770,19 +9772,24 @@
         "date": "2027-01-03",
         "time": "14:00-02:00",
         "start": "14:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "DTLA",
         "venue": "ANIMAL LA",
-        "address": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "DJ sets",
+          "day party"
+        ],
         "sources": [
           "https://ra.co/events/2616440"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616440"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -9790,22 +9797,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/ravedad-deesco-fredem-2395.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "RAVEDAD",
-            "instagram": "twisted_firestarter_"
+            "instagram": "twisted_firestarter_",
+            "set_time": "14:00"
           },
           {
             "name": "deesco",
-            "instagram": "deesco444"
+            "instagram": "deesco444",
+            "set_time": "18:00"
           },
           {
-            "name": "frēdem"
+            "name": "frēdem",
+            "set_time": "22:00"
           }
         ]
       },
@@ -9817,21 +9827,31 @@
         "name": "SUNDAZE NEW YEAR: Secret Guest, RCKSLVR, ZELAYA, Marcus Fairfax",
         "day": "Sun",
         "date": "2027-01-03",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11pm–5am",
+        "start": "23:00",
+        "end": "05:00",
+        "area": "DTLA",
         "venue": "Utopia",
         "address": "2233 Jesse St, Los Angeles, CA 90023, USA",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/sundaze-new-year-secret-guest-563970"
+        "why": "Open-air dancing under the stars to close out the weekend.",
+        "summary": "Utopia and Reunite's open-air Sunday series, with special guest headliners and house, tech house, minimal, indie dance and Latin house.",
+        "promoter": "Reunite",
+        "price": "Free with RSVP",
+        "tags": [
+          "house",
+          "tech house",
+          "minimal",
+          "indie dance",
+          "latin house",
+          "open-air"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/sundaze-new-year-secret-guest-563970",
+          "https://posh.vip/e/sundaze-open-air-eventat-utopia-by-reunitesecret-guest-headliner-2027-1-5-0-0"
+        ],
+        "tickets": [
+          "https://posh.vip/e/sundaze-open-air-eventat-utopia-by-reunitesecret-guest-headliner-2027-1-5-0-0"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2233%20Jesse%20St%2C%20Los%20Angeles%2C%20CA%2090023%2C%20USA",
           "apple": "https://maps.apple.com/?q=2233%20Jesse%20St%2C%20Los%20Angeles%2C%20CA%2090023%2C%20USA"
@@ -9839,10 +9859,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/sundaze-new-year-secret-6f2d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
