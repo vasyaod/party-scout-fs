@@ -5638,23 +5638,31 @@
         "id": "2026-12-28-music-stacey-pullen-f7f740",
         "eid": "stacey-pullen-c93b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Stacey Pullen",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "12am",
         "start": "00:00",
         "end": null,
-        "area": "",
+        "area": "River North",
         "venue": "Spybar",
-        "address": "",
-        "why": "",
+        "address": "646 N Franklin St, Chicago, IL 60654",
+        "why": "Classic Detroit vs. Chicago pairing",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "techno",
+          "house",
+          "dj",
+          "live"
+        ],
         "sources": [
-          "https://ra.co/events/2608042"
+          {
+            "url": "https://ra.co/events/2608042",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -5667,7 +5675,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5681,16 +5689,22 @@
         "time": "12am",
         "start": "00:00",
         "end": null,
-        "area": "",
+        "area": "Avondale",
         "venue": "Guild Row",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "nightclub"
+        ],
         "sources": [
-          "https://ra.co/events/2549059"
+          {
+            "url": "https://ra.co/events/2549059",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -5700,33 +5714,40 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/sunday-scaries-434a.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-terrapin-flyer-73cf27",
         "eid": "terrapin-flyer-2704",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Terrapin Flyer",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "West Loop",
         "venue": "Garcia's Chicago",
-        "address": "",
-        "why": "",
+        "address": "1001 W. Washington Blvd, Chicago, IL 60607",
+        "why": "General admission dance pit plus table seating create a concert-club setup.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "from $30.95",
+        "tags": [
+          "live",
+          "rock",
+          "jam",
+          "jam band",
+          "grateful dead tribute"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/1/terrapin-flyer-tickets"
+          "https://do312.com/events/2027/1/1/terrapin-flyer-tickets",
+          "https://www.jambase.com/show/terrapin-flyer-garcias-chicago-20270101"
         ],
         "tickets": [],
         "maps": {
@@ -5736,11 +5757,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/terrapin-flyer-2704.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Terrapin Flyer",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-yes-yes-yes-lp-giobbi-at-cerma-b8d77b",
