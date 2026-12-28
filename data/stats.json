@@ -1,36 +1,175 @@
 {
   "kind": "stats",
-  "generated_at": "2026-12-25T01:54:11+00:00",
+  "generated_at": "2026-12-28T00:53:39+00:00",
   "weights_version": "v1",
   "total": {
-    "n": 9371,
+    "n": 9473,
     "median": 0.8704,
-    "p25": 0.7818,
-    "pct_ge_075": 0.8162,
+    "p25": 0.7679,
+    "pct_ge_075": 0.8075,
     "invalid": 90,
-    "tba_rate": 0.0839,
+    "tba_rate": 0.0832,
     "by_field_fixable": {
-      "coords": 7653,
-      "tickets": 4503,
-      "image": 3411,
-      "address": 1910,
-      "price": 1836,
-      "category": 1737,
-      "start": 917,
-      "why": 889,
-      "summary": 847,
-      "tags": 671,
+      "coords": 7753,
+      "tickets": 4605,
+      "image": 3495,
+      "address": 1990,
+      "price": 1931,
+      "category": 1839,
+      "why": 991,
+      "summary": 949,
+      "start": 935,
+      "tags": 773,
       "sources": 627,
-      "time": 614,
-      "maps": 261,
-      "venue": 66,
-      "area": 1
+      "time": 617,
+      "maps": 263,
+      "area": 103,
+      "venue": 66
     },
     "weights_version": "v1",
-    "cities": 2,
-    "weeks_published": 77
+    "cities": 3,
+    "weeks_published": 78
   },
   "cities": [
+    {
+      "city": "chicago",
+      "n": 102,
+      "weeks_published": 1,
+      "summary": {
+        "n": 102,
+        "median": 0.4038,
+        "p25": 0.4038,
+        "pct_ge_075": 0.0,
+        "invalid": 0,
+        "tba_rate": 0.0196,
+        "by_field_fixable": {
+          "category": 102,
+          "area": 102,
+          "why": 102,
+          "summary": 102,
+          "tags": 102,
+          "tickets": 102,
+          "coords": 100,
+          "price": 95,
+          "image": 84,
+          "address": 80,
+          "start": 18,
+          "time": 3,
+          "maps": 2
+        },
+        "weights_version": "v1"
+      },
+      "weeks": [
+        {
+          "week_start": "2027-01-04",
+          "n": 102,
+          "summary": {
+            "n": 102,
+            "median": 0.4038,
+            "p25": 0.4038,
+            "pct_ge_075": 0.0,
+            "invalid": 0,
+            "tba_rate": 0.0196,
+            "by_field_fixable": {
+              "category": 102,
+              "area": 102,
+              "why": 102,
+              "summary": 102,
+              "tags": 102,
+              "tickets": 102,
+              "coords": 100,
+              "price": 95,
+              "image": 84,
+              "address": 80,
+              "start": 18,
+              "time": 3,
+              "maps": 2
+            },
+            "weights_version": "v1"
+          },
+          "undated": 0,
+          "days": [
+            {
+              "date": "2027-01-04",
+              "day": "Mon",
+              "n": 5,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-05",
+              "day": "Tue",
+              "n": 7,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-06",
+              "day": "Wed",
+              "n": 11,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-07",
+              "day": "Thu",
+              "n": 16,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-08",
+              "day": "Fri",
+              "n": 25,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.04,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-09",
+              "day": "Sat",
+              "n": 24,
+              "median": 0.5185,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-10",
+              "day": "Sun",
+              "n": 14,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0714,
+              "weights_version": "v1"
+            }
+          ]
+        }
+      ]
+    },
     {
       "city": "los-angeles",
       "n": 3924,
