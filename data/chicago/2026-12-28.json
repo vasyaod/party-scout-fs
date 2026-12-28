@@ -161,35 +161,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/joel-paterson-friends-b911.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joel Paterson",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-revival-a-tony-toni-tone-exper-f5824e",
         "eid": "revival-a-tony-toni-tone-faa6",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "REvival - A Tony! Toni! Tone! Experience",
         "day": "Mon",
         "date": "2026-12-28",
-        "time": "",
-        "start": null,
+        "time": "7:30pm",
+        "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "West Loop",
         "venue": "City Winery",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1200 W Randolph St, Chicago, IL 60607",
+        "why": "A night of '80s and '90s R&B sing-alongs with rich vocal harmonies, in City Winery's intimate concert room with dinner and wine served at your table.",
+        "summary": "REvival, a tribute to Tony! Toni! Toné! led by Cleveland-born artists alvin frazier, B. Golden and James Blaque, performs hits such as \"Anniversary,\" \"It Feels Good\" and \"Lay Your Head on My Pillow.\"",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://do312.com/events/2026/12/28/revival-a-tony-toni-tone-experience-tickets"
+        "price": "$35-$55 + fees",
+        "tags": [
+          "r&b",
+          "soul",
+          "live",
+          "tribute",
+          "live music",
+          "90s"
         ],
-        "tickets": [],
+        "sources": [
+          "https://do312.com/events/2026/12/28/revival-a-tony-toni-tone-experience-tickets",
+          "https://tickets.citywinery.com/event/revival-a-tony-toni-tone-experience-ift30l"
+        ],
+        "tickets": [
+          "https://tickets.citywinery.com/event/revival-a-tony-toni-tone-experience-ift30l"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=City%20Winery",
           "apple": "https://maps.apple.com/?q=City%20Winery"
@@ -197,11 +214,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/revival-a-tony-toni-tone-faa6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "REvival",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sarah-sherman-presents-sarah-n-5e147d",
@@ -6011,21 +6034,26 @@
         "id": "2026-12-28-sports-monday-6v6-rec-coed-vball-gran-4e9865",
         "eid": "monday-6v6-rec-coed-vbal-94ff",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Monday - 6v6 (Rec.) Coed VBall (Grand & Pulaski)",
         "day": "Mon",
         "date": "2026-12-28",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Chicago",
         "venue": "Grand & Pulaski, Grand & Pulaski",
-        "address": "",
-        "why": "",
+        "address": "Grand & Pulaski, Chicago, IL",
+        "why": "Rotating-team rec volleyball with a community-minded format.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "sports",
+          "indoor",
+          "coed"
+        ],
         "sources": [
           "https://www.meetup.com/church-volleyball-play/events/317206630/"
         ],
@@ -6037,31 +6065,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/monday-6v6-rec-coed-vbal-94ff.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-monday-night-ride-6-00-pm-from-5b5424",
         "eid": "monday-night-ride-6-00-p-c596",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Monday Night Ride, 6:00 PM from Panera Lake Bluff",
         "day": "Mon",
         "date": "2026-12-28",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "19:30",
+        "area": "Chicago",
         "venue": "Panera Bread Lake Bluff, 305 South Waukegan Road, Lake Bluff IL 60044",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "305 South Waukegan Road, Lake Bluff IL 60044, Great Lakes, IL",
+        "why": "All-speeds group ride with a flexible route",
+        "summary": "Monday night group ride from Panera in Lake Bluff, with several pace groups so all speeds are welcome. The route is usually around 15–20 miles on bike paths and lightly traveled roads, then riders can refuel afterward.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "sports"
+        ],
         "sources": [
           "https://www.meetup.com/bicycle-club-of-lake-county/events/317755039/"
         ],
@@ -6073,10 +6105,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/monday-night-ride-6-00-p-c596.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6090,14 +6122,16 @@
         "time": "10:00 AM",
         "start": "10:00",
         "end": null,
-        "area": "",
+        "area": "Evanston",
         "venue": "Evanston",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live"
+        ],
         "sources": [
           {
             "url": "https://signup.ebcrides.org/ridelist/",
@@ -6112,10 +6146,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/monday-vf-vf-recovery-ri-029e.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
