@@ -16,7 +16,7 @@
         "name": "Krewella",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -34,7 +34,8 @@
         ],
         "sources": [
           "https://www.tixr.com/groups/academy/events/krewella-206284",
-          "https://edmtrain.com/los-angeles-ca/krewella-534973"
+          "https://edmtrain.com/los-angeles-ca/krewella-534973",
+          "https://edmtrain.com/tours/krewella-370"
         ],
         "tickets": [],
         "maps": {
@@ -44,8 +45,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/krewella-b45e.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true,
@@ -63,7 +64,7 @@
         "name": "Layton Giordani Presents Madminds",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm",
+        "time": "22:00",
         "start": "22:00",
         "end": null,
         "area": "Los Angeles",
@@ -82,7 +83,8 @@
         "sources": [
           "https://edmidentity.com/2026/09/22/framework-reframe-season-2-schedule/",
           "https://www.axs.com/events/1622817",
-          "https://edmtrain.com/los-angeles-ca/layton-giordani-538805"
+          "https://edmtrain.com/los-angeles-ca/layton-giordani-538805",
+          "https://edmtrain.com/tours/layton-giordani-942"
         ],
         "tickets": [],
         "maps": {
@@ -92,8 +94,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/layton-giordani-5b3f.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true,
@@ -111,7 +113,7 @@
         "name": "Dennis Cruz",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -129,7 +131,8 @@
         ],
         "sources": [
           "https://dice.fm/event/q2dyyy-dennis-cruz-23rd-jan-reframe-studios-indoors-los-angeles-tickets",
-          "https://edmtrain.com/los-angeles-ca/dennis-cruz-538806"
+          "https://edmtrain.com/los-angeles-ca/dennis-cruz-538806",
+          "https://edmtrain.com/tours/dennis-cruz-6228"
         ],
         "tickets": [
           "https://dice.fm/event/q2dyyy-dennis-cruz-23rd-jan-reframe-studios-indoors-los-angeles-tickets"
@@ -197,7 +200,7 @@
         "name": "Talib Kweli & Friends Residency",
         "day": "Mon",
         "date": "2027-01-18",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -270,7 +273,7 @@
         "name": "The Fearless Flyers",
         "day": "Tue",
         "date": "2027-01-19",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -309,7 +312,7 @@
         "name": "The Unwrinkled Ear: Laetitia Sonami & Hunter Brown",
         "day": "Tue",
         "date": "2027-01-19",
-        "time": "8pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "",
@@ -382,7 +385,7 @@
         "name": "Clinic Ft. Normalize",
         "day": "Wed",
         "date": "2027-01-20",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "",
@@ -418,7 +421,7 @@
         "name": "The Fearless Flyers",
         "day": "Wed",
         "date": "2027-01-20",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -457,8 +460,8 @@
         "name": "FILTHY ANIMAL",
         "day": "Wed",
         "date": "2027-01-20",
-        "time": "19:00-02:00",
-        "start": null,
+        "time": "19:00",
+        "start": "19:00",
         "end": null,
         "area": "",
         "venue": "ANIMAL LA",
@@ -536,20 +539,23 @@
         "name": "Blksmiith",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "El Cid (Los Angeles)",
-        "address": "",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$26.96",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6ad7b3a7e905c70001dc1567",
-          "https://edmtrain.com/los-angeles-ca/minty-boi-presents-blksmiith-547923"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/minty-boi-presents-blksmiith-547923",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -559,11 +565,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://dice-media.imgix.net/attachments/2026-10-20/ebc83611-0bd7-4cac-8c71-ee200faad10a.jpg?rect=0%2C351%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "BLKSMIITH",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-issued-nights-year-one-anniver-b4214f",
@@ -573,8 +585,8 @@
         "name": "ISSUED NIGHTS: YEAR ONE (ANNIVERSARY)",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "19:00-22:00",
-        "start": null,
+        "time": "19:00",
+        "start": "19:00",
         "end": null,
         "area": "",
         "venue": "TBA",
@@ -611,11 +623,11 @@
         "name": "josh conway: plum in the pit tour",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "8:00 pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "",
-        "venue": "The Masonic Lodge at Hollywood Forever",
+        "venue": "Masonic Lodge at Hollywood Forever",
         "address": "",
         "why": "",
         "summary": "",
@@ -625,6 +637,10 @@
         "sources": [
           {
             "url": "https://hollywoodforever.com/event/josh-conway-plum-in-the-pit-tour-2/",
+            "hidden": true
+          },
+          {
+            "url": "https://hollywoodforever.com/events-calendar/",
             "hidden": true
           }
         ],
@@ -650,7 +666,7 @@
         "name": "Lucia Micarelli",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -730,7 +746,7 @@
         "name": "Revelation Chapter 1: Huntzman B2B Sertiv, Gem, Dlphn, Millusion, Ransvm",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "9pm-1am",
+        "time": "21:00",
         "start": "21:00",
         "end": "01:00",
         "area": "Rowland Heights",
@@ -767,7 +783,7 @@
         "name": "Rommii",
         "day": "Thu",
         "date": "2027-01-21",
-        "time": "8pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
@@ -853,7 +869,7 @@
         "name": "Alleycvt",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "8pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
@@ -866,7 +882,10 @@
         "tags": [],
         "sources": [
           "https://www.ticketmaster.com/event/09006541B472DF1C",
-          "https://edmtrain.com/los-angeles-ca/alleycvt-sippy-542222"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/alleycvt-sippy-542222",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -901,7 +920,7 @@
         "name": "Bebel Gilberto – Celebrating the 25th Anniversary of Tanto Tempo",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -940,8 +959,8 @@
         "name": "Certified Groovers: Gabbs",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "23:00-08:00",
-        "start": null,
+        "time": "23:00",
+        "start": "23:00",
         "end": null,
         "area": "",
         "venue": "TBA - Downtown Los Angeles",
@@ -981,7 +1000,7 @@
         "name": "Electric Ave. | Los Globos | Jan 22",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "",
@@ -1018,7 +1037,7 @@
         "name": "Frontliner + Vertile",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -1031,7 +1050,8 @@
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/exchangela/events/frontliner-vertile-215420",
-          "https://edmtrain.com/los-angeles-ca/frontliner-vertile-554363"
+          "https://edmtrain.com/los-angeles-ca/frontliner-vertile-554363",
+          "https://edmtrain.com/tours/frontliner-5213"
         ],
         "tickets": [],
         "maps": {
@@ -1041,8 +1061,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/frontliner-vertile-1a9d.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 0,
         "active": true,
@@ -1063,11 +1083,11 @@
         "name": "josh conway: plum in the pit tour",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "8:00 pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "",
-        "venue": "The Masonic Lodge at Hollywood Forever",
+        "venue": "Masonic Lodge at Hollywood Forever",
         "address": "",
         "why": "",
         "summary": "",
@@ -1077,6 +1097,10 @@
         "sources": [
           {
             "url": "https://hollywoodforever.com/event/josh-conway-plum-in-the-pit-tour-2/",
+            "hidden": true
+          },
+          {
+            "url": "https://hollywoodforever.com/events-calendar/",
             "hidden": true
           }
         ],
@@ -1102,7 +1126,7 @@
         "name": "Kinahau",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "",
@@ -1138,7 +1162,7 @@
         "name": "Lincoln Jesser",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -1151,7 +1175,8 @@
         "tags": [],
         "sources": [
           "https://dice.fm/event/lqaylw-lincoln-jesser-22nd-jan-the-spotlight-los-angeles-tickets",
-          "https://edmtrain.com/los-angeles-ca/lincoln-jesser-554228"
+          "https://edmtrain.com/los-angeles-ca/lincoln-jesser-554228",
+          "https://edmtrain.com/tours/lincoln-jesser-56632"
         ],
         "tickets": [],
         "maps": {
@@ -1180,11 +1205,11 @@
         "name": "MATTILO",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "21:00-23:59",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
         "area": "West Hollywood",
-        "venue": "The Roxy",
+        "venue": "Roxy Theatre Hollywood (West Hollywood)",
         "address": "9009 W Sunset Blvd; West Hollywood, CA 90069",
         "why": "",
         "summary": "",
@@ -1193,8 +1218,12 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2598876",
-          "https://www.axs.com/events/1694758",
-          "https://edmtrain.com/los-angeles-ca/mattilo-552000"
+          {
+            "url": "https://www.axs.com/events/1694758",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/mattilo-552000",
+          "https://edmtrain.com/tours/mattilo-37121"
         ],
         "tickets": [],
         "maps": {
@@ -1223,8 +1252,8 @@
         "name": "Psychic Skin: Gi Gi, NAP, floor length skirts",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "22:00-04:00",
-        "start": null,
+        "time": "22:00",
+        "start": "22:00",
         "end": null,
         "area": "",
         "venue": "TBA",
@@ -1273,7 +1302,7 @@
         "name": "Riddim Rooftop",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "",
@@ -1309,7 +1338,7 @@
         "name": "Riordan - Remapped w/ Idemi & Boss Priester",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "8pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
@@ -1322,7 +1351,10 @@
         "tags": [],
         "sources": [
           "https://www.axs.com/events/1642398",
-          "https://edmtrain.com/los-angeles-ca/riordan-idemi-544962"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/riordan-idemi-544962",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1357,7 +1389,7 @@
         "name": "Rommii",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1402,8 +1434,8 @@
         "name": "Stress Balls (Boston)",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "20:00-02:00",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
         "area": "",
         "venue": "The Redwood Bar And Grill",
@@ -1446,11 +1478,11 @@
         "name": "Yung Bae",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "22:00-02:00",
-        "start": null,
+        "time": "22:00",
+        "start": "22:00",
         "end": null,
         "area": "Los Angeles",
-        "venue": "ORIGIN",
+        "venue": "ORIGIN (Los Angeles)",
         "address": "",
         "why": "",
         "summary": "",
@@ -1463,7 +1495,8 @@
           {
             "url": "https://www.eventbrite.com/e/origin-presents-yung-bae-tickets-2002311837607",
             "hidden": true
-          }
+          },
+          "https://edmtrain.com/tours/yung-bae-8566"
         ],
         "tickets": [],
         "maps": {
@@ -1498,8 +1531,8 @@
         "name": "2N1T3 TYPESHI #08.2",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "23:30-03:00",
-        "start": null,
+        "time": "23:30",
+        "start": "23:30",
         "end": null,
         "area": "",
         "venue": "2n1t3 HQ",
@@ -1511,7 +1544,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2613606",
-          "https://www.2n1t3.com/e/2n1t3-typeshi?utm_source=19hz"
+          {
+            "url": "https://www.2n1t3.com/e/2n1t3-typeshi?utm_source=19hz",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1547,7 +1583,7 @@
         "name": "The 8-Bit Big Band",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "7 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -1623,7 +1659,7 @@
         "name": "Alleycvt",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "8pm",
+        "time": "20:00",
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
@@ -1636,7 +1672,10 @@
         "tags": [],
         "sources": [
           "https://www.ticketmaster.com/event/09006541B489DF53",
-          "https://edmtrain.com/los-angeles-ca/alleycvt-doctor-p-542224"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/alleycvt-doctor-p-542224",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -1671,7 +1710,7 @@
         "name": "Bebel Gilberto – Celebrating the 25th Anniversary of Tanto Tempo",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "7:00 PM",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "",
@@ -1710,16 +1749,16 @@
         "name": "Dang! - A Soulful Electronic Dance Night",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "",
         "venue": "El Cid (Los Angeles)",
-        "address": "",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$7.47",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6b244200e2ac7200015cf789"
@@ -1732,7 +1771,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://dice-media.imgix.net/attachments/2026-12-17/788da451-53ca-4424-8ffe-b9a3271979ce.jpg?rect=0%2C300%2C1500%2C900",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -1746,16 +1785,16 @@
         "name": "Discostan with Club Meknar",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "21:00-02:00",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
         "area": "",
         "venue": "The Airliner",
-        "address": "",
+        "address": "2419 N Broadway, Los Angeles, CA 90036",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "15-25",
         "tags": [],
         "sources": [
           "https://ra.co/events/2617401"
@@ -1768,7 +1807,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://images.ra.co/27ce9bb84d70175f31cc7cdaa139252009f9b441.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -1791,8 +1830,8 @@
         "name": "Fartbarf",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "20:00-02:00",
-        "start": null,
+        "time": "20:00",
+        "start": "20:00",
         "end": null,
         "area": "",
         "venue": "The Redwood Bar And Grill",
@@ -1838,7 +1877,7 @@
         "name": "Hills",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm",
+        "time": "22:00",
         "start": "22:00",
         "end": null,
         "area": "",
@@ -1910,8 +1949,8 @@
         "name": "IN BETWEEN: Reptant (live) + Detroit In Effect",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "23:00-05:00",
-        "start": null,
+        "time": "23:00",
+        "start": "23:00",
         "end": null,
         "area": "",
         "venue": "TBA",
@@ -1919,7 +1958,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "20-40",
         "tags": [],
         "sources": [
           {
@@ -1932,7 +1971,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://images.ra.co/4c7c9e55c28bcda88d86c62b27e3de11f8bcb2d9.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -1959,7 +1998,7 @@
         "name": "Joyryde",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1972,7 +2011,8 @@
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/avalonhollywood/events/joyryde-214702",
-          "https://edmtrain.com/los-angeles-ca/joyryde-552412"
+          "https://edmtrain.com/los-angeles-ca/joyryde-552412",
+          "https://edmtrain.com/tours/joyryde-6368"
         ],
         "tickets": [],
         "maps": {
@@ -2001,7 +2041,7 @@
         "name": "Karaba",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -2014,7 +2054,10 @@
         "tags": [],
         "sources": [
           "https://dice.fm/event/kxpy8o-karaba-23rd-jan-the-spotlight-los-angeles-tickets",
-          "https://edmtrain.com/los-angeles-ca/karaba-kmni-558010"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/karaba-kmni-558010",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2046,7 +2089,7 @@
         "name": "Klangkarussell",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -2059,7 +2102,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2568701",
-          "https://edmtrain.com/los-angeles-ca/minty-boi-presents-klangkarussell-546979"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/minty-boi-presents-klangkarussell-546979",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2083,7 +2129,7 @@
         "name": "Mood$wingz One Year Celebration",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "8:30pm",
+        "time": "20:30",
         "start": "20:30",
         "end": null,
         "area": "Santa Ana",
@@ -2096,7 +2142,10 @@
         "tags": [],
         "sources": [
           "https://posh.vip/e/moodwingz-one-year-anniversary",
-          "https://edmtrain.com/los-angeles-ca/mood-wingz-one-year-anniversary-hmewrk-564161"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/mood-wingz-one-year-anniversary-hmewrk-564161",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2120,16 +2169,16 @@
         "name": "Negitiv",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "",
         "venue": "The Vermont (Hollywood/Los Angeles)",
-        "address": "",
+        "address": "1020 North Vermont Avenue, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$25.38-41.37",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/wated-x-trinity-negitiv-the-vermont-hollywood-18-tickets-2005688787154"
@@ -2142,11 +2191,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198980773%2F159033129452%2F1%2Foriginal.20261201-114917?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=2dc2e85dca006aa64ece55621b412a44",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Negitiv",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-rommii-360-7cba8b",
@@ -2156,7 +2211,7 @@
         "name": "Rommii 360",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "",
@@ -2228,7 +2283,7 @@
         "name": "Satisfaction (Edm Throwbacks Party)",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9:30pm-2am",
+        "time": "21:30",
         "start": "21:30",
         "end": "02:00",
         "area": "",
@@ -2241,7 +2296,10 @@
         "tags": [],
         "sources": [
           "https://dice.fm/event/6b0fb83dde6e950001fb22f8",
-          "https://ra.co/events/2606501"
+          {
+            "url": "https://ra.co/events/2606501",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2265,7 +2323,7 @@
         "name": "Spencer Brown",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -2307,8 +2365,8 @@
         "name": "Sub Form Junglists",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "21:00-03:00",
-        "start": null,
+        "time": "21:00",
+        "start": "21:00",
         "end": null,
         "area": "",
         "venue": "Soulwerks",
@@ -2363,7 +2421,7 @@
         "name": "Swimming Paul",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9pm",
+        "time": "21:00",
         "start": "21:00",
         "end": null,
         "area": "Los Angeles",
@@ -2376,7 +2434,8 @@
         "tags": [],
         "sources": [
           "https://www.axs.com/events/1645234",
-          "https://edmtrain.com/los-angeles-ca/swimming-paul-545260"
+          "https://edmtrain.com/los-angeles-ca/swimming-paul-545260",
+          "https://edmtrain.com/tours/swimming-paul-87705"
         ],
         "tickets": [],
         "maps": {
@@ -2405,7 +2464,7 @@
         "name": "System Error: Ashez + Saturna",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9:30pm",
+        "time": "21:30",
         "start": "21:30",
         "end": null,
         "area": "",
@@ -2438,8 +2497,8 @@
         "name": "Valhalla Fest",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "03:00-09:00",
-        "start": null,
+        "time": "03:00",
+        "start": "03:00",
         "end": null,
         "area": "",
         "venue": "TBA - LA",
@@ -2451,7 +2510,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2601124",
-          "https://event-films.com/events/valhalla/index.php"
+          {
+            "url": "https://event-films.com/events/valhalla/index.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {},
@@ -2480,7 +2542,7 @@
         "name": "Winter Alchemy",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "9pm-6am",
+        "time": "21:00",
         "start": "21:00",
         "end": "06:00",
         "area": "",
@@ -2489,7 +2551,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$35",
         "tags": [],
         "sources": [
           "https://events.ticketleap.com/tickets/pulse-california/winteralchemyla"
@@ -2499,7 +2561,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://tlt-events.s3.amazonaws.com/91095/2241877/db0261931d7628d044dd152338fa3f2d9e31af3d46c83f14a9a83501903d00b0/6b0bf232-162d-4b65-a0fb-adac4b7dd65c.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -2550,8 +2612,8 @@
         "name": "Leather Strip & Lead Into Gold (Ministry)",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "18:00-23:00",
-        "start": null,
+        "time": "18:00",
+        "start": "18:00",
         "end": null,
         "area": "",
         "venue": "The Glass House",
@@ -2563,7 +2625,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2595154",
-          "https://link.dice.fm/Uf667f3fa645"
+          {
+            "url": "https://link.dice.fm/Uf667f3fa645",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2611,8 +2676,8 @@
         "name": "Static Fiends (Misfits tribute)",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "19:00-01:00",
-        "start": null,
+        "time": "19:00",
+        "start": "19:00",
         "end": null,
         "area": "",
         "venue": "The Redwood Bar And Grill",
@@ -2658,8 +2723,8 @@
         "name": "Sunday Sessions LA (Vinyl Only) Open Air",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "18:00-00:00",
-        "start": null,
+        "time": "18:00",
+        "start": "18:00",
         "end": null,
         "area": "",
         "venue": "TBA",
@@ -2671,7 +2736,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2611214",
-          "https://shotgun.live/en/events/sunday-sessions-la-08-24-109"
+          {
+            "url": "https://shotgun.live/en/events/sunday-sessions-la-08-24-109",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {},
@@ -2702,20 +2770,21 @@
         "name": "Vanjee",
         "day": "Sun",
         "date": "2027-01-24",
-        "time": "12pm-10pm",
+        "time": "12:00",
         "start": "12:00",
         "end": "22:00",
         "area": "Malibu",
         "venue": "Cielo Farms (Malibu)",
-        "address": "",
+        "address": "31424 Mulholland Highway, Malibu, CA 90265",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$39.19-55.20",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/vanjee-cielo-du-sol-tickets-2005438157514",
-          "https://edmtrain.com/los-angeles-ca/vanjee-560374"
+          "https://edmtrain.com/los-angeles-ca/vanjee-560374",
+          "https://edmtrain.com/tours/vanjee-2191"
         ],
         "tickets": [],
         "maps": {
@@ -2725,7 +2794,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198961712%2F2989491375821%2F1%2Foriginal.20261201-025639?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=8867da8ccb638a7dbf168f44bb533eea",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -2931,11 +3000,11 @@
         "end": null,
         "area": "",
         "venue": "Griffith Park Merry Go Round Lot 2, Merry Go Round Lot Two",
-        "address": "",
+        "address": "Merry Go Round Lot Two, LOS ANGELES, CA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-hiking-group/events/317362846/"
@@ -2948,7 +3017,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://secure.meetupstatic.com/photos/event/1/0/0/1/highres_525424097.jpeg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 0,
@@ -3058,6 +3127,156 @@
         "ra": {},
         "image": "",
         "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-18-sports-midnight-runners-los-angeles-m-bb1398",
+        "eid": "midnight-runners-los-ang-502a",
+        "track": "sports",
+        "category": "",
+        "name": "Midnight Runners Los Angeles Monday 5K",
+        "day": "Mon",
+        "date": "2027-01-18",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Library Alehouse, Santa Monica",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.strava.com/clubs/480282"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Library%20Alehouse%2C%20Santa%20Monica",
+          "apple": "https://maps.apple.com/?q=Library%20Alehouse%2C%20Santa%20Monica"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/midnight-runners-los-ang-502a.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-18-sports-arc-run-club-l-a-tuesday-run-c6ca3f",
+        "eid": "arc-run-club-l-a-tuesday-b8f7",
+        "track": "sports",
+        "category": "",
+        "name": "ARC Run Club L.A. Tuesday Run",
+        "day": "Tue",
+        "date": "2027-01-19",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "A Runner's Circle, Hollywood",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.strava.com/clubs/arcrunclubla"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=A%20Runner%27s%20Circle%2C%20Hollywood",
+          "apple": "https://maps.apple.com/?q=A%20Runner%27s%20Circle%2C%20Hollywood"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/arc-run-club-l-a-tuesday-b8f7.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-18-sports-beyond-the-streets-5k-10k-half-0acc66",
+        "eid": "beyond-the-streets-5k-10-abf0",
+        "track": "sports",
+        "category": "",
+        "name": "Beyond The Streets 5K, 10K & Half Marathon",
+        "day": "Sat",
+        "date": "2027-01-23",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/beyond-the-streets-5k-10-abf0.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-18-sports-polar-bear-run-5k-10k-half-mar-aac069",
+        "eid": "polar-bear-run-5k-10k-ha-b4cc",
+        "track": "sports",
+        "category": "",
+        "name": "Polar Bear Run 5K/10K/Half Marathon",
+        "day": "Sat",
+        "date": "2027-01-23",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Long Beach",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Long%20Beach",
+          "apple": "https://maps.apple.com/?q=Long%20Beach"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/polar-bear-run-5k-10k-ha-b4cc.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 0,
         "active": true

@@ -1317,23 +1317,29 @@
         "id": "2026-12-28-music-intimate-house-sessions-5965f4",
         "eid": "intimate-house-sessions-bd6c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Intimate House Sessions",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "8pm-2am",
         "start": "20:00",
         "end": "02:00",
-        "area": "",
+        "area": "Logan Square",
         "venue": "Masada",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A free Wednesday of house music in an intimate room, in a series founded by Ron Carroll.",
+        "summary": "Brunchlox presents Chicago's midweek house music ritual, bringing guest DJs and true music lovers together in an intimate setting.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "dj",
+          "free",
+          "live"
+        ],
         "sources": [
-          "https://www.instagram.com/intimatehousesessions/"
+          "https://www.instagram.com/intimatehousesessions/",
+          "https://masadachicago.com/events/"
         ],
         "tickets": [],
         "maps": {
@@ -1343,38 +1349,58 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/intimate-house-sessions-bd6c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Karl Almaria",
+            "instagram": null
+          },
+          {
+            "name": "Sunshine Rewind",
+            "instagram": null
+          },
+          {
+            "name": "Jesse de la Peña",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-mindchatter-111fe3",
         "eid": "mindchatter-d036",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Mindchatter",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "22:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "Outset",
-        "address": "",
-        "why": "",
+        "address": "1675 N Elston Ave, Chicago, IL 60642",
+        "why": "DJ set format with support from local selectors",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$36",
+        "tags": [
+          "electronic",
+          "dj",
+          "dance"
+        ],
         "sources": [
           "https://www.ticketmaster.com/event/040065667B152CFF",
           "https://ra.co/events/2601747",
           "https://do312.com/events/2026/12/30/mindchatter-dj-transitions-nye-tickets",
           "https://edmtrain.com/chicago-il/mindchatter-smoko-ono-550706"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2601747"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outset",
           "apple": "https://maps.apple.com/?q=Outset"
@@ -1382,10 +1408,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/mindchatter-d036.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1406,25 +1432,34 @@
         "id": "2026-12-28-music-omar-at-cermak-hall-6891b7",
         "eid": "omar-at-cermak-hall-5b86",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Omar+ at Cermak Hall",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "22:00-03:30",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "03:30",
+        "area": "Pilsen",
         "venue": "Radius",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
+        "why": "Emerging electronic artist with a distinctive R&B-and-house hybrid sound.",
+        "summary": "Omar+ brings a genre-blurring blend of new-school R&B vocals, house and 4x4 rhythms, with music shaped by Punjabi and Gujarati influences and late-night club energy.",
+        "promoter": "Auris Presents",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2580904"
+        "tags": [
+          "house",
+          "electronic",
+          "r&b",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2580904",
+          "https://www.radius-chicago.com/events/"
+        ],
+        "tickets": [
+          "https://ra.co/events/2580904",
+          "https://www.axs.com/events/1690303/omar-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
           "apple": "https://maps.apple.com/?q=Radius"
@@ -1432,15 +1467,26 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/omar-at-cermak-hall-5b86.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Omar",
-            "instagram": "omarplus"
+            "instagram": "omarplus",
+            "role": "headliner"
+          },
+          {
+            "name": "Virago",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Clowver",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -1448,21 +1494,24 @@
         "id": "2026-12-28-music-omar-virago-clowver-9c4885",
         "eid": "omar-virago-clowver-4f7d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Omar+ Virago, Clowver",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Cermak Hall",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://www.axs.com/events/1690303",
@@ -1481,7 +1530,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6957,21 +7006,26 @@
         "id": "2026-12-28-sports-new-year-s-eve-weekend-cocktai-32eddb",
         "eid": "new-year-s-eve-weekend-c-540f",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "New Year’s Eve Weekend Cocktail Cruises @ Anita Dee Yacht Charters",
         "day": "Wed",
         "date": "2026-12-30",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Anita Dee II TEMPORARILY LOCATED at BURNHAM HARBOR, 1559 South Lake Shore Drive",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1559 South Lake Shore Drive, Chicago, IL",
+        "why": "Multiple cruise options with fireworks and DJs set it apart.",
+        "summary": "A roster of cocktail cruises offered throughout New Year’s Eve weekend, with cocktails, Chicago skyline views, live DJs and dancing. The lineup includes three different cruise choices, including fireworks cruise options.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "live",
+          "outdoor",
+          "dance"
+        ],
         "sources": [
           "https://www.meetup.com/chicagoismyoyster/events/317192055/"
         ],
@@ -6983,10 +7037,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/new-year-s-eve-weekend-c-540f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
