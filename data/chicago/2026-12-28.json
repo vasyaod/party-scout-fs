@@ -2957,7 +2957,8 @@
           "electronic"
         ],
         "sources": [
-          "https://www.ticketweb.com/event/house-calls-in-the-round-thalia-hall-tickets/14407594"
+          "https://www.ticketweb.com/event/house-calls-in-the-round-thalia-hall-tickets/14407594",
+          "https://www.thaliahallchicago.com/shows"
         ],
         "tickets": [],
         "maps": {
@@ -2967,35 +2968,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/house-calls-in-the-round-c29d.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Paul Woolford AKA. Special Request",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-local-h-new-years-eve-95d8bc",
         "eid": "local-h-new-years-eve-bec9",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Local H: New Years Eve",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "1375 W Lake St",
-        "address": "",
+        "address": "2011 W North Ave, Chicago, IL 60647",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://bottomlounge.com/shows/local-h-december-31-2026-792858"
+        "price": "$20+",
+        "tags": [
+          "house",
+          "disco",
+          "dj"
         ],
-        "tickets": [],
+        "sources": [
+          "https://bottomlounge.com/shows/local-h-december-31-2026-792858",
+          "https://ra.co/events/2585588",
+          "https://do312.com/events/2026/12/31/daft-disko-new-years-eve-chicago-tickets"
+        ],
+        "tickets": [
+          "https://ra.co/events/2585588"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1375%20W%20Lake%20St",
           "apple": "https://maps.apple.com/?q=1375%20W%20Lake%20St"
@@ -3003,36 +3018,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/local-h-new-years-eve-bec9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Greg Corner",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-marco-strous-rooleh-slamm-cole-655750",
         "eid": "marco-strous-rooleh-slam-da61",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Marco Strous + Rooleh + Slamm + Cole Terrazas Muffy @ Serum",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:30",
+        "area": "Chicago",
         "venue": "Prysm",
-        "address": "",
-        "why": "",
+        "address": "1543 N Kingsbury St",
+        "why": "Four DJ acts on one New Year’s Eve bill.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$79–$102",
+        "tags": [
+          "dj",
+          "dance",
+          "nightclub"
+        ],
         "sources": [
           "https://www.axs.com/events/1693001",
-          "https://edmtrain.com/chicago-il/marco-strous-rooleh-550700"
+          "https://edmtrain.com/chicago-il/marco-strous-rooleh-550700",
+          "https://ra.co/events/2584252",
+          "https://do312.com/events/2026/12/31/marco-strous-rooleh-slamm-cole-terrazas-muffy-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2584252"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Prysm",
           "apple": "https://maps.apple.com/?q=Prysm"
@@ -3040,23 +3069,27 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/marco-strous-rooleh-slam-da61.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Marco Strous"
+            "name": "Marco Strous",
+            "instagram": "marcostrousdj"
           },
           {
-            "name": "Rooléh"
+            "name": "Rooléh",
+            "instagram": "roolehmusic"
           },
           {
-            "name": "SLAMM"
+            "name": "SLAMM",
+            "instagram": "slamm_official"
           },
           {
-            "name": "Cole Terrazas"
+            "name": "Cole Terrazas",
+            "instagram": "coleterrazas"
           },
           {
             "name": "Muffy"
@@ -3067,25 +3100,37 @@
         "id": "2026-12-28-music-midnight-in-fulton-new-year-s-f43805",
         "eid": "midnight-in-fulton-new-y-8cd0",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Midnight in Fulton New Year's Eve Party",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "8:00 PM",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "Recess & City Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "Navy Pier, 700 E Grand Ave, Chicago, IL 60611",
+        "why": "Two venues and a large DJ lineup make it a high-energy NYE takeover.",
+        "summary": "A two-room New Year’s Eve extravaganza filling Recess & City Hall with 12+ house and EDM DJs, plus an espresso martini bar, passed appetizers, live dancers, and a sax player.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.eventbrite.com/e/midnight-in-fulton-chicagos-1-new-years-eve-party-recess-west-loop-tickets-2005212845600"
+        "price": "$40–$149",
+        "tags": [
+          "house",
+          "edm",
+          "dj",
+          "live",
+          "new year"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.eventbrite.com/e/midnight-in-fulton-chicagos-1-new-years-eve-party-recess-west-loop-tickets-2005212845600",
+          "https://ra.co/events/2611068",
+          "https://www.eventbrite.com/e/a-pilsen-new-years-eve-tickets-2004876722246"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/midnight-in-fulton-chicagos-1-new-years-eve-party-recess-west-loop-tickets-2005212845600",
+          "https://ra.co/events/2611068",
+          "https://www.eventbrite.com/e/a-pilsen-new-years-eve-tickets-2004876722246"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Recess%20%26%20City%20Hall",
           "apple": "https://maps.apple.com/?q=Recess%20%26%20City%20Hall"
@@ -3093,35 +3138,53 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/midnight-in-fulton-new-y-8cd0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Treble Squad",
+            "instagram": null
+          },
+          {
+            "name": "Kice",
+            "instagram": "kice.music"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-music-for-the-masses-dark-80-s-c5b105",
         "eid": "music-for-the-masses-dar-7bd4",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Music for the Masses: Dark 80's New Wave NEW YEARS EVE [Chicago]",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-01:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "01:00",
+        "area": "Chicago",
         "venue": "Beat Kitchen",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2100 W Belmont Ave, Chicago, IL 60618, USA",
+        "why": "New Year’s Eve dance party built around dark 80s new wave and post-punk.",
+        "summary": "Orlove by Night presents a New Year’s Eve dark 80s new wave dance party inspired by Depeche Mode, New Order, Joy Division, The Cure, The Smiths, and more. The Music for the Masses DJs keep it focused on post-punk, synthpop, and gothic-leaning new wave all night.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20+",
+        "tags": [
+          "new wave",
+          "80s",
+          "dj",
+          "dance",
+          "live"
+        ],
         "sources": [
           "https://ra.co/events/2602323"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2602323"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Beat%20Kitchen",
           "apple": "https://maps.apple.com/?q=Beat%20Kitchen"
@@ -3129,10 +3192,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/music-for-the-masses-dar-7bd4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3144,27 +3207,34 @@
         "id": "2026-12-28-music-mutual-rytm-nye-shdw-anne-sera-a7454c",
         "eid": "mutual-rytm-nye-shdw-ann-71c9",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "MUTUAL RYTM NYE : SHDW + ANNĒ + Sera J [TRANSITIONS]",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Smoke & Mirrors",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2045 N Milwaukee Ave, Chicago, IL 60647",
+        "why": "New Year’s Eve techno lineup with SHDW and ANNĒ.",
+        "summary": "A New Year’s Eve techno night with SHDW, ANNĒ, Sera J, and Dunes of Dawn. The sound is driving, tribal, and relentless, with a focus on techno and tough club energy.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$87",
+        "tags": [
+          "techno",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://ra.co/events/2579182",
           "https://dice.fm/event/m2bmel-mutual-rytm-nye-31st-dec-smoke-mirrors-chicago-tickets",
           "https://edmtrain.com/chicago-il/shdw-anne-550702"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2579182",
+          "https://dice.fm/event/m2bmel-mutual-rytm-nye-31st-dec-smoke-mirrors-chicago-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Smoke%20%26%20Mirrors",
           "apple": "https://maps.apple.com/?q=Smoke%20%26%20Mirrors"
@@ -3172,10 +3242,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/mutual-rytm-nye-shdw-ann-71c9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3199,21 +3269,25 @@
         "id": "2026-12-28-music-neon-lights-unforgettable-nigh-115e52",
         "eid": "neon-lights-unforgettabl-4957",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Neon Lights & Unforgettable Nights @ Nye 2026/2027  Afterlif",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "7pm",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "00:00",
+        "area": "Chicago",
         "venue": "Basecamp Live (Lisle)",
-        "address": "",
-        "why": "",
+        "address": "5750 Lakeside Dr, Lisle, IL 60532",
+        "why": "NYE celebration with a party-first format",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free–$37",
+        "tags": [
+          "dj",
+          "party",
+          "nightclub"
+        ],
         "sources": [
           "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/d85ee0b2-adb9-4c0f-ab39-fdaad13225ac/clickthru"
         ],
@@ -3225,10 +3299,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/neon-lights-unforgettabl-4957.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
