@@ -1551,21 +1551,26 @@
         "id": "2027-01-04-music-chemistry-78f583",
         "eid": "chemistry-d1e7",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Chemistry",
         "day": "Fri",
         "date": "2027-01-08",
         "time": "21:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "Cellblock Chicago",
-        "address": "",
+        "address": "3702 n halsted, chicago il 60613",
         "why": "",
-        "summary": "",
+        "summary": "DJ Austin James spins Chemistry, Cell Block's 2nd-Friday dance party in the back bar — a no-cover, free clothes-check LGBT+ event.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "lgbt+",
+          "dance"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2614338",
@@ -1573,7 +1578,9 @@
           },
           "https://edmtrain.com/chicago-il/chemistry-austin-james-562834"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614338"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cellblock%20Chicago",
           "apple": "https://maps.apple.com/?q=Cellblock%20Chicago"
@@ -1582,9 +1589,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/chemistry-d1e7.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1597,23 +1604,28 @@
         "id": "2027-01-04-music-diox-54b8ff",
         "eid": "diox-d2fe",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "DIOX",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "River North",
         "venue": "TAO Chicago",
-        "address": "",
+        "address": "632 N. Dearborn St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "21+",
+          "nightclub"
+        ],
         "sources": [
-          "https://edmtrain.com/chicago-il/diox-559870"
+          "https://edmtrain.com/chicago-il/diox-559870",
+          "https://do312.com/events/2027/1/8/diox-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -1623,14 +1635,20 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/diox-d2fe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "DIOX"
+            "name": "DIOX",
+            "role": "headliner"
+          },
+          {
+            "name": "Nabss",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -1644,15 +1662,18 @@
         "date": "2027-01-08",
         "time": "10 pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Sound-Bar",
         "address": "226 W. Ontario St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$18.53-28.94",
-        "tags": [],
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://edmtrain.com/chicago-il/dj-gordo-chicago-560918",
           "https://sound-bar.com/events/dj-gordo-friends-the-local-doom-squad/",
@@ -1668,9 +1689,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/dj-gordo-57ed.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1686,21 +1707,27 @@
         "id": "2027-01-04-music-dogs-with-hats-fleshed-out-83cb19",
         "eid": "dogs-with-hats-fleshed-o-e889",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Dogs with Hats * Fleshed Out",
         "day": "Fri",
         "date": "2027-01-08",
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Wrigleyville",
         "venue": "Gman Tavern",
-        "address": "",
-        "why": "",
+        "address": "3740 N. Clark St., Chicago, IL 60613",
+        "why": "Small-capacity room with a strong draw",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15 adv / $18 day of",
+        "tags": [
+          "live",
+          "indie",
+          "rock",
+          "live music",
+          "festival"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/8/dogs-with-hats-fleshed-out-tickets"
         ],
@@ -1712,11 +1739,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/dogs-with-hats-fleshed-o-e889.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dogs with Hats",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Fleshed Out",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-don-t-want-to-go-fest-4-featur-f0cc85",

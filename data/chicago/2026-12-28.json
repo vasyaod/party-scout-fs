@@ -6187,21 +6187,25 @@
         "id": "2026-12-28-music-derrick-carter-mike-dunn-dj-he-ed514c",
         "eid": "derrick-carter-mike-dunn-025a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Derrick Carter, Mike Dunn, DJ Heather, Lego, Groovin Kiki",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "22:00-05:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "05:00",
+        "area": "Chicago",
         "venue": "Sound Bar Chicago",
         "address": "226 W. Ontario St; Chicago, IL 60654",
-        "why": "",
-        "summary": "",
+        "why": "Gigantic house lineup with Chicago house legends.",
+        "summary": "House Music is Home brings a gigantic DJ lineup of house music royalty, with Derrick Carter, Mike Dunn, DJ Heather, Lego, and Groovin Kiki DJ. Expect a diverse Chicago house party built around one love, one beat.",
         "promoter": "",
         "price": "0.00",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://edmtrain.com/chicago-il/derrick-carter-mike-dunn-556157",
@@ -6212,7 +6216,10 @@
           "https://www.eventbrite.com/e/house-music-is-home-w-derrick-carter-mike-dunn-dj-heather-and-more-tickets-2005430372228",
           "https://do312.com/events/2027/1/2/derrick-carter-mike-dunn-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608043",
+          "https://www.eventbrite.com/e/house-music-is-home-w-derrick-carter-mike-dunn-dj-heather-and-more-tickets-2005430372228"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sound%20Bar%20Chicago",
           "apple": "https://maps.apple.com/?q=Sound%20Bar%20Chicago"
@@ -6221,9 +6228,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2026-12-28/derrick-carter-mike-dunn-025a.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6252,23 +6259,29 @@
         "id": "2026-12-28-music-dj-metro-5fdb8b",
         "eid": "dj-metro-8f5c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "DJ Metro",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "River North",
         "venue": "TAO Chicago",
-        "address": "",
+        "address": "632 N. Dearborn St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "21+",
+          "nightclub"
+        ],
         "sources": [
-          "https://edmtrain.com/chicago-il/dj-metro-564387"
+          "https://edmtrain.com/chicago-il/dj-metro-564387",
+          "https://do312.com/events/2027/1/2/metro-tickets",
+          "https://taogroup.com/venues/tao-nightclub-chicago/events/"
         ],
         "tickets": [],
         "maps": {
@@ -6278,14 +6291,20 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/dj-metro-8f5c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "DJ Metro"
+            "name": "DJ Metro",
+            "role": "headliner"
+          },
+          {
+            "name": "Gordo",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -6293,27 +6312,34 @@
         "id": "2026-12-28-music-factory-callhimalover-dom-fink-5f84ba",
         "eid": "factory-callhimalover-do-14ef",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Factory: callhimalover, Dom Finker, MAYYA, Schooolman",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "10 pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "05:00",
+        "area": "Chicago",
         "venue": "Smartbar",
         "address": "3730 N. Clark St; Chicago, IL 60613; United States",
-        "why": "",
+        "why": "Factory returns with a stacked local DJ lineup and a playful workplace theme.",
         "summary": "",
         "promoter": "",
         "price": "$15-$20",
-        "tags": [],
+        "tags": [
+          "house",
+          "techno",
+          "dj",
+          "dancefloor"
+        ],
         "sources": [
           "https://smartbarchicago.com/event/factory/",
           "https://www.etix.com/ticket/p/76708331/",
           "https://ra.co/events/2605403"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2605403"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States"
@@ -6324,7 +6350,7 @@
         "image": "https://images.ra.co/18aa00549f573d6d58205651ecc050d9d36b6f98.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6345,21 +6371,24 @@
         "id": "2026-12-28-music-gameday-upgrade-high-five-tunn-cd0288",
         "eid": "gameday-upgrade-high-fiv-634e",
         "track": "music",
-        "category": "",
+        "category": "Sports",
         "name": "Gameday Upgrade: High-Five Tunnel",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "United Center",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1901 W. Madison Street, Chicago, IL 60612",
+        "why": "Exclusive tunnel access before the team takes the court.",
+        "summary": "Be the first people to cheer the Bulls on as they run out to the court, with exclusive access to the player tunnel to give high-fives as they take the floor as a team.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "sports",
+          "live"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/2/gameday-upgrade-high-five-tunnel-tickets"
         ],
@@ -6371,10 +6400,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/gameday-upgrade-high-fiv-634e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8692,21 +8721,23 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "Chicago",
+        "area": "South Loop",
         "venue": "Wintrust Arena",
         "address": "200 East Cermak Road, Chicago, IL 60616",
         "why": "Campus community-focused game-night format with school spirit activities.",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$31.50–$368.50",
         "tags": [
           "sports",
           "basketball",
           "college",
-          "community"
+          "community",
+          "college basketball"
         ],
         "sources": [
-          "https://do312.com/events/2027/1/2/depaul-blue-demons-mens-basketball-vs-providence-college-friars-mens-basketball-tickets"
+          "https://do312.com/events/2027/1/2/depaul-blue-demons-mens-basketball-vs-providence-college-friars-mens-basketball-tickets",
+          "https://www.choosechicago.com/event/depaul-athletics-mens-basketball-12/"
         ],
         "tickets": [],
         "maps": {
@@ -8726,21 +8757,24 @@
         "id": "2026-12-28-sports-epic-church-service-downtown-l-182372",
         "eid": "epic-church-service-down-1651",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "Epic Church Service - Downtown Location",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "11:30",
         "start": "11:30",
-        "end": null,
-        "area": "",
+        "end": "12:30",
+        "area": "Chicago",
         "venue": "1850 N Western Ave, 1850 N Western Ave",
-        "address": "",
+        "address": "1850 N Western Ave, Chicago, IL",
         "why": "",
-        "summary": "",
+        "summary": "Epic Church services are casual Saturday services, followed by fellowship with lunch, games, and creative art activities. There’s also a Storyboard Bible study before the service for anyone who wants to go deeper into the Bible in a safe, shared setting.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/epic-church/events/317812541/"
         ],
@@ -8752,10 +8786,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/epic-church-service-down-1651.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
