@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "tracks": {
     "music": [
       {
@@ -16,7 +16,7 @@
         "name": "Sasha & John Digweed",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm-2am",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -25,7 +25,7 @@
         "why": "For an evening of classic progressive house and extended DJ sets from veteran selectors.",
         "summary": "Sasha & John Digweed perform in Los Angeles on 2027-01-08; tickets start at $74.",
         "promoter": "",
-        "price": "$74+ | 21+",
+        "price": "$74+",
         "tags": [
           "dj",
           "electronic",
@@ -62,7 +62,7 @@
         "name": "Cid",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "20:00",
+        "time": "8pm",
         "start": "20:00",
         "end": null,
         "area": "Los Angeles",
@@ -71,7 +71,7 @@
         "why": "",
         "summary": "",
         "promoter": "SoCal Music Collective",
-        "price": "$41-92 | 18+",
+        "price": "$41-92",
         "tags": [],
         "sources": [
           {
@@ -99,7 +99,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "CID"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-deadmau5-660483",
@@ -109,7 +114,7 @@
         "name": "Deadmau5",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "22:00",
+        "time": "10pm-3am",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -118,7 +123,7 @@
         "why": "A rare chance to catch deadmau5 on his own birthday in an intimate indoor room, with progressive and electro house from 10pm.",
         "summary": "Deadmau5 plays a special birthday celebration at Framework's re:frame season at Reframe Studios Indoors, 10pm to 3am. 21+.",
         "promoter": "Framework",
-        "price": "$74+ | 21+",
+        "price": "$74+",
         "tags": [
           "progressive house",
           "electro house",
@@ -201,19 +206,26 @@
         "name": "Clinic X Local Frequencies: Denyc, Ahumada, Aaldana B2B My Ty, Top Floor, 2Oohs, Amortal, Keyz B2B K1K1",
         "day": "Wed",
         "date": "2027-01-06",
-        "time": "21:00",
+        "time": "9pm-2am",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
-        "venue": "Jungle Hollywood",
-        "address": "1640 North Cahuenga Boulevard, Los Angeles, CA 90028",
+        "venue": "Jungle Hollywood (Los Angeles)",
+        "address": "1640 N Cahuenga Blvd, Los Angeles, CA 90028, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free–$792",
+        "price": "free w/rsvp b4 11pm / $25+",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/clinic-x-local-frequencies-tickets-2006227352016"
+          {
+            "url": "https://www.eventbrite.com/e/clinic-x-local-frequencies-tickets-2006227352016",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/clinic-x-local-frequencies-559415",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/clinic-x-local-frequencies-tickets-2006227352016"
@@ -251,7 +263,11 @@
         "price": "0",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2606672"
+          {
+            "url": "https://ra.co/events/2606672",
+            "hidden": true
+          },
+          "https://technobeatscloud.com/en/events/event/diamonds-wood-the-airliner-2027-01-07#google_vignette"
         ],
         "tickets": [
           "https://ra.co/events/2606672"
@@ -294,7 +310,7 @@
         "name": "Intro to DJing with Miles Otway",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "19:00",
+        "time": "19:00-20:30",
         "start": "19:00",
         "end": "20:30",
         "area": "Los Angeles",
@@ -309,7 +325,8 @@
           {
             "url": "https://ra.co/events/2580639",
             "hidden": true
-          }
+          },
+          "https://edmtrain.com/los-angeles-ca/intro-to-djing-miles-otway-563459"
         ],
         "tickets": [
           "https://ra.co/events/2580639"
@@ -340,16 +357,16 @@
         "name": "CANDLELIGHT HOLLYWOOD: The Best of Hans Zimmer",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "20:45",
+        "time": "8:45pm",
         "start": "20:45",
         "end": "21:45",
-        "area": "Hollywood",
-        "venue": "The Masonic Lodge at Hollywood Forever",
+        "area": "Los Angeles",
+        "venue": "Masonic Lodge At Hollywood Forever (Los Angeles)",
         "address": "5970 Santa Monica Blvd, Los Angeles, CA 90038",
         "why": "Seated, low-key date night: live strings, hundreds of candles and big movie themes in a historic cemetery venue.",
         "summary": "A candlelit string-ensemble tribute to Hans Zimmer's film scores, played inside the Masonic Lodge at Hollywood Forever. Expect themes from Inception, Interstellar, Gladiator and more.",
         "promoter": "",
-        "price": "From $43",
+        "price": "$43.20",
         "tags": [
           "classical",
           "film-scores",
@@ -358,7 +375,10 @@
           "date-night"
         ],
         "sources": [
-          "https://hollywoodforever.com/event/candlelight-the-best-of-hans-zimmer/",
+          {
+            "url": "https://hollywoodforever.com/event/candlelight-the-best-of-hans-zimmer/",
+            "hidden": true
+          },
           "https://feverup.com/m/856569"
         ],
         "tickets": [
@@ -371,7 +391,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/candlelight-hollywood-th-cd7c.jpg",
+        "image": "https://hollywoodforever.com/wp-content/uploads/2026/12/1200X800-1.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -460,10 +480,10 @@
         "name": "Electric Ave",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "Silver Lake",
+        "area": "Los Angeles",
         "venue": "Los Globos (Los Angeles)",
         "address": "3040 W Sunset Blvd, Los Angeles, CA 90026",
         "why": "",
@@ -557,16 +577,16 @@
         "name": "Muzique Fridays",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm-2am",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "Kiss Kiss Bang Bang (Los Angeles)",
-        "address": "3531 Wilshire Boulevard, Los Angeles, CA 90010",
+        "address": "3531 Wilshire Blvd, Los Angeles, CA 90010, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "free w/rsvp | 21+",
+        "price": "free w/rsvp",
         "tags": [],
         "sources": [
           {
@@ -592,7 +612,27 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "CHOZEN"
+          },
+          {
+            "name": "Dazegxd"
+          },
+          {
+            "name": "Whys"
+          },
+          {
+            "name": "BC Rydah"
+          },
+          {
+            "name": "Drowncast"
+          },
+          {
+            "name": "deadmau5"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-sebastiane-c078a0",
@@ -653,7 +693,7 @@
         "name": "SexExpo 2027 at L.A. LIVE + Afters",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "14:00",
+        "time": "14:00-17:00",
         "start": "14:00",
         "end": null,
         "area": "Los Angeles",
@@ -688,16 +728,16 @@
         "name": "Space Yacht Anniversary: Tech My House",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm-2am",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "Academy LA (Los Angeles)",
-        "address": "6021 Hollywood Blvd.  Los Angeles, CA 90028, USA",
+        "address": "6021 Hollywood Blvd, Hollywood, CA 90028, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "0 - 20",
+        "price": "free w/rsvp b4 11pm / $10+",
         "tags": [],
         "sources": [
           {
@@ -794,7 +834,7 @@
         "name": "Worakls",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm-3am",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -803,7 +843,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$24.93 | 21+",
+        "price": "$24.93",
         "tags": [],
         "sources": [
           {
@@ -843,7 +883,7 @@
         "name": "Andruss",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "22:00",
+        "time": "10pm-3am",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -852,7 +892,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$31 | 21+",
+        "price": "$31",
         "tags": [],
         "sources": [
           {
@@ -892,7 +932,7 @@
         "name": "Boolymon",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "18:00",
+        "time": "6pm-9:30pm",
         "start": "18:00",
         "end": "21:30",
         "area": "Los Angeles",
@@ -901,7 +941,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$27.81 | All ages",
+        "price": "$27.81",
         "tags": [],
         "sources": [
           {
@@ -939,7 +979,7 @@
         "name": "The Hazards",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "20:00",
+        "time": "20:00-02:00",
         "start": "20:00",
         "end": "02:00",
         "area": "DTLA",
@@ -993,7 +1033,7 @@
         "name": "Josh Fawaz",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "20:00",
+        "time": "8pm-11pm",
         "start": "20:00",
         "end": "23:00",
         "area": "Los Angeles",
@@ -1002,7 +1042,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$28.75-38+ | 18+",
+        "price": "$28.75-38+",
         "tags": [],
         "sources": [
           {
@@ -1040,7 +1080,7 @@
         "name": "Razor Sharp",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "14:00",
+        "time": "14:00-20:00",
         "start": "14:00",
         "end": "20:00",
         "area": "DTLA",
@@ -1092,19 +1132,27 @@
         "name": "Ruze",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
+        "time": "10pm-3am",
+        "start": "22:00",
         "end": null,
-        "area": "Hollywood",
-        "venue": "Sound Nightclub",
-        "address": "",
+        "area": "Los Angeles",
+        "venue": "Sound Nightclub (Los Angeles)",
+        "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$31",
         "tags": [],
         "sources": [
-          "https://edmtrain.com/tours/ruze-37322"
+          {
+            "url": "https://edmtrain.com/tours/ruze-37322",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/ruze-559861",
+            "hidden": true
+          },
+          "https://dice.fm/event/6b17429f59ed130001870cd7"
         ],
         "tickets": [],
         "maps": {
@@ -1114,11 +1162,16 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://dice-media.imgix.net/attachments/2026-12-07/6fd56320-9e06-4d23-975f-6cc4c3c3e33e.jpg?rect=0%2C233%2C1164%2C698",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ruze"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-sorry-for-party-rocking-9472e5",
@@ -1174,16 +1227,16 @@
         "name": "Space Yacht Anniversary: Big Bass Ting",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "22:00",
+        "time": "10pm-2am",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
         "venue": "Exchange LA (Los Angeles)",
-        "address": "618 S. Spring St., Los Angeles, CA 90014",
+        "address": "618 S Spring St, Los Angeles, CA 90014, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "0 - 20",
+        "price": "free w/rsvp b4 11pm / $10+",
         "tags": [],
         "sources": [
           {
@@ -1276,7 +1329,7 @@
         "name": "WORK presents: ANNĒ, Sera J, & Alex Casillas",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "23:00",
+        "time": "23:00-06:00",
         "start": "23:00",
         "end": "06:00",
         "area": "Los Angeles",
@@ -1285,10 +1338,17 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "25-50",
+        "price": "$29 b4 12 / $35-42",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2603681"
+          {
+            "url": "https://ra.co/events/2603681",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/work-presents-anne-559962",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2603681"
@@ -1413,7 +1473,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Wed",
         "date": "2027-01-06",
-        "time": "19:00",
+        "time": "7:00 PM",
         "start": "19:00",
         "end": null,
         "area": "West Hollywood",
@@ -1471,7 +1531,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "19:00",
+        "time": "7:00 PM",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1527,7 +1587,7 @@
         "name": "Robert Glasper with Marsha Ambrosius",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "19:00",
+        "time": "7:00 PM",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1584,7 +1644,7 @@
         "name": "Robert Glasper with Common",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "19:00",
+        "time": "7:00 PM",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1639,7 +1699,7 @@
         "name": "SexExpo JW Marriott Los Angeles L.A. LIVE + Afterparty",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "12:00",
+        "time": "12:00-17:00",
         "start": "12:00",
         "end": null,
         "area": "Los Angeles",
@@ -1682,7 +1742,7 @@
         "name": "Robert Glasper with Common",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "19:00",
+        "time": "7:00 PM",
         "start": "19:00",
         "end": null,
         "area": "Hollywood",
@@ -1898,7 +1958,8 @@
         "tags": [],
         "sources": [
           "https://www.ticketmaster.com/an-evening-with-lord-huron-los-angeles-california-01-10-2027/event/090064FDB5118E0D",
-          "https://www.livenation.com/venue/the-wiltern"
+          "https://www.livenation.com/venue/the-wiltern",
+          "https://www.livenation.com/event/vvG10Z_2Ug7bzu/an-evening-with-lord-huron"
         ],
         "tickets": [],
         "maps": {
@@ -1922,19 +1983,22 @@
         "name": "MUSEO 005",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "Los Angeles",
+        "area": "Long Beach/Los Angeles",
         "venue": "Que Sera",
         "address": "1923 E 7th St,  Long Beach, CA 90813",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "10",
+        "price": "$15-40",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2611216"
+          {
+            "url": "https://ra.co/events/2611216",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2611216"
@@ -1973,7 +2037,7 @@
         "name": "Sunday Sessions LA (Vinyl Only) Open Air",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "18:00",
+        "time": "18:00-00:00",
         "start": "18:00",
         "end": "00:00",
         "area": "Los Angeles",
@@ -1982,10 +2046,11 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "0-35",
+        "price": "free b4 7pm / $23-34",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2611209"
+          "https://ra.co/events/2611209",
+          "https://shotgun.live/en/events/sunday-sessions-la-08-24-107"
         ],
         "tickets": [
           "https://ra.co/events/2611209"
@@ -2058,7 +2123,7 @@
         "name": "Call The Sitter!",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "18:00",
+        "time": "6pm-9:30pm",
         "start": "18:00",
         "end": "21:30",
         "area": "Los Angeles",
@@ -2096,10 +2161,10 @@
         "name": "DTLA Art Night: Sylknet, Day Sea Bliss, K1k1, Kixi, Master Flynn, Eddie B",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "19:00",
+        "time": "7pm-11pm",
         "start": "19:00",
         "end": "23:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "Rizo Corp Gallery (Los Angeles)",
         "address": "",
         "why": "Gallery-night crowd plus a stacked local bill, on the first Thursday of the month.",
@@ -2200,7 +2265,7 @@
         "name": "C*Nty Classics Dance Party, Shana Sarett & Vince Rossi DJs",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "22:00",
+        "time": "10pm-2am",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -2209,7 +2274,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6b178ea3e14abe0001718062"
@@ -2278,6 +2343,1162 @@
           {
             "name": "Zuri Adia",
             "instagram": "zuri.adia"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-c34f3b",
+        "eid": "afters-tooneyverse-e9bb",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Mon",
+        "date": "2027-01-04",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-04",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564483",
+          "https://ra.co/events/2617908"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-a4f123",
+        "eid": "afters-tooneyverse-02e9",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Tue",
+        "date": "2027-01-05",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-05",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564484",
+          "https://ra.co/events/2617910"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-c799d3",
+        "eid": "afters-tooneyverse-0059",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-06",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564485",
+          "https://ra.co/events/2617911"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-filthy-animal-691e45",
+        "eid": "filthy-animal-5927",
+        "track": "music",
+        "category": "",
+        "name": "FILTHY ANIMAL",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "19:00-02:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616442"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chad Beisner",
+            "instagram": "chadbeisner_"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-levity-fdf113",
+        "eid": "levity-0f14",
+        "track": "music",
+        "category": "",
+        "name": "Levity",
+        "day": "Wed",
+        "date": "2027-01-06",
+        "time": "7pm-10pm",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "El Rey Theatre LA",
+        "address": "5515 Wilshire Blvd, Los Angeles, CA 90036, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/levity-562831",
+          "https://posh.vip/e/taco-bell-presents-3-luxe-fest-featuring-levity"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=5515%20Wilshire%20Blvd%2C%20Los%20Angeles%2C%20CA%2090036%2C%20USA",
+          "apple": "https://maps.apple.com/?q=5515%20Wilshire%20Blvd%2C%20Los%20Angeles%2C%20CA%2090036%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Levity"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-619ec8",
+        "eid": "afters-tooneyverse-9af8",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-07",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564486",
+          "https://ra.co/events/2617914"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sasha & John Digweed"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-bassland-bana-jack-rabbit-suni-a82288",
+        "eid": "bassland-bana-jack-rabbi-151d",
+        "track": "music",
+        "category": "",
+        "name": "BASSLAND: ØBANA, Jack RABBIT, Suni, Aerious",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Banana Bay Restaurant",
+        "address": "18230 Colima Rd, Rowland Heights, CA 91748, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/bassland-obana-563896"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA",
+          "apple": "https://maps.apple.com/?q=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ØBANA"
+          },
+          {
+            "name": "Jack RABBIT"
+          },
+          {
+            "name": "Suni"
+          },
+          {
+            "name": "Aerious"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-derek-monteiro-87cf40",
+        "eid": "derek-monteiro-38ee",
+        "track": "music",
+        "category": "",
+        "name": "Derek Monteiro",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "22:00-02:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616444"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Derek Monteiro",
+            "instagram": "djderekmonteiro"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-r-z-48f1d8",
+        "eid": "r-z-c77b",
+        "track": "music",
+        "category": "",
+        "name": "RØZ",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "El Rey Theatre LA",
+        "address": "5515 Wilshire Blvd, Los Angeles, CA 90036, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/roz-562832"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=5515%20Wilshire%20Blvd%2C%20Los%20Angeles%2C%20CA%2090036%2C%20USA",
+          "apple": "https://maps.apple.com/?q=5515%20Wilshire%20Blvd%2C%20Los%20Angeles%2C%20CA%2090036%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "RØZ"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-taco-bell-presents-3-luxe-fest-c87320",
+        "eid": "taco-bell-presents-3-lux-6245",
+        "track": "music",
+        "category": "",
+        "name": "Taco Bell Presents - $3 Luxe Fest Ft. Roz & The Luxe Value Menu",
+        "day": "Thu",
+        "date": "2027-01-07",
+        "time": "7pm-10pm",
+        "start": "19:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "El Rey Theatre (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/taco-bell-presents-3-luxe-fest-ft-rz-the-luxe-value-menu-1"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=El%20Rey%20Theatre%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=El%20Rey%20Theatre%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-ebe25f",
+        "eid": "afters-tooneyverse-8c70",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St (Ste C), Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-08",
+          "https://ra.co/events/2617915"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%20%28Ste%20C%29%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%20%28Ste%20C%29%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-bajo-w-special-guest-sonido-tu-df0755",
+        "eid": "bajo-w-special-guest-son-f53f",
+        "track": "music",
+        "category": "",
+        "name": "BAJO w. Special Guest Sonido Tupinamba",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "21:00-01:30",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Airliner",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2617843"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
+          "apple": "https://maps.apple.com/?q=The%20Airliner"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sonido Tupinamba",
+            "instagram": "sonido_tupinamba"
+          },
+          {
+            "name": "Jeremy Sole"
+          },
+          {
+            "name": "Captain Planet",
+            "instagram": "captain.planet.music"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-konkrete-jungle-la-dazegxd-why-dce32c",
+        "eid": "konkrete-jungle-la-dazeg-f43c",
+        "track": "music",
+        "category": "",
+        "name": "Konkrete Jungle La: Dazegxd, Whys, Bc Rydah, Drowncast",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "10pm-4am",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Soulwerks (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$11.50-17.25",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2614448",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Soulwerks%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Soulwerks%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/konkrete-jungle-la-dazeg-f43c.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Dazegxd",
+            "instagram": "dazegxd"
+          },
+          {
+            "name": "WHYS",
+            "instagram": "w__h__y__s"
+          },
+          {
+            "name": "BC Rydah",
+            "instagram": "bc.rydah"
+          },
+          {
+            "name": "Drowncast",
+            "instagram": "drowncast"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-loco-disco-casmalia-670416",
+        "eid": "loco-disco-casmalia-c180",
+        "track": "music",
+        "category": "",
+        "name": "Loco Disco: Casmalia",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Community Lounge Costa Mesa",
+        "address": "2968 Randolph Av, Costa Mesa, CA 92626, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/loco-disco-casmalia-563573"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=2968%20Randolph%20Av%2C%20Costa%20Mesa%2C%20CA%2092626%2C%20USA",
+          "apple": "https://maps.apple.com/?q=2968%20Randolph%20Av%2C%20Costa%20Mesa%2C%20CA%2092626%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Casmalia"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-ly-tran-fe8927",
+        "eid": "ly-tran-9058",
+        "track": "music",
+        "category": "",
+        "name": "Ly Tran",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "22:00-02:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616446"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ly Tran"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-plursona-persona-rave-treekat-f3d2ab",
+        "eid": "plursona-persona-rave-tr-8907",
+        "track": "music",
+        "category": "",
+        "name": "Plursona - Persona Rave: Treekat!, Blakeda_Wolfie, Oblivion.Aves",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "9pm-2am",
+        "start": "21:00",
+        "end": null,
+        "area": "Long Beach",
+        "venue": "Pure Ultra Lounge (Long Beach)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17.85-28.52",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/plursona-persona-rave-dancing-all-night-tickets-2006637473701"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Pure%20Ultra%20Lounge%20%28Long%20Beach%29%2C%20Long%20Beach",
+          "apple": "https://maps.apple.com/?q=Pure%20Ultra%20Lounge%20%28Long%20Beach%29%2C%20Long%20Beach"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-themba-4a06af",
+        "eid": "themba-61b3",
+        "track": "music",
+        "category": "",
+        "name": "Themba",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "10pm-3am",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "The Spotlight (Los Angeles)",
+        "address": "1601 N Cahuenga Blvd, Los Angeles, CA 90028, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$31+",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/qn27np-themba-8th-jan-the-spotlight-los-angeles-tickets",
+          "https://edmtrain.com/los-angeles-ca/themba-563539"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1601%20N%20Cahuenga%20Blvd%2C%20Los%20Angeles%2C%20CA%2090028%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1601%20N%20Cahuenga%20Blvd%2C%20Los%20Angeles%2C%20CA%2090028%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-19/ffd285fe-998c-493c-822c-060f1cf7f805.jpg?rect=0%2C216%2C1080%2C648",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Themba"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-wor-t-rave-in-america-angel-kr-a77f2e",
+        "eid": "wor-t-rave-in-america-an-f0ca",
+        "track": "music",
+        "category": "",
+        "name": "Wor$T Rave In America - Angel Kri$$Y, Frankie Peatt",
+        "day": "Fri",
+        "date": "2027-01-08",
+        "time": "10pm-2am",
+        "start": "22:00",
+        "end": null,
+        "area": "Palm Springs",
+        "venue": "3 Dollar Bill (Palm Springs)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$18-34",
+        "tags": [],
+        "sources": [
+          "https://www.etix.com/ticket/p/41386055/wort-rave-in-america-palm-springs-3-dollar-bill-ps"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3%20Dollar%20Bill%20%28Palm%20Springs%29%2C%20Palm%20Springs",
+          "apple": "https://maps.apple.com/?q=3%20Dollar%20Bill%20%28Palm%20Springs%29%2C%20Palm%20Springs"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-946b2f",
+        "eid": "afters-tooneyverse-a3ef",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-09",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564488",
+          "https://ra.co/events/2617916"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-broadway-rave-37f4cd",
+        "eid": "broadway-rave-82b4",
+        "track": "music",
+        "category": "",
+        "name": "Broadway Rave",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "The Parish at House of Blues Anaheim",
+        "address": "400 W Disney Way #337, Anaheim, CA 92802, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/broadway-rave-557654"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=400%20W%20Disney%20Way%20%23337%2C%20Anaheim%2C%20CA%2092802%2C%20USA",
+          "apple": "https://maps.apple.com/?q=400%20W%20Disney%20Way%20%23337%2C%20Anaheim%2C%20CA%2092802%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/broadway-rave-82b4.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ANNĒ"
+          },
+          {
+            "name": "Sera J"
+          },
+          {
+            "name": "Alex Casillas"
+          },
+          {
+            "name": "Josh Fawaz"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-donuts-a-disco-party-afa708",
+        "eid": "donuts-a-disco-party-5d21",
+        "track": "music",
+        "category": "",
+        "name": "Donuts: A Disco Party",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "9:30pm-2am",
+        "start": "21:30",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "El Cid (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$13.65",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b20553574a1dd00017ca9b6"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/donuts-a-disco-party-5d21.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-hexx-w-fhedesh-d702d2",
+        "eid": "hexx-w-fhedesh-2085",
+        "track": "music",
+        "category": "",
+        "name": "Hexx w/ Fhedesh",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "11pm-5am",
+        "start": "23:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Drachaus (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$33.85-44.52",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/nachturnal-events-presents-hexx-tickets-2006906409094"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Drachaus%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Drachaus%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/hexx-w-fhedesh-2085.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-jen-dm-ts-go-8c2c7a",
+        "eid": "jen-dm-ts-go-9c9e",
+        "track": "music",
+        "category": "",
+        "name": "Jen DM + ts GO!",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "18:00-02:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616447"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/jen-dm-ts-go-9c9e.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jen DM"
+          },
+          {
+            "name": "ts GO!"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-reverberation-radio-dj-night-9a3db7",
+        "eid": "reverberation-radio-dj-n-fbbf",
+        "track": "music",
+        "category": "",
+        "name": "Reverberation Radio DJ Night",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "10pm-2am",
+        "start": "22:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "Zebulon (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/6b178eab1eeb3e0001ddb829"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Zebulon%20%28Los%20Angeles%29%2C%20Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Zebulon%20%28Los%20Angeles%29%2C%20Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/reverberation-radio-dj-n-fbbf.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-ruben-karapetyan-781585",
+        "eid": "ruben-karapetyan-973b",
+        "track": "music",
+        "category": "",
+        "name": "Ruben Karapetyan",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Community Berlin",
+        "address": "11819 Sherman Way, North Hollywood, CA 91605, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/ruben-karapetyan-563933"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=11819%20Sherman%20Way%2C%20North%20Hollywood%2C%20CA%2091605%2C%20USA",
+          "apple": "https://maps.apple.com/?q=11819%20Sherman%20Way%2C%20North%20Hollywood%2C%20CA%2091605%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/ruben-karapetyan-973b.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ruben Karapetyan"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-04-music-voyage-on-tour-usa-los-angeles-18c869",
+        "eid": "voyage-on-tour-usa-los-a-c1e1",
+        "track": "music",
+        "category": "",
+        "name": "Voyage on Tour / USA Los Angeles",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Fleur Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$87.21",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.eventbrite.com/d/ca--los-angeles/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fleur%20Room",
+          "apple": "https://maps.apple.com/?q=Fleur%20Room"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/voyage-on-tour-usa-los-a-c1e1.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-afters-tooneyverse-0026ac",
+        "eid": "afters-tooneyverse-5869",
+        "track": "music",
+        "category": "",
+        "name": "Afters @ Tooneyverse",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "5am-12pm",
+        "start": "05:00",
+        "end": null,
+        "area": "Los Angeles",
+        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$15+",
+        "tags": [],
+        "sources": [
+          "https://fka.social/events/afters-tooneyverse-2027-01-10",
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564489",
+          "https://ra.co/events/2617917"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
+          "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-music-tekfor-miracles-shane-thomas-aece4e",
+        "eid": "tekfor-miracles-shane-th-5d42",
+        "track": "music",
+        "category": "",
+        "name": "TEKFOR + Miracles + Shane Thomas",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "14:00-02:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616451"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "TEKFOR"
+          },
+          {
+            "name": "Shane Thomas",
+            "instagram": "shanethomas"
+          },
+          {
+            "name": "Miracles",
+            "instagram": "miraclestew"
           }
         ]
       }
@@ -2366,8 +3587,8 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "Griffith Park",
-        "venue": "Griffith Park",
+        "area": "Los Angeles",
+        "venue": "Los Angeles",
         "address": "",
         "why": "",
         "summary": "",
@@ -2446,7 +3667,7 @@
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
         "price": "$15",
         "tags": [],
         "sources": [
@@ -2518,7 +3739,7 @@
         "address": "22400 Halldale Ave, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$9.99",
         "tags": [],
         "sources": [
@@ -2554,7 +3775,7 @@
         "address": "",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [],
         "sources": [
@@ -2590,7 +3811,7 @@
         "address": "123 Astronaut Ellison S Onizuka Street,, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Southern California Urban Inline/Roller Skating",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -2662,7 +3883,7 @@
         "address": "1921 Blake Avenue, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Evolve Project LA Soccer Meetup",
         "price": "$12",
         "tags": [],
         "sources": [
@@ -2698,11 +3919,12 @@
         "address": "4400 Mount Vernon Dr Los Angeles CA 90043,, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Walk 4 Purpose",
         "price": "Free",
         "tags": [],
         "sources": [
-          "https://www.meetup.com/walk-4-purpose/events/317868892/"
+          "https://www.meetup.com/walk-4-purpose/events/317868892/",
+          "https://www.meetup.com/walk-4-purpose/events/317869089/"
         ],
         "tickets": [],
         "maps": {
@@ -2734,7 +3956,7 @@
         "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Dinks & Drinks Pickleball Club ®",
         "price": "$15",
         "tags": [],
         "sources": [
@@ -2770,7 +3992,7 @@
         "address": "12775 W Millennium Suite 4-140A, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Queer Crush Climbing (LA)",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -2842,7 +4064,7 @@
         "address": "700 Exposition Park Dr, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$11.99",
         "tags": [],
         "sources": [
@@ -2870,19 +4092,20 @@
         "name": "Co-Ed Pickup Soccer Los Angeles (Playa Vista)",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "09:45",
-        "start": "09:45",
+        "time": "10:45",
+        "start": "10:45",
         "end": "10:45",
         "area": "Los Angeles",
         "venue": "Playa Vista",
         "address": "",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
         "price": "$10.99",
         "tags": [],
         "sources": [
-          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317899739/"
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317899739/",
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317900240/"
         ],
         "tickets": [],
         "maps": {
@@ -2926,7 +4149,11 @@
         ],
         "sources": [
           "https://www.runningintheusa.com/race/list/los%20angeles-county-ca/january",
-          "https://runsignup.com/Race/CA/LongBeach/GrievancesGratitudeRun5K10KHalfMarathon"
+          "https://runsignup.com/Race/CA/LongBeach/GrievancesGratitudeRun5K10KHalfMarathon",
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://runsignup.com/Race/CA/LongBeach/GrievancesGratitudeRun5K10KHalfMarathon"
@@ -2960,7 +4187,7 @@
         "address": "2150 Dell Ave, Venice, CA 90291, USA, Los Angeles, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "JaM",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -2978,6 +4205,192 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-avalon-benefit-50-mile-50k-run-1daba4",
+        "eid": "avalon-benefit-50-mile-5-0546",
+        "track": "sports",
+        "category": "",
+        "name": "Avalon Benefit 50 Mile/50K Run",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Avalon",
+        "venue": "Avalon",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runguides.com/event/32243/avalon-benefit-50-mile-50k-run"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Avalon%2C%20Avalon",
+          "apple": "https://maps.apple.com/?q=Avalon%2C%20Avalon"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/avalon-benefit-50-mile-5-0546.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-citrus-heritage-run-900dc2",
+        "eid": "citrus-heritage-run-5e9d",
+        "track": "sports",
+        "category": "",
+        "name": "Citrus Heritage Run",
+        "day": "Sat",
+        "date": "2027-01-09",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "Riverside",
+        "venue": "Riverside",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.runguides.com/event/28777/citrus-heritage-run"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Riverside%2C%20Riverside",
+          "apple": "https://maps.apple.com/?q=Riverside%2C%20Riverside"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/citrus-heritage-run-5e9d.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-cookie-classic-5k-10k-10-miler-6f8f3b",
+        "eid": "cookie-classic-5k-10k-10-6004",
+        "track": "sports",
+        "category": "",
+        "name": "Cookie Classic - 5K, 10K, 10 Miler, Half Marathon",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Long Beach",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Long%20Beach",
+          "apple": "https://maps.apple.com/?q=Long%20Beach"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-cypress-park-to-the-la-river-5-6e24ce",
+        "eid": "cypress-park-to-the-la-r-7b07",
+        "track": "sports",
+        "category": "",
+        "name": "Cypress Park to the LA River 5K + Coffee",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "",
+        "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Cypress Park / Mt. Washington Run Club",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317909143/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue",
+          "apple": "https://maps.apple.com/?q=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-04-sports-lasaa-mug-run-altadena-forever-10baf9",
+        "eid": "lasaa-mug-run-altadena-f-bd63",
+        "track": "sports",
+        "category": "",
+        "name": "LASAA Mug Run - Altadena Forever Run",
+        "day": "Sun",
+        "date": "2027-01-10",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Altadena",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Altadena",
+          "apple": "https://maps.apple.com/?q=Altadena"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]

@@ -6549,27 +6549,35 @@
         "id": "2026-12-28-music-afters-tooneyverse-2dd75a",
         "eid": "afters-tooneyverse-710b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Afters @ Tooneyverse",
         "day": "Mon",
         "date": "2026-12-28",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
-        "why": "",
-        "summary": "",
+        "why": "Late-morning afters format with a mix of dance and hip-hop sounds.",
+        "summary": "Keep the night going at Tooneyverse Afters. House, EDM, hip-hop and pop come together in a space where music, art and nightlife meet.",
         "promoter": "",
         "price": "$15+",
-        "tags": [],
+        "tags": [
+          "house",
+          "edm",
+          "hip-hop",
+          "pop",
+          "dj"
+        ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2026-12-28",
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564476",
           "https://ra.co/events/2617899"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617899"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -6580,28 +6588,33 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-nightshift-after-hours-7616f4",
         "eid": "nightshift-after-hours-18d1",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nightshift After Hours",
         "day": "Mon",
         "date": "2026-12-28",
         "time": "11pm-5am",
         "start": "23:00",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "The Lexington (Los Angeles)",
         "address": "129 E 3rd St, Los Angeles, CA 90013, USA",
         "why": "",
-        "summary": "",
+        "summary": "Underground house music with a secret DJ lineup curated by Blind Tiger artist collective. It’s an after-hours speakeasy built for dancing late into the night.",
         "promoter": "",
         "price": "free-25",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "after-hours",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2615399",
@@ -6609,7 +6622,9 @@
           },
           "https://edmtrain.com/los-angeles-ca/nightshift-after-hours-562875"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615399"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA",
           "apple": "https://maps.apple.com/?q=129%20E%203rd%20St%2C%20Los%20Angeles%2C%20CA%2090013%2C%20USA"
@@ -6618,9 +6633,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nightshift-after-hours-18d1.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6632,21 +6647,25 @@
         "id": "2026-12-28-music-yasiin-bey-beyondoom-a68867",
         "eid": "yasiin-bey-beyondoom-c5d3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "yasiin bey: BeyOnDoom",
         "day": "Mon",
         "date": "2026-12-28",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "Blue Note Los Angeles",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare Blue Note appearance centered on archives and new work.",
+        "summary": "yasiin bey brings his hip-hop to the Blue Note, drawing on archives and new work from a career that began in the 1990s. The set blends his longstanding music with fresh material in an intimate club setting.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "hip-hop",
+          "live",
+          "concert"
+        ],
         "sources": [
           "https://www.bluenotejazz.com/la/tm-event/yasiin-bey-beyondoom-bey-rhymes-mf-doom-beats/",
           "https://www.bluenotejazz.com/la/tm-event/yasiin-bey-beyye-bey-rhymes-ye-beats/"
@@ -6659,10 +6678,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/yasiin-bey-beyondoom-c5d3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
