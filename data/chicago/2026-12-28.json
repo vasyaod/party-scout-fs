@@ -4399,15 +4399,18 @@
         "area": "Chicago",
         "venue": "SERUM",
         "address": "1543 N Kingsbury St",
-        "why": "",
-        "summary": "A New Year’s Eve techno/house lineup featuring Marco Strous, Rooléh, SLAMM, Cole Terrazas, and Muffy, with the night centered on DJ sets at SERUM.",
-        "promoter": "",
+        "why": "Arriving before 11PM gets ticket buyers two free drinks on top of the midnight champagne toast.",
+        "summary": "Ticket holders who arrive before 11PM get two free drink tickets, plus a champagne toast at midnight.",
+        "promoter": "Auris Presents",
         "price": "",
         "tags": [
           "house",
           "techno",
           "dj",
-          "live"
+          "live",
+          "tech house",
+          "NYE",
+          "21+"
         ],
         "sources": [
           {
@@ -4456,28 +4459,36 @@
         "id": "2026-12-28-music-sparkling-queen-new-year-s-eve-133333",
         "eid": "sparkling-queen-new-year-4b90",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Sparkling Queen!: New Year's Eve",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9 pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "05:00",
+        "area": "Chicago",
         "venue": "Smartbar",
         "address": "3730 N. Clark St; Chicago, IL 60613; United States",
-        "why": "",
-        "summary": "",
+        "why": "All-building Queen! takeover with a stacked lineup of local DJs and drag hosts.",
+        "summary": "A New Year’s Eve takeover with drag, DJs, and more, presented by Queen! and smartbar. Featuring Ariel Zetina, Brenda, Derrick Carter, DJ Heather, DJ Hyperactive, Justin Aulis Long, Kilopatrah Jones, Madeline, Michael Serafini, and Shaun J. Wright, hosted by Lucy Stoole and Nico.",
         "promoter": "",
         "price": "$40-55",
-        "tags": [],
+        "tags": [
+          "drag",
+          "dj",
+          "house",
+          "dance",
+          "new years eve"
+        ],
         "sources": [
           "https://ra.co/events/2577584",
           "https://do312.com/events/2026/12/31/sparkling-queen-new-year-s-eve-tickets",
           "https://smartbarchicago.com/event/sparkling-queen/all-building-event/",
           "https://metrochicago.com/event/sparkling-queen/all-building-event/chicago-illinois/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2577584"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States"
@@ -4488,32 +4499,41 @@
         "image": "https://images.ra.co/a00e6e10b87ffcba2223170f76c25d53f013dc61.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-west-loop-new-year-s-eve-party-38abb9",
         "eid": "west-loop-new-year-s-eve-d9d6",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "West Loop New Year's Eve Party: 3 Venues - 1 Party",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9:00 PM",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:30",
+        "area": "Chicago",
         "venue": "Club PB&J",
-        "address": "",
-        "why": "",
+        "address": "Navy Pier, 700 E Grand Ave, Chicago, IL 60611",
+        "why": "Three-venue access with a champagne toast and live DJs.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.eventbrite.com/e/west-loop-new-years-eve-party-3-venues-1-party-club-pbj-pbj-ggs-tickets-2001240234413"
+        "price": "$20–$1087",
+        "tags": [
+          "dj",
+          "live"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.eventbrite.com/e/west-loop-new-years-eve-party-3-venues-1-party-club-pbj-pbj-ggs-tickets-2001240234413",
+          "https://ra.co/events/2611068",
+          "https://www.eventbrite.com/e/a-pilsen-new-years-eve-tickets-2004876722246"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/west-loop-new-years-eve-party-3-venues-1-party-club-pbj-pbj-ggs-tickets-2001240234413",
+          "https://ra.co/events/2611068",
+          "https://www.eventbrite.com/e/a-pilsen-new-years-eve-tickets-2004876722246"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Club%20PB%26J",
           "apple": "https://maps.apple.com/?q=Club%20PB%26J"
@@ -4521,36 +4541,53 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/west-loop-new-year-s-eve-d9d6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Treble Squad",
+            "instagram": null
+          },
+          {
+            "name": "Kice",
+            "instagram": "kice.music"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-whethan-c437aa",
         "eid": "whethan-9387",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Whethan",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "7pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Aon Grand Ballroom At Navy Pier",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "600 East Grand Avenue, Chicago, IL 60611",
+        "why": "New Year’s Eve electronic set with a countdown-to-midnight party vibe",
+        "summary": "Whethan brings his energetic, genre-blending electronic sound for a New Year’s Eve dance party at Navy Pier Event Center. The night is billed as a celebration to ring in 2027 with live music and a packed dance floor.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$81+",
+        "tags": [
+          "electronic",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://www.tixr.com/groups/navypiereventcenter/events/whethan-207828",
-          "https://edmtrain.com/chicago-il/whethan-dennett-538579"
+          "https://edmtrain.com/chicago-il/whethan-dennett-538579",
+          "https://do312.com/events/2026/12/31/whethan-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/navypiereventcenter/events/whethan-207828"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Aon%20Grand%20Ballroom%20At%20Navy%20Pier",
           "apple": "https://maps.apple.com/?q=Aon%20Grand%20Ballroom%20At%20Navy%20Pier"
@@ -4558,10 +4595,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/whethan-9387.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4582,25 +4619,31 @@
         "id": "2026-12-28-music-wrigleyville-nye-2027-bar-craw-cc9d5d",
         "eid": "wrigleyville-nye-2027-ba-3379",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Wrigleyville NYE 2027 Bar Crawl",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "7:00 PM",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "Chicago",
         "venue": "Wrigleyville's Best Bars",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3655 N Sheffield Ave, Chicago, IL 60613",
+        "why": "Bar crawl format with included perks and a champagne toast.",
+        "summary": "Tix get you admission to all bars, buffets, gift cards to use on the crawl, a champagne toast and more in Wrigleyville.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10–$100",
+        "tags": [
+          "nightlife",
+          "21+",
+          "dj"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/wrigleyville-nye-2027-bar-crawl-chicagos-new-years-eve-party-15-bars-tickets-1994479210007"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/wrigleyville-nye-2027-bar-crawl-chicagos-new-years-eve-party-15-bars-tickets-1994479210007"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Wrigleyville%27s%20Best%20Bars",
           "apple": "https://maps.apple.com/?q=Wrigleyville%27s%20Best%20Bars"
@@ -4608,31 +4651,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/wrigleyville-nye-2027-ba-3379.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-abigail-riccards-quartet-chica-7be7f4",
         "eid": "abigail-riccards-quartet-131b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Abigail Riccards Quartet - Chicago Legends: Saluting the Music of Sam Cooke, Chaka Khan, Donny Hathaway and more!",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Winter's Jazz Club",
-        "address": "",
-        "why": "",
+        "address": "465 N. McClurg Court, Chicago, IL 60611",
+        "why": "A tribute set centered on classic soul and jazz interpretations.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30,-$40",
+        "tags": [
+          "jazz",
+          "live",
+          "soul"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/1/abigail-riccards-quartet-chicago-legends-saluting-the-music-of-sam-cooke-chaka-khan-donny-hathaway-and-more-tickets"
         ],
@@ -4644,35 +4691,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/abigail-riccards-quartet-131b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-afro-fusion-friday-afrobeats-h-50b528",
         "eid": "afro-fusion-friday-afrob-7512",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Afro Fusion Friday : Afrobeats, Hiphop, Dancehall, Soca",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "11pm",
         "start": "23:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Le Nocturne",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "4810 North Broadway, Chicago, IL 60640",
+        "why": "DJs mixing global genres for a high-energy international party",
+        "summary": "At Afro Fusion, the DJs blend genres from hip-hop and R&B to reggae, soca, afrobeats, and more, for a high-energy international party. The event is built around global sounds that bring people together on the dance floor.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free–$55",
+        "tags": [
+          "afrobeats",
+          "hip-hop",
+          "dancehall",
+          "soca",
+          "dj"
+        ],
         "sources": [
           "https://www.eventbrite.com/e/afro-fusion-friday-afrobeats-hiphop-dancehall-soca-tickets-2003176056509"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/afro-fusion-friday-afrobeats-hiphop-dancehall-soca-tickets-2003176056509"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Le%20Nocturne",
           "apple": "https://maps.apple.com/?q=Le%20Nocturne"
@@ -4680,10 +4735,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/afro-fusion-friday-afrob-7512.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7962,28 +8017,37 @@
         "id": "2026-12-28-sports-urbano-s-resolution-run-5k-47d7a0",
         "eid": "urbano-s-resolution-run-2bc5",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Urbano's Resolution Run 5K",
         "day": "Thu",
         "date": "2026-12-31",
-        "time": "",
-        "start": null,
+        "time": "11:45pm",
+        "start": "23:45",
         "end": null,
-        "area": "",
+        "area": "Highland",
         "venue": "Highland, IN",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Run out the old year and race into the new one on a course lit in places along the bike path.",
+        "summary": "A chip-timed New Year's Eve 5K that starts in Wicker Memorial Park and finishes on the Erie Lackawanna Trail by Fuzzyline Brewing, in memory of Urbano Aburto and raising funds for pancreatic cancer research.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$35",
+        "tags": [
+          "live",
+          "running",
+          "5k",
+          "nye",
+          "charity"
+        ],
         "sources": [
           {
             "url": "https://runsignup.com/Races",
             "hidden": true
-          }
+          },
+          "https://runsignup.com/Race/IN/Highland/NewYearSResolutionRunK"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://runsignup.com/Race/IN/Highland/NewYearSResolutionRunK"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Highland%2C%20IN",
           "apple": "https://maps.apple.com/?q=Highland%2C%20IN"
@@ -7991,10 +8055,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/urbano-s-resolution-run-2bc5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
