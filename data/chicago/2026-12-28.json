@@ -6378,16 +6378,19 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "Chicago",
+        "area": "West Loop",
         "venue": "United Center",
         "address": "1901 W. Madison Street, Chicago, IL 60612",
-        "why": "Exclusive tunnel access before the team takes the court.",
-        "summary": "Be the first people to cheer the Bulls on as they run out to the court, with exclusive access to the player tunnel to give high-fives as they take the floor as a team.",
+        "why": "You are among the first to cheer the team as it takes the floor.",
+        "summary": "Get exclusive access to the player tunnel and cheer the Bulls on as they run out to the court. This is an upgrade, not a game ticket: a ticket to the same game is required.",
         "promoter": "",
         "price": "",
         "tags": [
           "sports",
-          "live"
+          "live",
+          "basketball",
+          "bulls",
+          "gameday upgrade"
         ],
         "sources": [
           "https://do312.com/events/2027/1/2/gameday-upgrade-high-five-tunnel-tickets"
@@ -6410,28 +6413,40 @@
         "id": "2026-12-28-music-load-chicago-w-djs-bendr-blu-9-b8f655",
         "eid": "load-chicago-w-djs-bendr-287e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Load - Chicago - w/ DJs Bendr, Blu 9, Brady Prince, Janky, Ryan Willing + Shai.",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "9pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Boystown",
         "venue": "Cell Block",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "why": "Skip amateur night and ring in the New Year a little late in the dark with the Organized Grime crew.",
+        "summary": "Organized Grime's L.O.A.D. (Lights Off And Dance) takes over Cell Block with six DJs, live performances, go-gos Cody and Klaus, beefed-up sound, smoke and lasers. 21+, with a strict no-photo policy.",
+        "promoter": "Organized Grime",
+        "price": "$25",
+        "tags": [
+          "dj",
+          "nightclub",
+          "electronic",
+          "live",
+          "lgbtq",
+          "fetish",
+          "dance party",
+          "21+"
+        ],
         "sources": [
           {
             "url": "http://www.LightsOffAndDance.com/",
             "hidden": true
-          }
+          },
+          "https://organizedgrimecrew.com/events/load-chicago-january-2027/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://organizedgrime.thebloxoffice.com/events/5367"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cell%20Block",
           "apple": "https://maps.apple.com/?q=Cell%20Block"
@@ -6439,31 +6454,62 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/load-chicago-w-djs-bendr-287e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "BENDr",
+            "instagram": null
+          },
+          {
+            "name": "Blu 9",
+            "instagram": null
+          },
+          {
+            "name": "Brady Prince",
+            "instagram": null
+          },
+          {
+            "name": "Janky",
+            "instagram": null
+          },
+          {
+            "name": "Ryan Willing",
+            "instagram": null
+          },
+          {
+            "name": "shai.",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-new-wave-night-music-video-dan-33043b",
         "eid": "new-wave-night-music-vid-eae2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "New Wave Night Music Video Dance Party",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "10 pm - 4:45 am",
         "start": "22:00",
         "end": "04:45",
-        "area": "",
+        "area": "Chicago",
         "venue": "Late Bar",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3534 W Belmont Ave, Chicago, IL 60618",
+        "why": "DJ Philly Peroxide is behind the set, with a New Wave-heavy club mix.",
+        "summary": "DJ Philly Peroxide spins New Wave and Club Classics, including the goth, post-punk, and industrial sounds of the era, for a dance party at Late Bar.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "new wave",
+          "post-punk",
+          "industrial",
+          "dj"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/2/new-wave-night-music-video-dance-party-tickets"
         ],
@@ -6475,38 +6521,44 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/new-wave-night-music-vid-eae2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-odd-mob-a321af",
         "eid": "odd-mob-e564",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Odd Mob",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Radius",
         "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
-        "why": "",
-        "summary": "",
+        "why": "Genre-bending electronic headliner with a b2b support set",
+        "summary": "Auris Presents Odd Mob at Radius with Murphy's Law and Amal Nemer b2b Facu Baez. Odd Mob is known for a genre-defying, high-energy electronic sound and big club sets.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$74–$91",
+        "tags": [
+          "electronic",
+          "dj",
+          "club"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/2/odd-mob-tickets",
           "https://ra.co/events/2580952",
           "https://www.axs.com/events/1683917",
           "https://edmtrain.com/chicago-il/odd-mob-murphys-law-nashville-550682"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2580952"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=640%20West%20Cermak%20Road%20Chicago%2C%20Illinois%2060616%2C%20USA",
           "apple": "https://maps.apple.com/?q=640%20West%20Cermak%20Road%20Chicago%2C%20Illinois%2060616%2C%20USA"
@@ -6517,7 +6569,7 @@
         "image": "https://images.ra.co/5cdc5df5932101d57d3be73bbfaa22109be43e28.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6545,33 +6597,40 @@
         "id": "2026-12-28-music-pour-over-progressions-803c62",
         "eid": "pour-over-progressions-59e2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Pour Over Progressions",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "10:00-15:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "10:00",
+        "end": "15:00",
+        "area": "Chicago",
         "venue": "TBA - Magnifico Coffee Roasters",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "House DJs closing with a b2b over coffee",
+        "summary": "A coffee-fueled daytime set with melodic and progressive house from compil3r, Vincent R, and danax, closing with a b2b.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "dj",
+          "free",
+          "daytime"
+        ],
         "sources": [
           "https://ra.co/events/2617928"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617928"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/pour-over-progressions-59e2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -8796,21 +8855,25 @@
         "id": "2026-12-28-sports-live-healthy-discover-nature-w-a4d97a",
         "eid": "live-healthy-discover-na-309c",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Live Healthy, Discover Nature! Walk @ Sand Ridge Nature Center",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "13:30",
         "start": "13:30",
-        "end": null,
-        "area": "",
+        "end": "15:30",
+        "area": "Chicago",
         "venue": "Sand Ridge Nature Center, 15891 Paxton Avenue, South Holland, IL",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "15891 Paxton Avenue, South Holland, IL",
+        "why": "Guided nature hike on scenic trails",
+        "summary": "Venture out on scenic trails for a 3- to 4-mile hike. All ages are welcome, with ADA-accessible water fountains and bathrooms available inside the nature center and some accessible trails.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "free",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/chicagohos/events/317763122/"
         ],
@@ -8822,10 +8885,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/live-healthy-discover-na-309c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
