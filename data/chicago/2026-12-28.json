@@ -718,7 +718,7 @@
         "why": "Pairing Gunn’s guitar-forward songs with James Elkington’s accompaniment",
         "summary": "Steve Gunn is a New York-based guitarist and songwriter whose music draws on blues, folk, ecstatic free jazz, and psych, with virtuosic, guitar-driven songwriting at the core.",
         "promoter": "",
-        "price": "",
+        "price": "$27.27",
         "tags": [
           "live",
           "folk",
@@ -726,9 +726,12 @@
           "guitar"
         ],
         "sources": [
-          "https://do312.com/events/2026/12/29/steve-gunn-w-james-elkington-tickets"
+          "https://do312.com/events/2026/12/29/steve-gunn-w-james-elkington-tickets",
+          "https://www.jambase.com/show/steve-gunn-evanston-space-20261229"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/steve-gunn-w-james-elkington-space-tickets/14429204"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SPACE",
           "apple": "https://maps.apple.com/?q=SPACE"
@@ -740,27 +743,44 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Steve Gunn",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "James Elkington",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sybris-interlay-carlile-956852",
         "eid": "sybris-interlay-carlile-4700",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sybris / Interlay / Carlile",
         "day": "Tue",
         "date": "2026-12-29",
-        "time": "",
-        "start": null,
+        "time": "9pm",
+        "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Empty Bottle",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1035 N. Western Ave., Chicago, IL 60622",
+        "why": "Local indie bills with veteran Chicago bands and synth-pop contrast",
+        "summary": "Indie rock quartet Sybris play with angular, experimental pop edge, joined by Carlile’s glossy synth-pop and Interlay. Expect a mix of Chicago indie rock and shimmering pop from three local acts.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$16",
+        "tags": [
+          "indie",
+          "rock",
+          "synth-pop",
+          "live"
+        ],
         "sources": [
           "https://do312.com/events/2026/12/29/sybris-interlay-carlile-tickets"
         ],
@@ -772,38 +792,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/sybris-interlay-carlile-4700.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-transitions-at-serum-marsolo-k-791c55",
         "eid": "transitions-at-serum-mar-7c9d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Transitions at SERUM: Marsolo & Kidoo",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "22:00-03:30",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "03:30",
+        "area": "Chicago",
         "venue": "SERUM",
-        "address": "",
+        "address": "1543 N Kingsbury St",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Auris",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "club",
+          "dance",
+          "tech house",
+          "minimal"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2586544",
             "hidden": true
+          },
+          {
+            "url": "https://19hz.info/eventlisting_CHI.php",
+            "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2586544",
+          "https://www.axs.com/events/1690340/marsolo-kidoo-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SERUM",
           "apple": "https://maps.apple.com/?q=SERUM"
@@ -811,10 +844,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/transitions-at-serum-mar-7c9d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -834,25 +867,31 @@
         "id": "2026-12-28-music-triage-a-tuesday-industry-nigh-527786",
         "eid": "triage-a-tuesday-industr-9748",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "TRIAGE: A Tuesday Industry Night",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "20:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "The California Clipper",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1002 N California Ave, Chicago, IL 60622",
+        "why": "All-night DJ set with a quirky industry-night concept",
+        "summary": "An industry-night DJ session with Jaq Attaque playing all night long at the California Clipper, with a loose, offbeat vibe and a promise of \"the good songs.\"",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "nightlife"
+        ],
         "sources": [
           "https://ra.co/events/2579786"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2579786"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20California%20Clipper",
           "apple": "https://maps.apple.com/?q=The%20California%20Clipper"
@@ -860,10 +899,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/triage-a-tuesday-industr-9748.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6457,21 +6496,24 @@
         "id": "2026-12-28-sports-tie-in-tuesday-464ea4",
         "eid": "tie-in-tuesday-6cc7",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Tie In Tuesday",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Chicago",
         "venue": "First Ascent Arlington Heights, 701 Rohlwing Rd, Arlington Heights, IL",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "701 Rohlwing Rd, Arlington Heights, IL",
+        "why": "Community-focused climbing meetup for beginners and belay partners.",
+        "summary": "Looking for a belay partner or just getting started with rope climbing? Join us for a relaxed, community-focused climbing night. Beginners and first-timers are welcome, and even if you are not belay certified, you can still be belayed.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor"
+        ],
         "sources": [
           "https://www.meetup.com/climbers-of-chicago/events/317744554/"
         ],
@@ -6483,31 +6525,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/tie-in-tuesday-6cc7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-tue-indoor-session-1-1-00-off-b6c40f",
         "eid": "tue-indoor-session-1-1-0-6061",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "TUE. INDOOR SESSION 1: $1.00 Off RSVP By Mon, $13.00 For 2 Games!",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "17:50",
         "start": "17:50",
-        "end": null,
-        "area": "",
+        "end": "19:30",
+        "area": "Chicago",
         "venue": "Northshore Baptist Church, 5244 N Lakewood Ave",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "5244 N Lakewood Ave, Chicago, IL",
+        "why": "Long-running pickup format with rotating teams and steady weekly play.",
+        "summary": "Fast but friendly indoor soccer on a wood floor with a 4 vs 4, three-team rotation and 10-minute shifts. The session has been running since 2007.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$8",
+        "tags": [
+          "sports",
+          "indoor",
+          "pickup"
+        ],
         "sources": [
           "https://www.meetup.com/scchicago/events/317163035/",
           "https://www.meetup.com/scchicago/events/317163071/"
@@ -6520,10 +6566,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/tue-indoor-session-1-1-0-6061.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
