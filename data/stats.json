@@ -1,34 +1,34 @@
 {
   "kind": "stats",
-  "generated_at": "2026-12-28T00:53:39+00:00",
+  "generated_at": "2026-12-28T01:04:15+00:00",
   "weights_version": "v1",
   "total": {
-    "n": 9473,
+    "n": 9705,
     "median": 0.8704,
-    "p25": 0.7679,
-    "pct_ge_075": 0.8075,
+    "p25": 0.7667,
+    "pct_ge_075": 0.7882,
     "invalid": 90,
-    "tba_rate": 0.0832,
+    "tba_rate": 0.0818,
     "by_field_fixable": {
-      "coords": 7753,
-      "tickets": 4605,
-      "image": 3495,
-      "address": 1990,
-      "price": 1931,
-      "category": 1839,
-      "why": 991,
-      "summary": 949,
-      "start": 935,
-      "tags": 773,
+      "coords": 7979,
+      "tickets": 4837,
+      "image": 3705,
+      "address": 2194,
+      "price": 2158,
+      "category": 2071,
+      "why": 1223,
+      "summary": 1181,
+      "start": 1024,
+      "tags": 1005,
+      "time": 630,
       "sources": 627,
-      "time": 617,
-      "maps": 263,
-      "area": 103,
+      "area": 335,
+      "maps": 269,
       "venue": 66
     },
     "weights_version": "v1",
-    "cities": 3,
-    "weeks_published": 78
+    "cities": 4,
+    "weeks_published": 79
   },
   "cities": [
     {
@@ -4575,6 +4575,145 @@
               "median": 0.9667,
               "p25": 0.9382,
               "pct_ge_075": 1.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "new-york",
+      "n": 232,
+      "weeks_published": 1,
+      "summary": {
+        "n": 232,
+        "median": 0.4038,
+        "p25": 0.3704,
+        "pct_ge_075": 0.0,
+        "invalid": 0,
+        "tba_rate": 0.0259,
+        "by_field_fixable": {
+          "category": 232,
+          "area": 232,
+          "why": 232,
+          "summary": 232,
+          "tags": 232,
+          "tickets": 232,
+          "price": 227,
+          "coords": 226,
+          "image": 210,
+          "address": 204,
+          "start": 89,
+          "time": 13,
+          "maps": 6
+        },
+        "weights_version": "v1"
+      },
+      "weeks": [
+        {
+          "week_start": "2027-01-04",
+          "n": 232,
+          "summary": {
+            "n": 232,
+            "median": 0.4038,
+            "p25": 0.3704,
+            "pct_ge_075": 0.0,
+            "invalid": 0,
+            "tba_rate": 0.0259,
+            "by_field_fixable": {
+              "category": 232,
+              "area": 232,
+              "why": 232,
+              "summary": 232,
+              "tags": 232,
+              "tickets": 232,
+              "price": 227,
+              "coords": 226,
+              "image": 210,
+              "address": 204,
+              "start": 89,
+              "time": 13,
+              "maps": 6
+            },
+            "weights_version": "v1"
+          },
+          "undated": 0,
+          "days": [
+            {
+              "date": "2027-01-04",
+              "day": "Mon",
+              "n": 12,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-05",
+              "day": "Tue",
+              "n": 29,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.069,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-06",
+              "day": "Wed",
+              "n": 13,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-07",
+              "day": "Thu",
+              "n": 40,
+              "median": 0.4038,
+              "p25": 0.3704,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.05,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-08",
+              "day": "Fri",
+              "n": 48,
+              "median": 0.3704,
+              "p25": 0.3704,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0417,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-09",
+              "day": "Sat",
+              "n": 56,
+              "median": 0.4038,
+              "p25": 0.3704,
+              "pct_ge_075": 0.0,
+              "invalid": 0,
+              "tba_rate": 0.0,
+              "weights_version": "v1"
+            },
+            {
+              "date": "2027-01-10",
+              "day": "Sun",
+              "n": 34,
+              "median": 0.4038,
+              "p25": 0.4038,
+              "pct_ge_075": 0.0,
               "invalid": 0,
               "tba_rate": 0.0,
               "weights_version": "v1"
