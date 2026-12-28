@@ -3,8 +3,9 @@ name: data integrity
 # REQUIREMENTS.md rule 7: an event is never deleted, only flagged
 # `active: false`. This gate refuses a change that drops one from a week file.
 #
-# A rule 1b fold is the one declared exception, via a `Fold: <removed> -> <keeper>`
-# commit trailer; the gate checks the keeper actually survived.
+# There are two exceptions, each declared by a commit trailer. A rule 1b fold is
+# `Fold: <removed> -> <keeper>`, and the gate checks the keeper actually survived.
+# A rule 3d-i exclusion is `Off-track: <removed> (spectator-game)`, `sports` only.
 #
 # Both triggers matter: pull requests are the reviewed path, but nearly every
 # commit here is a direct push from the generator, and a silent loss on that
@@ -15,6 +16,8 @@ on:
       - 'data/**'
       - 'tools/check_no_event_deletions.py'
       - 'tools/test_check_no_event_deletions.py'
+      - 'tools/remove_off_track.py'
+      - 'tools/test_remove_off_track.py'
       - '.github/workflows/data-integrity.yml'
   push:
     branches: [main]
@@ -22,6 +25,8 @@ on:
       - 'data/**'
       - 'tools/check_no_event_deletions.py'
       - 'tools/test_check_no_event_deletions.py'
+      - 'tools/remove_off_track.py'
+      - 'tools/test_remove_off_track.py'
       - '.github/workflows/data-integrity.yml'
 
 jobs:
@@ -39,6 +44,9 @@ jobs:
       # started excusing removals nobody declared — reads as green either way.
       - name: Self-test the deletion gate
         run: python3 tools/test_check_no_event_deletions.py
+
+      - name: Self-test the off-track removal tool
+        run: python3 tools/test_remove_off_track.py
 
       - name: No event removed from a committed week
         run: |

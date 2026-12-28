@@ -74,8 +74,21 @@ INCIDENT_PUBLISHED = [
 ]
 
 
+# A game people only watch, the card an `Off-track:` trailer is for (issue #54).
+GAME = {
+    "id": "ev-game",
+    "track": "sports",
+    "date": "2026-09-19",
+    "name": "Rams vs. Bears",
+    "venue": "SoFi Stadium",
+}
+
+
 def week(events):
-    return {"week_start": "2026-09-14", "tracks": {"music": list(events)}}
+    tracks = {"music": [], "sports": []}
+    for event in events:
+        tracks[event.get("track", "music")].append(event)
+    return {"week_start": "2026-09-14", "tracks": tracks}
 
 
 def git(repo, *args, **kwargs):
@@ -199,6 +212,54 @@ CASES = [
         ],
         1,
         ["1 event(s) removed", "ev-dupe"],
+    ),
+    (
+        "a declared off-track spectator game passes",
+        [
+            ([GAME, OTHER], "publish"),
+            ([OTHER], "drop a game\n\nOff-track: ev-game (spectator-game)"),
+        ],
+        0,
+        ["1 declared off-track removal(s) honoured", "ev-game", "no event removed"],
+    ),
+    (
+        "an undeclared removal from the sports track still fails",
+        [([GAME, OTHER], "publish"), ([OTHER], "drop a game")],
+        1,
+        ["1 event(s) removed", "ev-game", "Off-track: <removed-id>"],
+    ),
+    (
+        "an off-track trailer excuses only the id it names",
+        [
+            ([GAME, OTHER, KEEPER], "publish"),
+            ([KEEPER], "drop two\n\nOff-track: ev-game (spectator-game)"),
+        ],
+        1,
+        ["1 declared off-track removal(s) honoured", "1 event(s) removed", "ev-other"],
+    ),
+    (
+        "an off-track trailer cannot remove a music card",
+        [
+            (PUBLISHED, "publish"),
+            ([DUPE, KEEPER], "drop a card\n\nOff-track: ev-other (spectator-game)"),
+        ],
+        1,
+        ["1 event(s) removed", "ev-other", "it was not on `sports`"],
+    ),
+    (
+        "an off-track trailer with an unknown reason fails",
+        [
+            ([GAME, OTHER], "publish"),
+            ([OTHER], "drop a game\n\nOff-track: ev-game (sold out)"),
+        ],
+        1,
+        ["1 event(s) removed", "ev-game", "unknown reason: sold out"],
+    ),
+    (
+        "an off-track trailer without a reason is not a declaration",
+        [([GAME, OTHER], "publish"), ([OTHER], "drop a game\n\nOff-track: ev-game")],
+        1,
+        ["1 event(s) removed", "ev-game"],
     ),
     (
         "the incident's own commit message, both folds honoured",
