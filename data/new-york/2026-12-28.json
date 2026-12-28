@@ -3720,17 +3720,20 @@
         "time": "8pm",
         "start": "20:00",
         "end": null,
-        "area": "New York",
+        "area": "Montclair",
         "venue": "The Wellmont Theater",
         "address": "5 Seymour St, Montclair NJ, Montclair, NJ 07042",
-        "why": "Rarely expanded live arrangement with horns and a bigger band sound.",
-        "summary": "They Might Be Giants with an 8-piece band and three horns, playing all the favorites. Expect it to get loud, with pointless swearing.",
+        "why": "A horn section behind the favorites, with a fair warning that it gets loud and there is pointless swearing.",
+        "summary": "They Might Be Giants play their All The Best! show as an 8-piece band with 3 horns and all the favorites.",
         "promoter": "",
         "price": "",
         "tags": [
           "live",
           "rock",
-          "alternative"
+          "alternative",
+          "alternative rock",
+          "geek rock",
+          "comedy"
         ],
         "sources": [
           "https://donyc.com/events/2026/12/30/they-might-be-giants-jonathan-coulton-tickets"
@@ -3747,7 +3750,18 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "They Might Be Giants",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Jonathan Coulton",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-the-world-famous-harlem-gospel-a9701b",
@@ -3792,25 +3806,34 @@
         "id": "2026-12-28-music-1-latin-reggaeton-times-square-974d03",
         "eid": "1-latin-reggaeton-times-540e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "#1 LATIN + REGGAETON TIMES SQUARE ~ NEW YEARS EVE 2027",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "Los Angeles",
         "venue": "Croton Reservoir Tavern",
-        "address": "",
-        "why": "",
+        "address": "108 w. 40th Street, New York City, NY 10018",
+        "why": "Reggaeton-focused New Year’s Eve after-party with VIP energy and Times Square visuals.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2612473"
+        "price": "$20–$800",
+        "tags": [
+          "latin",
+          "reggaeton",
+          "dj",
+          "nightclub"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2612473",
+          "https://ra.co/events/2565575"
+        ],
+        "tickets": [
+          "https://ra.co/events/2612473",
+          "https://ra.co/events/2565575"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Croton%20Reservoir%20Tavern",
           "apple": "https://maps.apple.com/?q=Croton%20Reservoir%20Tavern"
@@ -3818,10 +3841,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/1-latin-reggaeton-times-540e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3833,25 +3856,32 @@
         "id": "2026-12-28-music-1-official-nyc-new-years-eve-b-5b259d",
         "eid": "1-official-nyc-new-years-f8fe",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "#1 OFFICIAL NYC NEW YEARS EVE BAR CRAWL 2027 (+Megaclub Access)",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Karizma Lounge",
-        "address": "",
+        "address": "244 E 51st St, New York, NY 10022",
         "why": "",
-        "summary": "",
+        "summary": "A New Year’s Eve bar crawl across multiple Manhattan venues, with drinks, dancing, DJs, and a mix of hip-hop, reggaeton, EDM, top 40, Latin, and party music. The official venue list is revealed 48 hours before the event.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15+",
+        "tags": [
+          "dj",
+          "live",
+          "21+",
+          "free"
+        ],
         "sources": [
           "https://ra.co/events/2612491"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612491"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Karizma%20Lounge",
           "apple": "https://maps.apple.com/?q=Karizma%20Lounge"
@@ -3859,10 +3889,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/1-official-nyc-new-years-f8fe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3874,25 +3904,39 @@
         "id": "2026-12-28-music-14-end-times-iv-hellfire-eevie-50f470",
         "eid": "14-end-times-iv-hellfire-6dfc",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "$14 End Times IV: Hellfire!: Eevie Echoes & the Locations, MegaGoneFree, Outer Shapes, Sunday Saari, DJ Patsy, & more",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "6pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Bushwick",
         "venue": "purgatory",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "675 Central Ave, Brooklyn, NY 11207",
+        "why": "A pre-party happy hour from 6 to 9pm brings flash tattoos and a photo booth, and the dress code is apocalypse chic.",
+        "summary": "Purgatory's fourth End Times party is a New Year's Eve bash for the end of the world, with live music, DJ beats, shows from Black Cherry Sideshow and a champagne toast at midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$13.60+",
+        "tags": [
+          "punk",
+          "queercore",
+          "live",
+          "dj",
+          "nye",
+          "live music",
+          "sideshow",
+          "21+"
+        ],
         "sources": [
+          {
+            "url": "https://dice.fm/partner/tickets/event/3ko9og-end-times-iv-hellfire-a-new-years-eve-party-for-the-end-of-the-world-31st-dec-purgatory-new-york-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [
           "https://dice.fm/partner/tickets/event/3ko9og-end-times-iv-hellfire-a-new-years-eve-party-for-the-end-of-the-world-31st-dec-purgatory-new-york-tickets"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=purgatory",
           "apple": "https://maps.apple.com/?q=purgatory"
@@ -3900,38 +3944,63 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/14-end-times-iv-hellfire-6dfc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "MegaGoneFree"
+          },
+          {
+            "name": "Eevie Echoes & the Locations"
+          },
+          {
+            "name": "Sunday Saari"
+          },
+          {
+            "name": "Outer Shapes"
+          },
+          {
+            "name": "DJ Patsy"
+          },
+          {
+            "name": "Black Cherry Sideshow"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-30-45-nye-thunderpuss-550am-dj-d602f6",
         "eid": "30-45-nye-thunderpuss-55-e388",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "$30-45 NYE: Thunderpuss, 550am, Dj Warning + WTCHCRFT & Guillotine ($$)",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9:30pm-3am",
         "start": "21:30",
         "end": "03:00",
-        "area": "",
+        "area": "SF",
         "venue": "paragon",
-        "address": "",
+        "address": "990 Broadway Brooklyn, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30–$60",
+        "tags": [
+          "dj",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2565897",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2565897"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=paragon",
           "apple": "https://maps.apple.com/?q=paragon"
@@ -3939,10 +4008,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/30-45-nye-thunderpuss-55-e388.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3969,26 +4038,30 @@
         "id": "2026-12-28-music-35-nye-helltekk-presents-2k26-6ad685",
         "eid": "35-nye-helltekk-presents-0f58",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "$35 NYE: HELLTEKK PRESENTS 2K26 ($$)",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "11pm",
         "start": "23:00",
         "end": null,
-        "area": "",
+        "area": "Brooklyn",
         "venue": "trans-pecos",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "484 Union Avenue, Brooklyn, NY 11211",
+        "why": "DJ lineup-led New Year’s Eve party",
+        "summary": "NYE with DJs The Naked Heroes, Kidtronik, and Sal Paradise, presented by Union Pool. A DJ party format with party favors included.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free"
+        ],
         "sources": [
           {
             "url": "https://www.thetranspecos.com/#/events/167926",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2026/12/31/nye-2027-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -3998,35 +4071,44 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/35-nye-helltekk-presents-0f58.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-58-nye-8d6c6d",
         "eid": "58-nye-518b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "$58 NYE ($$$)",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9pm-7am",
         "start": "21:00",
         "end": "07:00",
-        "area": "",
+        "area": "Brooklyn",
         "venue": "public records",
-        "address": "",
+        "address": "233 Butler St, Brooklyn, NY 11217, USA",
         "why": "",
-        "summary": "",
+        "summary": "Party Animals returns for a 10-hour voyage into the New Year, with music across all three rooms from 9 PM. Love Injection and Niyah West lead to midnight, Cinthie & Jeremy Sylvester bring classic Berlin deep house and ’90s UK garage swing, and the late hours get low and sleazy with Kim Ann Foxman, Subb-an, and Nabihah Iqbal upstairs all night.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dice.fm/event/r32arq-nye-cinthie-jeremy-sylvester-fred-p-kim-ann-foxman-love-injection-nabihah-iqbal-dj-niyah-west-subb-an-31st-dec-public-records-new-york-tickets?lng=en-US"
+        "price": "$58",
+        "tags": [
+          "house",
+          "garage",
+          "dj",
+          "new year"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dice.fm/event/r32arq-nye-cinthie-jeremy-sylvester-fred-p-kim-ann-foxman-love-injection-nabihah-iqbal-dj-niyah-west-subb-an-31st-dec-public-records-new-york-tickets?lng=en-US",
+          "https://ra.co/events/2587511"
+        ],
+        "tickets": [
+          "https://dice.fm/event/r32arq-nye-cinthie-jeremy-sylvester-fred-p-kim-ann-foxman-love-injection-nabihah-iqbal-dj-niyah-west-subb-an-31st-dec-public-records-new-york-tickets?lng=en-US",
+          "https://ra.co/events/2587511"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=public%20records",
           "apple": "https://maps.apple.com/?q=public%20records"
@@ -4034,11 +4116,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/58-nye-518b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Cinthie & Jeremy Sylvester",
+            "instagram": null
+          },
+          {
+            "name": "Fred P",
+            "instagram": null
+          },
+          {
+            "name": "Kim Ann Foxman",
+            "instagram": null
+          },
+          {
+            "name": "Love Injection",
+            "instagram": "loveinjection.nyc"
+          },
+          {
+            "name": "Nabihah Iqbal",
+            "instagram": null
+          },
+          {
+            "name": "[DJ]",
+            "instagram": null
+          },
+          {
+            "name": "Niyah West",
+            "instagram": "Niyahwest"
+          },
+          {
+            "name": "Subb-an",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-5th-mad-nye-27-nyc-ad53df",
@@ -18466,21 +18582,25 @@
         "id": "2026-12-28-sports-10am-mccarrena-park-adv-coed-7-d49df2",
         "eid": "10am-mccarrena-park-adv-2c01",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "10AM @ McCarrena Park - Adv. Coed 7v7",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:15",
+        "area": "Brooklyn",
         "venue": "McCarren Park, Brooklyn, NY 11222, McCarren Park, Brooklyn, NY 11222",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "McCarren Park, Brooklyn, NY 11222, Brooklyn, Ne",
+        "why": "Competitive co-ed pickup with a quick, small-sided format.",
+        "summary": "Williamsburg advanced co-ed 7v7 scrimmage for upper-intermediate to advanced players. It’s a fast, competitive small-goals pickup session that emphasizes quick, tiki-taka passing and team-first play.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$3",
+        "tags": [
+          "sports",
+          "outdoor",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/brooklynsoccerfc/events/317789265/"
         ],
@@ -18492,10 +18612,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/10am-mccarrena-park-adv-2c01.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
