@@ -1615,22 +1615,27 @@
         "date": "2026-12-29",
         "time": "5pm",
         "start": "17:00",
-        "end": null,
-        "area": "New York",
+        "end": "22:00",
+        "area": "Bethel",
         "venue": "Bethel Woods",
-        "address": "",
-        "why": "Holiday light experience with a walk-through option and community-focused seasonal programming.",
-        "summary": "",
+        "address": "200 Hurd Rd, Bethel, NY 12720",
+        "why": "Tuesdays are Two-Time Tuesdays: drive through twice for one price, a promo offered in person only.",
+        "summary": "A drive-thru holiday light show winding through 1.7 miles of the Bethel Woods grounds, on the historic site of the 1969 Woodstock festival. Stay in your car, turn off the headlights and follow the glow; last entry is at 9pm.",
         "promoter": "",
         "price": "",
         "tags": [
           "outdoor",
           "family",
           "holiday",
-          "free"
+          "free",
+          "lights",
+          "drive-thru",
+          "outdoors"
         ],
         "sources": [
-          "https://donyc.com/events/2026/12/29/peace-love-lights-tickets"
+          "https://donyc.com/events/2026/12/29/peace-love-lights-tickets",
+          "https://www.bethelwoodscenter.org/peace-love-lights",
+          "https://www.gofevo.com/group/Peace-love-lights"
         ],
         "tickets": [],
         "maps": {
@@ -1650,28 +1655,35 @@
         "id": "2026-12-28-music-power-tools-i-893b9e",
         "eid": "power-tools-i-c44e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "POWER TOOLS I",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Bossa Nova Civic Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
+        "why": "Debut edition from the crew behind the series.",
+        "summary": "Debut event by POWER TOOLS NYC, built by the Underground.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free",
+          "nightclub",
+          "club"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2591089",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2591089"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bossa%20Nova%20Civic%20Club",
           "apple": "https://maps.apple.com/?q=Bossa%20Nova%20Civic%20Club"
@@ -1679,10 +1691,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/power-tools-i-c44e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1708,21 +1720,26 @@
         "id": "2026-12-28-music-seduction-phantom-c33197",
         "eid": "seduction-phantom-cbc7",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "SEDUCTION: Phantom",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Althea's Hideaway",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A long-form party anchored by Phantom and a two-genre soundtrack.",
+        "summary": "A six-hour party centered on melodic house and latin tropical, with Phantom at the helm. The night is built around two distinct musical styles and a music-first dancefloor vibe.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "melodic house",
+          "latin tropical",
+          "dj",
+          "party"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/seduction-phantom-564170"
         ],
@@ -1737,7 +1754,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -17599,26 +17616,34 @@
         "id": "2026-12-28-sports-pearl-river-729d82",
         "eid": "pearl-river-30ba",
         "track": "sports",
-        "category": "",
+        "category": "Concert",
         "name": "Pearl River",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "09:00 AM",
         "start": "09:00",
         "end": null,
-        "area": "",
+        "area": "Washington Heights",
         "venue": "New York",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A paceline drop ride for riders with strong experience holding a smooth rotating paceline.",
+        "summary": "A 41-mile, level B road ride at 18 mph from Breakaway Cafe on the New York side of the GWB to Pearl River, with a coffee stop at Dean's and a finish back at Breakaway.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "dj",
+          "cycling",
+          "road ride",
+          "group ride",
+          "NYCC"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/vbarQY"
         ],
         "tickets": [],
         "maps": {
@@ -17628,31 +17653,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/pearl-river-2d63.jpg",
+        "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-sports-rsrc-tuesday-night-run-prospec-155a6c",
         "eid": "rsrc-tuesday-night-run-p-d7ac",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "RSRC Tuesday Night Run-Prospect Park",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "Brooklyn",
         "venue": "15 St- Prospect Park ( F, G) Station, Prospect Park West and 15th Street (entrance to the park is across from the movie theater)",
-        "address": "",
-        "why": "",
+        "address": "Prospect Park West and 15th Street (entrance to the park is across from the movie theater), Brooklyn, NY",
+        "why": "Small friendly run club with a paced workout",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "outdoor",
+          "live"
+        ],
         "sources": [
           "https://www.meetup.com/runningsouls-net/events/317768809/"
         ],
@@ -17664,10 +17693,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/rsrc-tuesday-night-run-p-d7ac.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
