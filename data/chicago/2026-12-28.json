@@ -428,10 +428,10 @@
         "date": "2026-12-29",
         "time": "11pm",
         "start": "23:00",
-        "end": null,
-        "area": "Chicago",
+        "end": "04:00",
+        "area": "Wicker Park",
         "venue": "Estelle's Cafe & Pub",
-        "address": "2013 West North Ave., Chicago, IL 60622",
+        "address": "2013 West North Ave., Chicago, IL 60647",
         "why": "A DJ-led set focused on Afrobeats, dancehall, and R&B.",
         "summary": "",
         "promoter": "",
@@ -440,7 +440,8 @@
           "afrobeats",
           "dancehall",
           "r&b",
-          "dj"
+          "dj",
+          "bar"
         ],
         "sources": [
           "https://do312.com/events/2026/12/29/dj-papa-g-tickets"
@@ -457,34 +458,46 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Papa G",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-gorgon-city-03aefa",
         "eid": "gorgon-city-87a3",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Gorgon City",
         "day": "Tue",
         "date": "2026-12-29",
         "time": "22:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "03:00",
+        "area": "Chicago",
         "venue": "Radius",
-        "address": "",
+        "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
         "why": "",
-        "summary": "",
+        "summary": "Gorgon City bring their club-ready mix of big room house and underground bassline, joined by Murda Beatz. The duo are known for a hard-hitting sound built for both open-air arenas and underground raves.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$91",
+        "tags": [
+          "house",
+          "bassline",
+          "dj"
+        ],
         "sources": [
           "https://www.axs.com/events/1682642",
           "https://do312.com/events/2026/12/29/gorgon-city-tickets",
           "https://ra.co/events/2580846",
           "https://edmtrain.com/chicago-il/gorgon-city-murda-beatz-550736"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2580846"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
           "apple": "https://maps.apple.com/?q=Radius"
@@ -492,10 +505,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/gorgon-city-87a3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -517,24 +530,31 @@
         "id": "2026-12-28-music-harlem-globetrotters-rivalry-t-59dde8",
         "eid": "harlem-globetrotters-riv-69ef",
         "track": "music",
-        "category": "",
+        "category": "Sports",
         "name": "Harlem Globetrotters: Rivalry Tour",
         "day": "Tue",
         "date": "2026-12-29",
-        "time": "",
-        "start": null,
+        "time": "7pm",
+        "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Rosemont",
         "venue": "Allstate Arena",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6920 N. Mannheim Road, Rosemont, IL 60018",
+        "why": "It's a hands-on show: fans help decide and can get pulled onto the court.",
+        "summary": "The Harlem Globetrotters face the Washington Generals and a new lineup of rivals on their Rivalry Tour, with a free pre-game party from the moment doors open.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "sports",
+          "live",
+          "basketball",
+          "family",
+          "arena show"
+        ],
         "sources": [
           "https://do312.com/events/2026/12/29/harlem-globetrotters-rivalry-tour-tickets",
-          "https://do312.com/events/2026/12/29/harlem-globetrotters-rivalry-tour-tickets-qrzwb6z"
+          "https://do312.com/events/2026/12/29/harlem-globetrotters-rivalry-tour-tickets-qrzwb6z",
+          "https://rosemont.com/allstate/event/harlem-globetrotters-rivalry-tour/"
         ],
         "tickets": [],
         "maps": {
@@ -544,11 +564,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/harlem-globetrotters-riv-69ef.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Harlem Globetrotters",
+            "instagram": null
+          },
+          {
+            "name": "Washington Generals",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-maceo-plex-ben-ufo-at-cermak-h-f518f5",
@@ -6316,21 +6346,23 @@
         "id": "2026-12-28-sports-limited-edition-rivals-replica-00e4e7",
         "eid": "limited-edition-rivals-r-b2d6",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Limited Edition Rivals Replica Game Ball From Spalding®",
         "day": "Tue",
         "date": "2026-12-29",
-        "time": "",
-        "start": null,
+        "time": "2pm",
+        "start": "14:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Allstate Arena",
-        "address": "",
-        "why": "",
+        "address": "6920 N. Mannheim Road, Rosemont, IL 60018",
+        "why": "Commemorative replica game ball tied to the longstanding Globetrotters-Generals rivalry",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "sports"
+        ],
         "sources": [
           "https://do312.com/events/2026/12/29/limited-edition-rivals-replica-game-ball-from-spalding-tickets",
           "https://do312.com/events/2026/12/29/limited-edition-rivals-replica-game-ball-from-spalding-tickets-oexq5qx"
@@ -6343,10 +6375,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2026-12-28/limited-edition-rivals-r-b2d6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
