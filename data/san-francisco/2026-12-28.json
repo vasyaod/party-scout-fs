@@ -7555,9 +7555,9 @@
         "time": "11:00",
         "start": "11:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Tipsy Putt East Bay",
-        "address": "",
+        "address": "5690 Bay St Emeryville, CA 94608",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -7574,10 +7574,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/no-cover-new-year-s-at-e-cbc6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7590,19 +7590,23 @@
         "date": "2026-12-31",
         "time": "9:00 PM",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "SF",
         "venue": "Hawthorn",
-        "address": "",
+        "address": "46 Geary St, San Francisco, CA 94108",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$35.91",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/nye-2027-deco-decadence-matt-meyer-k-razor-ancientexe-more-9p-3a-tickets-2005676284759"
+          "https://www.eventbrite.com/e/nye-2027-deco-decadence-matt-meyer-k-razor-ancientexe-more-9p-3a-tickets-2005676284759",
+          "https://www.eventbrite.com/e/nye-2027-deco-decadence-matt-meyer-k-razor-special-guests-9p-3a-tickets-2005676284759"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/nye-2027-deco-decadence-matt-meyer-k-razor-ancientexe-more-9p-3a-tickets-2005676284759",
+          "https://www.eventbrite.com/e/nye-2027-deco-decadence-matt-meyer-k-razor-special-guests-9p-3a-tickets-2005676284759"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hawthorn",
           "apple": "https://maps.apple.com/?q=Hawthorn"
@@ -7610,10 +7614,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/nye-2027-deco-decadence-0ff0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7627,9 +7631,9 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Alameda Theatres & Cineplex",
-        "address": "",
+        "address": "2317 Central Ave, Alameda CA 94501",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -7646,10 +7650,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/nye-2027-journey-tribute-94f7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7662,19 +7666,21 @@
         "date": "2026-12-31",
         "time": "22:00-02:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Mission",
         "venue": "Destapas SF",
-        "address": "",
+        "address": "2708 24th St, Mission District, San Francisco, CA, 94110, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2615367"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615367"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Destapas%20SF",
           "apple": "https://maps.apple.com/?q=Destapas%20SF"
@@ -7682,10 +7688,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/nye-26-at-destapas-0b08.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7714,7 +7720,12 @@
         "price": "",
         "tags": [],
         "sources": [
-          "https://www.instagram.com/p/Dg8HurjmONu/?img_index=1"
+          "https://www.instagram.com/p/Dg8HurjmONu/?img_index=1",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          },
+          "https://events.musicofourdesire.com/el/venue/pops-bar"
         ],
         "tickets": [],
         "maps": {
@@ -7724,11 +7735,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/ochenta-crimson-king-14cf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ochenta",
+            "instagram": "och3nta"
+          },
+          {
+            "name": "Crimson King",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-recreation-14-ft-jordn-moody-k-164c17",
@@ -7740,19 +7761,21 @@
         "date": "2026-12-31",
         "time": "20:00-02:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Oakland",
         "venue": "7th West",
-        "address": "",
+        "address": "1255 7th St Oakland, CA 94607",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–$35",
         "tags": [],
         "sources": [
           "https://ra.co/events/2614284"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614284"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=7th%20West",
           "apple": "https://maps.apple.com/?q=7th%20West"
@@ -7760,10 +7783,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/recreation-14-ft-jordn-m-f944.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7793,19 +7816,26 @@
         "date": "2026-12-31",
         "time": "9:00 PM",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Rockwell",
-        "address": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "Free",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/rockwell-destination-new-years-eve-2027-celebration-tickets-2006089172718"
+          "https://www.eventbrite.com/e/rockwell-destination-new-years-eve-2027-celebration-tickets-2006089172718",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
+          "https://www.eventbrite.com/e/afterglow-new-year-2027-tickets-2003594084843"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/rockwell-destination-new-years-eve-2027-celebration-tickets-2006089172718",
+          "https://ra.co/events/2600972",
+          "https://www.eventbrite.com/e/afterglow-new-year-2027-tickets-2003594084843"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Rockwell",
           "apple": "https://maps.apple.com/?q=Rockwell"
@@ -7813,11 +7843,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/rockwell-destination-new-ecbf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-sj-nye-deorro-juos-doknow-sonr-4389e5",
@@ -7829,7 +7865,7 @@
         "date": "2026-12-31",
         "time": "9pm-2am",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Jose",
         "venue": "344 Tully Rd (San Jose)",
         "address": "",
@@ -7852,7 +7888,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
