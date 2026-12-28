@@ -9578,7 +9578,7 @@
         "date": "2027-01-03",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -9592,7 +9592,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564482",
           "https://ra.co/events/2617907"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617907"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -9603,7 +9605,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9614,21 +9616,30 @@
         "name": "FURRAVE&SWAP x THICKFURS - XXXL-MAS",
         "day": "Sun",
         "date": "2027-01-03",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "4–11pm",
+        "start": "16:00",
+        "end": "23:00",
+        "area": "North Hollywood",
         "venue": "North Hollywood",
         "address": "North Hollywood, Los Angeles, CA, USA",
-        "why": "",
-        "summary": "",
+        "why": "Dance, show off a fursuit and shop the vendor swapmeet in one holiday-themed night.",
+        "summary": "A 21+ furry rave and swapmeet with DJs, vendors, a fursuit lounge, video games, a Santa photo op, gogo dancers, raffle prizes, and food and bar.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/furrave-and-swap-x-thickfurs-xxxl-mas-562190"
+        "price": "$13–$18",
+        "tags": [
+          "furry",
+          "rave",
+          "swapmeet",
+          "holiday",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/furrave-and-swap-x-thickfurs-xxxl-mas-562190",
+          "https://www.eventbrite.com/e/furraveswap-thickfurs-xxxl-mas-tickets-2006482446009"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/furraveswap-thickfurs-xxxl-mas-tickets-2006482446009"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=North%20Hollywood%2C%20Los%20Angeles%2C%20CA%2C%20USA",
           "apple": "https://maps.apple.com/?q=North%20Hollywood%2C%20Los%20Angeles%2C%20CA%2C%20USA"
@@ -9636,11 +9647,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/furrave-swap-x-thickfurs-3db4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tekit Wolf",
+            "instagram": "tekitwolf_official"
+          },
+          {
+            "name": "DJ Matcha",
+            "instagram": "djma.tcha"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-kjazz-presents-azar-lawrence-s-055b42",
@@ -9653,19 +9674,25 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
+        "why": "A player with more than five decades in spiritual jazz, who worked with members of Coltrane's classic quartet, taking on Coltrane's legacy.",
+        "summary": "Los Angeles saxophonist, composer and bandleader Azar Lawrence salutes John Coltrane with The Azar Lawrence Experience. Work with McCoy Tyner, Elvin Jones and Miles Davis connects Lawrence directly to Coltrane's musical legacy.",
+        "promoter": "KJazz",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "spiritual jazz",
+          "live music",
+          "tribute"
+        ],
         "sources": [
           {
             "url": "https://www.bluenotejazz.com/la/shows/?list_view",
             "hidden": true
-          }
+          },
+          "https://www.bluenotejazz.com/la/tm-event/azar-lawrence-salutes-john-coltrane-featuring-the-azar-lawrence-experience/"
         ],
         "tickets": [],
         "maps": {
@@ -9675,11 +9702,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/kjazz-presents-azar-lawr-d1d1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Azar Lawrence",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-nightshift-after-hours-96b00a",
@@ -11109,14 +11143,14 @@
         "date": "2027-01-03",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "11:30",
+        "area": "Los Angeles",
         "venue": "Upper Canyonback Trailhead, 17024 Mulholland Dr, Encino, CA 91436, USA",
-        "address": "",
+        "address": "17024 Mulholland Dr, Encino, CA 91436, USA, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Tenaya Adventure Company",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/meetup-group-mwubtsaa/events/317985752/"
@@ -11129,10 +11163,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/family-hike-at-nike-enci-4d92.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
