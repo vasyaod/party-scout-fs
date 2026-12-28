@@ -7237,7 +7237,11 @@
           "dj"
         ],
         "sources": [
-          "https://www.instagram.com/88eventirl/p/Dgyh616Dimt/"
+          "https://www.instagram.com/88eventirl/p/Dgyh616Dimt/",
+          {
+            "url": "https://19hz.info/eventlisting_BayArea.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -7247,35 +7251,65 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/masquerade-alissa-peytiz-cc7f.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alissa",
+            "instagram": null
+          },
+          {
+            "name": "Peytiztle",
+            "instagram": null
+          },
+          {
+            "name": "Kuya Darren",
+            "instagram": null
+          },
+          {
+            "name": "Nico Crespo",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-monroe-new-year-s-eve-2027-cbb70a",
         "eid": "monroe-new-year-s-eve-20-4e2e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Monroe New Year's Eve 2027",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9:00 PM",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SF",
         "venue": "Monroe",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2289 3rd St, San Francisco, CA 94107",
+        "why": "A New Year’s Eve House Music Thursday with a sustained dance-floor journey through multiple styles.",
+        "summary": "House Music Thursday NYE with DJ Lillyfield, moving from Funk & Soul to Disco to House as the night builds toward midnight. The set keeps the dance floor going past the countdown and into the first hour of 2027.",
         "promoter": "",
         "price": "$25.00",
-        "tags": [],
-        "sources": [
-          "https://www.eventbrite.com/e/monroe-new-years-eve-2027-tickets-2007749433603"
+        "tags": [
+          "house",
+          "disco",
+          "dj",
+          "dance"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.eventbrite.com/e/monroe-new-years-eve-2027-tickets-2007749433603",
+          "https://ra.co/events/2600972",
+          "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
+          "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/monroe-new-years-eve-2027-tickets-2007749433603",
+          "https://ra.co/events/2600972",
+          "https://www.eventbrite.com/e/all-white-nye-2027-bollywood-new-years-eve-nightclub-party-san-jose-tickets-2005989236807"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Monroe",
           "apple": "https://maps.apple.com/?q=Monroe"
@@ -7283,11 +7317,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/monroe-new-year-s-eve-20-4e2e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Lillyfield",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-mothership-neon-nye-mishahell-d32877",
@@ -7299,10 +7339,10 @@
         "date": "2026-12-31",
         "time": "9pm-2am",
         "start": "21:00",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "Mothership (San Francisco)",
-        "address": "",
+        "address": "3152 Mission Street, San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -7311,7 +7351,9 @@
         "sources": [
           "https://www.eventbrite.com/e/mothership-neon-nye-dance-party-2027-tickets-2007681063105"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/mothership-neon-nye-dance-party-2027-tickets-2007681063105"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Mothership%20%28San%20Francisco%29%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Mothership%20%28San%20Francisco%29%2C%20San%20Francisco"
@@ -7319,11 +7361,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/mothership-neon-nye-mish-c47f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Mishahell",
+            "instagram": null
+          },
+          {
+            "name": "Questy",
+            "instagram": null
+          },
+          {
+            "name": "maximillian",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-new-year-s-eve-2026-5-free-gui-a772a2",
@@ -7335,10 +7391,10 @@
         "date": "2026-12-31",
         "time": "10:30",
         "start": "10:30",
-        "end": null,
-        "area": "",
+        "end": "16:00",
+        "area": "SF",
         "venue": "All Over San Francisco",
-        "address": "",
+        "address": "San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -7355,10 +7411,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-eve-2026-5-fr-84d2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7371,10 +7427,10 @@
         "date": "2026-12-31",
         "time": "18:30",
         "start": "18:30",
-        "end": null,
-        "area": "",
+        "end": "20:30",
+        "area": "SF",
         "venue": "Brahma Kumaris Meditation Center",
-        "address": "",
+        "address": "401 Baker St., San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -7391,10 +7447,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-eve-meditativ-ebed.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7407,19 +7463,24 @@
         "date": "2026-12-31",
         "time": "8:00 PM",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "SoMa",
         "venue": "The Devil's Acre",
-        "address": "",
+        "address": "1015 Folsom Street; San Francisco, CA 94103; United States",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$19.98",
         "tags": [],
         "sources": [
-          "https://www.eventbrite.com/e/new-years-eve-san-francisco-nye-bar-crawl-party-pass-10-venues-tickets-1999615794670"
+          "https://www.eventbrite.com/e/new-years-eve-san-francisco-nye-bar-crawl-party-pass-10-venues-tickets-1999615794670",
+          "https://ra.co/events/2552124",
+          "https://sf.funcheap.com/years-eve-brunos/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/new-years-eve-san-francisco-nye-bar-crawl-party-pass-10-venues-tickets-1999615794670",
+          "https://ra.co/events/2552124"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Devil%27s%20Acre",
           "apple": "https://maps.apple.com/?q=The%20Devil%27s%20Acre"
@@ -7427,11 +7488,61 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-years-eve-san-franci-c5cf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Above & Beyond",
+            "instagram": "aboveandbeyond"
+          },
+          {
+            "name": "Jody Wisternoff",
+            "instagram": null
+          },
+          {
+            "name": "Melvate B2B Agapē",
+            "instagram": null
+          },
+          {
+            "name": "Angel X & Artimus",
+            "instagram": null
+          },
+          {
+            "name": "John Beaver",
+            "instagram": null
+          },
+          {
+            "name": "Nisene",
+            "instagram": null
+          },
+          {
+            "name": "Angelo Melodic B2B Artavius",
+            "instagram": null
+          },
+          {
+            "name": "Animated B2B Justin Duke",
+            "instagram": null
+          },
+          {
+            "name": "ALMAS B2B Pixxie",
+            "instagram": null
+          },
+          {
+            "name": "APHEX",
+            "instagram": null
+          },
+          {
+            "name": "Blurr",
+            "instagram": null
+          },
+          {
+            "name": "Stüx",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-no-cover-new-year-s-at-emeryvi-54ab53",
@@ -10178,17 +10289,18 @@
         "date": "2026-12-31",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "11:00",
+        "area": "SF",
         "venue": "Rossi Playground, 600 Arguello Blvd",
-        "address": "",
+        "address": "600 Arguello Blvd, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Rossi Racquet Club",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
-          "https://www.meetup.com/rossiracquetclub/events/317985814/"
+          "https://www.meetup.com/rossiracquetclub/events/317985814/",
+          "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/"
         ],
         "tickets": [],
         "maps": {
@@ -10198,10 +10310,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/new-year-s-eve-tennis-abf2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

@@ -8891,10 +8891,10 @@
         "date": "2027-01-01",
         "time": "3pm-10pm",
         "start": "15:00",
-        "end": null,
+        "end": "22:00",
         "area": "Los Angeles",
         "venue": "El Cid (Los Angeles)",
-        "address": "",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -8903,7 +8903,9 @@
         "sources": [
           "https://dice.fm/event/6b19c823a979d70001ea222d"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b19c823a979d70001ea222d"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -8911,38 +8913,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/the-new-over-fec2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-nightshift-after-hours-7e2f84",
         "eid": "nightshift-after-hours-680c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nightshift After Hours",
         "day": "Fri",
         "date": "2027-01-01",
         "time": "11pm-5am",
         "start": "23:00",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "The Lexington (Los Angeles)",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "129 E. 3rd St, Los Angeles, Ca, 90013",
+        "why": "Secret lineup curated by Blind Tiger artist collective",
+        "summary": "Underground house music with a secret DJ lineup curated by Blind Tiger artist collective. A late-night after-hours speakeasy built for dancing deep into the night.",
         "promoter": "",
         "price": "free-25",
-        "tags": [],
+        "tags": [
+          "house",
+          "dj",
+          "after hours",
+          "underground"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2615403",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615403"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Lexington%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=The%20Lexington%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -8951,9 +8960,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/nightshift-after-hours-680c.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -8972,14 +8981,18 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
+        "why": "A New Year's Day hip-hop bill led by one of the most lyrically gifted and socially aware rappers of the last 20 years.",
+        "summary": "Brooklyn-bred MC Talib Kweli, of Black Star and Reflection Eternal, plays with Javotti All Stars and special guests J. Rawls, NIKO IS, Planet Asia, Copywrite and Tef Poe.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "hip-hop",
+          "rap",
+          "live music"
+        ],
         "sources": [
           "https://www.bluenotejazz.com/la/tm-event/talib-kweli-feat-javotti-all-stars-with-special-guests-j-rawls-niko-is-planet-asia/"
         ],
@@ -8991,11 +9004,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/talib-kweli-feat-javotti-cd3b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Talib Kweli",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Javotti All Stars",
+            "instagram": null
+          },
+          {
+            "name": "J. Rawls",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "NIKO IS",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Planet Asia",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Copywrite",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Tef Poe",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-toxic-haus-3d1e23",
@@ -10928,21 +10977,30 @@
         "name": "Run In The New Year 5k/10K/Half Marathon",
         "day": "Fri",
         "date": "2027-01-01",
-        "time": "",
-        "start": null,
+        "time": "08:30",
+        "start": "08:30",
         "end": null,
         "area": "Huntington Beach",
         "venue": "Huntington Beach",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A themed beachside race with surf alongside the course, New Year's bling and a custom finisher medal for everyone.",
+        "summary": "A New Year's Day half marathon, 10K, 5K and kids' dash on the flat, paved path at Bolsa Chica State Park, with a live band at the start/finish and along the course.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/11074/run-in-the-new-year-5k-10k-half-marathon"
+        "price": "$36–$88",
+        "tags": [
+          "running",
+          "race",
+          "half-marathon",
+          "new-year",
+          "outdoors"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/11074/run-in-the-new-year-5k-10k-half-marathon",
+          "https://runsignup.com/Race/CA/HuntingtonBeach/RunInTheNewYear2017"
+        ],
+        "tickets": [
+          "https://runsignup.com/Race/CA/HuntingtonBeach/RunInTheNewYear2017"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Huntington%20Beach%2C%20Huntington%20Beach",
           "apple": "https://maps.apple.com/?q=Huntington%20Beach%2C%20Huntington%20Beach"
@@ -10950,10 +11008,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2026-12-28/run-in-the-new-year-5k-1-aac0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
