@@ -1191,14 +1191,17 @@
         "time": "1 pm",
         "start": "13:00",
         "end": null,
-        "area": "New York",
+        "area": "Upper West Side",
         "venue": "The Juilliard School",
         "address": "155 West 65th Street, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "performance",
+          "daytime"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/5/lunch-hour-performance-tickets"
         ],
@@ -1210,8 +1213,8 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
-        "image_generated": false,
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/lunch-hour-performance-bf26.jpg",
+        "image_generated": true,
         "popularity": 0,
         "enriched": 1,
         "active": true
@@ -1220,25 +1223,33 @@
         "id": "2027-01-04-music-make-a-movie-on-your-phone-0509e8",
         "eid": "make-a-movie-on-your-pho-dc39",
         "track": "music",
-        "category": "",
+        "category": "Film",
         "name": "Make a Movie On Your Phone",
         "day": "Tue",
         "date": "2027-01-05",
         "time": "2 pm - 4 pm",
         "start": "14:00",
         "end": "16:00",
-        "area": "",
+        "area": "Downtown Brooklyn",
         "venue": "BRIC House Media Center",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "647 Fulton Street, Brooklyn, NY 11217",
+        "why": "Covers the whole process of a short video, using the mobile device you already have.",
+        "summary": "A hands-on workshop on making short-form video with your phone, from scriptwriting and storyboarding through framing, lighting, audio and free or cheap editing apps.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$5",
+        "tags": [
+          "film",
+          "workshop",
+          "creative",
+          "video",
+          "filmmaking"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/5/make-a-movie-on-your-phone-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://fareharbor.com/embeds/book/bricartsmedia/items/57236/availability/-53862998/book/?full-items=yes"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=BRIC%20House%20Media%20Center",
           "apple": "https://maps.apple.com/?q=BRIC%20House%20Media%20Center"
@@ -1246,31 +1257,34 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/make-a-movie-on-your-pho-dc39.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-04-music-minotaur-8bd975",
         "eid": "minotaur-8380",
         "track": "music",
-        "category": "",
+        "category": "Film",
         "name": "Minotaur",
         "day": "Tue",
         "date": "2027-01-05",
         "time": "12:15 pm",
         "start": "12:15",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Film Society of Lincoln Center",
-        "address": "",
+        "address": "165 W 65th St, New York, NY 10023",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "film",
+          "thriller"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/5/minotaur-tickets"
         ],
@@ -1285,7 +1299,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
