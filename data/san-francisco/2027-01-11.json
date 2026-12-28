@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-28",
   "tracks": {
     "music": [
       {
@@ -490,16 +490,16 @@
         "name": "Intro To DJing w/ Starfari",
         "day": "Tue",
         "date": "2027-01-12",
-        "time": "19:00",
+        "time": "7pm-9pm",
         "start": "19:00",
         "end": "20:30",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Io Music Academy (San Francisco)",
         "address": "430 Main Street, San Francisco, CA 91405, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [],
         "sources": [
           {
@@ -1085,7 +1085,7 @@
         "time": "19:45",
         "start": "19:45",
         "end": null,
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Rickshaw Stop",
         "address": "",
         "why": "A cheap midweek bill of three Bay Area acts in an all-ages room.",
@@ -1193,16 +1193,16 @@
         "name": "Angst Hase Pfeffer Nase, Jenny Graf, Bonus Beast, Imminent Burial",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "20:00",
+        "time": "8pm-11pm",
         "start": "20:00",
         "end": "23:00",
-        "area": "Lower Haight",
+        "area": "San Francisco",
         "venue": "Peacock Lounge (San Francisco)",
         "address": "552 Haight Street",
         "why": "Hear household objects, raw voice and earth become noise, for $5–$15.",
         "summary": "A night of experimental sound at Peacock Lounge, from amplified pie cutters and spinning tops to circuit-table noise and a sonic grief ritual. Jenny Graf of Metalux shares the bill with Angst Hase Pfeffer Nase, Bonus Beast and Oakland's Imminent Burial.",
         "promoter": "",
-        "price": "$5–$15",
+        "price": "$5-15 notaflof",
         "tags": [
           "experimental",
           "noise",
@@ -1212,7 +1212,10 @@
         ],
         "sources": [
           "https://www.bayimproviser.com/EventView.aspx",
-          "https://ra.co/events/2612304",
+          {
+            "url": "https://ra.co/events/2612304",
+            "hidden": true
+          },
           "https://www.bayimproviser.com/EventView.aspx?e=24765"
         ],
         "tickets": [
@@ -1366,20 +1369,23 @@
         "name": "Immersion (Malka Spigel and Colin Newman)",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "19:30",
+        "time": "7:30pm-11:59pm",
         "start": "19:30",
         "end": "23:59",
-        "area": "Mission",
+        "area": "San Francisco",
         "venue": "Gray Area (San Francisco)",
         "address": "2665 Mission St; San Francisco, CA 94110; USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$25",
+        "price": "$24-35",
         "tags": [],
         "sources": [
           "https://tickets.grayarea.org/events/01a0c58e-0ee3-7914-227b-3d642e80225c",
-          "https://ra.co/events/2607649"
+          {
+            "url": "https://ra.co/events/2607649",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2607649"
@@ -1467,11 +1473,11 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Great American Music Hall",
-        "address": "",
+        "address": "859 O'farrell Street, San Francisco, CA 94109",
         "why": "A shoegaze-leaning bill in one of SF's most ornate rooms, with visuals built into the night.",
         "summary": "LSD and the Search for God play Great American Music Hall with support from Cryogeyser, plus visual ambience by Zachary Rodell and Dennis Keefe. The show starts at 8 PM, with doors at 7.",
         "promoter": "",
-        "price": "$39.50 adv / $43 door ($51.42 adv with fees)",
+        "price": "$39.50-$43",
         "tags": [
           "shoegaze",
           "live music",
@@ -1492,7 +1498,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/lsd-and-the-search-for-g-d15e.jpg",
+        "image": "https://res.cloudinary.com/dostuff-media/image/upload/v1789787188/event-17850578.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1580,16 +1586,16 @@
         "name": "Oksional: Fuse, Justyn Myers",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "20:00",
+        "time": "8pm-12am",
         "start": "20:00",
         "end": "00:00",
-        "area": "Mission",
+        "area": "San Francisco",
         "venue": "Mothership (San Francisco)",
         "address": "3152 Mission Street San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [],
         "sources": [
           {
@@ -1728,7 +1734,7 @@
         "name": "2000's Rave",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:00",
+        "time": "9pm",
         "start": "21:00",
         "end": null,
         "area": "Santa Cruz",
@@ -1737,7 +1743,7 @@
         "why": "LimeWire-era favorites reworked into club remixes make this an easy singalong night for anyone who grew up on them.",
         "summary": "A 2000s-themed dance party at The Catalyst with hits of the era remixed for the floor, plus EDM. Doors are open to ages 16 and up; the show starts at 9 pm.",
         "promoter": "",
-        "price": "$21-27",
+        "price": "$27+",
         "tags": [
           "2000s",
           "edm",
@@ -1787,7 +1793,7 @@
         "end": "02:00",
         "area": "SF",
         "venue": "Gods & Monster's Room at The Midway",
-        "address": "900 Marin Street, San Francisco, CA 94124",
+        "address": "900 Marin St, San Francisco, CA 94124, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1796,7 +1802,11 @@
         "sources": [
           "https://edmtrain.com/san-francisco-ca/a-light-that-guides-weary-travelers-home-andrew-bayer-537040",
           "https://www.tixr.com/groups/midwaysf/events/andrew-bayer-a-light-that-guides-weary-travelers-home-206477",
-          "https://ra.co/events/2557513"
+          {
+            "url": "https://ra.co/events/2557513",
+            "hidden": true
+          },
+          "https://themidwaysf.com/events/andrew-bayer-a-light-that-guides-weary-travelers-home-9893e6a9-7d1"
         ],
         "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/andrew-bayer-a-light-that-guides-weary-travelers-home-206477",
@@ -1833,7 +1843,7 @@
         "end": "03:00",
         "area": "SF",
         "venue": "Madarae SF",
-        "address": "46 Minna St, San Francisco, CA 94105, United States",
+        "address": "46 Minna St, San Francisco, CA 94105, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1842,7 +1852,10 @@
         "sources": [
           "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-dor-danino-560125",
           "https://posh.vip/f/10489b?t=19hz",
-          "https://ra.co/events/2607313"
+          {
+            "url": "https://ra.co/events/2607313",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2607313"
@@ -1868,6 +1881,12 @@
           },
           {
             "name": "IZIK"
+          },
+          {
+            "name": "Armen Miran"
+          },
+          {
+            "name": "Hraach"
           }
         ]
       },
@@ -1935,11 +1954,11 @@
         "end": "03:00",
         "area": "San Francisco",
         "venue": "Public Works",
-        "address": "161 Erie Street, San Francisco, CA 94103, United States",
+        "address": "161 Erie St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$28",
+        "price": "$32+",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/15/artifakts-x-parkbreezy-x-late-night-radio-presented-by-public-works-bicycle-day-tickets",
@@ -1947,7 +1966,10 @@
             "url": "https://ra.co/events/2566998",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/artifakts-parkbreezy-547371"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/artifakts-parkbreezy-547371",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2566998"
@@ -1959,7 +1981,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/artifakts-x-parkbreezy-w-4fce.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35895322/46d63e6b-2022-4d6f-89cf-c73ea130b53a.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -1976,6 +1998,15 @@
           },
           {
             "name": "Jessiecat"
+          },
+          {
+            "name": "Artifakts"
+          },
+          {
+            "name": "parkbreezy"
+          },
+          {
+            "name": "Late Night Radio"
           }
         ]
       },
@@ -1987,12 +2018,12 @@
         "name": "Black Rave Culture",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:30",
+        "time": "9:30pm-2am",
         "start": "21:30",
         "end": "02:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "Audio (San Francisco)",
-        "address": "316 11th St; San Francisco CA 94103; United States",
+        "address": "316 11th St, San Francisco, CA 94103, USA",
         "why": "One act has the room all night, so you hear the whole arc of their set from doors to 2am.",
         "summary": "Black Rave Culture plays an open-to-close set at Audio on 11th Street. 21+.",
         "promoter": "",
@@ -2007,7 +2038,10 @@
             "url": "https://ra.co/events/2588847",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/black-rave-culture-554808",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/black-rave-culture-554808",
+            "hidden": true
+          },
           "https://audiosf.com/event/black-rave-culture-01-15/"
         ],
         "tickets": [
@@ -2151,7 +2185,8 @@
             "url": "https://ra.co/events/2591056",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/j-worra-shiba-san-553918"
+          "https://edmtrain.com/san-francisco-ca/j-worra-shiba-san-553918",
+          "https://www.tixr.com/groups/1015/events/j-worra-shiba-san-215228"
         ],
         "tickets": [
           "https://ra.co/events/2591056"
@@ -2187,22 +2222,28 @@
         "name": "Laura Van Dam, Melevate, Chanse",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00",
+        "time": "10pm-4am",
         "start": "22:00",
         "end": "04:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Halcyon (San Francisco)",
-        "address": "314 11th St, San Francisco, California, 94103",
+        "address": "314 11th St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$19",
+        "price": "$12 b4 11 / $19-30",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6aee747180664100018c5996",
-          "https://edmtrain.com/san-francisco-ca/laura-van-dam-548822",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/laura-van-dam-548822",
+            "hidden": true
+          },
           "https://link.dice.fm/T655b8f0dc26?pid=d6c08999",
-          "https://ra.co/events/2571306"
+          {
+            "url": "https://ra.co/events/2571306",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/6aee747180664100018c5996",
@@ -2236,10 +2277,10 @@
         "name": "Mike Servito",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00",
+        "time": "10pm-4am",
         "start": "22:00",
         "end": "04:00",
-        "area": "SoMa",
+        "area": "San Francisco",
         "venue": "F8 1192 Folsom (San Francisco)",
         "address": "1192 Folsom St, San Francisco, CA 94103",
         "why": "",
@@ -2252,7 +2293,8 @@
             "url": "https://ra.co/events/2597736",
             "hidden": true
           },
-          "https://edmtrain.com/san-francisco-ca/mike-servito-557928"
+          "https://edmtrain.com/san-francisco-ca/mike-servito-557928",
+          "https://edmtrain.com/san-francisco-ca/mike-servito-skyler-vander-molen-557928"
         ],
         "tickets": [
           "https://ra.co/events/2597736"
@@ -2289,6 +2331,12 @@
           {
             "name": "Ali Stack b2b erika (SF)",
             "instagram": null
+          },
+          {
+            "name": "Ali Stack"
+          },
+          {
+            "name": "erika"
           }
         ]
       },
@@ -2304,12 +2352,12 @@
         "start": "20:30",
         "end": null,
         "area": "San Francisco",
-        "venue": "The Regency Ballroom",
-        "address": "",
+        "venue": "Regency Ballroom",
+        "address": "1300 Van Ness Ave, San Francisco, CA 94109, USA",
         "why": "A ballroom-sized night of bass-heavy UK garage from one of the new wave's in-demand producers.",
         "summary": "UK garage producer MPH brings the San Francisco, Forever show to The Regency Ballroom, presented by Goldenvoice. Doors 8 PM, show 8:30 PM, 18+.",
         "promoter": "",
-        "price": "$42–$60",
+        "price": "$42-60",
         "tags": [
           "uk garage",
           "bass",
@@ -2322,7 +2370,10 @@
             "url": "https://www.theregencyballroom.com/shows",
             "hidden": true
           },
-          "https://www.axs.com/events/1629410"
+          {
+            "url": "https://www.axs.com/events/1629410",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2332,7 +2383,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/mph-becb.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35564244/26fbbace-3faa-4523-9ad4-90b0c44507c8.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2470,7 +2521,7 @@
         "name": "Smokedope2016 Rave: 999Otham, tommyhil, Mysteriouswolfgyal, lur0mi1",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:00",
+        "time": "9pm",
         "start": "21:00",
         "end": null,
         "area": "Oakland",
@@ -2528,15 +2579,15 @@
         "day": "Fri",
         "date": "2027-01-15",
         "time": "19:00",
-        "start": "19:00",
+        "start": "20:00",
         "end": null,
         "area": "San Francisco",
         "venue": "The Castro",
-        "address": "",
+        "address": "429 Castro St, San Francisco, CA 94114, USA",
         "why": "A rare kind of electronic night played live by a band that has been at it for over two decades, in the Castro's restored theatre.",
         "summary": "Instrumental five-piece STS9 brings the Reverie Tour to The Castro, mixing live instruments and electronics with a full light show. Doors 7 pm, show 8 pm, 18+.",
         "promoter": "",
-        "price": "$64–$180",
+        "price": "$64-180",
         "tags": [
           "live electronic",
           "jamtronica",
@@ -2545,8 +2596,14 @@
         ],
         "sources": [
           "https://dothebay.com/events/2027/1/15/sts9-tickets",
-          "https://www.ticketmaster.com/event/1C006519D1229AEE",
-          "https://edmtrain.com/san-francisco-ca/sts9-532796",
+          {
+            "url": "https://www.ticketmaster.com/event/1C006519D1229AEE",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/sts9-532796",
+            "hidden": true
+          },
           "https://thecastro.com/events/sts9-270115"
         ],
         "tickets": [],
@@ -2557,7 +2614,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sts9-5f24.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34131214/21468a24-38e3-446c-a6fa-811282cabb5f.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2578,21 +2635,25 @@
         "name": "Subculture Vs Kearnage: Karney, Joint Operations Centre, John O'Callaghan, Bryan Kearney, Key4050",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:00",
+        "time": "9pm-2am",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Midway (San Francisco)",
-        "address": "900 Marin Street, San Francisco, CA 94124",
+        "address": "900 Marin St, San Francisco, CA 94124, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$25–$56+",
+        "price": "$25",
         "tags": [],
         "sources": [
           "https://tixr.com/e/214806",
-          "https://edmtrain.com/san-francisco-ca/subculture-kearnage-555826",
-          "https://ra.co/events/2557513"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/subculture-kearnage-555826",
+            "hidden": true
+          },
+          "https://ra.co/events/2557513",
+          "https://themidwaysf.com/events/subculture-vs-kearnage-c1b4fd9b-9bd"
         ],
         "tickets": [
           "https://tixr.com/e/214806",
@@ -2605,7 +2666,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/subculture-vs-kearnage-k-f259.jpg",
+        "image": "https://themidwaysf.com/artwork/s-26862570d31f1107d0aa0acf14792add520f854afcea39f046e58bac95568d93.webp",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2614,6 +2675,27 @@
           {
             "name": "Andrew Bayer",
             "instagram": null
+          },
+          {
+            "name": "Subculture"
+          },
+          {
+            "name": "Kearnage"
+          },
+          {
+            "name": "Bryan Kearney (Karney Set)"
+          },
+          {
+            "name": "Joint Operations Centre"
+          },
+          {
+            "name": "John O'Callaghan"
+          },
+          {
+            "name": "Bryan Kearney"
+          },
+          {
+            "name": "Key4050 (Bryan Kearney & John O'Callaghan)"
           }
         ]
       },
@@ -2675,7 +2757,7 @@
         "name": "2000's Rave",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "19:00",
+        "time": "7pm",
         "start": "19:00",
         "end": null,
         "area": "Sacramento",
@@ -2684,7 +2766,7 @@
         "why": "A Y2K throwback party with pop-EDM and house at one of Sacramento's main concert rooms, open to 18 and up.",
         "summary": "2000's Rave takes over Ace of Spades in Sacramento for an 18+ night of 2000s-era pop and EDM. Doors at 7pm, show at 8pm; valid ID required, no re-entry.",
         "promoter": "",
-        "price": "$14–$28",
+        "price": "$14-28",
         "tags": [
           "2000s",
           "throwback",
@@ -2719,20 +2801,23 @@
         "name": "Afro Habibi: Subeaux, LBXX",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:30",
-        "start": "21:30",
+        "time": "9:30pm-2am",
+        "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Stud (San Francisco)",
         "address": "1123 Folsom St, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$12.51-17.85",
+        "price": "$10 pre / $15",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/afro-habibi-tickets-2006818482102",
-          "https://ra.co/events/2613071"
+          {
+            "url": "https://ra.co/events/2613071",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/afro-habibi-tickets-2006818482102",
@@ -2773,7 +2858,7 @@
         "end": "03:00",
         "area": "SF",
         "venue": "Madarae SF",
-        "address": "46 Minna St, San Francisco, CA 94105, United States",
+        "address": "46 Minna St, San Francisco, CA 94105, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2782,7 +2867,10 @@
         "sources": [
           "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-hotlap-558951",
           "https://posh.vip/f/10373b?t=19hz",
-          "https://ra.co/events/2603650"
+          {
+            "url": "https://ra.co/events/2603650",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2603650"
@@ -2802,6 +2890,9 @@
         "lineup": [
           {
             "name": "HotLap"
+          },
+          {
+            "name": "Gene Farris"
           }
         ]
       },
@@ -2813,10 +2904,10 @@
         "name": "Artifakts x Parkbreezy",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "9pm-1:30am",
         "start": "21:00",
         "end": "01:30",
-        "area": "SF",
+        "area": "Sacramento",
         "venue": "The Rink Studios (Sacramento)",
         "address": "1031 Del Paso Boulevard, Sacramento, California 95815",
         "why": "",
@@ -2837,7 +2928,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/artifakts-x-parkbreezy-e8cc.jpg",
+        "image": "https://dice-media.imgix.net/attachments/2026-09-30/1d143b5c-acbd-4c65-bad6-9fd2b017775f.jpg?rect=0%2C396%2C1080%2C648",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2861,7 +2952,7 @@
         "name": "Assembly w/ Four Color Zack, Miles Medina, Chango, Party Ardi, Jaynatz",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "9pm-1am",
         "start": "21:00",
         "end": "01:00",
         "area": "Sacramento",
@@ -2933,22 +3024,28 @@
         "name": "Ciaran Mcauley, Jawba, Pixxie",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "22:00",
+        "time": "10pm-4am",
         "start": "22:00",
         "end": "04:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Halcyon (San Francisco)",
-        "address": "314 11th St, San Francisco, California, 94103",
+        "address": "314 11th St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$14.06",
+        "price": "$12 b4 11 / $19-30",
         "tags": [],
         "sources": [
           "https://dice.fm/event/6ae4d0cf9bfa8e0001f4467a",
-          "https://edmtrain.com/san-francisco-ca/ciaran-mcauley-548823",
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/ciaran-mcauley-548823",
+            "hidden": true
+          },
           "https://link.dice.fm/U440fa987dea?pid=d6c08999",
-          "https://ra.co/events/2571308"
+          {
+            "url": "https://ra.co/events/2571308",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://dice.fm/event/6ae4d0cf9bfa8e0001f4467a",
@@ -2981,16 +3078,16 @@
         "name": "Club X Saturdays",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "22:00",
+        "time": "10pm-12am",
         "start": "22:00",
         "end": "00:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "City Nights (San Francisco)",
         "address": "715 Harrison Street, San Francisco, CA 94107",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$13–$857",
+        "price": "$13.11-49",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/club-x-saturdays-tickets-1987875819087"
@@ -3005,7 +3102,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/club-x-saturdays-f7e8.jpg",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199530035%2F3002118097464%2F1%2Foriginal.20261210-040845?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.489&fp-y=0.426&s=ff945b1b46e80252a85ba178cff41385",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3019,16 +3116,16 @@
         "name": "Coffee & Beats w/Albion Street Music, Monoclick",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "11:00",
+        "time": "11am-5pm",
         "start": "11:00",
         "end": "17:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Hedge Coffee (San Francisco)",
         "address": "434 Shotwell St, San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [],
         "sources": [
           {
@@ -3046,7 +3143,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/coffee-beats-w-albion-st-6a3d.jpg",
+        "image": "https://images.ra.co/49e9d3db72402eea49c2c00add8e390c6300dc16.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3100,7 +3197,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/don-ross-julie-malia-cf10.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35271671/2cf02923-7cfc-41d9-9814-a29cbd2d98c4.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3129,7 +3226,7 @@
         "end": null,
         "area": "Oakland",
         "venue": "Fox Theater",
-        "address": "1807 Telegraph Avenue, Oakland CA 94612",
+        "address": "1807 Telegraph Ave, Oakland, CA 94612",
         "why": "A five-piece jamgrass band known for its live shows, playing a big historic room.",
         "summary": "Greensky Bluegrass bring their Winter Tour 2027 to Oakland's Fox Theater, with Magoo opening. Doors 6:30pm, show 7:30pm, all ages.",
         "promoter": "",
@@ -3158,7 +3255,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/greensky-bluegrass-7311.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35365304/446caaf6-a53c-4f5c-a9ed-1469ad892a13.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3189,11 +3286,11 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Brick & Mortar Music Hall",
-        "address": "1710 Mission Street, San Francisco, CA",
+        "address": "1710 Mission Street, San Francisco, CA 94103",
         "why": "A tour stop in an intimate Mission Street room, open to all ages.",
         "summary": "La Reezy brings the Skiddle Bandana Tour to Brick & Mortar Music Hall. Doors 8 PM, show 9 PM, all ages.",
         "promoter": "Brick & Mortar Music Hall and Popscene",
-        "price": "$28.08",
+        "price": "$27.58 - $50.24",
         "tags": [
           "live music",
           "concert",
@@ -3214,7 +3311,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/la-reezy-b288.jpg",
+        "image": "https://res.cloudinary.com/dostuff-media/image/upload/v1790899174/event-17911920.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3234,19 +3331,22 @@
         "name": "majorcrrush",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Great Northern",
         "address": "119 Utah St, San Francisco, CA 94103",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$5–$15",
+        "price": "$5.50-17.25",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2615295"
+          {
+            "url": "https://ra.co/events/2615295",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2615295"
@@ -3272,12 +3372,12 @@
         "name": "Malaa",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "9pm-2am",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Foundry (San Francisco)",
-        "address": "1425 Folsom Street, San Francisco, CA 94103",
+        "address": "1425 Folsom St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3285,7 +3385,10 @@
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/malaa-at-the-foundry-tickets-2005060882073",
-          "https://edmtrain.com/san-francisco-ca/malaa-557131"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/malaa-557131",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/malaa-at-the-foundry-tickets-2005060882073"
@@ -3301,7 +3404,12 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Malaa"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-matroda-944bf9",
@@ -3311,21 +3419,28 @@
         "name": "Matroda",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "9pm-2am",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Midway (San Francisco)",
-        "address": "900 Marin Street, San Francisco, CA 94124",
+        "address": "900 Marin St, San Francisco, CA 94124, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$36–$70+",
+        "price": "$36.40",
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/matroda-215113",
-          "https://edmtrain.com/san-francisco-ca/matroda-nat-kara-553584",
-          "https://ra.co/events/2609001"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/matroda-nat-kara-553584",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2609001",
+            "hidden": true
+          },
+          "https://themidwaysf.com/events/matroda-6f659eef-8a1"
         ],
         "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/matroda-215113",
@@ -3364,7 +3479,7 @@
         "name": "Moulton Music: Young Blood Remix Party with Jason Hodges, John Glass & Janne Tavi",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "SF",
@@ -3423,7 +3538,7 @@
         "end": null,
         "area": "Berkeley",
         "venue": "The Freight",
-        "address": "2020 Addison Street, Berkeley, CA 94704",
+        "address": "2020 Addison St, Berkeley, CA 94704",
         "why": "Hear a bluegrass veteran play and tell the stories behind the songs at the official Bay Area launch of the memoir.",
         "summary": "Peter Rowan marks the release of the memoir, Walls of Time: Tales of a Bluegrass Pilgrim, with an evening of music and storytelling at The Freight. Billed as the book's official Bay Area launch, with books sold at the show; doors 7 PM, show 8 PM.",
         "promoter": "",
@@ -3449,7 +3564,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/peter-rowan-walls-of-tim-55c9.jpg",
+        "image": "https://res.cloudinary.com/dostuff-media/image/upload/v1789145747/event-17813681.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3470,7 +3585,7 @@
         "name": "SET & GLOBAL UNDERGROUND present: Spencer Brown nubreed tour SF",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "21:00-02:00",
         "start": "21:00",
         "end": "02:00",
         "area": "San Francisco",
@@ -3486,8 +3601,14 @@
             "url": "https://ra.co/events/2593254",
             "hidden": true
           },
-          "https://dothebay.com/events/2027/1/16/set-global-underground-present-spencer-brown-tickets",
-          "https://edmtrain.com/san-francisco-ca/spencer-brown-554874"
+          {
+            "url": "https://dothebay.com/events/2027/1/16/set-global-underground-present-spencer-brown-tickets",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/spencer-brown-554874",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2593254"
@@ -3520,15 +3641,15 @@
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
-        "start": "19:00",
+        "start": "20:00",
         "end": null,
         "area": "San Francisco",
         "venue": "The Castro",
-        "address": "",
+        "address": "429 Castro St, San Francisco, CA 94114, USA",
         "why": "A long-running livetronica band in a freshly renovated San Francisco landmark. Castro ticket holders can also add their Rave Spell Set at The Independent on January 17 at checkout.",
         "summary": "STS9 brings the Reverie Tour to The Castro. The instrumental five-piece mixes electronic and acoustic playing with an immersive light show. Doors at 7pm, show at 8pm, 18+.",
         "promoter": "",
-        "price": "$64–$180",
+        "price": "$64-180",
         "tags": [
           "livetronica",
           "electronic",
@@ -3537,8 +3658,14 @@
         ],
         "sources": [
           "https://dothebay.com/events/2027/1/16/sts9-tickets",
-          "https://www.ticketmaster.com/event/1C006519D1269AFE",
-          "https://edmtrain.com/san-francisco-ca/sts9-532797",
+          {
+            "url": "https://www.ticketmaster.com/event/1C006519D1269AFE",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/sts9-532797",
+            "hidden": true
+          },
           "https://apeconcerts.com/events/sts9-270116/"
         ],
         "tickets": [],
@@ -3549,7 +3676,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sts9-186f.jpg",
+        "image": "https://res.cloudinary.com/dostuff-media/image/upload/v1787908359/event-17778710.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3570,20 +3697,21 @@
         "name": "Surge5: Super Heroes w/Alexander Rendo, Nina Flowers",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00",
+        "time": "9pm-4am",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Midway (San Francisco)",
         "address": "900 Marin Street, San Francisco, CA 94124",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$40–$85",
+        "price": "$35-85+",
         "tags": [],
         "sources": [
           "https://www.eventbrite.com/e/surge5-super-heroes-tickets-1995171338181",
-          "https://ra.co/events/2609001"
+          "https://ra.co/events/2609001",
+          "https://themidwaysf.com/events/surge-super-heroes-57f8951d-f13"
         ],
         "tickets": [
           "https://www.eventbrite.com/e/surge5-super-heroes-tickets-1995171338181",
@@ -3596,7 +3724,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/surge5-super-heroes-w-al-1cfd.jpg",
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194700768%2F124242726511%2F1%2Foriginal.20260930-073623?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2aa6dc0d4952d08fe4a1731383927de0",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3677,21 +3805,27 @@
         "name": "Worakls, Raz, Karisma",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:30",
+        "time": "9:30pm-2am",
         "start": "21:30",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "Audio (San Francisco)",
-        "address": "316 11th St; San Francisco CA 94103; United States",
+        "address": "316 11th St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$33.88-65.64",
+        "price": "$20-56.05",
         "tags": [],
         "sources": [
           "https://wl.eventim.us/event/worakls/710858?afflky=AudioSF",
-          "https://edmtrain.com/san-francisco-ca/worakls-552176",
-          "https://ra.co/events/2582972"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/worakls-552176",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2582972",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2582972"
@@ -3799,7 +3933,7 @@
         "end": "20:00",
         "area": "SF",
         "venue": "Audio",
-        "address": "316 11th St; San Francisco CA 94103; United States",
+        "address": "316 11th St, San Francisco, CA 94103, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3808,7 +3942,10 @@
         "sources": [
           "https://edmtrain.com/san-francisco-ca/david-harness-559261",
           "https://www.eventbrite.com/e/mighty-real-w-david-harness-open-close-set-tickets-2006134986749",
-          "https://ra.co/events/2612487"
+          {
+            "url": "https://ra.co/events/2612487",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://www.eventbrite.com/e/mighty-real-w-david-harness-open-close-set-tickets-2006134986749",
@@ -3843,7 +3980,7 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Fillmore",
+        "area": "San Francisco",
         "venue": "The Fillmore",
         "address": "1805 Geary Blvd, San Francisco, CA 94115",
         "why": "A young, improvisation-heavy jam band in one of San Francisco's most storied rooms.",
@@ -3896,12 +4033,12 @@
         "name": "Floating Points, Pharoah Sanders",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "2:30PM + 4:30PM",
+        "time": "2:30 PM",
         "start": "14:30",
         "end": "17:45",
         "area": "Dogpatch",
         "venue": "Envelop SF",
-        "address": "900 Marin St, San Francisco, CA 94124",
+        "address": "900 Marin St, San Francisco, CA 94124, USA",
         "why": "Hear Promises in full from inside a 32-speaker immersive sound room.",
         "summary": "Seated album listening of Promises, by Floating Points, Pharoah Sanders and the London Symphony Orchestra, in Envelop's 32-speaker space. Two sessions, 18+; this is a playback, not a live concert.",
         "promoter": "Envelop",
@@ -3916,7 +4053,8 @@
         "sources": [
           "https://edmtrain.com/san-francisco-ca/floating-points-pharoah-sanders-562507",
           "https://edmtrain.com/san-francisco-ca/floating-points-pharoah-sanders-562508",
-          "https://envelop.us/event/ESF20270117-floating-points-promises-listen"
+          "https://envelop.us/event/ESF20270117-floating-points-promises-listen",
+          "https://themidwaysf.com/events/floating-points-pharoah-sanders-the-london-symphony-orchestra-promises-listen-1a9f8c24-e48"
         ],
         "tickets": [
           "https://www.eventbrite.com/e/floating-points-pharoah-sanders-the-lso-promises-listen-230-pm-tickets-2007207032266",
@@ -3929,11 +4067,19 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/floating-points-pharoah-ab1c.jpg",
+        "image": "https://themidwaysf.com/artwork/s-88ae880b834465bb5d21d72a7399f3f06b69b06a2f5a55b3ca6997734fbf3edd.webp",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Floating Points"
+          },
+          {
+            "name": "Pharoah Sanders"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-jesse-cook-forever-live-tour-fc7c18",
@@ -3946,7 +4092,7 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "Marina",
+        "area": "San Francisco",
         "venue": "Palace of Fine Arts",
         "address": "3301 Lyon Street, San Francisco, CA 94123",
         "why": "Cook's rumba flamenco, played with a full quintet in a theatre setting.",
@@ -3996,21 +4142,28 @@
         "name": "Joyhauser",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "21:00",
+        "time": "9pm-1:45am",
         "start": "21:00",
         "end": "02:00",
-        "area": "SF",
+        "area": "San Francisco",
         "venue": "The Midway (San Francisco)",
-        "address": "900 Marin Street, San Francisco, CA 94124",
+        "address": "900 Marin St, San Francisco, CA 94124, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$16–$25+",
+        "price": "$16.18",
         "tags": [],
         "sources": [
           "https://www.tixr.com/groups/midwaysf/events/joyhauser-214577",
-          "https://edmtrain.com/san-francisco-ca/joyhauser-557644",
-          "https://ra.co/events/2609015"
+          {
+            "url": "https://edmtrain.com/san-francisco-ca/joyhauser-557644",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2609015",
+            "hidden": true
+          },
+          "https://themidwaysf.com/events/joyhauser-b09fdde0-139"
         ],
         "tickets": [
           "https://www.tixr.com/groups/midwaysf/events/joyhauser-214577",
@@ -4084,7 +4237,7 @@
         "end": null,
         "area": "San Francisco",
         "venue": "The Independent",
-        "address": "",
+        "address": "628 Divisadero Street, San Francisco, CA 94117",
         "why": "Club-sized Rave Spell set following the band's two nights at the Castro",
         "summary": "STS9 plays The Independent on their Reverie Tour with a Rave Spell set. Doors 7:30pm, show 8pm, 18+; the venue lists it as sold out.",
         "promoter": "",
@@ -4110,7 +4263,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sts9-8a59.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34122240/cd983448-faf8-426e-a5f1-fa7c02fc9af9.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -4136,11 +4289,11 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Great American Music Hall",
-        "address": "",
+        "address": "859 O'farrell Street, San Francisco, CA 94109",
         "why": "Bob Odenkirk, David Cross, David Wain and more billed for one night of Smiths songs.",
         "summary": "SF Sketchfest night: Thomas Lennon and comedian friends sing The Smiths with tribute band The Sweet and Tender Hooligans, marking 40 years of \"Strangeways, Here We Come\". Doors 6 pm, show 7 pm.",
         "promoter": "",
-        "price": "$45–$75",
+        "price": "$45-$75",
         "tags": [
           "comedy",
           "tribute",
@@ -4162,7 +4315,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/thomas-lennon-friends-si-5e1e.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35510763/f88a7373-f564-4d80-868a-40a4e5269709.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -4214,6 +4367,1345 @@
             "instagram": null
           }
         ]
+      },
+      {
+        "id": "2027-01-11-music-enhancing-energy-increasing-vi-f9773e",
+        "eid": "enhancing-energy-increas-189f",
+        "track": "music",
+        "category": "",
+        "name": "Enhancing Energy, Increasing Vitality - Free Breema Bodywork Open House",
+        "day": "Mon",
+        "date": "2027-01-11",
+        "time": "17:30",
+        "start": "17:30",
+        "end": null,
+        "area": "",
+        "venue": "Hummingbird Valley Retreat Center",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/11/enhancing-energy-increasing-vitality-free-breema-bodywork-open-house-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hummingbird%20Valley%20Retreat%20Center",
+          "apple": "https://maps.apple.com/?q=Hummingbird%20Valley%20Retreat%20Center"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-gettin-knit-1efe83",
+        "eid": "gettin-knit-22ab",
+        "track": "music",
+        "category": "",
+        "name": "Gettin Knit",
+        "day": "Mon",
+        "date": "2027-01-11",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "The Lone Star Saloon",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/11/gettin-knit-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Lone%20Star%20Saloon",
+          "apple": "https://maps.apple.com/?q=The%20Lone%20Star%20Saloon"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-happy-endings-because-we-could-85fddd",
+        "eid": "happy-endings-because-we-8db7",
+        "track": "music",
+        "category": "",
+        "name": "HAPPY ENDINGS Because we could all use a happy ending: 5 writers perform new work on a shared theme in a battle for the adulati",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Make-Out Room",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/12/happy-endings-because-we-could-all-use-a-happy-ending-5-writers-perform-new-work-on-a-shared-theme-in-a-battle-for-the-adulati-t"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Make-Out%20Room",
+          "apple": "https://maps.apple.com/?q=Make-Out%20Room"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-karaoke-tuesday-at-neck-of-the-20ac08",
+        "eid": "karaoke-tuesday-at-neck-f219",
+        "track": "music",
+        "category": "",
+        "name": "Karaoke Tuesday at Neck of the Woods",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "Neck of the Woods",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/tue/karaoke-tuesday-at-neck-of-the-woods-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Neck%20of%20the%20Woods",
+          "apple": "https://maps.apple.com/?q=Neck%20of%20the%20Woods"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-open-mic-with-ceni-320693",
+        "eid": "open-mic-with-ceni-21c6",
+        "track": "music",
+        "category": "",
+        "name": "Open Mic with Ceni",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Hopmonk Tavern - Sebastopol",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/12/open-mic-with-ceni-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hopmonk%20Tavern%20-%20Sebastopol",
+          "apple": "https://maps.apple.com/?q=Hopmonk%20Tavern%20-%20Sebastopol"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-sabor-taco-tuesdays-latin-musi-4a554e",
+        "eid": "sabor-taco-tuesdays-lati-fd4e",
+        "track": "music",
+        "category": "",
+        "name": "\"SABOR\" Taco Tuesdays | Latin Music Night",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Zoe Cocktail Bar",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/tue/sabor-taco-tuesdays-latin-music-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Zoe%20Cocktail%20Bar",
+          "apple": "https://maps.apple.com/?q=Zoe%20Cocktail%20Bar"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-box-cutter-kiori-and-down-stai-8e29eb",
+        "eid": "box-cutter-kiori-and-dow-d083",
+        "track": "music",
+        "category": "",
+        "name": "Box Cutter, Kiori and Down Stairs",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Kilowatt",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/13/box-cutter-kiori-and-down-stairs-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Kilowatt",
+          "apple": "https://maps.apple.com/?q=Kilowatt"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-karaoke-night-c67dc4",
+        "eid": "karaoke-night-25f6",
+        "track": "music",
+        "category": "",
+        "name": "Karaoke Night",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "Club 1220",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://dothebay.com/events/weekly/wed/karaoke-night-tickets",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Club%201220",
+          "apple": "https://maps.apple.com/?q=Club%201220"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-sf-party-9c1ab2",
+        "eid": "sf-party-c3a2",
+        "track": "music",
+        "category": "",
+        "name": "Sf Party",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Verdi Club",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/13/sf-party-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Verdi%20Club",
+          "apple": "https://maps.apple.com/?q=Verdi%20Club"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-crazy-karaoke-sf-s-wild-new-th-c6473d",
+        "eid": "crazy-karaoke-sf-s-wild-c6bd",
+        "track": "music",
+        "category": "",
+        "name": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots (SF)",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Function",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-15/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Function",
+          "apple": "https://maps.apple.com/?q=The%20Function"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-gary-gulman-s-7th-hour-an-all-1460c1",
+        "eid": "gary-gulman-s-7th-hour-a-ea5a",
+        "track": "music",
+        "category": "",
+        "name": "Gary Gulman’s 7th Hour: An All-New Standup Show",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "The Freight",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/14/gary-gulman-s-7th-hour-an-all-new-standup-show-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Freight",
+          "apple": "https://maps.apple.com/?q=The%20Freight"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-mistah-f-a-b-with-kev-choice-e-aa4d2d",
+        "eid": "mistah-f-a-b-with-kev-ch-8db0",
+        "track": "music",
+        "category": "",
+        "name": "Mistah F.A.B. With Kev Choice Ensemble",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "21:15",
+        "start": "21:15",
+        "end": null,
+        "area": "",
+        "venue": "Yoshi's Oakland",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/14/mistah-f-a-b-with-kev-choice-ensemble-tickets",
+          "https://dothebay.com/events/2027/1/14/mistah-f-a-b-with-kev-choice-ensemble-tickets-pb3xxmm"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Yoshi%27s%20Oakland",
+          "apple": "https://maps.apple.com/?q=Yoshi%27s%20Oakland"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/mistah-f-a-b-with-kev-ch-8db0.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-nocturnal-desire-famer-deathfe-1dc126",
+        "eid": "nocturnal-desire-famer-d-46c1",
+        "track": "music",
+        "category": "",
+        "name": "Nocturnal Desire: Famer, Deathfetish, Cuntmille, Rich Tu$hawn",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "9pm-2am",
+        "start": "21:00",
+        "end": null,
+        "area": "Sacramento",
+        "venue": "Reunion Underground (Sacramento)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$7-20",
+        "tags": [],
+        "sources": [
+          "https://posh.vip/e/nocturnaldesire"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Reunion%20Underground%20%28Sacramento%29%2C%20Sacramento",
+          "apple": "https://maps.apple.com/?q=Reunion%20Underground%20%28Sacramento%29%2C%20Sacramento"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-the-16th-annual-bowie-bash-the-f6d5d2",
+        "eid": "the-16th-annual-bowie-ba-b86d",
+        "track": "music",
+        "category": "",
+        "name": "The 16th Annual Bowie Bash! The Rise and Fall of Ziggy Stardust",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://gamh.com/calendar/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-after-life-dark-electronica-ex-adc133",
+        "eid": "after-life-dark-electron-d85c",
+        "track": "music",
+        "category": "",
+        "name": "After Life: Dark Electronica Experience",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "9:30pm-2am",
+        "start": "21:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "DNA Lounge (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$10 pre / $15",
+        "tags": [],
+        "sources": [
+          "https://www.dnalounge.com/calendar/2027/01-15d.html"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=DNA%20Lounge%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=DNA%20Lounge%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/after-life-dark-electron-d85c.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-apres-ski-w-proppa-rayskii-zac-5a4316",
+        "eid": "apres-ski-w-proppa-raysk-3a0b",
+        "track": "music",
+        "category": "",
+        "name": "Apres Ski w/ Proppa, Rayskii, Zac Black, Chango",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "9:30pm-1:30am",
+        "start": "21:30",
+        "end": null,
+        "area": "Sacramento",
+        "venue": "Mix Downtown (Sacramento)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$17-27",
+        "tags": [],
+        "sources": [
+          "https://spkeasy.com/event/EVE-6X1TQ5"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mix%20Downtown%20%28Sacramento%29%2C%20Sacramento",
+          "apple": "https://maps.apple.com/?q=Mix%20Downtown%20%28Sacramento%29%2C%20Sacramento"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-digital-heart-break-e578fc",
+        "eid": "digital-heart-break-2b55",
+        "track": "music",
+        "category": "",
+        "name": "Digital Heart Break",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "8:30pm-1:30am",
+        "start": "20:30",
+        "end": null,
+        "area": "Sacramento",
+        "venue": "Reunion Underground (Sacramento)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.instagram.com/p/DhPcTuBORoq/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Reunion%20Underground%20%28Sacramento%29%2C%20Sacramento",
+          "apple": "https://maps.apple.com/?q=Reunion%20Underground%20%28Sacramento%29%2C%20Sacramento"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-gothic-lolita-fashion-ball-ani-69af3f",
+        "eid": "gothic-lolita-fashion-ba-b114",
+        "track": "music",
+        "category": "",
+        "name": "Gothic-Lolita Fashion Ball - Anime Night / Dancing Ghosts: Xander, Chat Noir, Hopeless, Nako",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "9:30pm",
+        "start": "21:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "Cat Club (San Francisco)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$7 b4 10 / $10",
+        "tags": [],
+        "sources": [
+          "https://www.facebook.com/events/1629463945536193/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cat%20Club%20%28San%20Francisco%29%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Cat%20Club%20%28San%20Francisco%29%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-hysterical-nick-thune-7bf698",
+        "eid": "hysterical-nick-thune-dfe6",
+        "track": "music",
+        "category": "",
+        "name": "Hysterical: Nick Thune",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Studio",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/15/hysterical-nick-thune-tickets",
+          "https://dothebay.com/events/2027/1/15/hysterical-nick-thune"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Studio",
+          "apple": "https://maps.apple.com/?q=The%20Studio"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35271617/bf87c816-5030-4e44-8d98-a481db2c65dd.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-jus-dance-feat-rated-r-227f3d",
+        "eid": "jus-dance-feat-rated-r-f382",
+        "track": "music",
+        "category": "",
+        "name": "Jus Dance Feat. Rated R",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "10pm-12am",
+        "start": "22:00",
+        "end": null,
+        "area": "Campbell",
+        "venue": "Cardiff Lounge (Campbell)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/jus-dance-feat-rated-r-tickets-2007180966302"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cardiff%20Lounge%20%28Campbell%29%2C%20Campbell",
+          "apple": "https://maps.apple.com/?q=Cardiff%20Lounge%20%28Campbell%29%2C%20Campbell"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-mort-garson-plantasia-selected-b2040a",
+        "eid": "mort-garson-plantasia-se-c27c",
+        "track": "music",
+        "category": "",
+        "name": "Mort Garson - Plantasia + Selected Works : LISTEN An Envelop Immersive Listening Experience",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "2:30 PM",
+        "start": "14:30",
+        "end": null,
+        "area": "San Francisco",
+        "venue": "The Midway",
+        "address": "900 Marin St., San Francisco, CA 94124",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$27.13",
+        "tags": [],
+        "sources": [
+          "https://themidwaysf.com/events/mort-garson-plantasia-selected-works-listen-409b1770-d66",
+          "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-230pm-tickets-2007041635560",
+          "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-430pm-tickets-2007041642581"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
+          "apple": "https://maps.apple.com/?q=The%20Midway"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199945002%2F2990344964406%2F1%2Foriginal.20261217-014002?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a532a46af49d4c009a693322759c69f7",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-todd-barry-natasha-leggero-do-91e345",
+        "eid": "todd-barry-natasha-legge-3497",
+        "track": "music",
+        "category": "",
+        "name": "Todd Barry & Natasha Leggero Do Standup at a Sporting Goods Store For Some Reason",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "",
+        "venue": "Sports Basement Presidio",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/15/todd-barry-natasha-leggero-do-standup-at-a-sporting-goods-store-for-some-reason-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sports%20Basement%20Presidio",
+          "apple": "https://maps.apple.com/?q=Sports%20Basement%20Presidio"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-the-16th-annual-bowie-bash-ban-858c8c",
+        "eid": "the-16th-annual-bowie-ba-ec4a",
+        "track": "music",
+        "category": "",
+        "name": "The 16th Annual Bowie Bash! Band Picks",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Great American Music Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://gamh.com/calendar/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Great%20American%20Music%20Hall",
+          "apple": "https://maps.apple.com/?q=Great%20American%20Music%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/the-16th-annual-bowie-ba-ec4a.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-armnhmr-3c0f61",
+        "eid": "armnhmr-2f88",
+        "track": "music",
+        "category": "",
+        "name": "ARMNHMR",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "10pm",
+        "start": "22:00",
+        "end": null,
+        "area": "Sunnyvale",
+        "venue": "Pure Nightclub (Sunnyvale)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$45",
+        "tags": [],
+        "sources": [
+          "https://www.tixr.com/groups/purenightclub/events/armnhmr-214781"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Pure%20Nightclub%20%28Sunnyvale%29%2C%20Sunnyvale",
+          "apple": "https://maps.apple.com/?q=Pure%20Nightclub%20%28Sunnyvale%29%2C%20Sunnyvale"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/armnhmr-2f88.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-buku-fm-ecto-tink-bfc363",
+        "eid": "buku-fm-ecto-tink-922b",
+        "track": "music",
+        "category": "",
+        "name": "Buku FM, ECTO, TINK",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Soundtrack",
+        "address": "3192 16th St, San Francisco, CA 94103, USA",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/buku-fm-ecto-564377"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3192%2016th%20St%2C%20San%20Francisco%2C%20CA%2094103%2C%20USA",
+          "apple": "https://maps.apple.com/?q=3192%2016th%20St%2C%20San%20Francisco%2C%20CA%2094103%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/buku-fm-ecto-tink-922b.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Buku FM"
+          },
+          {
+            "name": "ECTO"
+          },
+          {
+            "name": "TINK"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-out-abt-sf-y2k-party-3e0c85",
+        "eid": "out-abt-sf-y2k-party-3ab1",
+        "track": "music",
+        "category": "",
+        "name": "Out & Abt SF: Y2K party",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "21:00-02:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Monarch",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616142"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Monarch",
+          "apple": "https://maps.apple.com/?q=Monarch"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/out-abt-sf-y2k-party-3ab1.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-robot-karaoke-9172dc",
+        "eid": "robot-karaoke-dc59",
+        "track": "music",
+        "category": "",
+        "name": "Robot Karaoke",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "21:30",
+        "start": "21:30",
+        "end": null,
+        "area": "",
+        "venue": "August Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/16/sf-sketchfest-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=August%20Hall",
+          "apple": "https://maps.apple.com/?q=August%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/robot-karaoke-dc59.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-san-francisco-boat-party-6a611c",
+        "eid": "san-francisco-boat-party-6c0d",
+        "track": "music",
+        "category": "",
+        "name": "San Francisco Boat Party",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "8:30 PM",
+        "start": "20:30",
+        "end": null,
+        "area": "",
+        "venue": "San Francisco Spirit",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$52.00",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/san-francisco-boat-party-tickets-2003791932611"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=San%20Francisco%20Spirit",
+          "apple": "https://maps.apple.com/?q=San%20Francisco%20Spirit"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/san-francisco-boat-party-6c0d.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-30-min-exclusive-on-court-acce-77ac5b",
+        "eid": "30-min-exclusive-on-cour-53dd",
+        "track": "music",
+        "category": "",
+        "name": "30-min Exclusive On-Court Access from 1:30PM-2:00PM",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "13:30",
+        "start": "13:30",
+        "end": null,
+        "area": "",
+        "venue": "Chase Center",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/30-min-exclusive-on-court-access-from-1-30pm-2-00pm-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Chase%20Center",
+          "apple": "https://maps.apple.com/?q=Chase%20Center"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-club-antonio-presents-alexis-d-396a02",
+        "eid": "club-antonio-presents-al-5380",
+        "track": "music",
+        "category": "",
+        "name": "Club Antonio presents... ALEXIS DE LA ROSA",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "21:00-02:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "The Cafe",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2616364"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Cafe",
+          "apple": "https://maps.apple.com/?q=The%20Cafe"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "ALEXIS DE LA ROSA",
+            "instagram": "delabae_"
+          },
+          {
+            "name": "Mez Monty",
+            "instagram": "mezmonty"
+          },
+          {
+            "name": "Brown Angel"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-drunk-shrek-9a1a43",
+        "eid": "drunk-shrek-a859",
+        "track": "music",
+        "category": "",
+        "name": "Drunk Shrek",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "August Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/sf-sketchfest-drunk-shrek-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=August%20Hall",
+          "apple": "https://maps.apple.com/?q=August%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-dungeons-darby-012c51",
+        "eid": "dungeons-darby-efb9",
+        "track": "music",
+        "category": "",
+        "name": "Dungeons & Darby",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "13:00",
+        "start": "13:00",
+        "end": null,
+        "area": "",
+        "venue": "Marines' Memorial Theatre",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/dungeons-darby-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Marines%27%20Memorial%20Theatre",
+          "apple": "https://maps.apple.com/?q=Marines%27%20Memorial%20Theatre"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-hot-guy-draft-61748f",
+        "eid": "hot-guy-draft-1d68",
+        "track": "music",
+        "category": "",
+        "name": "Hot Guy Draft",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "13:00",
+        "start": "13:00",
+        "end": null,
+        "area": "",
+        "venue": "Barbary Stage",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/hot-guy-draft-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Barbary%20Stage",
+          "apple": "https://maps.apple.com/?q=Barbary%20Stage"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-limited-edition-rivals-replica-401856",
+        "eid": "limited-edition-rivals-r-5943",
+        "track": "music",
+        "category": "",
+        "name": "Limited Edition Rivals Replica Game Ball From Spalding®",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "15:00",
+        "start": "15:00",
+        "end": null,
+        "area": "",
+        "venue": "Chase Center",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/limited-edition-rivals-replica-game-ball-from-spalding-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Chase%20Center",
+          "apple": "https://maps.apple.com/?q=Chase%20Center"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-mvp-court-pass-check-in-by-2-3-19da29",
+        "eid": "mvp-court-pass-check-in-4d90",
+        "track": "music",
+        "category": "",
+        "name": "MVP Court Pass (CHECK IN BY 2:30pm)",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "14:30",
+        "start": "14:30",
+        "end": null,
+        "area": "",
+        "venue": "Chase Center",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/mvp-court-pass-check-in-by-2-30pm-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Chase%20Center",
+          "apple": "https://maps.apple.com/?q=Chase%20Center"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-run-ronnie-run-25th-anniversar-cd84b1",
+        "eid": "run-ronnie-run-25th-anni-5f60",
+        "track": "music",
+        "category": "",
+        "name": "Run Ronnie Run! 25th Anniversary Live Read",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "Herbst Theatre",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/run-ronnie-run-25th-anniversary-live-read-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Herbst%20Theatre",
+          "apple": "https://maps.apple.com/?q=Herbst%20Theatre"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -4585,7 +6077,7 @@
         "address": "",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Bay Area Hiking, Walking, Wellness Club",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -4616,8 +6108,8 @@
         "time": "07:30–10:30",
         "start": "07:30",
         "end": "10:30",
-        "area": "San Mateo",
-        "venue": "Seal Point Park",
+        "area": "San Francisco",
+        "venue": "San Francisco",
         "address": "",
         "why": "A relaxed, capped-wave race honoring Dr. King that works for first-timers, families and half-marathoners alike.",
         "summary": "A small-field MLK Day weekend run at Seal Point Park in San Mateo, with 5K, 10K, half marathon and 1-mile family fun run options for runners and walkers.",
@@ -4707,7 +6199,7 @@
         "address": "1960 9th Ave, San Francisco, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "South Bay Ramblers Hiking Group",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -4792,7 +6284,7 @@
         "address": "Sunset Trail, San Francisco, CA 94132, USA, San Francisco, CA",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Stevens Creek Striders: Cupertino Trail Running",
         "price": "Free",
         "tags": [],
         "sources": [
@@ -4970,6 +6462,370 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-lake-to-ocean-a-nature-walk-1da422",
+        "eid": "lake-to-ocean-a-nature-w-9e98",
+        "track": "sports",
+        "category": "",
+        "name": "Lake to Ocean: A Nature Walk",
+        "day": "Mon",
+        "date": "2027-01-11",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "700 John Muir Drive, 700 John Muir Dr, San Francisco, CA 94132, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Lake Merced (SF)",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/lakemerced/events/317926812/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=700%20John%20Muir%20Drive%2C%20700%20John%20Muir%20Dr%2C%20San%20Francisco%2C%20CA%2094132%2C%20USA",
+          "apple": "https://maps.apple.com/?q=700%20John%20Muir%20Drive%2C%20700%20John%20Muir%20Dr%2C%20San%20Francisco%2C%20CA%2094132%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-squash-in-the-mission-tuesday-07827e",
+        "eid": "squash-in-the-mission-tu-9519",
+        "track": "sports",
+        "category": "",
+        "name": "Squash in the Mission (Tuesday)",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "",
+        "venue": "Mission Recreation Center, 2450 Harrison St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "San Francisco Squash",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-racquet-sports/events/317933802/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mission%20Recreation%20Center%2C%202450%20Harrison%20St",
+          "apple": "https://maps.apple.com/?q=Mission%20Recreation%20Center%2C%202450%20Harrison%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-rise-run-w-morgan-9866b3",
+        "eid": "rise-run-w-morgan-5c9b",
+        "track": "sports",
+        "category": "",
+        "name": "RISE + RUN W/ MORGAN",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "",
+        "venue": "WeWork Office Space & Coworking, 156 2nd St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Rise By We San Francisco Running Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-fitness-meetup-group/events/317945958/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=WeWork%20Office%20Space%20%26%20Coworking%2C%20156%202nd%20St",
+          "apple": "https://maps.apple.com/?q=WeWork%20Office%20Space%20%26%20Coworking%2C%20156%202nd%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-sf-underwater-hockey-beginners-61c44f",
+        "eid": "sf-underwater-hockey-beg-e7b6",
+        "track": "sports",
+        "category": "",
+        "name": "SF Underwater Hockey Beginners Game",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Martin Luther King Pool, 5701 3rd St (At Carroll Ave, near Candlestick Park)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Northern California Underwater Hockey Meetup Group",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317952012/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Martin%20Luther%20King%20Pool%2C%205701%203rd%20St%20%28At%20Carroll%20Ave%2C%20near%20Candlestick%20Park%29",
+          "apple": "https://maps.apple.com/?q=Martin%20Luther%20King%20Pool%2C%205701%203rd%20St%20%28At%20Carroll%20Ave%2C%20near%20Candlestick%20Park%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-nightlife-x-off-the-grid-605383",
+        "eid": "nightlife-x-off-the-grid-db2b",
+        "track": "sports",
+        "category": "",
+        "name": "NightLife x Off the Grid",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "California Academy of Sciences",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/14/nightlife-x-off-the-grid-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=California%20Academy%20of%20Sciences",
+          "apple": "https://maps.apple.com/?q=California%20Academy%20of%20Sciences"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-san-francisco-thursday-pickup-17e874",
+        "eid": "san-francisco-thursday-p-6660",
+        "track": "sports",
+        "category": "",
+        "name": "San Francisco - Thursday Pickup Spikeball",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Raymond Kimbell Playground Park, 1901 Geary Blvd, San Francisco, CA 94115, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Bay Area Spikeball",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/bay-area-roundnet/events/317963321/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Raymond%20Kimbell%20Playground%20Park%2C%201901%20Geary%20Blvd%2C%20San%20Francisco%2C%20CA%2094115%2C%20USA",
+          "apple": "https://maps.apple.com/?q=Raymond%20Kimbell%20Playground%20Park%2C%201901%20Geary%20Blvd%2C%20San%20Francisco%2C%20CA%2094115%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-queer-crush-mission-cliffs-59ee0d",
+        "eid": "queer-crush-mission-clif-f825",
+        "track": "sports",
+        "category": "",
+        "name": "Queer Crush @ Mission Cliffs",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Mission Cliffs, 2295 Harrison St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "Queer Crush Climbing (NorCal)",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/queer-crush-norcal/events/317972934/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mission%20Cliffs%2C%202295%20Harrison%20St",
+          "apple": "https://maps.apple.com/?q=Mission%20Cliffs%2C%202295%20Harrison%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-squash-in-the-mission-saturday-b7476f",
+        "eid": "squash-in-the-mission-sa-10f3",
+        "track": "sports",
+        "category": "",
+        "name": "Squash in the Mission (Saturday)",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "Mission Recreation Center, 2450 Harrison St",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "San Francisco Squash",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-racquet-sports/events/317979140/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Mission%20Recreation%20Center%2C%202450%20Harrison%20St",
+          "apple": "https://maps.apple.com/?q=Mission%20Recreation%20Center%2C%202450%20Harrison%20St"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/squash-in-the-mission-sa-10f3.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-volleyball-training-and-playin-1d0465",
+        "eid": "volleyball-training-and-73d2",
+        "track": "sports",
+        "category": "",
+        "name": "Volleyball. Training and Playing.",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "09:00",
+        "start": "09:00",
+        "end": null,
+        "area": "",
+        "venue": "Ocean Beach, Stairwell 17, just across from Beach Chalet, 1000 Great Hwy",
+        "address": "1000 Great Hwy, San Francisco, CA",
+        "why": "",
+        "summary": "",
+        "promoter": "Ocean Beach Volleyball Training and Playing. San Francisco",
+        "price": "Free",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317978988/",
+          "https://www.meetup.com/san-francisco-volleyball-training-playing-meetup-group/events/317979016/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA",
+          "apple": "https://maps.apple.com/?q=1000%20Great%20Hwy%2C%20San%20Francisco%2C%20CA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://secure.meetupstatic.com/photos/event/9/0/5/a/highres_499116954.jpeg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-kennedy-drive-8k-28d41a",
+        "eid": "kennedy-drive-8k-484a",
+        "track": "sports",
+        "category": "",
+        "name": "Kennedy Drive 8K",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Golden Gate Park, San Francisco",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Park%2C%20San%20Francisco",
+          "apple": "https://maps.apple.com/?q=Golden%20Gate%20Park%2C%20San%20Francisco"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
