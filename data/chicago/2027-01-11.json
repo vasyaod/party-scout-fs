@@ -1062,13 +1062,13 @@
         "time": "8 pm - 12 am",
         "start": "20:00",
         "end": "00:00",
-        "area": "",
+        "area": "Chicago",
         "venue": "The Green Mill",
-        "address": "",
+        "address": "4802 N. Broadway St., Chicago, IL 60640",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/14/alan-gresik-s-swing-orchestra-tickets"
@@ -1081,10 +1081,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/alan-gresik-s-swing-orch-0868.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1098,16 +1098,20 @@
         "time": "5 pm - 7:30 pm",
         "start": "17:00",
         "end": "19:30",
-        "area": "",
+        "area": "Uptown",
         "venue": "The Green Mill",
-        "address": "",
+        "address": "4802 N. Broadway St., Chicago, IL 60640",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "jazz",
+          "live music"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/14/andy-brown-tickets"
+          "https://do312.com/events/2027/1/14/andy-brown-tickets",
+          "https://greenmilljazz.com/events/5pm-730pm-andy-brown-2027-01-14/"
         ],
         "tickets": [],
         "maps": {
@@ -1117,11 +1121,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/andy-brown-d01f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Andy Brown",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-goods-thursdays-patrixia-marty-dbb9b8",

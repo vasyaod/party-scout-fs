@@ -3759,7 +3759,7 @@
         "date": "2027-01-14",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -3773,7 +3773,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564493",
           "https://ra.co/events/2617924"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617924"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -3784,7 +3786,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3800,21 +3802,30 @@
         "name": "Tech-House: Tovie Love, Car Car, Sryitsme, Ca$a Dola",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm-12am",
+        "start": "21:00",
+        "end": "00:00",
+        "area": "Rowland Heights",
         "venue": "Banana Bay Restaurant",
         "address": "18230 Colima Rd, Rowland Heights, CA 91748, USA",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/tech-house-tovie-love-563897"
+        "why": "Four DJs in back-to-back 45-minute sets on a Thursday, all ages, with free parking.",
+        "summary": "A tech-house night at Banana Bay in Rowland Heights: Tovie Love opens at 9, followed by Car Car and Sryitsme, with Ca$a Dola on the decks until midnight.",
+        "promoter": "The Illusion Night",
+        "price": "Free",
+        "tags": [
+          "tech house",
+          "house",
+          "dj",
+          "all ages",
+          "free"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/tech-house-tovie-love-563897",
+          "https://www.eventbrite.com/e/tech-house-tickets-2007779536642"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/tech-house-tickets-2007779536642"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA",
           "apple": "https://maps.apple.com/?q=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA"
@@ -3822,23 +3833,27 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/tech-house-tovie-love-ca-6b56.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Tovie Love"
+            "name": "Tovie Love",
+            "set_time": "21:00"
           },
           {
-            "name": "Car Car"
+            "name": "Car Car",
+            "set_time": "21:45"
           },
           {
-            "name": "Sryitsme"
+            "name": "Sryitsme",
+            "set_time": "22:30"
           },
           {
-            "name": "Ca$a Dola"
+            "name": "Ca$a Dola",
+            "set_time": "23:15"
           }
         ]
       },

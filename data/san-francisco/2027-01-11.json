@@ -4704,13 +4704,13 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Verdi Club",
-        "address": "",
+        "address": "2424 Mariposa Street, San Francisco, CA 94110",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/13/sf-party-tickets"
@@ -4723,10 +4723,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sf-party-c3a2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4740,9 +4740,9 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "SoMa",
         "venue": "The Function",
-        "address": "",
+        "address": "1414 Market Street, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -4759,10 +4759,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/crazy-karaoke-sf-s-wild-c6bd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4776,16 +4776,20 @@
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Berkeley",
         "venue": "The Freight",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2020 Addison St, Berkeley, CA 94704",
+        "why": "A touring comic who has sold out theaters including Carnegie Hall, known for meticulously crafted material.",
+        "summary": "Stand-up from Gary Gulman, the Boston-raised comic behind the HBO Max specials The Great Depresh and Born On 3rd Base and the memoir Misfit.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$78–$88 (sold out)",
+        "tags": [
+          "comedy",
+          "stand-up"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/14/gary-gulman-s-7th-hour-an-all-new-standup-show-tickets"
+          "https://dothebay.com/events/2027/1/14/gary-gulman-s-7th-hour-an-all-new-standup-show-tickets",
+          "https://thefreight.org/shows/"
         ],
         "tickets": [],
         "maps": {
@@ -4795,11 +4799,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/gary-gulman-s-7th-hour-a-ea5a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gary Gulman",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-mistah-f-a-b-with-kev-choice-e-aa4d2d",
@@ -6358,14 +6369,14 @@
         "date": "2027-01-13",
         "time": "07:00",
         "start": "07:00",
-        "end": null,
-        "area": "",
+        "end": "08:00",
+        "area": "SF",
         "venue": "WeWork Office Space & Coworking, 156 2nd St",
-        "address": "",
+        "address": "156 2nd St, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Rise By We San Francisco Running Group",
-        "price": "",
+        "price": "$16",
         "tags": [],
         "sources": [
           "https://www.meetup.com/san-francisco-fitness-meetup-group/events/317945958/"
@@ -6378,10 +6389,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/rise-run-w-morgan-5c9b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6394,14 +6405,14 @@
         "date": "2027-01-13",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "SF",
         "venue": "Martin Luther King Pool, 5701 3rd St (At Carroll Ave, near Candlestick Park)",
-        "address": "",
+        "address": "5701 3rd St (At Carroll Ave, near Candlestick Park), San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Northern California Underwater Hockey Meetup Group",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/sf-underwater-hockey-meetup-group/events/317952012/"
@@ -6414,10 +6425,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/sf-underwater-hockey-beg-e7b6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

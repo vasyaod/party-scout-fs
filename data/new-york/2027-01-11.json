@@ -1758,13 +1758,13 @@
         "time": "5 pm",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Somewhere Nowhere",
-        "address": "",
+        "address": "112 W 25th St., New York, NY, NY 10001",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/13/gotham-jazz-tickets"
@@ -1777,10 +1777,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/gotham-jazz-4ed1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1794,19 +1794,23 @@
         "time": "8:30pm",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "the stone",
-        "address": "",
+        "address": "55 West 13th street, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "jazz",
+          "improv"
+        ],
         "sources": [
           {
             "url": "http://thestonenyc.com/calendar.php",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2027/1/13/duo-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -1819,8 +1823,18 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joe Morris",
+            "instagram": null
+          },
+          {
+            "name": "Mary Halvorson",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-keenan-trevon-b6c400",
@@ -1833,14 +1847,17 @@
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Mercury Lounge",
-        "address": "",
+        "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20 adv / $25 day of show",
+        "tags": [
+          "live music",
+          "18+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/13/keenan-trevon-tickets"
         ],
@@ -1852,10 +1869,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/keenan-trevon-096b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1867,20 +1884,22 @@
         "day": "Wed",
         "date": "2027-01-13",
         "time": "19:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "22:00",
+        "area": "New York",
         "venue": "Bossa Nova Civic Club",
-        "address": "",
+        "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2588031"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2588031"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bossa%20Nova%20Civic%20Club",
           "apple": "https://maps.apple.com/?q=Bossa%20Nova%20Civic%20Club"
@@ -1888,10 +1907,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/maschinenhalle-steel-shi-e20b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1917,16 +1936,17 @@
         "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "night club 101",
-        "address": "",
+        "address": "101 Avenue A, New York, NY 10009",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$201",
         "tags": [],
         "sources": [
-          "https://www.ticketweb.com/event/music-with-motion-ward-night-club-101-tickets/15097223"
+          "https://www.ticketweb.com/event/music-with-motion-ward-night-club-101-tickets/15097223",
+          "https://donyc.com/events/2027/1/13/music-with-motion-ward-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -1936,10 +1956,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/music-cop-tears-lavurn-a-8cd1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1953,13 +1973,13 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Blue Note Jazz Club",
-        "address": "",
+        "address": "131 West Third Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$38–$55",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/13/nappy-roots-tickets"
@@ -1972,10 +1992,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/nappy-roots-5c11.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1989,9 +2009,9 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "National Sawdust",
-        "address": "",
+        "address": "80 N. 6th Street, Brooklyn, NY 11215",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2008,10 +2028,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/national-sawdust-present-d598.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
