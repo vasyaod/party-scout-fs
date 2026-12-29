@@ -18225,13 +18225,14 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–20 (no one turned away for lack of funds)",
         "tags": [],
         "sources": [
           {
             "url": "https://www.propertyistheft.org",
             "hidden": true
-          }
+          },
+          "https://www.propertyistheft.org/events/tvlo9qvyo8gbv4z8okos66wja5cm0r"
         ],
         "tickets": [],
         "maps": {
@@ -18241,11 +18242,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/perfect-nails-noise-noma-0506.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Noise Nomads",
+            "instagram": null
+          },
+          {
+            "name": "Perfect Nails",
+            "instagram": null
+          },
+          {
+            "name": "Charmaine Lee",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-phish-dde689",
@@ -18258,14 +18273,18 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Madison Square Garden",
-        "address": "",
+        "address": "7th Ave & 32nd St, New York, NY 10001",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jam band",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/2/phish-tickets"
         ],
@@ -18278,10 +18297,17 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/new-york/2026-12-28/phish-ee1f.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Phish",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-rams-v-seahawks-live-stream-tv-237486",
@@ -18292,11 +18318,11 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "23:00-06:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "23:00",
+        "end": "06:00",
+        "area": "Lower East Side",
         "venue": "Amaya NYC",
-        "address": "",
+        "address": "86 Orchard, 10003 New York, New York",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -18305,7 +18331,9 @@
         "sources": [
           "https://ra.co/events/2617150"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617150"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Amaya%20NYC",
           "apple": "https://maps.apple.com/?q=Amaya%20NYC"
@@ -18313,10 +18341,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/rams-v-seahawks-live-str-3d71.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -21604,15 +21632,19 @@
         "date": "2027-01-02",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "16:00",
+        "area": "Battery Park City",
         "venue": "Battery Park City Ball fields, Battery Park City Ball Fields, Hudson River Greenway, New York, NY 10282",
-        "address": "",
+        "address": "Battery Park City Ball Fields, Hudson River Greenway, New York, NY 10282, Manhattan, NY",
         "why": "",
-        "summary": "",
+        "summary": "Weekly pickup touch football; message the organizer if you are interested.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "touch football",
+          "pickup",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/new-york-touch-football-meetup-group/events/317812982/"
         ],
@@ -21627,7 +21659,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -21641,7 +21673,7 @@
         "time": "09:30 AM",
         "start": "09:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "New York",
         "address": "",
         "why": "",
@@ -21666,7 +21698,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
