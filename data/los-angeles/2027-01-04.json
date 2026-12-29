@@ -3237,19 +3237,24 @@
         "name": "Broadway Rave",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
+        "time": "8pm",
+        "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Anaheim",
         "venue": "The Parish at House of Blues Anaheim",
         "address": "400 W Disney Way #337, Anaheim, CA 92802, USA",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dance",
+          "electronic",
+          "18+"
+        ],
         "sources": [
-          "https://edmtrain.com/los-angeles-ca/broadway-rave-557654"
+          "https://edmtrain.com/los-angeles-ca/broadway-rave-557654",
+          "https://www.livenation.com/venue/KovZpZAEA67A/house-of-blues-anaheim-events"
         ],
         "tickets": [],
         "maps": {
@@ -3262,7 +3267,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/broadway-rave-82b4.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3289,10 +3294,10 @@
         "date": "2027-01-09",
         "time": "9:30pm-2am",
         "start": "21:30",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "El Cid (Los Angeles)",
-        "address": "",
+        "address": "4212 Sunset Blvd, Los Angeles, CA 90029",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3301,7 +3306,9 @@
         "sources": [
           "https://dice.fm/event/6b20553574a1dd00017ca9b6"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b20553574a1dd00017ca9b6"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=El%20Cid%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -3310,9 +3317,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/donuts-a-disco-party-5d21.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3325,10 +3332,10 @@
         "date": "2027-01-09",
         "time": "11pm-5am",
         "start": "23:00",
-        "end": null,
+        "end": "05:00",
         "area": "Los Angeles",
         "venue": "Drachaus (Los Angeles)",
-        "address": "",
+        "address": "1625 Trinity St, Los Angeles, CA 90015",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3337,7 +3344,9 @@
         "sources": [
           "https://www.eventbrite.com/e/nachturnal-events-presents-hexx-tickets-2006906409094"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/nachturnal-events-presents-hexx-tickets-2006906409094"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Drachaus%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Drachaus%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -3346,9 +3355,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/hexx-w-fhedesh-2085.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3361,19 +3370,24 @@
         "date": "2027-01-09",
         "time": "18:00-02:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Arts District",
         "venue": "ANIMAL LA",
-        "address": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10 after 9 PM",
+        "tags": [
+          "dj",
+          "dance"
+        ],
         "sources": [
           "https://ra.co/events/2616447"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616447"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -3382,16 +3396,18 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/jen-dm-ts-go-9c9e.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Jen DM"
+            "name": "Jen DM",
+            "set_time": "18:00"
           },
           {
-            "name": "ts GO!"
+            "name": "ts GO!",
+            "set_time": "22:00"
           }
         ]
       },
@@ -3405,10 +3421,10 @@
         "date": "2027-01-09",
         "time": "10pm-2am",
         "start": "22:00",
-        "end": null,
+        "end": "02:00",
         "area": "Los Angeles",
         "venue": "Zebulon (Los Angeles)",
-        "address": "",
+        "address": "2478 Fletcher Dr, Los Angeles, CA 90039",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -3417,7 +3433,9 @@
         "sources": [
           "https://dice.fm/event/6b178eab1eeb3e0001ddb829"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b178eab1eeb3e0001ddb829"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Zebulon%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Zebulon%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -3426,9 +3444,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/reverberation-radio-dj-n-fbbf.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4356,19 +4374,26 @@
         "name": "Citrus Heritage Run",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "6:30am-10:30am",
+        "start": "06:30",
+        "end": "10:30",
         "area": "Riverside",
         "venue": "Riverside",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A scenic Southern California course with mountain views and citrus in the air, plus finisher medals, long-sleeve tech tees and a post-race beer or mimosa.",
+        "summary": "Half marathon, 10K, 5K and a kids' fun run through the historic orange groves of California Citrus State Historic Park, with live bands on course and fresh local orange juice at the finish.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$28.29-$119.03",
+        "tags": [
+          "running",
+          "half marathon",
+          "10K",
+          "5K",
+          "kids run"
+        ],
         "sources": [
-          "https://www.runguides.com/event/28777/citrus-heritage-run"
+          "https://www.runguides.com/event/28777/citrus-heritage-run",
+          "https://runsignup.com/Race/CA/Riverside/CitrusHeritageRun"
         ],
         "tickets": [],
         "maps": {
@@ -4381,7 +4406,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/citrus-heritage-run-5e9d.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
