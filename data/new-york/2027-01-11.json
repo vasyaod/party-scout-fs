@@ -685,13 +685,13 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Berlin",
-        "address": "",
+        "address": "25 Avenue A, New York, Ne",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$17",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/12/baby-fool-s-big-stupid-show-with-ashley-armstrong-and-morgan-cole-brown-tickets"
@@ -704,10 +704,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/baby-fool-s-big-stupid-s-320d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -721,14 +721,18 @@
         "time": "5:30 pm",
         "start": "17:30",
         "end": null,
-        "area": "",
+        "area": "Downtown Brooklyn",
         "venue": "Brooklyn Paramount",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "385 Flatbush Ave Ext, Brooklyn, NY 11201",
+        "why": "Part of your ticket, $1, goes to the Poison Oak Project's work for LGBTQ+ equity.",
+        "summary": "Bright Eyes has partnered with PLUS1 so that $1 from each ticket supports the Poison Oak Project and its work advancing equity for LGBTQ+ people, especially the trans community.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "indie folk",
+          "concert",
+          "benefit"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/12/bright-eyes-performing-wide-awake-and-digital-ash-tickets"
         ],
@@ -740,11 +744,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/bright-eyes-performing-w-54ae.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Bright Eyes",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-caleb-duval-james-mckain-world-89024c",
@@ -757,19 +768,25 @@
         "time": "8pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Red Hook",
         "venue": "the record shop",
-        "address": "",
+        "address": "360 Van Brunt St, Brooklyn",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "NOTAFLOF",
+        "tags": [
+          "live music",
+          "record shop",
+          "all ages"
+        ],
         "sources": [
           {
             "url": "https://360recordshop.com/",
             "hidden": true
-          }
+          },
+          "https://nyc-noise.com/",
+          "https://www.instagram.com/p/DhG-rUJNxMV/"
         ],
         "tickets": [],
         "maps": {
@@ -779,11 +796,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/caleb-duval-james-mckain-541f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Caleb Duval",
+            "instagram": "calebduval"
+          },
+          {
+            "name": "James McKain World Abnegation Quintet",
+            "instagram": null
+          },
+          {
+            "name": "Harassment",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-cece-peniston-finally-35-d528e6",
