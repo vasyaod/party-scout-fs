@@ -5358,10 +5358,12 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$83",
         "tags": [],
         "sources": [
-          "https://dothebay.com/events/2027/1/10/leann-rimes-tickets"
+          "https://dothebay.com/events/2027/1/10/leann-rimes-tickets",
+          "https://www.jambase.com/show/leann-rimes-uptown-theatre-20270110",
+          "https://uptowntheatrenapa.com/tm-event/leann-rimes/"
         ],
         "tickets": [],
         "maps": {
@@ -5375,7 +5377,13 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "LeAnn Rimes",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-night-bloom-with-femme-jatale-b126b9",
@@ -5387,19 +5395,21 @@
         "date": "2027-01-10",
         "time": "17:00-20:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "Mission",
         "venue": "Arcana",
-        "address": "",
+        "address": "2512 Mission St, San Francisco",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2618166"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2618166"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Arcana",
           "apple": "https://maps.apple.com/?q=Arcana"
@@ -5407,10 +5417,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/night-bloom-with-femme-j-8984.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5430,13 +5440,13 @@
         "time": "15:00",
         "start": "15:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Hopmonk Tavern - Novato",
-        "address": "",
+        "address": "224 Vintage Way, Novato, CA 94945",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$35–$45",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/10/willy-porter-sunday-matinee-series-tickets"
@@ -5449,10 +5459,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/willy-porter-sunday-mati-8d74.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -6367,14 +6377,14 @@
         "date": "2027-01-10",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "SF",
         "venue": "Marina Green, San Francisco, CA 94123, USA",
-        "address": "",
+        "address": "San Francisco, CA 94123, USA, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Sundays Pick-Up Soccer in Marina Green",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/meetup-group-ghfhwufc/events/317912257/"
@@ -6387,10 +6397,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/sundays-pick-up-soccer-i-f2db.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
