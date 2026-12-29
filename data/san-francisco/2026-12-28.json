@@ -9856,14 +9856,15 @@
         "end": null,
         "area": "San Francisco",
         "venue": "Madrone Art Bar (San Francisco)",
-        "address": "",
+        "address": "500 Divisadero Street, San Francisco, CA 94117",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$10",
         "tags": [],
         "sources": [
-          "https://www.facebook.com/events/1845355920015000/"
+          "https://www.facebook.com/events/1845355920015000/",
+          "https://sf.funcheap.com/sfs-prince-vs-michael-jackson-dj-party-nopa-62/"
         ],
         "tickets": [],
         "maps": {
@@ -9874,9 +9875,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/pop-life-532a.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9889,7 +9890,7 @@
         "date": "2027-01-02",
         "time": "9pm-3am",
         "start": "21:00",
-        "end": null,
+        "end": "03:00",
         "area": "San Francisco",
         "venue": "F8 1192 Folsom (San Francisco)",
         "address": "1192 Folsom St, San Francisco, CA 94103, USA",
@@ -9905,7 +9906,9 @@
           },
           "https://edmtrain.com/san-francisco-ca/rave-grave-unoffical-teletech-afters-maka-563445"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614307"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=F8%201192%20Folsom%20%28San%20Francisco%29%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=F8%201192%20Folsom%20%28San%20Francisco%29%2C%20San%20Francisco"
@@ -9914,9 +9917,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/rave-grave-unoffical-tel-f324.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9962,8 +9965,8 @@
         "date": "2027-01-02",
         "time": "14:00",
         "start": "14:00",
-        "end": null,
-        "area": "",
+        "end": "16:00",
+        "area": "SF",
         "venue": "The Great Star Theater",
         "address": "636 Jackson St, San Francisco, CA 94133",
         "why": "",
@@ -9985,7 +9988,7 @@
         "image": "https://cdn.funcheap.com/wp-content/uploads/2026/12/4941_v0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9999,13 +10002,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "The Catalyst",
-        "address": "",
+        "address": "1011 Pacific Ave, Santa Cruz, CA 95060",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://dothebay.com/events/2027/1/3/bastard-machine-saigon-and-more-tickets"
@@ -10018,10 +10021,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/bastard-machine-saigon-a-a366.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -11290,22 +11293,29 @@
         "name": "Sunset Dunes parkrun",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "8am",
+        "start": "08:00",
+        "end": "09:00",
+        "area": "Outer Sunset",
         "venue": "Sunset Dunes, San Francisco",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Everyone is welcome, and there's coffee at Java Beach Café afterwards.",
+        "summary": "A free weekly 5k timed run, jog or walk on the old Great Highway, starting near the Judah St intersection on its west side.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "running",
+          "5k",
+          "free",
+          "outdoor"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com",
             "hidden": true
-          }
+          },
+          "https://sunsetdunes.org/events/sunset-dunes-parkrun",
+          "https://www.parkrun.us/sunsetdunes/"
         ],
         "tickets": [],
         "maps": {
@@ -11315,10 +11325,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/sunset-dunes-parkrun-f532.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -11331,14 +11341,14 @@
         "date": "2027-01-02",
         "time": "13:30",
         "start": "13:30",
-        "end": null,
-        "area": "",
+        "end": "17:00",
+        "area": "SF",
         "venue": "Forest Hill Station, 354 Laguna Honda Blvd",
-        "address": "",
+        "address": "354 Laguna Honda Blvd, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Urban Hiking & Happy Hour (& random urban adventures)",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/urban-hiking-happy-hour/events/317969548/"
@@ -11351,10 +11361,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/urban-hike-forest-hill-o-f3f5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
