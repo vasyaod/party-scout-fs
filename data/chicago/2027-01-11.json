@@ -718,7 +718,8 @@
         "price": "",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2602607"
+          "https://ra.co/events/2602607",
+          "https://egypt.denimsandjeans.com/invite.php"
         ],
         "tickets": [
           "https://ra.co/events/2602607"
@@ -752,17 +753,23 @@
         "time": "7pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Lincoln Park",
         "venue": "Park West",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "322 W Armitage Ave, Chicago, IL 60614",
+        "why": "A comedy night that turns into a party, with live band karaoke and the hosts joining in.",
+        "summary": "Comedian Joe Gatto, *NSYNC's Joey Fatone and stand-up Steve Byrne host a night of live band karaoke, sing-alongs, dancing and comedy.",
+        "promoter": "Jam & Outback",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "karaoke",
+          "live band",
+          "all ages"
+        ],
         "sources": [
           "https://www.axs.com/events/1704363/joe-gatto-joey-fatone-and-steve-byrne-laugh-party-sing-tickets?cid=afffboea",
-          "https://do312.com/events/2027/1/13/joe-gatto-joey-fatone-and-steve-byrne-laugh-party-sing-tickets"
+          "https://do312.com/events/2027/1/13/joe-gatto-joey-fatone-and-steve-byrne-laugh-party-sing-tickets",
+          "https://www.jamusa.com/events/detail/joe-gatto-joey-fatone-and-steve-byrne-laugh-party-and-sing-1704363"
         ],
         "tickets": [],
         "maps": {
@@ -772,11 +779,22 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/joe-gatto-joey-fatone-an-d579.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Joe Gatto"
+          },
+          {
+            "name": "Joey Fatone"
+          },
+          {
+            "name": "Steve Byrne"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-mancho-sounds-mancho50-cf5be6",
@@ -787,9 +805,9 @@
         "day": "Wed",
         "date": "2027-01-13",
         "time": "23:00-01:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "23:00",
+        "end": "01:00",
+        "area": "Chicago",
         "venue": "Empty Bottle",
         "address": "1035 N. Western Ave. Chicago, IL 60622; United States",
         "why": "",
@@ -801,7 +819,9 @@
           "https://ra.co/events/2607134",
           "https://do312.com/events/2027/1/13/mancho-sounds-charlie-otto-ryan-behling-chromabeats-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607134"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1035%20N.%20Western%20Ave.%20Chicago%2C%20IL%2060622%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=1035%20N.%20Western%20Ave.%20Chicago%2C%20IL%2060622%3B%20United%20States"
@@ -812,7 +832,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18019851/1793483289.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -840,13 +860,13 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Beat Kitchen",
-        "address": "",
+        "address": "2100 W Belmont Ave, Chicago, IL 60618",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$24–$139",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/13/missio-tickets"
@@ -859,10 +879,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/missio-31dd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -876,9 +896,9 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Metro",
-        "address": "",
+        "address": "3730 N Clark St, Chicago, IL 60613",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -899,10 +919,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/portugal-the-man-in-the-05bb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4557,14 +4577,14 @@
         "date": "2027-01-13",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "19:00",
+        "area": "Chicago",
         "venue": "Thatcher Woods Pavilion, 8030 Chicago Ave, River Forest, IL 60305, USA",
-        "address": "",
+        "address": "8030 Chicago Ave, River Forest, IL 60305, USA, River Forest, IL",
         "why": "",
         "summary": "",
         "promoter": "Chicago Hiking, Outdoors, & Social Group",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/chicagohos/events/317840154/"
@@ -4577,10 +4597,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/fire-building-basics-0387.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
