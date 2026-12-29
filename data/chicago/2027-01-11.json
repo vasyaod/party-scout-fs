@@ -1143,9 +1143,9 @@
         "day": "Thu",
         "date": "2027-01-14",
         "time": "21:30-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:30",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "Swig",
         "address": "1469 n milwaukee chicago, il",
         "why": "",
@@ -1156,7 +1156,9 @@
         "sources": [
           "https://ra.co/events/2615320"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615320"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Swig",
           "apple": "https://maps.apple.com/?q=Swig"
@@ -1167,7 +1169,7 @@
         "image": "https://images.ra.co/c955afb6d3e02d42318685c7214af18df3fb4c43.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1194,14 +1196,19 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Evanston",
         "venue": "SPACE",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1245 Chicago Avenue, Evanston, IL 60202",
+        "why": "The set pairs the band's biker-band era and later R&B-flavored sound with behind-the-scenes stories, including how a draft notice nearly ended their career before it began.",
+        "summary": "Great Moments in Vinyl pays tribute to The Doobie Brothers, with bandleader and Chicago radio personality William Lindsey Cochran leading the music and telling how the songs were written and the records made.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "tribute",
+          "classic rock",
+          "live music",
+          "storytelling"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/14/great-moments-in-vinyl-tells-the-stories-of-the-doobie-brothers-tickets"
         ],
@@ -1213,11 +1220,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/great-moments-in-vinyl-t-cc92.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Great Moments In Vinyl",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-headliners-003-gwen-rose-03360a",
@@ -1230,13 +1243,13 @@
         "time": "5 pm",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "BOOKCLUB",
-        "address": "",
+        "address": "2871 N Lincoln Ave, Chicago, Il 60657",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$22",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/14/headliners-003-gwen-rose-tickets"
@@ -1249,10 +1262,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/headliners-003-gwen-rose-496a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1266,13 +1279,13 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Lincoln Hall",
-        "address": "",
+        "address": "2424 N Lincoln Ave, Chicago, IL 60614",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$35–$55",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/14/obitchuary-podcast-tickets"
@@ -1285,10 +1298,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/obitchuary-podcast-b846.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

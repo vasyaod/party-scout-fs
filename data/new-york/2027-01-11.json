@@ -2009,16 +2009,24 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "New York",
+        "area": "Williamsburg",
         "venue": "National Sawdust",
         "address": "80 N. 6th Street, Brooklyn, NY 11215",
-        "why": "",
-        "summary": "",
+        "why": "An intimate look at individual Silkroad Ensemble artists, co-presented with New Sounds Live and recorded for future broadcast on WNYC's New Sounds.",
+        "summary": "A seated Silkroad Up-Close double program: Kaoru Watanabe's group plays music from the album The Arch, and violinist-composer Layale Chaker presents Ahl al Thara, a project rooted in songs passed down through Chaker's mother and elders. Doors 6:30pm.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$40 advance ($50.51 with fees)",
+        "tags": [
+          "live-music",
+          "jazz",
+          "experimental",
+          "world-music",
+          "seated"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/13/national-sawdust-presents-silkroad-up-close-tickets"
+          "https://donyc.com/events/2027/1/13/national-sawdust-presents-silkroad-up-close-tickets",
+          "https://www.nationalsawdust.org/event/national-sawdust-presents-silkroad-up-close-featuring-kaoru-watanabe-and-layale-chaker",
+          "https://ci.ovationtix.com/36490/performance/11878494"
         ],
         "tickets": [],
         "maps": {
@@ -2032,7 +2040,29 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kaoru Watanabe",
+            "instagram": null
+          },
+          {
+            "name": "Layale Chaker",
+            "instagram": null
+          },
+          {
+            "name": "Shahzad Ismaily",
+            "instagram": null
+          },
+          {
+            "name": "Shoko Nagai",
+            "instagram": null
+          },
+          {
+            "name": "Satoshi Takeishi",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-nicky-diamonds-0c9084",
@@ -2045,13 +2075,13 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Daryl's House",
-        "address": "",
+        "address": "130 Route 22, Pawling, NY 12564",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$29–$34",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/13/nicky-diamonds-tickets"
@@ -2064,10 +2094,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/nicky-diamonds-4a0a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2079,11 +2109,11 @@
         "day": "Wed",
         "date": "2027-01-13",
         "time": "20:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "03:00",
+        "area": "New York",
         "venue": "Outer Heaven",
-        "address": "",
+        "address": "191 Chrystie Street, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2092,7 +2122,9 @@
         "sources": [
           "https://ra.co/events/2612115"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612115"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outer%20Heaven",
           "apple": "https://maps.apple.com/?q=Outer%20Heaven"
@@ -2103,7 +2135,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9547,19 +9579,24 @@
         "time": "05:40 AM",
         "start": "05:40",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A gentler take on the regular Mid-Week Shuffle for riders who still want early Central Park laps.",
+        "summary": "A saner, gentler version of the regular Mid-Week Shuffle: a 24-mile New York Cycle Club group ride of Central Park laps. Meet at Tavern on the Green at 5:40 AM; riders roll at 5:45 sharp.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "cycling",
+          "group ride",
+          "road cycling"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/YkMnEj"
         ],
         "tickets": [],
         "maps": {
@@ -9572,7 +9609,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
