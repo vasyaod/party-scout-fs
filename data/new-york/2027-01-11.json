@@ -1090,20 +1090,22 @@
         "date": "2027-01-12",
         "time": "7pm",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "New York",
         "venue": "union pool",
-        "address": "",
+        "address": "484 Union Ave, Brooklyn, NY 11211",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://dice.fm/event/ekowqw-free-tuesday-june-mcdoom-12th-jan-union-pool-new-york-tickets?lng=en-US",
           "https://donyc.com/events/2027/1/12/free-tuesday-june-mcdoom-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/ekowqw-free-tuesday-june-mcdoom-12th-jan-union-pool-new-york-tickets?lng=en-US"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=union%20pool",
           "apple": "https://maps.apple.com/?q=union%20pool"
@@ -1111,11 +1113,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/free-tues-june-mcdoom-e1e6.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "June McDoom",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-grace-lionato-nora-baier-natal-c4ff92",
@@ -1128,14 +1136,17 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Arlene's Grocery",
-        "address": "",
+        "address": "95 Stanton St., New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10–15",
+        "tags": [
+          "live music",
+          "21+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/12/grace-lionato-nora-baier-natalie-nicole-grace-blue-tickets"
         ],
@@ -1147,11 +1158,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/grace-lionato-nora-baier-49d7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Grace Lionato",
+            "instagram": null
+          },
+          {
+            "name": "Nora Baier",
+            "instagram": null
+          },
+          {
+            "name": "Natalie Nicole",
+            "instagram": null
+          },
+          {
+            "name": "Grace Blue",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-ink-ebony-riley-a-double-featu-736911",
@@ -1164,13 +1193,13 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Blue Note Jazz Club",
-        "address": "",
+        "address": "131 West Third Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$38–$55",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/12/ink-ebony-riley-a-double-feature-tickets"
@@ -1183,10 +1212,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/ink-ebony-riley-a-double-4e73.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1200,18 +1229,28 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Williamsburg",
         "venue": "National Sawdust",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/12/inside-prototype-2027-a-conversation-with-operawire-tickets"
+        "address": "80 N. 6th Street, Brooklyn, NY 11249",
+        "why": "A first look at the festival's new opera-theatre works, with the artists performing and talking about them.",
+        "summary": "A seated preview of the PROTOTYPE 2027 festival with live excerpts from The Old Man and the Sea, The Great Soviet Bucket and VISIONS, plus composer conversations and video highlights, moderated by Beth Morrison and OperaWire's Jennifer Pyron.",
+        "promoter": "PROTOTYPE, National Sawdust, OperaWire",
+        "price": "$26.14–$31.14 incl. fees",
+        "tags": [
+          "opera",
+          "new music",
+          "talk",
+          "live performance"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/12/inside-prototype-2027-a-conversation-with-operawire-tickets",
+          "https://www.prototypefestival.org/shows/inside-prototype-2027",
+          "https://nationalsawdust.org/event/inside-prototype-2027--a-conversation-with-operawire",
+          "https://ci.ovationtix.com/36490/production/1286601"
+        ],
+        "tickets": [
+          "https://ci.ovationtix.com/36490/production/1286601"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=National%20Sawdust",
           "apple": "https://maps.apple.com/?q=National%20Sawdust"
@@ -1219,11 +1258,34 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/inside-prototype-2027-a-0e58.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Armando Contreras"
+          },
+          {
+            "name": "Lacy Rose"
+          },
+          {
+            "name": "Catherine Martin"
+          },
+          {
+            "name": "Timur"
+          },
+          {
+            "name": "Max Hammond"
+          },
+          {
+            "name": "Matt Podd"
+          },
+          {
+            "name": "Yvette Cornelia Holzwarth"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-jean-michel-blais-36e767",
@@ -1236,13 +1298,13 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Le Poisson Rouge",
-        "address": "",
+        "address": "158 Bleecker Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30–$48",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/12/jean-michel-blais-tickets"
@@ -1255,10 +1317,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/jean-michel-blais-6669.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1272,9 +1334,9 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Sony Hall",
-        "address": "",
+        "address": "235 W 46th St, New York, NY 10026",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1291,10 +1353,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/late-development-live-a-54d3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9149,14 +9211,14 @@
         "date": "2027-01-12",
         "time": "20:15",
         "start": "20:15",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "New York",
         "venue": "Gansevoort Peninsula, 427-429 Gansevoort St",
-        "address": "",
+        "address": "427-429 Gansevoort St, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://www.meetup.com/new-york-pick-up-soccer-group/events/317941305/"
@@ -9169,10 +9231,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/gensevoort-master-league-5891.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
