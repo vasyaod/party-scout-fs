@@ -4959,7 +4959,7 @@
         "date": "2027-01-15",
         "time": "9:30pm-2am",
         "start": "21:30",
-        "end": null,
+        "end": "02:00",
         "area": "San Francisco",
         "venue": "DNA Lounge (San Francisco)",
         "address": "",
@@ -4982,7 +4982,7 @@
         "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/after-life-dark-electron-d85c.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4995,10 +4995,10 @@
         "date": "2027-01-15",
         "time": "9:30pm-1:30am",
         "start": "21:30",
-        "end": null,
+        "end": "01:30",
         "area": "Sacramento",
         "venue": "Mix Downtown (Sacramento)",
-        "address": "",
+        "address": "1525 L St, Sacramento, CA 95814-4004",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -5015,11 +5015,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/apres-ski-w-proppa-raysk-3a0b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Proppa",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-digital-heart-break-e578fc",
@@ -5031,7 +5037,7 @@
         "date": "2027-01-15",
         "time": "8:30pm-1:30am",
         "start": "20:30",
-        "end": null,
+        "end": "01:30",
         "area": "Sacramento",
         "venue": "Reunion Underground (Sacramento)",
         "address": "",
@@ -5051,11 +5057,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/digital-heart-break-2b55.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kosmikonic",
+            "instagram": "kosmikonicmusic"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-gothic-lolita-fashion-ball-ani-69af3f",
@@ -5071,11 +5083,17 @@
         "area": "San Francisco",
         "venue": "Cat Club (San Francisco)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Dress up in Gothic-Lolita or cosplay (optional) and enter the midnight fashion contest for tickets to upcoming shows.",
+        "summary": "Dancing Ghosts opens 2027 with a Gothic-Lolita Fashion Ball and anime on three screens. The front room plays classic darkwave, goth, post-punk and ethereal; the back room plays contemporary darkwave, synthpop, electro and industrial.",
         "promoter": "",
         "price": "$7 b4 10 / $10",
-        "tags": [],
+        "tags": [
+          "darkwave",
+          "goth",
+          "post-punk",
+          "industrial",
+          "anime"
+        ],
         "sources": [
           "https://www.facebook.com/events/1629463945536193/"
         ],
@@ -5087,11 +5105,29 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/gothic-lolita-fashion-ba-b114.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Xander",
+            "instagram": null
+          },
+          {
+            "name": "Chat Noir",
+            "instagram": null
+          },
+          {
+            "name": "Hopeless",
+            "instagram": null
+          },
+          {
+            "name": "Nako",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-hysterical-nick-thune-7bf698",
