@@ -2744,20 +2744,24 @@
         "day": "Thu",
         "date": "2027-01-14",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Ridgewood",
         "venue": "H0L0",
-        "address": "",
+        "address": "1090 Wyckoff Ave, Queens, NY 11385, United States",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "H0L0 NYC",
         "price": "",
-        "tags": [],
+        "tags": [
+          "house"
+        ],
         "sources": [
           "https://ra.co/events/2615416"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615416"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=H0L0",
           "apple": "https://maps.apple.com/?q=H0L0"
@@ -2765,10 +2769,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/eavesdrop-erin-page-kirk-f2b1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2787,25 +2791,34 @@
         "id": "2027-01-11-music-gem-tunes-e6f2e7",
         "eid": "gem-tunes-030c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Gem Tunes",
         "day": "Thu",
         "date": "2027-01-14",
         "time": "19:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "22:00",
+        "area": "Bushwick",
         "venue": "Mood Ring",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1260 Myrtle Ave, Brooklyn, NY 11221, USA",
+        "why": "Four DJs moving from trance and hyperpop to techno and jersey club, and free to get in.",
+        "summary": "A colorful night of music and dancing, with sets spanning trance and hyperpop, techno, Baltimore and jersey club, and baile funk. Expect big drops, hypnotic grooves and funky beats on a dance floor built to keep moving.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "techno",
+          "trance",
+          "hyperpop",
+          "jersey club",
+          "free"
+        ],
         "sources": [
           "https://ra.co/events/2612795"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612795"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Mood%20Ring",
           "apple": "https://maps.apple.com/?q=Mood%20Ring"
@@ -2813,10 +2826,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/gem-tunes-030c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2837,26 +2850,34 @@
         "id": "2027-01-11-music-halvorson-2-4-duo-marc-ribot-m-01147c",
         "eid": "halvorson-2-4-duo-marc-r-03c8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Halvorson #2/4: DUO (Marc Ribot & Mary Halvorson)",
         "day": "Thu",
         "date": "2027-01-14",
         "time": "8:30pm",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "the stone",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "55 West 13th street, New York, NY",
+        "why": "Two of New York's most in-demand guitarists share the stage as a duo.",
+        "summary": "Guitarists Marc Ribot and Mary Halvorson in a duo, playing forward-thinking free jazz that moves between avant-garde, no-wave and rock.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "jazz",
+          "live",
+          "avant-garde",
+          "guitar",
+          "duo",
+          "residency"
+        ],
         "sources": [
           {
             "url": "http://thestonenyc.com/calendar.php",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2027/1/14/duo-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -2866,11 +2887,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/halvorson-2-4-duo-marc-r-03c8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Marc Ribot",
+            "instagram": null
+          },
+          {
+            "name": "Mary Halvorson",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-in-the-pocket-yasmeenah-niyah-4f01ff",
