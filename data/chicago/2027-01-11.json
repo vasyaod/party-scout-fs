@@ -2160,17 +2160,21 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "VIP tables from $150",
         "tags": [
           "nightclub",
-          "21+"
+          "21+",
+          "open format"
         ],
         "sources": [
           "https://edmtrain.com/chicago-il/nick-rockwell-559871",
           "https://edmtrain.com/tours/nick-rockwell-5762",
-          "https://do312.com/events/2027/1/15/nick-rockwell-tickets"
+          "https://do312.com/events/2027/1/15/nick-rockwell-tickets",
+          "https://app.discotech.me/events/38337173-nick-rockwell-at-tao"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://tickets.taogroup.com/e/nick-rockwell-tao-25/tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=TAO%20Chicago",
           "apple": "https://maps.apple.com/?q=TAO%20Chicago"
@@ -2185,7 +2189,12 @@
         "active": true,
         "lineup": [
           {
-            "name": "Nick Rockwell"
+            "name": "Nick Rockwell",
+            "role": "headliner"
+          },
+          {
+            "name": "Gordo",
+            "role": "support"
           }
         ]
       },
@@ -2193,21 +2202,27 @@
         "id": "2027-01-11-music-nicole-moudaber-at-cermak-hall-305db3",
         "eid": "nicole-moudaber-at-cerma-3d37",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nicole Moudaber at Cermak Hall",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Pilsen",
         "venue": "Radius",
         "address": "640 W. Cermak Rd., Chicago, IL 60616",
         "why": "",
-        "summary": "",
-        "promoter": "",
+        "summary": "Auris brings Nicole Moudaber's In the Mood: Raw night to Cermak Hall.",
+        "promoter": "Auris",
         "price": "",
-        "tags": [],
+        "tags": [
+          "techno",
+          "electronic",
+          "dj",
+          "18+",
+          "tech house"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2570913",
@@ -2218,7 +2233,9 @@
           "https://edmtrain.com/chicago-il/nicole-moudaber-patrick-mason-548073",
           "https://www.axs.com/events/1677258/nicole-moudaber-tickets?skin=radius"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2570913"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=640%20W.%20Cermak%20Rd.%2C%20Chicago%2C%20IL%2060616",
           "apple": "https://maps.apple.com/?q=640%20W.%20Cermak%20Rd.%2C%20Chicago%2C%20IL%2060616"
@@ -2229,7 +2246,7 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35196418/45f1bbf2-df4a-4f3c-ae08-b9e4292c8a36.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4267,25 +4284,39 @@
         "id": "2027-01-11-music-nicole-moudaber-patrick-mason-b9cf82",
         "eid": "nicole-moudaber-patrick-61cf",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nicole Moudaber, Patrick Mason",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Pilsen",
         "venue": "Cermak Hall at Radius",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
+        "why": "A chance to catch Nicole Moudaber's own In the Mood: Raw concept.",
+        "summary": "Auris Presents brings Nicole Moudaber's In the Mood: Raw to Cermak Hall.",
+        "promoter": "Auris Presents",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/tours/nicole-moudaber-469"
+        "tags": [
+          "techno",
+          "house",
+          "dj",
+          "tech house"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/tours/nicole-moudaber-469",
+          "https://ra.co/events/2570913",
+          "https://do312.com/events/2027/1/15/nicole-moudaber-tickets",
+          {
+            "url": "https://19hz.info/eventlisting_CHI.php",
+            "hidden": true
+          }
+        ],
+        "tickets": [
+          "https://ra.co/events/2570913",
+          "https://www.axs.com/events/1677258"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cermak%20Hall%20at%20Radius",
           "apple": "https://maps.apple.com/?q=Cermak%20Hall%20at%20Radius"
@@ -4293,11 +4324,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/nicole-moudaber-patrick-61cf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nicole Moudaber",
+            "instagram": "nicolemoudaber"
+          },
+          {
+            "name": "Patrick Mason",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-sundown-sundaze-9c2a39",
