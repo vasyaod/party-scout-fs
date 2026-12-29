@@ -4643,20 +4643,22 @@
         "day": "Fri",
         "date": "2027-01-08",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Bossa Nova Civic Club",
-        "address": "",
+        "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10/$15",
         "tags": [],
         "sources": [
           "https://ra.co/events/2607737"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607737"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bossa%20Nova%20Civic%20Club",
           "apple": "https://maps.apple.com/?q=Bossa%20Nova%20Civic%20Club"
@@ -4664,10 +4666,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/glue-2ba8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4695,19 +4697,20 @@
         "time": "8:30pm",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "the stone",
-        "address": "",
+        "address": "55 West 13th street, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
           {
             "url": "http://thestonenyc.com/calendar.php",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2027/1/8/two-duos-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -4717,10 +4720,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/hirsch-3-4-two-duos-shel-1726.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4734,16 +4737,19 @@
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Mercury Lounge",
-        "address": "",
+        "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15 advance / $18 day of show",
+        "tags": [
+          "live music"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/8/huron-hash-coco-sachs-the-nuts-tickets"
+          "https://donyc.com/events/2027/1/8/huron-hash-coco-sachs-the-nuts-tickets",
+          "https://mercuryeastpresents.com/tm-event/huron-hash-coco-sachs-the-nuts/"
         ],
         "tickets": [],
         "maps": {
@@ -4753,11 +4759,19 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/huron-hash-coco-sachs-th-3740.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Huron Hash"
+          },
+          {
+            "name": "Coco Sachs & The Nuts"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-iku-face-my-fears-4hann-wenny-f32481",

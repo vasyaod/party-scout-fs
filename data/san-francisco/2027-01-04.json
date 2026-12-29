@@ -4532,19 +4532,24 @@
         "name": "Ali Berger, Bored Lord",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm–1:30am",
+        "start": "21:00",
+        "end": "01:30",
+        "area": "Oakland",
         "venue": "Tamarack Oakland",
         "address": "1501 Harrison St, Oakland, CA 94612, USA",
         "why": "",
         "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "promoter": "Those Who Know",
+        "price": "$10 NOTAFLOF",
+        "tags": [
+          "house",
+          "ambient",
+          "live"
+        ],
         "sources": [
-          "https://edmtrain.com/san-francisco-ca/ali-berger-bored-lord-564366"
+          "https://edmtrain.com/san-francisco-ca/ali-berger-bored-lord-564366",
+          "https://ra.co/events/2616914"
         ],
         "tickets": [],
         "maps": {
@@ -4557,7 +4562,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4565,6 +4570,9 @@
           },
           {
             "name": "Bored Lord"
+          },
+          {
+            "name": "piscespace b2b Server"
           }
         ]
       },
@@ -4576,21 +4584,30 @@
         "name": "All I Need Events with: Yuvèe",
         "day": "Fri",
         "date": "2027-01-08",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm–3am",
+        "start": "21:00",
+        "end": "03:00",
+        "area": "SoMa",
         "venue": "Madarae SF",
         "address": "46 Minna St, San Francisco, CA 94105, USA",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-yuvee-561114"
+        "why": "An indie dance and Maccabi House headliner, plus a birthday set from Nejad during the b2b with Spress.",
+        "summary": "All I Need Events and Set Underground present YUVÈE, billed for Maccabi House and indie dance, with three b2b pairings in support.",
+        "promoter": "All I Need Events",
+        "price": "$11.99–$22.99; $10 before 11pm on guest list",
+        "tags": [
+          "indie dance",
+          "house",
+          "b2b"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/san-francisco-ca/all-i-need-events-with-yuvee-561114",
+          "https://ra.co/events/2610412",
+          "https://posh.vip/e/yuve-maccabi-house-indie-dance-at-madarae"
+        ],
+        "tickets": [
+          "https://ra.co/events/2610412",
+          "https://posh.vip/e/yuve-maccabi-house-indie-dance-at-madarae"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20USA",
           "apple": "https://maps.apple.com/?q=46%20Minna%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20USA"
@@ -4598,14 +4615,30 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/all-i-need-events-with-y-e5fa.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Yuvèe"
+            "name": "Yuvèe",
+            "role": "headliner"
+          },
+          {
+            "name": "Shumr b2b Taio",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Nejad b2b Spress",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Professor Breezy b2b Kenneth Lee",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -4619,17 +4652,18 @@
         "date": "2027-01-08",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
-        "area": "",
+        "end": "22:30",
+        "area": "SF",
         "venue": "Davies Symphony Hall",
-        "address": "",
+        "address": "201 Van Ness Ave, San Francisco, CA 94102",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$39.5*",
         "tags": [],
         "sources": [
-          "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9/"
+          "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9/",
+          "https://dothebay.com/events/2027/1/8/avatar-live-in-concert-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -4639,10 +4673,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/avatar-live-in-concert-w-4280.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4678,7 +4712,7 @@
         "image": "https://api.party-scout.app/img/san-francisco/2027-01-04/haut-cote-11th-anniversa-a818.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
