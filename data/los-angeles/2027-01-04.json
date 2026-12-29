@@ -3553,7 +3553,7 @@
         "date": "2027-01-10",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -3567,7 +3567,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564489",
           "https://ra.co/events/2617917"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617917"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -3578,7 +3580,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3591,19 +3593,25 @@
         "date": "2027-01-10",
         "time": "14:00-02:00",
         "start": "14:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Arts District",
         "venue": "ANIMAL LA",
-        "address": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "dance",
+          "day party"
+        ],
         "sources": [
           "https://ra.co/events/2616451"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616451"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -3611,22 +3619,25 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/tekfor-miracles-shane-th-5d42.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "TEKFOR"
+            "name": "TEKFOR",
+            "set_time": "14:00"
           },
           {
             "name": "Shane Thomas",
-            "instagram": "shanethomas"
+            "instagram": "shanethomas",
+            "set_time": "22:00"
           },
           {
             "name": "Miracles",
-            "instagram": "miraclestew"
+            "instagram": "miraclestew",
+            "set_time": "18:00"
           }
         ]
       }
@@ -4431,22 +4442,28 @@
         "name": "Cookie Classic - 5K, 10K, 10 Miler, Half Marathon",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "",
-        "start": null,
+        "time": "7:00 AM",
+        "start": "07:00",
         "end": null,
-        "area": "",
+        "area": "Long Beach",
         "venue": "Long Beach",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Pick a distance from 5K to half marathon and treat yourself to a cookie afterward.",
+        "summary": "A morning of running with friends from Alamitos Beach, with a cookie earned at the end. The half marathon and 10-miler start at 7:00 AM, the 5K and 10K at 7:30 AM.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$24–38",
+        "tags": [
+          "running",
+          "half marathon",
+          "10K",
+          "5K"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com",
             "hidden": true
-          }
+          },
+          "https://www.findtherun.com/race/98377/the-cookie-classic-5k-10k-10-miler-half-marathon"
         ],
         "tickets": [],
         "maps": {
@@ -4456,10 +4473,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/cookie-classic-5k-10k-10-6004.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4472,14 +4489,14 @@
         "date": "2027-01-10",
         "time": "07:00",
         "start": "07:00",
-        "end": null,
-        "area": "",
+        "end": "08:30",
+        "area": "Los Angeles",
         "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
-        "address": "",
+        "address": "1206 Cypress Avenue, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Cypress Park / Mt. Washington Run Club",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317909143/"
@@ -4492,10 +4509,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/cypress-park-to-the-la-r-7b07.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4506,24 +4523,32 @@
         "name": "LASAA Mug Run - Altadena Forever Run",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "",
-        "start": null,
+        "time": "08:00",
+        "start": "08:00",
         "end": null,
-        "area": "",
+        "area": "Altadena",
         "venue": "Altadena",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Run the Altadena foothills with neighbors and first responders to mark the community's recovery from the Eaton Fire.",
+        "summary": "A 10K, 5K and 1K run/walk marking two years since the Eaton Fire, starting and finishing at Mariposa Junction on Mariposa Street. The 10K passes neighborhoods being rebuilt; kids 10 and under do the 1K free.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27.50–$91.10",
+        "tags": [
+          "running",
+          "5K",
+          "10K",
+          "charity"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com",
             "hidden": true
-          }
+          },
+          "https://runsignup.com/Race/CA/Altadena/LASAAMugRunAltadenaforevermugrun"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://runsignup.com/Race/CA/Altadena/LASAAMugRunAltadenaforevermugrun"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Altadena",
           "apple": "https://maps.apple.com/?q=Altadena"
@@ -4531,10 +4556,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/lasaa-mug-run-altadena-f-bd63.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
