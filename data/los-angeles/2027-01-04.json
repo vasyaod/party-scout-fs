@@ -2436,7 +2436,7 @@
         "date": "2027-01-06",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -2450,7 +2450,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564485",
           "https://ra.co/events/2617911"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617911"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -2461,7 +2463,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2474,19 +2476,26 @@
         "date": "2027-01-06",
         "time": "19:00-02:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Arts District",
         "venue": "ANIMAL LA",
-        "address": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
         "why": "",
-        "summary": "",
+        "summary": "A Wednesday night for queers in gear, with all-night happy hour and coat check. Open to all, with all fetish gear encouraged; Chad Beisner plays 8 PM to midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$5 after 7 PM / Free in gear",
+        "tags": [
+          "queer",
+          "fetish",
+          "gear",
+          "happy hour"
+        ],
         "sources": [
           "https://ra.co/events/2616442"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616442"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -2494,10 +2503,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/filthy-animal-5927.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2516,15 +2525,20 @@
         "date": "2027-01-06",
         "time": "7pm-10pm",
         "start": "19:00",
-        "end": null,
+        "end": "22:00",
         "area": "Los Angeles",
         "venue": "El Rey Theatre LA",
         "address": "5515 Wilshire Blvd, Los Angeles, CA 90036, USA",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "why": "A $3 ticket to see Levity; each night of the fest is ticketed separately and tickets are limited.",
+        "summary": "Night 2 of Taco Bell's $3 Luxe Fest at the El Rey Theatre features Levity, with exclusive merch and a taste of what's new on the Luxe Value Menu while supplies last.",
+        "promoter": "Taco Bell",
+        "price": "$3",
+        "tags": [
+          "electronic",
+          "brand event",
+          "cheap",
+          "21+"
+        ],
         "sources": [
           "https://edmtrain.com/los-angeles-ca/levity-562831",
           "https://posh.vip/e/taco-bell-presents-3-luxe-fest-featuring-levity"
@@ -2537,10 +2551,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/levity-0f14.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
