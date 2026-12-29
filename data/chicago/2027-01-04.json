@@ -3386,28 +3386,30 @@
         "day": "Sun",
         "date": "2027-01-10",
         "time": "10:00-14:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "10:00",
+        "end": "14:00",
+        "area": "Chicago",
         "venue": "TBA",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2578829"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2578829"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/etc-radio-7aa4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3432,15 +3434,15 @@
         "day": "Sun",
         "date": "2027-01-10",
         "time": "18:30-23:59",
-        "start": null,
+        "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Radius",
         "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$83",
         "tags": [],
         "sources": [
           "https://edmtrain.com/chicago-il/i-love-my-computer-and-it-loves-me-tour-ninajirachi-538770",
@@ -3448,7 +3450,9 @@
           "https://www.axs.com/events/1621558",
           "https://do312.com/events/2027/1/10/ninajirachi-s-i-love-my-computer-and-it-loves-me-tour-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2543430"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
           "apple": "https://maps.apple.com/?q=Radius"
@@ -3459,7 +3463,7 @@
         "image": "https://images.ra.co/4c16907d5a95c44a061bf1361ec90a7e2e7963d7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3481,17 +3485,22 @@
         "date": "2027-01-10",
         "time": "3 pm",
         "start": "15:00",
-        "end": null,
-        "area": "",
+        "end": "16:15",
+        "area": "Lakeview",
         "venue": "The Checkout",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "4116 N. Clark St, Chicago, IL 60613",
+        "why": "A wide-ranging afternoon that moves from Baroque virtuosity and Romantic passion to twentieth-century experimentation, with the piano at its center.",
+        "summary": "Pianist Yebin Kor interweaves Ligeti's Musica ricercata with Scarlatti and Chopin, then is joined by cellist Sihan Chen and violinist Almita Vamos for Chopin, Mozart and Saint-Saëns.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$14.88",
+        "tags": [
+          "classical",
+          "piano",
+          "chamber music"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/10/yebin-kor-tickets"
+          "https://do312.com/events/2027/1/10/yebin-kor-tickets",
+          "https://dice.fm/event/x9eene-solo-piano-spotlight-yebin-kor-10th-jan-the-checkout-chicago-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -3501,11 +3510,26 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/solo-piano-spotlight-yeb-c9ed.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Yebin Kor",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Sihan Chen",
+            "instagram": null
+          },
+          {
+            "name": "Almita Vamos",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-soul-message-304077",
@@ -3518,13 +3542,13 @@
         "time": "8 pm - 12 am",
         "start": "20:00",
         "end": "00:00",
-        "area": "",
+        "area": "Chicago",
         "venue": "The Green Mill",
-        "address": "",
+        "address": "4802 N. Broadway St., Chicago, IL 60640",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/10/soul-message-tickets"
@@ -3537,10 +3561,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/soul-message-c634.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4437,14 +4461,14 @@
         "date": "2027-01-10",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:00",
+        "area": "Chicago",
         "venue": "Horner Park",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/redlinesg/events/317910011/"
@@ -4457,10 +4481,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/free-pickup-horner-park-a335.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4473,14 +4497,14 @@
         "date": "2027-01-10",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "Chicago",
         "venue": "Lake Avenue Woods-West Picnic Grove, River Rd, Northbrook, IL 60062, USA",
-        "address": "",
+        "address": "River Rd, Northbrook, IL 60062, USA, Northbrook, IL",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/justonemoremile/events/317363401/"
@@ -4493,10 +4517,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/river-trail-nature-cente-d883.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4509,14 +4533,14 @@
         "date": "2027-01-10",
         "time": "12:50",
         "start": "12:50",
-        "end": null,
-        "area": "",
+        "end": "14:45",
+        "area": "Chicago",
         "venue": "Margate Park, 4921 N Marine Dr",
-        "address": "",
+        "address": "4921 N Marine Dr, Chicago, IL",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$12",
         "tags": [],
         "sources": [
           "https://www.meetup.com/scchicago/events/317164932/"
@@ -4529,10 +4553,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/sun-indoor-tourney-marga-8e13.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4545,14 +4569,14 @@
         "date": "2027-01-10",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "11:00",
+        "area": "Chicago",
         "venue": "Ludlow Charlingtons Coffee Shop, 2425 N Clark St",
-        "address": "",
+        "address": "2425 N Clark St, Chicago, IL",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/lincoln-park-run-club/events/317693507/"
@@ -4565,10 +4589,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/sunday-group-run-6cb0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]

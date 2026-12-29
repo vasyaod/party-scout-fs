@@ -7159,16 +7159,21 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Elmont",
         "venue": "UBS Arena",
         "address": "2400 Hempstead Turnpike, Belmont, NY 11003",
-        "why": "",
-        "summary": "",
+        "why": "Raya, Asha from Wish, Tiana, Rapunzel and The Disney Princesses join the journey through classic and recent Disney and Pixar stories.",
+        "summary": "Disney On Ice presents Magic in the Stars, with Mickey, Minnie and friends skating through the stories of Cinderella, Aladdin, Toy Story, Cars, Encanto, Frozen 2 and Moana.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "family",
+          "ice show",
+          "disney"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/9/magic-in-the-stars-tickets"
+          "https://donyc.com/events/2027/1/9/magic-in-the-stars-tickets",
+          "https://ubsarena.com/event/https-www-ticketmaster-com-disney-on-ice-presents-magic-in-tickets-artist-2963989venueid393369-6/"
         ],
         "tickets": [],
         "maps": {
@@ -7181,8 +7186,14 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17690050/1785850997.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Disney On Ice",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-makadsi-daniro-princess-peggie-27ecb9",
@@ -7195,17 +7206,23 @@
         "time": "22:00-04:00",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Bushwick",
         "venue": "Paragon",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A one-night-only chance to catch PIT//STOP taking over a Brooklyn club staple.",
+        "summary": "PIT//STOP comes above ground for a one-night takeover of Brooklyn club Paragon.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$26–$35",
+        "tags": [
+          "techno",
+          "ghetto tech"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/makadsi-daniro-562952",
-          "https://ra.co/events/2597496"
+          {
+            "url": "https://ra.co/events/2597496",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -7215,10 +7232,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/makadsi-daniro-princess-ba3e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7252,20 +7269,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "19:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "22:00",
+        "area": "New York",
         "venue": "The Sultan Room",
-        "address": "",
+        "address": "234 Starr St. Brooklyn, NY 11237",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://ra.co/events/2617733"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617733"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Sultan%20Room",
           "apple": "https://maps.apple.com/?q=The%20Sultan%20Room"
@@ -7273,10 +7292,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/nyms-new-year-2027-a463.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7303,20 +7322,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "22:30-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:30",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Public Arts",
-        "address": "",
+        "address": "215 Chrystie St, New York, NY 10002, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30",
         "tags": [],
         "sources": [
           "https://ra.co/events/2613083"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2613083"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Public%20Arts",
           "apple": "https://maps.apple.com/?q=Public%20Arts"
@@ -7324,10 +7345,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/off-the-record-at-public-1a00.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7339,20 +7360,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "20:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Outer Heaven",
-        "address": "",
+        "address": "191 Chrystie Street, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$50",
         "tags": [],
         "sources": [
           "https://ra.co/events/2612110"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612110"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outer%20Heaven",
           "apple": "https://maps.apple.com/?q=Outer%20Heaven"
@@ -7360,10 +7383,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/outer-heaven-presents-ra-3d31.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9839,19 +9862,26 @@
         "name": "NYRR Joe Kleinerman 10K",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
+        "time": "8:00 AM",
+        "start": "08:00",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "New York",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A way to recommit to running goals at the start of the year, whether you're chasing a personal best or just enjoying the loop.",
+        "summary": "New York Road Runners opens the 2027 racing season with a scenic 6.2-mile loop around Central Park, a scored race that counts toward the 9+1 program. Open to ages 12 and up; registration is listed as sold out.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "running",
+          "10k",
+          "road race",
+          "central park"
+        ],
         "sources": [
-          "https://www.runguides.com/event/18351/nyrr-joe-kleinerman-10k"
+          "https://www.runguides.com/event/18351/nyrr-joe-kleinerman-10k",
+          "https://www.nyrr.org/races-and-events/2027/nyrr-joe-kleinerman-10k",
+          "https://events.nyrr.org/nyrr-joe-kleinerman-10k"
         ],
         "tickets": [],
         "maps": {
@@ -9861,10 +9891,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/nyrr-joe-kleinerman-10k-2ad1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
