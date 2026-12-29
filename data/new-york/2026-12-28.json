@@ -15919,13 +15919,13 @@
         "time": "6 pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Cafe Wha?",
         "address": "115 Macdougal St, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20,-$30",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/2/the-2000s-are-back-the-sonic-bullet-live-tickets"
@@ -15941,7 +15941,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18073147/1794509429.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -16453,13 +16453,13 @@
         "time": "11:59 pm",
         "start": "23:59",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Le Poisson Rouge",
         "address": "158 Bleecker Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$45",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/2/the-breaks-ft-eddie-roberts-stanton-moore-robert-walter-horn-section-steven-bernstein-peter-apfelbaum-tickets"
@@ -16475,7 +16475,7 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35604899/aaaaf7e6-e258-48d5-beb7-2e0831b3cebb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -18496,23 +18496,30 @@
         "name": "Shonky",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
-        "end": null,
+        "time": "10pm–5am",
+        "start": "22:00",
+        "end": "05:00",
         "area": "New York",
         "venue": "Signal Brooklyn",
         "address": "175 Morgan Ave, Brooklyn, NY 11237",
-        "why": "",
-        "summary": "",
+        "why": "A long set from a central figure in the French underground, built on stripped-back house, rolling basslines and deep, hypnotic grooves.",
+        "summary": "Shonky, one-third of Apollonia, plays a five-hour extended set to close Signal's New Year's Eve weekender, with Dayna C b2b Gian-Paul also in the main room and m.O.N.R.O.E. in the Aux room.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$50.99",
+        "tags": [
+          "house",
+          "minimal",
+          "extended set",
+          "club"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/shonky-551360",
-          "https://ra.co/events/2577615"
+          "https://ra.co/events/2577615",
+          "https://dice.fm/event/vvpr8g-shonky-extended-set-2nd-jan-signal-new-york-city-tickets"
         ],
         "tickets": [
-          "https://ra.co/events/2577615"
+          "https://ra.co/events/2577615",
+          "https://dice.fm/event/vvpr8g-shonky-extended-set-2nd-jan-signal-new-york-city-tickets"
         ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Signal%20Brooklyn",
@@ -18528,7 +18535,19 @@
         "active": true,
         "lineup": [
           {
-            "name": "Shonky"
+            "name": "Shonky",
+            "role": "headliner",
+            "set_time": "00:00"
+          },
+          {
+            "name": "Dayna C b2b Gian-Paul",
+            "role": "support",
+            "set_time": "22:00"
+          },
+          {
+            "name": "m.O.N.R.O.E.",
+            "role": "support",
+            "set_time": "00:00"
           }
         ]
       },
@@ -18541,20 +18560,25 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "17:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "17:00",
+        "end": "04:00",
+        "area": "Williamsburg",
         "venue": "MAD Radio NYC",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "395 WYTHE AVE, BROOKLYN, NEW YORK",
+        "why": "Come early for happy hour from 5 to 9 PM, then stay late and let the night unfold.",
+        "summary": "Sleepy & Boo play MAD Radio, a New York listening bar and cultural platform dedicated to sound with intention.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free before 9 PM",
+        "tags": [
+          "dj",
+          "listening bar"
+        ],
         "sources": [
           "https://ra.co/events/2614403"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614403"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=MAD%20Radio%20NYC",
           "apple": "https://maps.apple.com/?q=MAD%20Radio%20NYC"
@@ -18562,10 +18586,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/sleepy-boo-cd0c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -18583,21 +18607,24 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Brooklyn Pacha",
         "address": "140 Stewart Ave, BROOKLYN, NY 11237, UNITED STATES",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$50,-$125",
         "tags": [],
         "sources": [
           "https://ra.co/events/2557277",
-          "https://edmtrain.com/new-york-city-ny/sosa-540472"
+          "https://edmtrain.com/new-york-city-ny/sosa-540472",
+          "https://donyc.com/events/2027/1/2/sosa-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2557277"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=140%20Stewart%20Ave%2C%20BROOKLYN%2C%20NY%2011237%2C%20UNITED%20STATES",
           "apple": "https://maps.apple.com/?q=140%20Stewart%20Ave%2C%20BROOKLYN%2C%20NY%2011237%2C%20UNITED%20STATES"
@@ -18608,7 +18635,7 @@
         "image": "https://images.ra.co/ab6e94d73dc48bdb51b1327ad9681f49dc5d245a.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -18643,20 +18670,22 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "18:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "18:00",
+        "end": "22:00",
+        "area": "New York",
         "venue": "Honey's",
-        "address": "",
+        "address": "93 Scott Avenue, Brooklyn, NY 11237",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2600724"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600724"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Honey%27s",
           "apple": "https://maps.apple.com/?q=Honey%27s"
@@ -18664,10 +18693,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/souza-friends-57ca.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -18685,20 +18714,22 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "11:30-12:00",
-        "start": null,
+        "start": "11:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Roof Terrace BK",
-        "address": "",
+        "address": "359 Meserole St",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20–$50",
         "tags": [],
         "sources": [
           "https://ra.co/events/2617884"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617884"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Roof%20Terrace%20BK",
           "apple": "https://maps.apple.com/?q=Roof%20Terrace%20BK"
@@ -18706,10 +18737,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/tamed-x-pregame-x-rawpho-766b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {

@@ -8959,20 +8959,22 @@
         "day": "Sun",
         "date": "2027-01-10",
         "time": "18:00-00:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "18:00",
+        "end": "00:00",
+        "area": "New York",
         "venue": "KEYBAR",
-        "address": "",
+        "address": "143 Troutman Street, Brooklyn, NY 11206",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://ra.co/events/2593471"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2593471"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=KEYBAR",
           "apple": "https://maps.apple.com/?q=KEYBAR"
@@ -8980,10 +8982,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/jungle-dub-house-nyc-dru-4900.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9017,19 +9019,21 @@
         "date": "2027-01-10",
         "time": "7pm",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "New York",
         "venue": "union pool",
-        "address": "",
+        "address": "484 Union Ave, Brooklyn, NY 11211",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$19",
         "tags": [],
         "sources": [
           "https://dice.fm/event/dlkepv-lilah-larson-record-release-infinite-jess-hecht-shafiee-stanley-dj-cassandra-jenkins-10th-jan-union-pool-new-york-tickets?lng=en-US"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/dlkepv-lilah-larson-record-release-infinite-jess-hecht-shafiee-stanley-dj-cassandra-jenkins-10th-jan-union-pool-new-york-tickets?lng=en-US"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=union%20pool",
           "apple": "https://maps.apple.com/?q=union%20pool"
@@ -9037,11 +9041,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/lilah-larson-record-rele-d23e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lilah Larson",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-loco-carnaval-fc7e41",
@@ -9051,21 +9061,27 @@
         "name": "Loco Carnaval",
         "day": "Sun",
         "date": "2027-01-10",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11:00 PM - 4:00 AM",
+        "start": "23:00",
+        "end": "04:00",
+        "area": "Chelsea",
         "venue": "Somewhere Nowhere",
-        "address": "",
+        "address": "112 W 25th St, New York, NY 10001",
         "why": "",
         "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/new-york-city-ny/loco-carnaval-lohrasp-kasanra-549433"
+        "promoter": "Somewhere Nowhere and Forest Döwn Under",
+        "price": "$33.19",
+        "tags": [
+          "club night",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/new-york-city-ny/loco-carnaval-lohrasp-kasanra-549433",
+          "https://dice.fm/event/lq8qlw-loco-carnaval-tba-10th-jan-somewhere-nowhere-nyc-new-york-tickets"
+        ],
+        "tickets": [
+          "https://dice.fm/event/lq8qlw-loco-carnaval-tba-10th-jan-somewhere-nowhere-nyc-new-york-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Somewhere%20Nowhere",
           "apple": "https://maps.apple.com/?q=Somewhere%20Nowhere"
@@ -9073,10 +9089,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/loco-carnaval-1b54.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9095,13 +9111,13 @@
         "time": "6 pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Cafe Wha?",
-        "address": "",
+        "address": "115 Macdougal St, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20,-$30,",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/10/luke-winslow-king-tickets"
@@ -9114,10 +9130,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/luke-winslow-king-bc7c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9131,14 +9147,18 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Elmont",
         "venue": "UBS Arena",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2400 Hempstead Turnpike, Belmont, NY 11003",
+        "why": "Raya from Raya and the Last Dragon and Asha from Wish join Tiana, Rapunzel and the Disney Princesses on the ice.",
+        "summary": "Disney On Ice presents Magic in the Stars, with Mickey, Minnie and friends skating through stories including Cinderella, Aladdin, Toy Story, Cars, Encanto, Frozen 2 and Moana. Costumes are not permitted for guests 14 and older.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "disney on ice",
+          "ice show",
+          "family"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/10/magic-in-the-stars-tickets"
         ],
@@ -9150,10 +9170,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/magic-in-the-stars-4905.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
