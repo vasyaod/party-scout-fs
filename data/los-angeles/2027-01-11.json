@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "tracks": {
     "music": [
       {
@@ -3589,7 +3589,7 @@
         "date": "2027-01-11",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -3603,7 +3603,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564490",
           "https://ra.co/events/2617921"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617921"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -3614,7 +3616,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4572,14 +4574,14 @@
         "date": "2027-01-11",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Los Angeles",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
-        "address": "",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Dinks & Drinks Pickleball Club ®",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
           "https://www.meetup.com/dinksanddrinksclub/events/317928177/"
@@ -4592,10 +4594,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/monday-pickleball-9195.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
