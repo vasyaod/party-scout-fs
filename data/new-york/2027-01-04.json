@@ -9185,20 +9185,29 @@
         "day": "Sun",
         "date": "2027-01-10",
         "time": "19:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "02:00",
+        "area": "Bushwick",
         "venue": "Jupiter Disco",
-        "address": "",
+        "address": "1237 Flushing Avenue, Brooklyn, NY 11237, USA",
         "why": "",
-        "summary": "",
+        "summary": "Three DJs with three distinct approaches play a trip through house, techno, breaks, bass, acid and club, with plenty of left turns along the way.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "techno",
+          "breaks",
+          "bass",
+          "acid"
+        ],
         "sources": [
+          "https://ra.co/events/2613056",
+          "https://donyc.com/events/2027/1/10/neopolitan-dj-girlcrush-mosaic-ziggazao-tickets"
+        ],
+        "tickets": [
           "https://ra.co/events/2613056"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Jupiter%20Disco",
           "apple": "https://maps.apple.com/?q=Jupiter%20Disco"
@@ -9206,10 +9215,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/neopolitan-dj-girlcrush-3d2c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9233,21 +9242,28 @@
         "day": "Sun",
         "date": "2027-01-10",
         "time": "17:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "17:00",
+        "end": "03:00",
+        "area": "Lower East Side",
         "venue": "San Antonios",
         "address": "247 Eldridge St, New York, NY 10002, US",
-        "why": "",
-        "summary": "",
+        "why": "Cheap drinks and free hot dogs at a spot that bills itself as New York City's #1 reggaeton bar.",
+        "summary": "A reggaeton party at San Antonios with $5 shots, $6 beers, $8 margaritas and free hot dogs. VIP bottle service and birthday reservations are available, and there is a dress code.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "reggaeton",
+          "latin",
+          "party"
+        ],
         "sources": [
           "https://ra.co/events/2591063",
           "https://ra.co/events/2591065"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2591063",
+          "https://ra.co/events/2591065"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=247%20Eldridge%20St%2C%20New%20York%2C%20NY%2010002%2C%20US",
           "apple": "https://maps.apple.com/?q=247%20Eldridge%20St%2C%20New%20York%2C%20NY%2010002%2C%20US"
@@ -9258,7 +9274,7 @@
         "image": "https://images.ra.co/29840b08197d7dcb93a97f67f697707aed6514a1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9308,13 +9324,13 @@
         "time": "7:30pm *&* 9pm",
         "start": "19:30",
         "end": "21:00",
-        "area": "",
+        "area": "New York",
         "venue": "close up jazz",
-        "address": "",
+        "address": "154 Orchard St, New York 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$27",
         "tags": [],
         "sources": [
           "https://www.viewcy.com/event/sara_serpa__andr_ma"
@@ -9327,10 +9343,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/sara-serpa-w-andre-matos-ef85.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -9344,14 +9360,20 @@
         "time": "7pm-9pm",
         "start": "19:00",
         "end": "21:00",
-        "area": "",
+        "area": "Gowanus",
         "venue": "judgy baby",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Melford's attack is rooted in Chicago blues and boogie-woogie, and Mok, who plays drums in Melford's Fire and Water Quintet, stretches time on a solo kit in a quiet room.",
+        "summary": "Fully Altered and Judgy Baby present an evening of solo sets on a restored 1925 Hamburg Steinway D: drummer and sound artist Lesley Mok opens, then pianist Myra Melford. Invitation only with limited capacity; request a spot by RSVP.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "improvised music",
+          "solo piano",
+          "percussion",
+          "rsvp"
+        ],
         "sources": [
           "https://fullyaltered.com/judgy-baby-solo-solo-series/"
         ],
@@ -9366,8 +9388,20 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Myra Melford",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Lesley Mok",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-terrace-martin-881dbd",
@@ -10559,14 +10593,19 @@
         "time": "9:00 AM",
         "start": "09:00",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "New York, NY",
-        "why": "",
-        "summary": "",
+        "why": "NYCRUNS has kicked off the new year with its Frozen Penguin run in Central Park since 2014, for runners of all levels.",
+        "summary": "A USATF-certified 5K through Central Park, starting near 89th Street on West Drive and finishing on the 102nd Street Crossing, with a finisher medal, race tech shirt and a post-race bagel.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$60 through Jan 4, then $65 (members $54 / $58.50)",
+        "tags": [
+          "running",
+          "5k",
+          "race",
+          "outdoors"
+        ],
         "sources": [
           "https://nycruns.com/race/nycruns-frozen-penguin-5k",
           "https://www.runguides.com/event/16357/nycruns-frozen-penguin-5k"
@@ -10582,7 +10621,7 @@
         "image": "https://fast.nycruns.com/web/2026/10/NYCRUNS_logo_DIGITAL_FrozenPenguin_5K_over_dark.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10595,14 +10634,14 @@
         "date": "2027-01-10",
         "time": "16:00",
         "start": "16:00",
-        "end": null,
-        "area": "",
+        "end": "18:00",
+        "area": "New York",
         "venue": "Bushwick Inlet Park, N. 10th Street and Kent Avenue",
-        "address": "",
+        "address": "N. 10th Street and Kent Avenue, Brooklyn, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10",
         "tags": [],
         "sources": [
           "https://www.meetup.com/meetup-group-boroughs123/events/317913781/"
@@ -10615,10 +10654,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/sunday-competitive-balle-8030.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
