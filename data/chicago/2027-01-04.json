@@ -5,7 +5,7 @@
   "location": "Chicago & Suburbs",
   "city": "chicago",
   "city_label": "Chicago",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "tracks": {
     "music": [
       {
@@ -2325,9 +2325,9 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "22:00-05:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "05:00",
+        "area": "Chicago",
         "venue": "Sound-Bar",
         "address": "226 W. Ontario St; Chicago, IL 60654",
         "why": "",
@@ -2344,7 +2344,10 @@
           "https://edmtrain.com/chicago-il/a-deon-cole-birthday-celebration-and-proclamation-from-the-city-of-chicago-deon-cole-560923",
           "https://sound-bar.com/events/deon-cole-dj-set-one-big-celebration-weekend/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/a-deon-cole-birthday-celebration-and-proclamation-from-the-city-of-chicago-tickets-2006674543578",
+          "https://ra.co/events/2610340"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=226%20W.%20Ontario%20St%3B%20Chicago%2C%20IL%2060654",
           "apple": "https://maps.apple.com/?q=226%20W.%20Ontario%20St%3B%20Chicago%2C%20IL%2060654"
@@ -2355,7 +2358,7 @@
         "image": "https://images.ra.co/da9a1ed61def56537a5cc3e8ab1aab3e72e7d961.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2383,13 +2386,13 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Winter's Jazz Club",
         "address": "465 N. McClurg Court, Chicago, IL 60611",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30,-$40",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/9/abigail-riccards-quartet-motown-gems-the-music-of-stevie-wonder-smokey-robinson-and-aretha-franklin-tickets"
@@ -2405,7 +2408,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18148915/1796249960.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2418,8 +2421,8 @@
         "date": "2027-01-09",
         "time": "11pm",
         "start": "23:00",
-        "end": null,
-        "area": "",
+        "end": "05:00",
+        "area": "Chicago",
         "venue": "Le Nocturne",
         "address": "4810 North Broadway, Chicago, IL 60640",
         "why": "",
@@ -2430,7 +2433,9 @@
         "sources": [
           "https://www.eventbrite.com/e/2006352011877"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/2006352011877"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=4810%20North%20Broadway%2C%20Chicago%2C%20IL%2060640",
           "apple": "https://maps.apple.com/?q=4810%20North%20Broadway%2C%20Chicago%2C%20IL%2060640"
@@ -2441,7 +2446,7 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189251293%2F53915158632%2F1%2Foriginal.20260720-202357?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b42c6852cd8d9a5a2af804f428a6679f",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2453,20 +2458,26 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "21:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "03:00",
+        "area": "Avondale",
         "venue": "Podlasie Club",
-        "address": "",
+        "address": "2918 N Central Park Ave, Avondale, Chicago, IL, 60618",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "bounce",
+          "club",
+          "dance"
+        ],
         "sources": [
           "https://ra.co/events/2618162"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2618162"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Podlasie%20Club",
           "apple": "https://maps.apple.com/?q=Podlasie%20Club"
@@ -2474,14 +2485,22 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/all-things-bounce-1f5c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Nanoos & Disc Jockey George"
+          },
+          {
+            "name": "Nanoos",
+            "instagram": null
+          },
+          {
+            "name": "Disc Jockey George",
+            "instagram": null
           }
         ]
       },
@@ -2496,16 +2515,17 @@
         "time": "9pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Park West",
-        "address": "",
+        "address": "322 W Armitage Ave, Chicago, IL 60614",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
         "tags": [],
         "sources": [
-          "https://www.axs.com/events/1695007/daft-punk-night-tickets?cid=afffboea"
+          "https://www.axs.com/events/1695007/daft-punk-night-tickets?cid=afffboea",
+          "https://do312.com/events/2027/1/9/daft-punk-night-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -2516,9 +2536,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/daft-punk-night-2027.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4118,14 +4138,14 @@
         "date": "2027-01-09",
         "time": "11:30",
         "start": "11:30",
-        "end": null,
-        "area": "",
+        "end": "13:30",
+        "area": "Chicago",
         "venue": "Sofive Soccer Centers Chitown, 2343 S Throop St, Chicago, IL 60608, USA",
-        "address": "",
+        "address": "2343 S Throop St, Chicago, IL 60608, USA, Chicago, IL",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/desi-indian-f-r-i-e-n-d-s-chicago-edition/events/317899777/"
@@ -4138,10 +4158,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/chak-de-football-desi-in-6111.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

@@ -14263,14 +14263,18 @@
         "time": "20:00-03:00",
         "start": null,
         "end": null,
-        "area": "New York",
+        "area": "Lower East Side",
         "venue": "San Antonios",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "247 Eldridge St, New York, NY 10002",
+        "why": "Reggaeton on New Year's Day with $5 shots and free hot dogs.",
+        "summary": "Perreo Parrty's New Year's Day Latin and reggaeton party at San Antonios, with $5 shots, $6 beers, $8 margaritas and free hot dogs. VIP bottle service and birthday reservations are available.",
+        "promoter": "Perreo Parrty",
         "price": "",
-        "tags": [],
+        "tags": [
+          "reggaeton",
+          "latin",
+          "18+"
+        ],
         "sources": [
           "https://ra.co/events/2602433"
         ],
@@ -14284,7 +14288,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/new-years-day-latin-regg-c7d4.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -14299,9 +14303,9 @@
         "day": "Fri",
         "date": "2027-01-01",
         "time": "16:00-00:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "16:00",
+        "end": "00:00",
+        "area": "New York",
         "venue": "public records",
         "address": "233 Butler St, Brooklyn, NY 11217, USA",
         "why": "",
@@ -14314,7 +14318,10 @@
           "https://dice.fm/event/aab382-nyd-ritual-the-illustrious-blacks-analog-soul-kim-anh-1st-jan-public-records-new-york-tickets?lng=en-US",
           "https://ra.co/events/2588564"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/aab382-nyd-ritual-the-illustrious-blacks-analog-soul-kim-anh-1st-jan-public-records-new-york-tickets?lng=en-US",
+          "https://ra.co/events/2588564"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=233%20Butler%20St%2C%20Brooklyn%2C%20NY%2011217%2C%20USA",
           "apple": "https://maps.apple.com/?q=233%20Butler%20St%2C%20Brooklyn%2C%20NY%2011217%2C%20USA"
@@ -14325,7 +14332,7 @@
         "image": "https://images.ra.co/dc7c8886d081657c3b38a0b813fc4b4c30591566.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -14350,20 +14357,27 @@
         "day": "Fri",
         "date": "2027-01-01",
         "time": "20:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "04:00",
+        "area": "Lower East Side",
         "venue": "Outer Heaven",
-        "address": "",
+        "address": "191 Chrystie Street, New York, NY 10002",
         "why": "",
-        "summary": "",
+        "summary": "A duo of Outer Heaven residents takes over for the night, with a possible special guest.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$50",
+        "tags": [
+          "residents",
+          "club night",
+          "DJ"
+        ],
         "sources": [
+          "https://ra.co/events/2612103",
+          "https://www.instagram.com/p/Dhgab8WJQwx/"
+        ],
+        "tickets": [
           "https://ra.co/events/2612103"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outer%20Heaven",
           "apple": "https://maps.apple.com/?q=Outer%20Heaven"
@@ -14371,10 +14385,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/outer-heaven-presents-ch-d0e9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -14437,17 +14451,22 @@
         "date": "2027-01-01",
         "time": "5 pm",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Bethel",
         "venue": "Bethel Woods",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "200 Hurd Rd, Bethel, NY 12720",
+        "why": "An all-ages Catskills holiday tradition: miles of light displays on the historic grounds, with a warm-up stop at the Holiday Hub.",
+        "summary": "A drive-through holiday light show winding 1.7 miles across the Bethel Woods grounds, seen from your car with the headlights off. The Holiday Hub adds food, drinks, s'mores by the fire and live music.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "holiday lights",
+          "drive-thru",
+          "family"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/1/peace-love-lights-tickets"
+          "https://donyc.com/events/2027/1/1/peace-love-lights-tickets",
+          "https://www.bethelwoodscenter.org/peace-love-lights"
         ],
         "tickets": [],
         "maps": {
@@ -14457,11 +14476,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/peace-love-lights-2ae5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chris Raabe",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-phish-fd45d7",
@@ -14474,14 +14499,18 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Madison Square Garden",
-        "address": "",
+        "address": "7th Ave & 32nd St, New York, NY 10001",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jam band",
+          "rock",
+          "arena"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/1/phish-tickets"
         ],
@@ -14493,11 +14522,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/phish-4409.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Phish",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-poetry-project-new-year-s-day-d5892a",
@@ -14510,18 +14546,25 @@
         "time": "1pm",
         "start": "13:00",
         "end": null,
-        "area": "",
+        "area": "East Village",
         "venue": "the poetry project at st. mark's",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "131 E. 10th St",
+        "why": "It is The Poetry Project's largest annual fundraiser and a New York ritual that often sets the tone for the coming year in poetry and performance.",
+        "summary": "The Poetry Project's 53rd Annual New Year's Day Marathon brings more than 140 poets, writers, musicians, dancers, artists and performers to the Sanctuary at St. Mark's Church in a nonstop durational reading, split into two separately ticketed parts.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30 per part advance, $35 door; $20 late night (9pm on)",
+        "tags": [
+          "poetry",
+          "performance",
+          "live music",
+          "fundraiser"
+        ],
         "sources": [
           "https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-marathon?page=1"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://poetryproject.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F67045"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=the%20poetry%20project%20at%20st.%20mark%27s",
           "apple": "https://maps.apple.com/?q=the%20poetry%20project%20at%20st.%20mark%27s"
@@ -14529,11 +14572,581 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/poetry-project-new-year-5a5c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "CAConrad",
+            "instagram": null
+          },
+          {
+            "name": "Michael Cavuto",
+            "instagram": null
+          },
+          {
+            "name": "Sara Jane Stoner",
+            "instagram": null
+          },
+          {
+            "name": "Foamola",
+            "instagram": null
+          },
+          {
+            "name": "L Scully",
+            "instagram": null
+          },
+          {
+            "name": "Christian Derek Aguilar",
+            "instagram": null
+          },
+          {
+            "name": "Erica Hunt",
+            "instagram": null
+          },
+          {
+            "name": "Mel Elberg",
+            "instagram": null
+          },
+          {
+            "name": "Meredith Starkman",
+            "instagram": null
+          },
+          {
+            "name": "Greg Masters",
+            "instagram": null
+          },
+          {
+            "name": "Shanzhai Lyric",
+            "instagram": null
+          },
+          {
+            "name": "Valeria Pedraza",
+            "instagram": null
+          },
+          {
+            "name": "Peter Zummo, Ernie Brooks, Peter Galub, and Bill Ruyle with Jahneen",
+            "instagram": null
+          },
+          {
+            "name": "Edmund Berrigan",
+            "instagram": null
+          },
+          {
+            "name": "Terrence Arjoon",
+            "instagram": null
+          },
+          {
+            "name": "David Kirschenbaum",
+            "instagram": null
+          },
+          {
+            "name": "Anna Aksenova",
+            "instagram": null
+          },
+          {
+            "name": "Andrew Smyth",
+            "instagram": null
+          },
+          {
+            "name": "Joel Watson",
+            "instagram": null
+          },
+          {
+            "name": "Tess Dworman",
+            "instagram": null
+          },
+          {
+            "name": "Marcos de la Fuente",
+            "instagram": null
+          },
+          {
+            "name": "Dena Igusti",
+            "instagram": null
+          },
+          {
+            "name": "Vincent Katz",
+            "instagram": null
+          },
+          {
+            "name": "Rob Arnold",
+            "instagram": null
+          },
+          {
+            "name": "Tessa Bolsover",
+            "instagram": null
+          },
+          {
+            "name": "Vanessa Ague",
+            "instagram": null
+          },
+          {
+            "name": "Shelley Hirsch",
+            "instagram": null
+          },
+          {
+            "name": "Sasha Frere-Jones",
+            "instagram": null
+          },
+          {
+            "name": "Morgan Võ",
+            "instagram": null
+          },
+          {
+            "name": "Eleni Sikelianos",
+            "instagram": null
+          },
+          {
+            "name": "Kyle Carrero Lopez",
+            "instagram": null
+          },
+          {
+            "name": "Bob Holman",
+            "instagram": null
+          },
+          {
+            "name": "Malcolm-x Betts",
+            "instagram": null
+          },
+          {
+            "name": "Erin Markey",
+            "instagram": null
+          },
+          {
+            "name": "Emily Davis",
+            "instagram": null
+          },
+          {
+            "name": "Marcella Durand",
+            "instagram": null
+          },
+          {
+            "name": "Dia Felix",
+            "instagram": null
+          },
+          {
+            "name": "Barbara Henning",
+            "instagram": null
+          },
+          {
+            "name": "Elizabeth Reddin",
+            "instagram": null
+          },
+          {
+            "name": "Jay Gao",
+            "instagram": null
+          },
+          {
+            "name": "Dorothy Carlos",
+            "instagram": null
+          },
+          {
+            "name": "Ted Rees",
+            "instagram": null
+          },
+          {
+            "name": "Isabel Sobral Campos",
+            "instagram": null
+          },
+          {
+            "name": "Lila Dlaboha",
+            "instagram": null
+          },
+          {
+            "name": "Grace Nissan",
+            "instagram": null
+          },
+          {
+            "name": "Kaur Alia Ahmed + Honey Pluton",
+            "instagram": null
+          },
+          {
+            "name": "Sol Cabrini",
+            "instagram": null
+          },
+          {
+            "name": "Anna Cataldo",
+            "instagram": null
+          },
+          {
+            "name": "Josef Kaplan",
+            "instagram": null
+          },
+          {
+            "name": "Jennifer Firestone",
+            "instagram": null
+          },
+          {
+            "name": "Allison Arteaga Argumedo",
+            "instagram": null
+          },
+          {
+            "name": "Don Yorty",
+            "instagram": null
+          },
+          {
+            "name": "Miranda Haymon",
+            "instagram": null
+          },
+          {
+            "name": "Geoffrey Olsen",
+            "instagram": null
+          },
+          {
+            "name": "Yoshiko Chuma",
+            "instagram": null
+          },
+          {
+            "name": "Simone White",
+            "instagram": null
+          },
+          {
+            "name": "Salma Shamel",
+            "instagram": null
+          },
+          {
+            "name": "MOTHERBOARD",
+            "instagram": null
+          },
+          {
+            "name": "Laura Henriksen",
+            "instagram": null
+          },
+          {
+            "name": "Joselia Hughes",
+            "instagram": null
+          },
+          {
+            "name": "E.A. Bethea + Patrick Holmes",
+            "instagram": null
+          },
+          {
+            "name": "MARCUS SCOTT WILLIAMS",
+            "instagram": null
+          },
+          {
+            "name": "Ed Friedman + Sam Friedman",
+            "instagram": null
+          },
+          {
+            "name": "Jacqueline Waters",
+            "instagram": null
+          },
+          {
+            "name": "Evan Welsh",
+            "instagram": null
+          },
+          {
+            "name": "Wendy Eisenberg",
+            "instagram": null
+          },
+          {
+            "name": "Anthony Roth Costanzo + Bryan Wagorn",
+            "instagram": null
+          },
+          {
+            "name": "Anne Waldman",
+            "instagram": null
+          },
+          {
+            "name": "Belly Chorus",
+            "instagram": null
+          },
+          {
+            "name": "Cuthwulf Eileen Myles",
+            "instagram": null
+          },
+          {
+            "name": "Tom Cole",
+            "instagram": null
+          },
+          {
+            "name": "L. Israh Afridi",
+            "instagram": null
+          },
+          {
+            "name": "DAYS (Ethan Philbrick + Ned Riseley)",
+            "instagram": null
+          },
+          {
+            "name": "Jimin Seo",
+            "instagram": null
+          },
+          {
+            "name": "Hamed Sinno",
+            "instagram": null
+          },
+          {
+            "name": "Ryan Sawyer",
+            "instagram": null
+          },
+          {
+            "name": "Patricia Spears Jones",
+            "instagram": null
+          },
+          {
+            "name": "Spike Einbinder",
+            "instagram": null
+          },
+          {
+            "name": "Bailey Cohen-Vera",
+            "instagram": null
+          },
+          {
+            "name": "E. R. Pulgar",
+            "instagram": null
+          },
+          {
+            "name": "Ali Jaffery",
+            "instagram": null
+          },
+          {
+            "name": "Nathan Storey",
+            "instagram": null
+          },
+          {
+            "name": "Chloë Engel",
+            "instagram": null
+          },
+          {
+            "name": "Gillian McCain",
+            "instagram": null
+          },
+          {
+            "name": "m.s. RedCherries",
+            "instagram": null
+          },
+          {
+            "name": "erica kaufman",
+            "instagram": null
+          },
+          {
+            "name": "Jess Barbagallo",
+            "instagram": null
+          },
+          {
+            "name": "Ariel Goldberg",
+            "instagram": null
+          },
+          {
+            "name": "Kat Sotelo",
+            "instagram": null
+          },
+          {
+            "name": "Hannah Baer",
+            "instagram": null
+          },
+          {
+            "name": "Patrick DeDauw",
+            "instagram": null
+          },
+          {
+            "name": "Julio Torres",
+            "instagram": null
+          },
+          {
+            "name": "Anselm Berrigan",
+            "instagram": null
+          },
+          {
+            "name": "Garrett Devoe",
+            "instagram": null
+          },
+          {
+            "name": "Christopher Rey Pérez",
+            "instagram": null
+          },
+          {
+            "name": "Brenda Coultas",
+            "instagram": null
+          },
+          {
+            "name": "Early Shinada",
+            "instagram": null
+          },
+          {
+            "name": "Tyler Ashley",
+            "instagram": null
+          },
+          {
+            "name": "Rainer Diana Hamilton",
+            "instagram": null
+          },
+          {
+            "name": "Bahaar Ahsan",
+            "instagram": null
+          },
+          {
+            "name": "Sean Donovan",
+            "instagram": null
+          },
+          {
+            "name": "Afsana Mousavi",
+            "instagram": null
+          },
+          {
+            "name": "Zora Jade Khiry",
+            "instagram": null
+          },
+          {
+            "name": "Morgan Bassichis",
+            "instagram": null
+          },
+          {
+            "name": "Peter Cramer + Jack Waters",
+            "instagram": null
+          },
+          {
+            "name": "Mohammed Zenia Siddiq Yusef Ibrahim",
+            "instagram": null
+          },
+          {
+            "name": "Ruth Mascelli",
+            "instagram": null
+          },
+          {
+            "name": "Irene Silt",
+            "instagram": null
+          },
+          {
+            "name": "Lee Ann Brown + Tony Torn",
+            "instagram": null
+          },
+          {
+            "name": "Jennifer Miller",
+            "instagram": null
+          },
+          {
+            "name": "Gundled (Eddie Baker + Colin Shop)",
+            "instagram": null
+          },
+          {
+            "name": "iiniipissiskitsaakii",
+            "instagram": null
+          },
+          {
+            "name": "Dreamcrusher",
+            "instagram": null
+          },
+          {
+            "name": "Ted Dodson",
+            "instagram": null
+          },
+          {
+            "name": "Jo Barchi",
+            "instagram": null
+          },
+          {
+            "name": "Lamin Fofana",
+            "instagram": null
+          },
+          {
+            "name": "Sahar Khraibani",
+            "instagram": null
+          },
+          {
+            "name": "MIZU",
+            "instagram": null
+          },
+          {
+            "name": "Juliet Gelfman-Randazzo",
+            "instagram": null
+          },
+          {
+            "name": "Sleth",
+            "instagram": null
+          },
+          {
+            "name": "Zefyr Lisowski",
+            "instagram": null
+          },
+          {
+            "name": "Laura Ortman + Katherine Liberovskaya",
+            "instagram": null
+          },
+          {
+            "name": "Andrea Abi-Karam",
+            "instagram": null
+          },
+          {
+            "name": "David Lindsay",
+            "instagram": null
+          },
+          {
+            "name": "NANA XOXO + Rohana",
+            "instagram": null
+          },
+          {
+            "name": "viento izquierdo-ugaz",
+            "instagram": null
+          },
+          {
+            "name": "gg200bpm",
+            "instagram": null
+          },
+          {
+            "name": "Jim Behrle",
+            "instagram": null
+          },
+          {
+            "name": "Mer Wade",
+            "instagram": null
+          },
+          {
+            "name": "Tracey McTague",
+            "instagram": null
+          },
+          {
+            "name": "Heather Glynis",
+            "instagram": null
+          },
+          {
+            "name": "Pedro López",
+            "instagram": null
+          },
+          {
+            "name": "Gary Gustavo Gomez + Cerine Z",
+            "instagram": null
+          },
+          {
+            "name": "James Barickman",
+            "instagram": null
+          },
+          {
+            "name": "Noa Mendoza",
+            "instagram": null
+          },
+          {
+            "name": "Ayaz Muratoglu",
+            "instagram": null
+          },
+          {
+            "name": "Yaz Lancaster",
+            "instagram": null
+          },
+          {
+            "name": "Roberto Montes",
+            "instagram": null
+          },
+          {
+            "name": "Kay Gabriel",
+            "instagram": null
+          },
+          {
+            "name": "Mirene Arsanios",
+            "instagram": null
+          },
+          {
+            "name": "Will Farris",
+            "instagram": null
+          },
+          {
+            "name": "Nicole Wallace",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-re-start-x-le-bain-862af4",
