@@ -3199,7 +3199,7 @@
         "date": "2027-01-09",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -3213,7 +3213,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564488",
           "https://ra.co/events/2617916"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617916"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -3224,7 +3226,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4309,21 +4311,30 @@
         "name": "Avalon Benefit 50 Mile/50K Run",
         "day": "Sat",
         "date": "2027-01-09",
-        "time": "",
-        "start": null,
+        "time": "5:00 AM",
+        "start": "05:00",
         "end": null,
         "area": "Avalon",
         "venue": "Avalon",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Billed as the oldest ultra trail run in California.",
+        "summary": "A trail ultra across Catalina Island: the run starts and ends in Avalon and covers the length of the island and back, with Pacific views, bison and aid stations. The 50 Mile starts at 5:00 am and the 50K at 6:00 am; both are listed as full, with a waiting list.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/32243/avalon-benefit-50-mile-50k-run"
+        "price": "$178.25–$188.75",
+        "tags": [
+          "running",
+          "trail run",
+          "ultramarathon",
+          "outdoors"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/32243/avalon-benefit-50-mile-50k-run",
+          "https://runsignup.com/Race/CA/Avalon/Avalonbenefitrun",
+          "https://runsignup.com/Race/Avalonbenefitrun/Page/FAQs"
+        ],
+        "tickets": [
+          "https://runsignup.com/Race/CA/Avalon/Avalonbenefitrun"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Avalon%2C%20Avalon",
           "apple": "https://maps.apple.com/?q=Avalon%2C%20Avalon"
@@ -4334,7 +4345,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/avalon-benefit-50-mile-5-0546.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

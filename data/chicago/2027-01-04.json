@@ -3107,13 +3107,13 @@
         "time": "5 pm",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Cobra Lounge",
-        "address": "",
+        "address": "235 N. Ashland Ave., Chicago, IL 60607",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$24",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/9/skanking-through-the-snow-tone-zone-skam-runaway-ricochet-rude-echoes-run-and-punch-super-rad-meskales-constant-hea-tickets"
@@ -3127,9 +3127,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/skanking-through-the-sno-15f7.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3143,13 +3143,13 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Beat Kitchen",
-        "address": "",
+        "address": "2100 W Belmont Ave, Chicago, IL 60618",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/9/social-cig-tickets"
@@ -3163,9 +3163,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/social-cig-70c4.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3179,14 +3179,17 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "West Loop",
         "venue": "Garcia's Chicago",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1001 W. Washington Blvd, Chicago, IL 60607",
+        "why": "You can dance in the pit right at the stage or take a table with service.",
+        "summary": "A general admission dance pit sits in front of the stage, with cabaret-style table seating, private booths and raised standing room around the sides.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live music",
+          "dance floor"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/9/terrapin-flyer-tickets"
         ],
@@ -3198,11 +3201,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/terrapin-flyer-7ad4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Terrapin Flyer",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-uncut-latin-0773d1",
@@ -3215,13 +3224,13 @@
         "time": "9pm-3am",
         "start": "21:00",
         "end": "03:00",
-        "area": "",
+        "area": "Chicago",
         "venue": "Cell Block",
-        "address": "",
+        "address": "3702 n halsted, chicago il 60613",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           {
@@ -3230,7 +3239,9 @@
           },
           "https://edmtrain.com/chicago-il/uncut-latin-austin-james-560097"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607037"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cell%20Block",
           "apple": "https://maps.apple.com/?q=Cell%20Block"
@@ -3239,9 +3250,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-04/uncut-latin-a19d.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4333,14 +4344,14 @@
         "date": "2027-01-09",
         "time": "09:30",
         "start": "09:30",
-        "end": null,
-        "area": "",
+        "end": "12:30",
+        "area": "Chicago",
         "venue": "Margate Fieldhouse — park fitness center, 4921 N Marine Dr",
-        "address": "",
+        "address": "4921 N Marine Dr, Chicago, IL",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/volleyball-88/events/317754377/"
@@ -4353,10 +4364,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-04/vballnetwork-saturday-at-2b97.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
