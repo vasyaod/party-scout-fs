@@ -40,8 +40,10 @@ Monday-dated within each city.
    weeks. An `active` source must be in a listed city, so 1 and 2 go together.
 3. Say what belongs to the metro, and what does not, in SOURCES.md ("What the cities
    mean"), and add the city to the table above.
-4. Add its emblem: `city-<slug>.png` in the site root and `icons/<slug>/`
-   (`icons/README.md`). party-scout-ui needs the same file and the slug.
+4. Add its emblem: `city-<slug>.png` in the site root, a 96×96 PNG with a transparent
+   background, under 256 KB. This is the live icon, and no other repo needs a change for
+   it. Its source files go in `icons/<slug>/`; `icons/README.md` has the details and how
+   to replace an icon.
 
 Do **not** create `data/<slug>/`. The service does, with its `index.json` and its
 `stats.json` entry, in the commit that carries the first card. Then the service has to

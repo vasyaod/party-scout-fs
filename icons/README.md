@@ -16,11 +16,18 @@ icons/<slug>/
   (issue #52 has it), as is New York's.
 - **new-york** — Statue of Liberty and the Empire State Building + sunset.
 
-The live UI loads a small display copy from the site root (`/city-<slug>.png`, 96×96); this
-folder is the **original + SVG + extra-resolution cache** to pull from whenever a
-different size is needed. Regenerate the downscales from `original.png` with PIL
-(`Image.resize(..., LANCZOS)`). Keep the neon-purple `#7c5cff`/`#c86bff` palette and a
-transparent background when adding a new city's emblem.
+The live icon is a small display copy in the site root: `city-<slug>.png`, 96×96, under
+256 KB. party-scout-service reads that file and gives it to the website and the phone app
+(`GET /events/cities`), so it is the only copy to keep. This folder is the **original +
+SVG + extra-resolution cache** to pull from whenever a different size is needed.
+Regenerate the downscales from `original.png` with PIL (`Image.resize(..., LANCZOS)`).
+Keep the neon-purple `#7c5cff`/`#c86bff` palette and a transparent background when adding
+a new city's emblem.
+
+**To replace an icon**, commit a new `city-<slug>.png` under the same name, and update
+`icons/<slug>/` with it. The service offers the new icon about 15 minutes after GitHub
+Pages publishes the file, and the website and installed apps show it the next time they
+are opened. Only phone app builds older than 42 keep the icons packed inside them.
 
 ## Mascot
 
