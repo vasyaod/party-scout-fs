@@ -4918,22 +4918,23 @@
         "name": "The 16th Annual Bowie Bash! The Rise and Fall of Ziggy Stardust",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "",
-        "start": null,
+        "time": "9:30pm",
+        "start": "21:30",
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Great American Music Hall",
-        "address": "",
+        "address": "859 O'farrell Street, San Francisco, CA 94109",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20–$29",
         "tags": [],
         "sources": [
           {
             "url": "https://gamh.com/calendar/",
             "hidden": true
-          }
+          },
+          "https://dothebay.com/events/2027/1/15/the-16th-annual-bowie-bash-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -4943,10 +4944,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/the-16th-annual-bowie-ba-b86d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5140,17 +5141,22 @@
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Stanford",
         "venue": "The Studio",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Understated, guitar-laced comedy from a performer who has appeared multiple times on The Tonight Show.",
+        "summary": "Actor, comedian and writer Nick Thune is known for deadpan delivery, absurdist storytelling and offbeat musical comedy, with stand-up specials Folk Hero, Good Guy and Born Young.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$47–$61",
+        "tags": [
+          "comedy",
+          "stand-up",
+          "musical comedy"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/15/hysterical-nick-thune-tickets",
-          "https://dothebay.com/events/2027/1/15/hysterical-nick-thune"
+          "https://dothebay.com/events/2027/1/15/hysterical-nick-thune",
+          "https://live.stanford.edu/events/26-27season/studio/hysterical-nick-thune/program/"
         ],
         "tickets": [],
         "maps": {
@@ -5163,8 +5169,15 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35271617/bf87c816-5030-4e44-8d98-a481db2c65dd.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Nick Thune",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-jus-dance-feat-rated-r-227f3d",
@@ -5176,10 +5189,10 @@
         "date": "2027-01-15",
         "time": "10pm-12am",
         "start": "22:00",
-        "end": null,
+        "end": "00:00",
         "area": "Campbell",
         "venue": "Cardiff Lounge (Campbell)",
-        "address": "",
+        "address": "260 East Campbell Avenue, Campbell, CA 95008",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -5188,7 +5201,9 @@
         "sources": [
           "https://www.eventbrite.com/e/jus-dance-feat-rated-r-tickets-2007180966302"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/jus-dance-feat-rated-r-tickets-2007180966302"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cardiff%20Lounge%20%28Campbell%29%2C%20Campbell",
           "apple": "https://maps.apple.com/?q=Cardiff%20Lounge%20%28Campbell%29%2C%20Campbell"
@@ -5196,10 +5211,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/jus-dance-feat-rated-r-f382.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5212,7 +5227,7 @@
         "date": "2027-01-15",
         "time": "2:30 PM",
         "start": "14:30",
-        "end": null,
+        "end": "15:45",
         "area": "San Francisco",
         "venue": "The Midway",
         "address": "900 Marin St., San Francisco, CA 94124",
@@ -5224,9 +5239,14 @@
         "sources": [
           "https://themidwaysf.com/events/mort-garson-plantasia-selected-works-listen-409b1770-d66",
           "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-230pm-tickets-2007041635560",
-          "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-430pm-tickets-2007041642581"
+          {
+            "url": "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-430pm-tickets-2007041642581",
+            "hidden": true
+          }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-230pm-tickets-2007041635560"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
           "apple": "https://maps.apple.com/?q=The%20Midway"
@@ -5237,32 +5257,38 @@
         "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199945002%2F2990344964406%2F1%2Foriginal.20261217-014002?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a532a46af49d4c009a693322759c69f7",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-todd-barry-natasha-leggero-do-91e345",
         "eid": "todd-barry-natasha-legge-3497",
         "track": "music",
-        "category": "",
+        "category": "Comedy",
         "name": "Todd Barry & Natasha Leggero Do Standup at a Sporting Goods Store For Some Reason",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "21:30",
         "start": "21:30",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "Presidio",
         "venue": "Sports Basement Presidio",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Two TV regulars in a sporting goods store: Barry is heard on \"Bob's Burgers\", and Leggero co-hosts \"The Endless Honeymoon Podcast\" with Moshe Kasher.",
+        "summary": "Stand-up from Todd Barry, whose specials include \"Domestic Shorthair\", and Natasha Leggero, creator and star of Comedy Central's \"Another Period\". Hosted by Hunaid Shakoor.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/15/todd-barry-natasha-leggero-do-standup-at-a-sporting-goods-store-for-some-reason-tickets"
+        "price": "$57.65",
+        "tags": [
+          "comedy",
+          "standup"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/15/todd-barry-natasha-leggero-do-standup-at-a-sporting-goods-store-for-some-reason-tickets",
+          "https://www.eventbrite.com/e/2004616841937/"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/2004616841937/"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sports%20Basement%20Presidio",
           "apple": "https://maps.apple.com/?q=Sports%20Basement%20Presidio"
@@ -5270,11 +5296,27 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/todd-barry-natasha-legge-3497.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Todd Barry",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Natasha Leggero",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Hunaid Shakoor",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-the-16th-annual-bowie-bash-ban-858c8c",
@@ -6582,14 +6624,14 @@
         "date": "2027-01-15",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "SF",
         "venue": "Mission Cliffs, 2295 Harrison St",
-        "address": "",
+        "address": "2295 Harrison St, San Francisco, CA",
         "why": "",
         "summary": "",
         "promoter": "Queer Crush Climbing (NorCal)",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/queer-crush-norcal/events/317972934/"
@@ -6602,10 +6644,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/queer-crush-mission-clif-f825.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

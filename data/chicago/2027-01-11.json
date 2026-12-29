@@ -1560,8 +1560,8 @@
         "date": "2027-01-15",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Smartbar",
         "address": "3730 N. Clark St; Chicago, IL 60613; United States",
         "why": "",
@@ -1586,7 +1586,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2604330"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Smartbar",
           "apple": "https://maps.apple.com/?q=Smartbar"
@@ -1597,7 +1599,7 @@
         "image": "https://images.ra.co/bfb088411bc0ec5724f164605fe5fabc4eace509.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1616,13 +1618,13 @@
         "time": "9:30 pm",
         "start": "21:30",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Subterranean",
         "address": "2011 W. North Ave, Chicago, IL 60647",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$17–$23",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/15/broadway-rave-tickets",
@@ -1639,7 +1641,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18226026/1797990496.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1658,20 +1660,24 @@
         "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Prysm",
-        "address": "",
+        "address": "1543 N Kingsbury St",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$27–$36",
         "tags": [],
         "sources": [
           "https://www.axs.com/events/1731019",
           "https://edmtrain.com/chicago-il/nick-curly-558206",
-          "https://edmtrain.com/tours/nick-curly-466"
+          "https://edmtrain.com/tours/nick-curly-466",
+          "https://ra.co/events/2603341",
+          "https://do312.com/events/2027/1/15/cecille-records-takeover-nick-curly-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603341"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Prysm",
           "apple": "https://maps.apple.com/?q=Prysm"
@@ -1679,14 +1685,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/cecille-records-takeover-c6f5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Nick Curly"
+            "name": "Nick Curly",
+            "instagram": "nick.curly"
+          },
+          {
+            "name": "Reboot",
+            "instagram": "soundslikereboot"
+          },
+          {
+            "name": "Andino",
+            "instagram": null
           }
         ]
       },
@@ -1700,8 +1715,8 @@
         "date": "2027-01-15",
         "time": "10pm-4am",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Sound Bar Chicago",
         "address": "226 W. Ontario St., Chicago, IL 60654",
         "why": "",
@@ -1727,7 +1742,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYWUwNTIwNzMtNzkxMi00MzhhLTgyZjItNDkwYzNlY2ZhMzZkIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1746,16 +1761,21 @@
         "time": "7:30 pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Arlington Heights",
         "venue": "Hey Nonny",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "10 S. Vail Ave., Arlington Heights, IL 60005",
+        "why": "His songs carry the values of his farming grandparents and city street sense, written for people who put in a long day, in small towns and big ones alike.",
+        "summary": "Chicago Farmer is Cody Diekhoff, a working-class folk musician from small-town Delavan, Illinois, who settled in Chicago in 2003 and is deeply inspired by John Prine.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$26–$56",
+        "tags": [
+          "folk",
+          "singer-songwriter",
+          "live music"
+        ],
         "sources": [
-          "https://do312.com/events/2027/1/15/chicago-farmer-tickets"
+          "https://do312.com/events/2027/1/15/chicago-farmer-tickets",
+          "https://www.heynonny.com/shows/chicago-farmer-15-jan"
         ],
         "tickets": [],
         "maps": {
@@ -1765,11 +1785,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/chicago-farmer-8adb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chicago Farmer",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-djay-mando-eea68e",
@@ -1781,8 +1807,8 @@
         "date": "2027-01-15",
         "time": "9pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "Chicago",
         "venue": "2033 West North Avenue",
         "address": "2033 West North Avenue, Chicago, Illinois 60647",
         "why": "",
@@ -1793,7 +1819,9 @@
         "sources": [
           "https://dice.fm/event/bvbmxv-djay-mando-15th-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/bvbmxv-djay-mando-15th-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2033%20West%20North%20Avenue",
           "apple": "https://maps.apple.com/?q=2033%20West%20North%20Avenue"
@@ -1804,7 +1832,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-12-15/73339e26-a6d4-4017-b8db-f1b730277f17.jpg?rect=0%2C400%2C2000%2C1200",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1818,7 +1846,7 @@
         "time": "9pm-1am",
         "start": "21:00",
         "end": "01:00",
-        "area": "",
+        "area": "Chicago",
         "venue": "Chop Shop",
         "address": "2033 West North Avenue, Chicago, Illinois 60647",
         "why": "",
@@ -1827,9 +1855,13 @@
         "price": "$19.83",
         "tags": [],
         "sources": [
-          "https://dice.fm/event/6b200204cc56820001136972"
+          "https://dice.fm/event/6b200204cc56820001136972",
+          "https://dice.fm/event/bvbmxv-djay-mando-15th-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6b200204cc56820001136972",
+          "https://dice.fm/event/bvbmxv-djay-mando-15th-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Chop%20Shop",
           "apple": "https://maps.apple.com/?q=Chop%20Shop"
@@ -1840,7 +1872,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-12-15/73339e26-a6d4-4017-b8db-f1b730277f17.jpg?rect=0%2C400%2C2000%2C1200",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1852,9 +1884,9 @@
         "day": "Fri",
         "date": "2027-01-15",
         "time": "22:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "TBA",
         "address": "",
         "why": "",
@@ -1865,7 +1897,9 @@
         "sources": [
           "https://ra.co/events/2578830"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2578830"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
@@ -1873,7 +1907,7 @@
         "image": "https://images.ra.co/27415b65901f8ae81c646180068b904203f41beb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1895,9 +1929,9 @@
         "day": "Fri",
         "date": "2027-01-15",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "smartbar",
         "address": "3730 N. Clark St; Chicago, IL 60613; United States",
         "why": "",
@@ -1908,7 +1942,9 @@
         "sources": [
           "https://ra.co/events/2604175"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2604175"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=3730%20N.%20Clark%20St%3B%20Chicago%2C%20IL%2060613%3B%20United%20States"
@@ -1919,7 +1955,7 @@
         "image": "https://images.ra.co/2ac6d2cc780078cdef6b3c02074c4c3e259bbf2b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4972,8 +5008,8 @@
         "date": "2027-01-15",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Chicago",
         "venue": "Brooklyn Boulders, 100 South Morgan Street",
         "address": "100 South Morgan Street, Chicago, IL",
         "why": "",
@@ -4995,7 +5031,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/1/f/b/d/highres_509588125.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

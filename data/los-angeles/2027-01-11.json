@@ -4045,7 +4045,7 @@
         "date": "2027-01-16",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St (Ste C), Los Angeles, CA 90015, USA",
@@ -4058,7 +4058,9 @@
           "https://fka.social/events/afters-tooneyverse-2027-01-16",
           "https://ra.co/events/2617926"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617926"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%20%28Ste%20C%29%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%20%28Ste%20C%29%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -4069,7 +4071,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4938,14 +4940,14 @@
         "date": "2027-01-16",
         "time": "16:50",
         "start": "16:50",
-        "end": null,
-        "area": "",
+        "end": "18:20",
+        "area": "Los Angeles",
         "venue": "Exposition Park, 700 Exposition Park Dr",
-        "address": "",
+        "address": "700 Exposition Park Dr, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Los Angeles Co-Ed Pickup Soccer - Pezo",
-        "price": "",
+        "price": "$12",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317984673/"
@@ -4959,9 +4961,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/co-ed-pickup-soccer-los-10e5.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
