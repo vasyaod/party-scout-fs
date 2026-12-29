@@ -2572,7 +2572,7 @@
         "date": "2027-01-07",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -2586,7 +2586,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564486",
           "https://ra.co/events/2617914"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617914"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -2597,7 +2599,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2613,21 +2615,29 @@
         "name": "BASSLAND: ØBANA, Jack RABBIT, Suni, Aerious",
         "day": "Thu",
         "date": "2027-01-07",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm-12am",
+        "start": "21:00",
+        "end": "00:00",
+        "area": "Rowland Heights",
         "venue": "Banana Bay Restaurant",
         "address": "18230 Colima Rd, Rowland Heights, CA 91748, USA",
-        "why": "",
-        "summary": "",
+        "why": "A free, all-ages Thursday for the bass crew to kick off 2027 on the dance floor.",
+        "summary": "Bassland returns to Banana Bay in Rowland Heights with a free bass night: Jack Rabbit at 9, Obanaxx at 9:45, Suni at 10:30 and Aerious closing from 11:15 to midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/los-angeles-ca/bassland-obana-563896"
+        "price": "Free",
+        "tags": [
+          "bass",
+          "dubstep",
+          "free",
+          "all-ages"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/los-angeles-ca/bassland-obana-563896",
+          "https://www.eventbrite.com/e/bass-crew-where-you-at-thursday-january-7-bassland-is-back-at-tickets-2007778942866"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/bass-crew-where-you-at-thursday-january-7-bassland-is-back-at-tickets-2007778942866"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA",
           "apple": "https://maps.apple.com/?q=18230%20Colima%20Rd%2C%20Rowland%20Heights%2C%20CA%2091748%2C%20USA"
@@ -2635,23 +2645,27 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/bassland-bana-jack-rabbi-151d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "ØBANA"
+            "name": "ØBANA",
+            "set_time": "21:45"
           },
           {
-            "name": "Jack RABBIT"
+            "name": "Jack RABBIT",
+            "set_time": "21:00"
           },
           {
-            "name": "Suni"
+            "name": "Suni",
+            "set_time": "22:30"
           },
           {
-            "name": "Aerious"
+            "name": "Aerious",
+            "set_time": "23:15"
           }
         ]
       },
@@ -2665,19 +2679,26 @@
         "date": "2027-01-07",
         "time": "22:00-02:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Arts District",
         "venue": "ANIMAL LA",
-        "address": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "queer",
+          "dance"
+        ],
         "sources": [
+          "https://ra.co/events/2616444",
+          "https://www.timeout.com/los-angeles/bars/animal-la"
+        ],
+        "tickets": [
           "https://ra.co/events/2616444"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -2685,15 +2706,16 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-04/derek-monteiro-38ee.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Derek Monteiro",
-            "instagram": "djderekmonteiro"
+            "instagram": "djderekmonteiro",
+            "set_time": "22:00"
           }
         ]
       },
@@ -2708,7 +2730,7 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "El Rey Theatre LA",
         "address": "5515 Wilshire Blvd, Los Angeles, CA 90036, USA",
         "why": "",
@@ -2730,7 +2752,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {

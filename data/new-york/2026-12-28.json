@@ -13375,14 +13375,18 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Atlantic City",
         "venue": "Hard Rock Hotel & Casino",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1000 Boardwalk, Atlantic City, NJ 08401",
+        "why": "Three acts from different genres and generations share one stage and perform their most definitive songs together.",
+        "summary": "DJ Cassidy brings Nile Rodgers & Chic, Bell Biv DeVoe and Ja Rule onto one stage for a continuous, collaborative show of their anthems, spanning four decades of disco, R&B and hip hop.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "disco",
+          "r&b",
+          "hip hop"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/1/dj-cassidy-s-pass-the-mic-live-into-the-new-year-tickets"
         ],
@@ -13394,11 +13398,30 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/dj-cassidy-s-pass-the-mi-b1b9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Cassidy",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Nile Rodgers & Chic",
+            "instagram": null
+          },
+          {
+            "name": "Bell Biv DeVoe",
+            "instagram": null
+          },
+          {
+            "name": "Ja Rule",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-errant-forms-new-year-new-foot-0f98c0",
@@ -13409,20 +13432,22 @@
         "day": "Fri",
         "date": "2027-01-01",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Mood Ring",
-        "address": "",
+        "address": "1260 Myrtle Ave, Brooklyn, NY 11221, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2605374"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2605374"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Mood%20Ring",
           "apple": "https://maps.apple.com/?q=Mood%20Ring"
@@ -13430,10 +13455,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/errant-forms-new-year-ne-35d2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -13466,9 +13491,9 @@
         "day": "Fri",
         "date": "2027-01-01",
         "time": "05:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "05:00",
+        "end": "22:00",
+        "area": "New York",
         "venue": "Refuge",
         "address": "366 Ten Eyck St, Brooklyn, NY 11206",
         "why": "",
@@ -13481,7 +13506,10 @@
           "https://ra.co/events/2593345",
           "https://edmtrain.com/new-york-city-ny/refuge-new-years-day-marathon-victor-calderone-532095"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/eternia-new-years-day-victor-calderone-dj-three-tickets-1987879779934",
+          "https://ra.co/events/2593345"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=366%20Ten%20Eyck%20St%2C%20Brooklyn%2C%20NY%2011206",
           "apple": "https://maps.apple.com/?q=366%20Ten%20Eyck%20St%2C%20Brooklyn%2C%20NY%2011206"
@@ -13492,7 +13520,7 @@
         "image": "https://images.ra.co/b18c155cc5376bb569096483cccf0b4655e2fb98.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -20116,19 +20144,24 @@
         "time": "05:55 AM",
         "start": "05:55",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Start the year on the bike with the club and finish over coffee.",
+        "summary": "NYCC's first ride of 2027: 4-6 Central Park laps at endurance pace in a rotating paceline, then coffee at LPQ. Meet and talk at 5:55, wheels down at 6 sharp.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "cycling",
+          "group ride",
+          "Central Park"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/Jpzgnv"
         ],
         "tickets": [],
         "maps": {
@@ -20141,7 +20174,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -20155,7 +20188,7 @@
         "time": "09:30 AM",
         "start": "09:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "New York",
         "address": "",
         "why": "",
@@ -20180,7 +20213,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

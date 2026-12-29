@@ -10037,7 +10037,7 @@
         "date": "2027-01-03",
         "time": "9:30pm-1:30am",
         "start": "21:30",
-        "end": null,
+        "end": "01:30",
         "area": "Santa Cruz",
         "venue": "The Blue Lagoon (Santa Cruz)",
         "address": "",
@@ -10057,10 +10057,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/the-box-w-djs-special-gu-5107.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10074,14 +10074,18 @@
         "time": "17:30",
         "start": "17:30",
         "end": null,
-        "area": "",
+        "area": "Concord",
         "venue": "Toyota Pavilion at Concord",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2000 Kirker Pass Road, Concord, CA 94521",
+        "why": "It can turn the drive through Magic of Lights into more of an adventure, and it comes with replaceable batteries installed.",
+        "summary": "A light-up toy saber with a red-and-white striped handle, a brightly colored glowing blade and playful sound effects, made for a trip through Magic of Lights.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15 saber presale",
+        "tags": [
+          "holiday",
+          "lights",
+          "family"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/3/protector-saber-tickets"
         ],
@@ -10093,10 +10097,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/protector-saber-85de.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10109,7 +10113,7 @@
         "date": "2027-01-03",
         "time": "4:00 PM",
         "start": "16:00",
-        "end": null,
+        "end": "23:00",
         "area": "San Francisco",
         "venue": "Pier 80 Warehouse",
         "address": "401 Cesar Chavez St, San Francisco, CA 94124",
@@ -10119,9 +10123,13 @@
         "price": "$137.14",
         "tags": [],
         "sources": [
-          "https://themidwaysf.com/events/ru-fu-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-2d8ea6f8-f3f"
+          "https://themidwaysf.com/events/ru-fu-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-2d8ea6f8-f3f",
+          "https://ra.co/events/2557159",
+          "https://dothebay.com/events/2027/1/3/rufus-du-sol-dj-set-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2557159"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Pier%2080%20Warehouse%2C%20San%20Francisco",
           "apple": "https://maps.apple.com/?q=Pier%2080%20Warehouse%2C%20San%20Francisco"
@@ -10129,11 +10137,33 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2026-12-28/rufus-du-sol-dj-set-dixo-1083.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Rüfüs Du Sol",
+            "instagram": null
+          },
+          {
+            "name": "[DJ Set]",
+            "instagram": null
+          },
+          {
+            "name": "Dixon B2B Jimi Jules",
+            "instagram": null
+          },
+          {
+            "name": "Julya Karma",
+            "instagram": "julya_karma"
+          },
+          {
+            "name": "RICHE",
+            "instagram": "riche"
+          }
+        ]
       }
     ],
     "sports": [
@@ -11377,15 +11407,21 @@
         "date": "2027-01-03",
         "time": "08:00",
         "start": "08:00",
-        "end": null,
-        "area": "",
+        "end": "10:00",
+        "area": "Lakeshore",
         "venue": "SFSU Softball Field, Font Blvd, San Francisco, CA 94132, USA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "Font Blvd, San Francisco, CA 94132, USA",
+        "why": "A free, friendly morning game with a no-harsh-tackles rule, looking for extra players.",
+        "summary": "A pickup soccer game on the field next to the SFSU softball field, open to all skill levels. Bring your cleats.",
         "promoter": "San Francisco Sunday Pick-Up Soccer",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "soccer",
+          "pickup",
+          "all-levels",
+          "free",
+          "outdoors"
+        ],
         "sources": [
           "https://www.meetup.com/san-francisco-sunday-pick-up-soccer/events/317982926/"
         ],
@@ -11400,7 +11436,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
