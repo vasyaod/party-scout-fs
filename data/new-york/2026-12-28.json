@@ -18361,20 +18361,22 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Club Rawhide",
-        "address": "",
+        "address": "250 W 26TH ST",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30",
         "tags": [],
         "sources": [
           "https://ra.co/events/2610508"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2610508"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Club%20Rawhide",
           "apple": "https://maps.apple.com/?q=Club%20Rawhide"
@@ -18382,10 +18384,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/rawbeef-01-02-27-a3f7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -18397,20 +18399,29 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "17:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "17:00",
+        "end": "03:00",
+        "area": "Lower East Side",
         "venue": "San Antonios",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://ra.co/events/2585240"
+        "address": "247 Eldridge St, New York, NY 10002, US",
+        "why": "Cheap drink specials and free hotdogs at what the organizers call the #1 reggaeton bar in New York City.",
+        "summary": "A reggaeton bar party at San Antonios with $5 shots, $6 beers, $8 margaritas and free hotdogs. VIP bottle service and birthday reservations are available; 21 and over with a physical ID.",
+        "promoter": "Perreo Parrty",
+        "price": "$9.95+",
+        "tags": [
+          "reggaeton",
+          "latin",
+          "bar party",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://ra.co/events/2585240",
+          "https://feverup.com/m/286121"
+        ],
+        "tickets": [
+          "https://ra.co/events/2585240",
+          "https://feverup.com/m/286121"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Antonios",
           "apple": "https://maps.apple.com/?q=San%20Antonios"
@@ -18418,10 +18429,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/reggaeton-on-houston-lat-3131.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -18433,20 +18444,22 @@
         "day": "Sat",
         "date": "2027-01-02",
         "time": "00:00-06:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "00:00",
+        "end": "06:00",
+        "area": "New York",
         "venue": "Delirium",
-        "address": "",
+        "address": "286 Meserole, Brooklyn, NY 11206, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2616863"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616863"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Delirium",
           "apple": "https://maps.apple.com/?q=Delirium"
@@ -18454,10 +18467,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/select-listening-by-dark-d465.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -18486,18 +18499,21 @@
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Signal Brooklyn",
-        "address": "",
+        "address": "175 Morgan Ave, Brooklyn, NY 11237",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
         "tags": [],
         "sources": [
-          "https://edmtrain.com/new-york-city-ny/shonky-551360"
+          "https://edmtrain.com/new-york-city-ny/shonky-551360",
+          "https://ra.co/events/2577615"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2577615"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Signal%20Brooklyn",
           "apple": "https://maps.apple.com/?q=Signal%20Brooklyn"
@@ -18506,9 +18522,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/new-york/2026-12-28/shonky-b1cc.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -21711,14 +21727,14 @@
         "date": "2027-01-02",
         "time": "09:30",
         "start": "09:30",
-        "end": null,
-        "area": "",
+        "end": "11:30",
+        "area": "New York",
         "venue": "Time Out Market Union Square, 124 E 14th St",
-        "address": "",
+        "address": "124 E 14th St, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/nyc-informal-running-club-home-of-tmirce-nyc/events/317810299/"
@@ -21731,10 +21747,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/run-brunch-brunch-in-uni-2ee0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -21747,14 +21763,14 @@
         "date": "2027-01-02",
         "time": "17:50",
         "start": "17:50",
-        "end": null,
-        "area": "",
+        "end": "20:00",
+        "area": "New York",
         "venue": "Bushwick Inlet Park, N. 10th Street and Kent Avenue",
-        "address": "",
+        "address": "N. 10th Street and Kent Avenue, Brooklyn, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$6",
         "tags": [],
         "sources": [
           "https://www.meetup.com/meetup-group-boroughs123/events/317815798/"
@@ -21767,10 +21783,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/saturday-competitive-bal-d824.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -21783,14 +21799,14 @@
         "date": "2027-01-02",
         "time": "08:15",
         "start": "08:15",
-        "end": null,
-        "area": "",
+        "end": "11:15",
+        "area": "New York",
         "venue": "P.O. Reinaldo Salgado Playground, 750 Monroe St, Brooklyn, NY 11221, USA",
-        "address": "",
+        "address": "750 Monroe St, Brooklyn, NY 11221, USA, Brooklyn, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/brooklynsoccerfc/events/317809638/"
@@ -21803,10 +21819,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/saturday-morning-pick-up-c814.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -21819,14 +21835,14 @@
         "date": "2027-01-02",
         "time": "08:00",
         "start": "08:00",
-        "end": null,
-        "area": "",
+        "end": "10:00",
+        "area": "New York",
         "venue": "Cannelle, 5-11 47th Ave.",
-        "address": "",
+        "address": "5-11 47th Ave., Long Island City, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/longislandcity-runners/events/317809682/"
@@ -21839,10 +21855,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/saturday-morning-run-4-1-fb4b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
