@@ -6731,19 +6731,25 @@
         "time": "11 pm - 4 am",
         "start": "23:00",
         "end": "04:00",
-        "area": "New York",
+        "area": "Chelsea",
         "venue": "Marquee",
         "address": "289 10th Avenue, New York, NY 10001",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$55.52",
+        "tags": [
+          "electronic",
+          "21+"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/gareth-emery-552117",
-          "https://donyc.com/events/2027/1/9/gareth-emery-tickets"
+          "https://donyc.com/events/2027/1/9/gareth-emery-tickets",
+          "https://dice.fm/event/r32ll5-gareth-emery-9th-jan-marquee-new-york-new-york-city-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/r32ll5-gareth-emery-9th-jan-marquee-new-york-new-york-city-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=289%2010th%20Avenue%2C%20New%20York%2C%20NY%2010001",
           "apple": "https://maps.apple.com/?q=289%2010th%20Avenue%2C%20New%20York%2C%20NY%2010001"
@@ -6771,20 +6777,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "19:00-22:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "22:00",
+        "area": "New York",
         "venue": "Bossa Nova Civic Club",
-        "address": "",
+        "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://ra.co/events/2585404"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2585404"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bossa%20Nova%20Civic%20Club",
           "apple": "https://maps.apple.com/?q=Bossa%20Nova%20Civic%20Club"
@@ -6792,10 +6800,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/happy-hour-resonance-wit-0ca2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6821,9 +6829,9 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "23:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "23:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "Elsewhere",
         "address": "599 Johnson Ave, Brooklyn, NY 11237 USA",
         "why": "",
@@ -6835,7 +6843,10 @@
           "https://ra.co/events/2603365",
           "https://www.eventbrite.com/e/hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-tickets-2004611326440"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2603365",
+          "https://www.eventbrite.com/e/hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-tickets-2004611326440"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=599%20Johnson%20Ave%2C%20Brooklyn%2C%20NY%2011237%20USA",
           "apple": "https://maps.apple.com/?q=599%20Johnson%20Ave%2C%20Brooklyn%2C%20NY%2011237%20USA"
@@ -6846,7 +6857,7 @@
         "image": "https://images.ra.co/048a52f99337d7c68ff1833b3016ff6aeed93be8.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6875,19 +6886,25 @@
         "time": "8:30pm",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "the stone",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "55 West 13th Street",
+        "why": "The closing night of Shelley Hirsch's four-night Stone residency, with John Zorn among the players.",
+        "summary": "A classic Stone improv night featuring Shelley Hirsch, joined by friends on electronics, piano, trombone, percussion and sax.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "experimental",
+          "improv",
+          "avant-garde"
+        ],
         "sources": [
           {
             "url": "http://thestonenyc.com/calendar.php",
             "hidden": true
-          }
+          },
+          "http://thestonenyc.com/calendar.php?month=1",
+          "http://thestonenyc.com/"
         ],
         "tickets": [],
         "maps": {
@@ -6900,8 +6917,38 @@
         "image": "https://api.party-scout.app/img/new-york/2027-01-04/hirsch-4-4-shelley-hirsc-44f2.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Shelley Hirsch",
+            "instagram": null
+          },
+          {
+            "name": "Ikue Mori",
+            "instagram": null
+          },
+          {
+            "name": "David Weinstein",
+            "instagram": null
+          },
+          {
+            "name": "Anthony Coleman",
+            "instagram": null
+          },
+          {
+            "name": "Jim Staley",
+            "instagram": null
+          },
+          {
+            "name": "Nava Dunkelman",
+            "instagram": null
+          },
+          {
+            "name": "John Zorn",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-jams-a-late-90-s-2000-s-r-b-po-b675be",
@@ -6914,13 +6961,13 @@
         "time": "11 pm",
         "start": "23:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Le Poisson Rouge",
         "address": "158 Bleecker Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$16",
         "tags": [],
         "sources": [
           "https://donyc.com/events/2027/1/9/jams-a-late-90-s-2000-s-r-b-pop-and-hip-hop-party-tickets"
@@ -6936,7 +6983,7 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36051918/99d9bc39-fa6f-4900-bf20-653cbabb337f.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6950,19 +6997,20 @@
         "time": "7pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Maspeth",
         "venue": "the laundromat",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "NOTAFLOF",
         "tags": [],
         "sources": [
           {
             "url": "https://nyc-noise.com/",
             "hidden": true
-          }
+          },
+          "https://www.instagram.com/olidremembers/p/DgSsDEQkTt4/"
         ],
         "tickets": [],
         "maps": {
@@ -6975,8 +7023,26 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Katy Pinke",
+            "instagram": "__katypinke"
+          },
+          {
+            "name": "Jetties",
+            "instagram": "jettties"
+          },
+          {
+            "name": "Oli D Remembers",
+            "instagram": "olidremembers"
+          },
+          {
+            "name": "the Star Family Singers",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-let-s-dance-brooklyn-x-third-f-2a88d1",
@@ -6987,20 +7053,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "14:00-20:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "14:00",
+        "end": "20:00",
+        "area": "New York",
         "venue": "Nowadays",
-        "address": "",
+        "address": "56-06 Cooper Ave. Ridgewood, NY 11385 USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$10–$15",
         "tags": [],
         "sources": [
           "https://ra.co/events/2610361"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2610361"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Nowadays",
           "apple": "https://maps.apple.com/?q=Nowadays"
@@ -7008,10 +7076,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/let-s-dance-brooklyn-x-t-b947.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7037,20 +7105,22 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "SILO",
-        "address": "",
+        "address": "90 Scott Ave, East Williamsburg, Brooklyn",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
           "https://ra.co/events/2593473"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2593473"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SILO",
           "apple": "https://maps.apple.com/?q=SILO"
@@ -7058,10 +7128,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-04/machine-thirst-fumi-47ff.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7071,6 +7141,10 @@
           {
             "name": "Firebunny",
             "instagram": "Firebunny"
+          },
+          {
+            "name": "ØKULT",
+            "instagram": null
           }
         ]
       },
