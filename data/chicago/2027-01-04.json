@@ -2515,17 +2515,25 @@
         "time": "9pm",
         "start": "21:00",
         "end": null,
-        "area": "Chicago",
+        "area": "Lincoln Park",
         "venue": "Park West",
         "address": "322 W Armitage Ave, Chicago, IL 60614",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "french house",
+          "funky house",
+          "disco"
+        ],
         "sources": [
           "https://www.axs.com/events/1695007/daft-punk-night-tickets?cid=afffboea",
-          "https://do312.com/events/2027/1/9/daft-punk-night-tickets"
+          "https://do312.com/events/2027/1/9/daft-punk-night-tickets",
+          {
+            "url": "https://19hz.info/eventlisting_CHI.php",
+            "hidden": true
+          }
         ],
         "tickets": [],
         "maps": {
@@ -2552,7 +2560,7 @@
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Empty Bottle",
         "address": "1035 N. Western Ave., Chicago, IL 60622",
         "why": "",
@@ -2574,7 +2582,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17933288/1791407963.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2588,7 +2596,7 @@
         "time": "6 pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Thalia Hall",
         "address": "1227 W. 18th Street, Chicago, IL 60608",
         "why": "",
@@ -2610,7 +2618,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18067104/1794397222.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2624,13 +2632,13 @@
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Lincoln Hall",
         "address": "2424 N Lincoln Ave, Chicago, IL 60614",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$30–$35",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/9/horsegirl-tickets"
@@ -2646,7 +2654,7 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35506903/3e91d733-04ff-43ec-8384-24f231ef431c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2658,9 +2666,9 @@
         "day": "Sat",
         "date": "2027-01-09",
         "time": "20:00-02:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "20:00",
+        "end": "02:00",
+        "area": "Chicago",
         "venue": "Epiphany Center for the Arts",
         "address": "201 S Ashland Ave; Chicago, IL 60607; United States",
         "why": "",
@@ -2672,7 +2680,9 @@
           "https://ra.co/events/2609177",
           "https://edmtrain.com/chicago-il/hortechna-sakrament-1yr-anniv-horen-560761"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2609177"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=201%20S%20Ashland%20Ave%3B%20Chicago%2C%20IL%2060607%3B%20United%20States",
           "apple": "https://maps.apple.com/?q=201%20S%20Ashland%20Ave%3B%20Chicago%2C%20IL%2060607%3B%20United%20States"
@@ -2683,7 +2693,7 @@
         "image": "https://images.ra.co/d223fab0601902f68acd954862ca80ed4aa600b0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2728,13 +2738,13 @@
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Ramova Theatre",
         "address": "3520 S Halsted St., Chicago, IL 60609",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$21",
         "tags": [],
         "sources": [
           "https://do312.com/events/2027/1/9/killmoves-tickets"
@@ -2750,7 +2760,7 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35506415/a6ea6779-fafd-40af-a8eb-c0e964b4ca7f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -2764,18 +2774,25 @@
         "time": "6:30 pm",
         "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "River North",
         "venue": "House of Blues",
         "address": "329 N Dearborn St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "classic rock",
+          "hard rock",
+          "tribute"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/9/led-zeppelin-2-jimmy-s-picks-birthday-bash-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/led-zeppelin-2-jimmys-picks-birthday-chicago-illinois-01-09-2027/event/0400652FC959DDDC"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=329%20N%20Dearborn%20St.%2C%20Chicago%2C%20IL%2060654",
           "apple": "https://maps.apple.com/?q=329%20N%20Dearborn%20St.%2C%20Chicago%2C%20IL%2060654"
@@ -2786,8 +2803,13 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17851698/1789587862.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Led Zeppelin 2"
+          }
+        ]
       },
       {
         "id": "2027-01-04-music-music-night-with-flotsam-norma-247704",
