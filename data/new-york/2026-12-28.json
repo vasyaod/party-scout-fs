@@ -13540,20 +13540,22 @@
         "day": "Fri",
         "date": "2027-01-01",
         "time": "19:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "03:00",
+        "area": "New York",
         "venue": "telos.haus",
-        "address": "",
+        "address": "303 Ten Eyck St, Brooklyn NY 11206",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://ra.co/events/2600095"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2600095"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=telos.haus",
           "apple": "https://maps.apple.com/?q=telos.haus"
@@ -13561,10 +13563,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/funk-n-friends-transmiss-be26.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -13615,14 +13617,17 @@
         "time": "6 pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Port Chester",
         "venue": "Garcia's at The Cap",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "145 Westchester Ave, Port Chester, NY 10573",
+        "why": "A way to start the night with live music in Garcia's if you already hold a ticket for the main show.",
+        "summary": "Gregory McLoughlin & The Lemonade Band play a pre-show in Garcia's before the Dark Star Orchestra show at The Capitol Theatre. A valid ticket for the main show is required for entry.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Dark Star Orchestra show ticket required",
+        "tags": [
+          "live music",
+          "pre-show"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/1/gregory-mcloughlin-the-lemonade-band-pre-show-in-garcias-tickets"
         ],
@@ -13634,11 +13639,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/gregory-mcloughlin-the-l-df00.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gregory McLoughlin & The Lemonade Band",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-herbert-holler-s-freedom-party-a359b5",
@@ -20187,20 +20199,27 @@
         "date": "2027-01-01",
         "time": "09:30 AM",
         "start": "09:30",
-        "end": null,
+        "end": "14:00",
         "area": "New York",
         "venue": "New York",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Start the year on the bike and watch the Coney Island plunge; taking the dip yourself is optional.",
+        "summary": "An NYCC Fashion Ride group ride from Central Park to the Coney Island Polar Bear Plunge: 34 miles at 17 mph, Level A, no drop.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "cycling",
+          "group ride",
+          "polar bear plunge",
+          "Central Park",
+          "Coney Island"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/jKnZav"
         ],
         "tickets": [],
         "maps": {
@@ -20226,14 +20245,14 @@
         "date": "2027-01-01",
         "time": "20:10",
         "start": "20:10",
-        "end": null,
-        "area": "",
+        "end": "22:10",
+        "area": "New York",
         "venue": "Gansevoort Peninsula, 427-429 Gansevoort St",
-        "address": "",
+        "address": "427-429 Gansevoort St, New York, NY",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://www.meetup.com/new-york-pick-up-soccer-group/events/317928923/"
@@ -20246,10 +20265,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/gensevoort-master-league-667c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -20262,14 +20281,14 @@
         "date": "2027-01-01",
         "time": "12:00",
         "start": "12:00",
-        "end": null,
-        "area": "",
+        "end": "16:00",
+        "area": "New York",
         "venue": "George Washington Bridge Bus Station",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/shorewalkers-members-only/events/317676806/"
@@ -20282,10 +20301,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/happy-new-year-s-day-wal-7050.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
