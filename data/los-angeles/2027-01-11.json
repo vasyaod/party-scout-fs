@@ -3669,7 +3669,7 @@
         "date": "2027-01-13",
         "time": "5am-12pm",
         "start": "05:00",
-        "end": null,
+        "end": "12:00",
         "area": "Los Angeles",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
@@ -3683,7 +3683,9 @@
           "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564492",
           "https://ra.co/events/2617923"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617923"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%2C%20Los%20Angeles%2C%20CA%2090015%2C%20USA"
@@ -3694,7 +3696,7 @@
         "image": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3707,19 +3709,26 @@
         "date": "2027-01-13",
         "time": "19:00-02:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Arts District",
         "venue": "ANIMAL LA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "428 S. Hewitt St, Los Angeles, CA 90013",
+        "why": "Open to all with every kind of fetish gear encouraged, and showing up in gear gets you in free.",
+        "summary": "A Wednesday night for queers in gear at ANIMAL LA, with all-night happy hour, coat check and Dick Ensalada playing 8 PM to midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$5 after 7 PM; free in gear",
+        "tags": [
+          "queer",
+          "fetish",
+          "gear",
+          "happy hour"
+        ],
         "sources": [
           "https://ra.co/events/2616453"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616453"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
           "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
@@ -3727,15 +3736,16 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/filthy-animal-6e87.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "Dick Ensalada",
-            "instagram": "Dickens.alada"
+            "instagram": "Dickens.alada",
+            "set_time": "20:00"
           }
         ]
       },
@@ -4756,14 +4766,14 @@
         "date": "2027-01-13",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Los Angeles",
         "venue": "Evolve Project LA, 1921 Blake Avenue",
-        "address": "",
+        "address": "1921 Blake Avenue, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Evolve Project LA Soccer Meetup",
-        "price": "",
+        "price": "$12",
         "tags": [],
         "sources": [
           "https://www.meetup.com/los-angeles-pick-up-soccer-meetup/events/317949072/"
@@ -4776,10 +4786,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/adult-4-v-4-indoor-co-ed-dafa.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4792,14 +4802,14 @@
         "date": "2027-01-13",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Los Angeles",
         "venue": "The Stronghold Climbing Gym, 1624 W Sunset Blvd",
-        "address": "",
+        "address": "1624 W Sunset Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Queer Crush Climbing (LA)",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/queer-crush-la/events/317952735/"
@@ -4812,10 +4822,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/queer-crush-stronghold-e-d67a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4828,14 +4838,14 @@
         "date": "2027-01-13",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "19:00",
+        "area": "Los Angeles",
         "venue": "Mount Vernon Parkway, 4400 Mount Vernon Dr Los Angeles CA 90043,",
-        "address": "",
+        "address": "4400 Mount Vernon Dr Los Angeles CA 90043,, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Walk 4 Purpose",
-        "price": "",
+        "price": "Free",
         "tags": [],
         "sources": [
           "https://www.meetup.com/walk-4-purpose/events/317952020/"
@@ -4848,10 +4858,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/wednesday-night-lights-a3d2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -4864,14 +4874,14 @@
         "date": "2027-01-13",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Los Angeles",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
-        "address": "",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
         "why": "",
         "summary": "",
         "promoter": "Dinks & Drinks Pickleball Club ®",
-        "price": "",
+        "price": "$15",
         "tags": [],
         "sources": [
           "https://www.meetup.com/dinksanddrinksclub/events/317952751/"
@@ -4884,10 +4894,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/wednesday-pickleball-707b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
