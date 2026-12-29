@@ -1593,14 +1593,18 @@
         "time": "7:30pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "NoHo",
         "venue": "bowery poetry club",
-        "address": "",
+        "address": "308 Bowery, New York, NY 10012",
         "why": "",
-        "summary": "",
+        "summary": "Season finale of the Bowery Music + Poetry + Film series, with Doug Balliett and friends.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live music",
+          "poetry",
+          "film"
+        ],
         "sources": [
           "https://bowerypoetry.com/music"
         ],
@@ -1615,8 +1619,15 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Doug Balliett",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-the-cafe-wha-house-band-5a8d51",
@@ -1666,14 +1677,16 @@
         "time": "7pm-12am",
         "start": "19:00",
         "end": "00:00",
-        "area": "",
+        "area": "New York",
         "venue": "light & sound design",
         "address": "",
         "why": "",
-        "summary": "",
+        "summary": "A dance night with dinner available to buy for $10–15. RSVP is required.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dance"
+        ],
         "sources": [
           "https://lightandsound.design/e/011327"
         ],
@@ -1685,10 +1698,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/dance-dance-ix-512a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1700,20 +1713,22 @@
         "day": "Wed",
         "date": "2027-01-13",
         "time": "19:00-21:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "19:00",
+        "end": "21:00",
+        "area": "New York",
         "venue": "Delirium",
-        "address": "",
+        "address": "286 Meserole, Brooklyn, NY 11206, United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [],
         "sources": [
           "https://ra.co/events/2614427"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614427"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Delirium",
           "apple": "https://maps.apple.com/?q=Delirium"
@@ -1721,10 +1736,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/dj-bookings-101-workshop-0227.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -9468,19 +9483,24 @@
         "time": "06:20 AM",
         "start": "06:20",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A birthday-themed early-morning lap ride where riders dress as Bat(wo)man.",
+        "summary": "New York Cycle Club A-level ride: three Central Park laps (18 miles) in a rotating, no-drop paceline, with a Bat(wo)man dress code.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "cycling",
+          "group ride",
+          "Central Park"
+        ],
         "sources": [
           {
             "url": "https://nycc.org/rides",
             "hidden": true
-          }
+          },
+          "https://app.nycc.org/rides/veWDmJ"
         ],
         "tickets": [],
         "maps": {
@@ -9493,7 +9513,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
