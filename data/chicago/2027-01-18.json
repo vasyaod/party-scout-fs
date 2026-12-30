@@ -2155,7 +2155,7 @@
         "time": "23:00-03:30",
         "start": "23:00",
         "end": "03:30",
-        "area": "Chicago",
+        "area": "Lincoln Park",
         "venue": "SERUM",
         "address": "1543 N Kingsbury St",
         "why": "A melodic progressive live act with an Anjunadeep release history, playing a late set at SERUM.",
@@ -2167,7 +2167,9 @@
           "melodic",
           "progressive",
           "dj",
-          "live"
+          "live",
+          "progressive house",
+          "melodic techno"
         ],
         "sources": [
           {
@@ -2458,25 +2460,36 @@
         "id": "2027-01-18-music-theme-party-presented-by-membe-07d4ec",
         "eid": "theme-party-presented-by-a9c9",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "THEME PARTY Presented by MEMBERS ONLY",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm-4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "River North",
         "venue": "Sound-Bar",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://sound-bar.com/events/theme-party-presented-by-members-only/"
+        "address": "226 W Ontario St, Chicago, IL 60654",
+        "why": "Billed as a party for real Drake and PARTYNEXTDOOR fans, with deep cuts you won't hear anywhere else.",
+        "summary": "Members Only presents $ome $exy $ongs 4 Chicago, an OVO-themed Drake & PARTYNEXTDOOR listening party hosted by certifiedjared, with special guests TBA. Drake and PARTYNEXTDOOR will not be in attendance. 21+.",
+        "promoter": "Members Only",
+        "price": "$24",
+        "tags": [
+          "electronic",
+          "dance",
+          "hip-hop",
+          "r&b",
+          "drake",
+          "theme party",
+          "21+"
         ],
-        "tickets": [],
+        "sources": [
+          "https://sound-bar.com/events/theme-party-presented-by-members-only/",
+          "https://kydlabs.com/e/EV8247b0d9-8f79-4560-b294-086e2a0672a1"
+        ],
+        "tickets": [
+          "https://kydlabs.com/e/EV8247b0d9-8f79-4560-b294-086e2a0672a1"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sound-Bar",
           "apple": "https://maps.apple.com/?q=Sound-Bar"
@@ -2484,38 +2497,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/theme-party-presented-by-a9c9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "certifiedjared",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-tynan-hershe-wolfie-309a36",
         "eid": "tynan-hershe-wolfie-d0e1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "TYNAN, HerShe, Wolfie",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Logan Square",
         "venue": "Concord Music Hall",
         "address": "2047 N Milwaukee Ave,  Chicago, IL 60647",
-        "why": "",
-        "summary": "",
+        "why": "A headline stop on the TYNAN Time Tour (360°), with support from HerShe and Wolfie.",
+        "summary": "Oklahoma-born producer and DJ TYNAN brings heavy, experimental bass to Concord, with unpredictable, genre-bending sound design that blends violent trap, experimental dubstep, hard dance and chaotic glitch.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$18",
+        "tags": [
+          "bass",
+          "dubstep",
+          "trap",
+          "electronic",
+          "dj"
+        ],
         "sources": [
           "https://www.axs.com/events/1666260",
           "https://edmtrain.com/chicago-il/tynan-hershe-545893",
           "https://do312.com/events/2027/1/22/tynan-tickets",
           "https://ra.co/events/2564773"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2564773"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2047%20N%20Milwaukee%20Ave%2C%20%20Chicago%2C%20IL%2060647",
           "apple": "https://maps.apple.com/?q=2047%20N%20Milwaukee%20Ave%2C%20%20Chicago%2C%20IL%2060647"
@@ -2526,7 +2553,7 @@
         "image": "https://images.ra.co/3190fd675f3afda3d029b1a7b2fddb77786b426b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2544,21 +2571,26 @@
         "id": "2027-01-18-music-an-evening-with-the-yacht-rock-f22743",
         "eid": "an-evening-with-the-yach-bfe3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "An Evening With The Yacht Rock-ettes",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Beat Kitchen",
         "address": "2100 W Belmont Ave, Chicago, IL 60618",
-        "why": "",
+        "why": "Female-fronted yacht rock covers with sultry sax solos.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$18–$20",
+        "tags": [
+          "live",
+          "rock",
+          "cover band",
+          "yacht rock"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/23/an-evening-with-the-yacht-rock-ettes-tickets"
         ],
@@ -2573,7 +2605,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17982396/1792675772.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
