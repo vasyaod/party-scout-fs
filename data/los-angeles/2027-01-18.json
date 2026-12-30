@@ -3094,21 +3094,27 @@
         "id": "2027-01-18-music-valhalla-fest-9bcfa2",
         "eid": "valhalla-fest-b887",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Valhalla Fest",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "03:00",
         "start": "03:00",
-        "end": null,
-        "area": "",
+        "end": "09:00",
+        "area": "Los Angeles",
         "venue": "TBA - LA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A 2-hour headline set paired with a short film world premiere and a rebuilt film set on a private estate.",
+        "summary": "An EDM and house festival on a 10-acre Mediterranean estate, with a 2-hour set from DJ Doolie and an opening set by Grammy-nominated harpist Sara Kawai. The night begins with the world premiere of the short film I Survived Valhalla Fest, screened on the bus, and the film's sets are rebuilt across the estate.",
         "promoter": "",
         "price": "$57",
-        "tags": [],
+        "tags": [
+          "edm",
+          "house",
+          "festival",
+          "dj",
+          "film"
+        ],
         "sources": [
           "https://ra.co/events/2601124",
           {
@@ -3116,7 +3122,9 @@
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2601124"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
@@ -3124,7 +3132,7 @@
         "image": "https://images.ra.co/016befd003b67decf801631364b60778b0431f2f.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3139,25 +3147,33 @@
         "id": "2027-01-18-music-winter-alchemy-95e942",
         "eid": "winter-alchemy-ce15",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Winter Alchemy",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "21:00",
         "start": "21:00",
         "end": "06:00",
-        "area": "",
+        "area": "Los Angeles",
         "venue": "TBA (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A three-crew collaboration: Pulse, Synchronometry and Shadow Wulf bring different sounds together for one night.",
+        "summary": "Pulse's annual winter warehouse gathering teams up with Synchronometry and works in concert with Shadow Wulf for a multi-spectrum journey through psychedelic techno and trance. Big sound, big production, in an intimate atmosphere.",
         "promoter": "",
         "price": "$35",
-        "tags": [],
-        "sources": [
-          "https://events.ticketleap.com/tickets/pulse-california/winteralchemyla"
+        "tags": [
+          "psychedelic techno",
+          "trance",
+          "dj",
+          "warehouse"
         ],
-        "tickets": [],
+        "sources": [
+          "https://events.ticketleap.com/tickets/pulse-california/winteralchemyla",
+          "https://ra.co/events/2618192"
+        ],
+        "tickets": [
+          "https://ra.co/events/2618192"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
@@ -3165,7 +3181,7 @@
         "image": "https://tlt-events.s3.amazonaws.com/91095/2241877/db0261931d7628d044dd152338fa3f2d9e31af3d46c83f14a9a83501903d00b0/6b0bf232-162d-4b65-a0fb-adac4b7dd65c.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3713,25 +3729,35 @@
         "id": "2027-01-18-sports-the-master-s-university-winter-038acd",
         "eid": "the-master-s-university-4208",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "The Master's University Winter 5K",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "08:30",
+        "start": "08:30",
         "end": null,
-        "area": "",
-        "venue": "Santa Clarita",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "area": "Santa Clarita",
+        "venue": "The Master's University",
+        "address": "24736 Quigley Canyon Rd, Santa Clarita, CA 91321",
+        "why": "A scenic, flat course for all ages and abilities, with t-shirts and medallions for participants.",
+        "summary": "Races start and finish at The Master's University, with a course through Placerita Canyon and Quigley Canyon Open Space. Kids K at 8:30, the 5K Challenge at 9:00 and the 5K Run/Walk at 9:45.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://www.runguides.com/event/23020/the-masters-university-winter-5k"
+        "price": "$16.90–$43.40",
+        "tags": [
+          "running",
+          "5k",
+          "outdoor",
+          "community",
+          "kids run"
         ],
-        "tickets": [],
+        "sources": [
+          "https://www.runguides.com/event/23020/the-masters-university-winter-5k",
+          "https://runsignup.com/Race/CA/SantaClarita/TMU5k",
+          "https://gomustangs.com/sports/2018/1/10/winter-5k.aspx"
+        ],
+        "tickets": [
+          "https://runsignup.com/Race/CA/SantaClarita/TMU5k"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Santa%20Clarita",
           "apple": "https://maps.apple.com/?q=Santa%20Clarita"
@@ -3739,10 +3765,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/the-master-s-university-4208.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

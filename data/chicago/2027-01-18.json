@@ -3643,27 +3643,31 @@
         "id": "2027-01-18-music-the-resistance-rise-of-the-sha-4c7641",
         "eid": "the-resistance-rise-of-t-32d8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Resistance   Rise Of The Shadowcell Tour",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "9 pm",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "01:00",
+        "area": "Chicago",
         "venue": "Chop Shop",
         "address": "2033 West North Avenue, Chicago, Illinois 60647",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$36.94",
-        "tags": [],
+        "tags": [
+          "live"
+        ],
         "sources": [
           "https://dice.fm/event/xe3gne-the-resistance-rise-of-the-shadowcell-tour-23rd-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea",
           "https://do312.com/events/2027/1/23/the-resistance-rise-of-the-shadowcell-tour-tickets",
           "https://edmtrain.com/chicago-il/rise-of-the-shadowcell-tour-the-resistance-531375"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/xe3gne-the-resistance-rise-of-the-shadowcell-tour-23rd-jan-chop-shop-chicago-tickets?dice_source=ee15ecdb&eventref=fb_oea"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2033%20West%20North%20Avenue%2C%20Chicago%2C%20Illinois%2060647",
           "apple": "https://maps.apple.com/?q=2033%20West%20North%20Avenue%2C%20Chicago%2C%20Illinois%2060647"
@@ -3674,7 +3678,7 @@
         "image": "https://dice-media.imgix.net/attachments/2026-08-20/50f76c34-5b3f-47d1-be7a-e024c880cf0f.jpg?rect=0%2C183%2C5477%2C3286",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3738,21 +3742,24 @@
         "id": "2027-01-18-music-the-second-summer-c07f36",
         "eid": "the-second-summer-c754",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Second Summer",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Wicker Park",
         "venue": "Subterranean",
-        "address": "",
+        "address": "2011 W. North Ave, Chicago, IL 60647",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$13–$15",
+        "tags": [
+          "live",
+          "music"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/23/the-second-summer-tickets"
         ],
@@ -3764,10 +3771,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/the-second-summer-c754.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3978,25 +3985,32 @@
         "id": "2027-01-18-music-sunny-shaw-38232e",
         "eid": "sunny-shaw-b37c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Sunny Shaw",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "River North",
         "venue": "TAO Chicago",
-        "address": "",
+        "address": "632 N. Dearborn St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/chicago-il/sunny-shaw-559872"
+        "price": "VIP tables from $150",
+        "tags": [
+          "nightclub",
+          "chicago",
+          "open format"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/chicago-il/sunny-shaw-559872",
+          "https://app.discotech.me/events/38337174-sunny-shaw-at-tao"
+        ],
+        "tickets": [
+          "https://tickets.taogroup.com/e/sunny-shaw-tao/tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=TAO%20Chicago",
           "apple": "https://maps.apple.com/?q=TAO%20Chicago"
@@ -4004,14 +4018,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/sunny-shaw-b37c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Sunny Shaw"
+            "name": "Sunny Shaw",
+            "role": "headliner"
+          },
+          {
+            "name": "Gordo"
           }
         ]
       },
@@ -4019,24 +4037,28 @@
         "id": "2027-01-18-music-up-in-the-clouds-002-ac799f",
         "eid": "up-in-the-clouds-002-86b0",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Up In The Clouds 002",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "9:30pm",
         "start": "21:30",
         "end": null,
-        "area": "",
+        "area": "Lincoln Park",
         "venue": "Bookclub",
-        "address": "",
+        "address": "2871 N Lincoln Ave, Chicago, Il 60657",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15+",
+        "tags": [
+          "21+",
+          "nightlife"
+        ],
         "sources": [
           "https://www.etix.com/ticket/p/83176652",
-          "https://edmtrain.com/chicago-il/up-in-the-clouds-erick-cloud-559276"
+          "https://edmtrain.com/chicago-il/up-in-the-clouds-erick-cloud-559276",
+          "https://do312.com/events/2027/1/23/up-in-the-clouds-002-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -4046,31 +4068,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/up-in-the-clouds-002-86b0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-visiting-hours-an-evening-of-s-d422a9",
         "eid": "visiting-hours-an-evenin-c79a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Visiting Hours, An Evening of Songs and Stories",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Evanston",
         "venue": "SPACE",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1245 Chicago Avenue, Evanston, IL 60202",
+        "why": "A songs-and-stories format, with the storytelling built into the night.",
+        "summary": "S.G. Goodman plays vulnerable folk songs set against punchy rock 'n roll, with chiming guitars, ethereal atmospherics and a DIY streak. Her songs deal with love, loss, reconciliation and humanity's responsibility to the natural world.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$113",
+        "tags": [
+          "folk",
+          "rock",
+          "live",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/23/visiting-hours-an-evening-of-songs-and-stories-tickets"
         ],
@@ -4082,10 +4109,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/visiting-hours-an-evenin-c79a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
