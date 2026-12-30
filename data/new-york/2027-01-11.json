@@ -9199,21 +9199,24 @@
         "id": "2027-01-11-music-the-cafe-wha-house-band-640cdd",
         "eid": "the-cafe-wha-house-band-2c13",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Cafe Wha? House Band",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "10:30 pm",
         "start": "22:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Cafe Wha?",
         "address": "115 Macdougal St, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "live",
+          "music"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/17/the-cafe-wha-house-band-tickets",
           "https://donyc.com/events/2027/1/17/the-cafe-wha-house-band-tickets-yMAzlvx"
@@ -9229,7 +9232,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17965149/1792222178.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -10304,25 +10307,38 @@
         "id": "2027-01-11-music-the-rock-and-roll-playhouse-pl-28da1e",
         "eid": "the-rock-and-roll-playho-ead8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Rock And Roll Playhouse Plays: Music of Motown for Kids",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "12 pm",
         "start": "12:00",
         "end": null,
-        "area": "",
+        "area": "Williamsburg",
         "venue": "Brooklyn Bowl",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "61 Wythe Avenue, Brooklyn, NY 11249",
+        "why": "The volume is turned down for little ears, and kids are invited to move, play and sing along.",
+        "summary": "A family concert where The Rock and Roll Playhouse band plays Motown songs, with games, movement and stories for children age ten and under. Doors 11 am, show at noon; kids under 1 get in free.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/17/the-rock-and-roll-playhouse-plays-music-of-motown-for-kids-tickets"
+        "price": "$31.25",
+        "tags": [
+          "family",
+          "kids",
+          "live",
+          "rock",
+          "concert",
+          "motown",
+          "live-music",
+          "daytime"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/17/the-rock-and-roll-playhouse-plays-music-of-motown-for-kids-tickets",
+          "https://brooklyn.brooklynbowl.com/events/detail/the-rock-and-roll-playhouse-plays-music-of-motown-for-kids-k7vgf_blqs5hk",
+          "https://nightout.com/events/v/the-rock-and-roll-playhouse-music-of-motown-for-kids-brooklyn-bowl-ny-brooklyn-2027-01-17/tickets"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/the-rock-and-roll-playhouse-plays-brooklyn-new-york-01-17-2027/event/00006587DDC4B6D3"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Brooklyn%20Bowl",
           "apple": "https://maps.apple.com/?q=Brooklyn%20Bowl"
@@ -10330,33 +10346,40 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/the-rock-and-roll-playho-ead8.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-the-roots-with-special-guests-43c888",
         "eid": "the-roots-with-special-g-4e29",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Roots with Special Guests DJ Jazzy Jeff & Tierra Whack",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Atlantic City",
         "venue": "Hard Rock Hotel & Casino",
-        "address": "",
+        "address": "1000 Boardwalk, Atlantic City, NJ 08401",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "From $69",
+        "tags": [
+          "hip-hop",
+          "live",
+          "dj",
+          "concert"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/17/the-roots-with-special-guest-tierra-whack-tickets"
+          "https://donyc.com/events/2027/1/17/the-roots-with-special-guest-tierra-whack-tickets",
+          "https://casino.hardrock.com/atlantic-city/event-calendar",
+          "https://www.livenation.com/event/vv1AeZk4vGkdoyCl3/the-roots-with-special-guest-tierra-whack"
         ],
         "tickets": [],
         "maps": {
@@ -10366,11 +10389,28 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/the-roots-with-special-g-4e29.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Roots",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "DJ Jazzy Jeff",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Tierra Whack",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-saia-leonce-maenad-724ce4",
@@ -10477,21 +10517,25 @@
         "id": "2027-01-11-music-the-world-famous-harlem-gospel-648751",
         "eid": "the-world-famous-harlem-60d3",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The World Famous Harlem Gospel Choir",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "1:30 pm",
         "start": "13:30",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Blue Note Jazz Club",
-        "address": "",
+        "address": "131 West Third Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$38–$44",
+        "tags": [
+          "live",
+          "gospel",
+          "brunch"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/17/the-world-famous-harlem-gospel-choir-tickets"
         ],
@@ -10503,10 +10547,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/the-world-famous-harlem-60d3.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
