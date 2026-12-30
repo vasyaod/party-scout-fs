@@ -5,7 +5,7 @@
   "location": "New York & Metro Area",
   "city": "new-york",
   "city_label": "New York",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "tracks": {
     "music": [
       {
@@ -3749,14 +3749,20 @@
         "time": "7pm-11pm",
         "start": "19:00",
         "end": "23:00",
-        "area": "",
+        "area": "Greenpoint",
         "venue": "light & sound design",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "An intimate, immersive listen on vintage Klipschorns, with food and company.",
+        "summary": "A weekly deep listening session in a private Greenpoint loft, with a vintage 4-point Klipschorn sound system and cozy seating. Dinner is sold separately for $10-15, and the exact location comes in the confirmation email.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20-$30",
+        "tags": [
+          "music",
+          "deep listening",
+          "hi-fi",
+          "loft",
+          "weekly"
+        ],
         "sources": [
           "https://lightandsound.design/e/011427"
         ],
@@ -3768,35 +3774,44 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/sam-will-present-sounds-83ff.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-sessions-iv-make-it-bump-ecf286",
         "eid": "sessions-iv-make-it-bump-bf9e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "SESSIONS IV: Make It Bump",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "8pm–12am",
+        "start": "20:00",
+        "end": "00:00",
+        "area": "Chinatown",
         "venue": "The Crown",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/new-york-city-ny/sessions-iv-make-it-bump-563529"
+        "address": "50 Bowery 21st Floor, New York, NY 10013",
+        "why": "A community-minded night built around DJs learning from each other, rooted in PLUR plus responsibility.",
+        "summary": "An open-deck session where emerging and established DJs perform, collaborate and capture content, with Make It Bump as special guest headliner offering inspiration and mentorship.",
+        "promoter": "PLURR Labs",
+        "price": "from $11.99",
+        "tags": [
+          "hip-hop",
+          "dj",
+          "open decks",
+          "DJ showcase",
+          "community"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/new-york-city-ny/sessions-iv-make-it-bump-563529",
+          "https://posh.vip/e/sessions-iv-make-it-bump"
+        ],
+        "tickets": [
+          "https://posh.vip/e/sessions-iv-make-it-bump"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Crown",
           "apple": "https://maps.apple.com/?q=The%20Crown"
@@ -3804,31 +3819,72 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/sessions-iv-make-it-bump-bf9e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Make It Bump",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "#OpenToWork",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Itzjvstj",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Five",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Wubasaur",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Synkronik",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Kosi K",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-someone-upstairs-limbo-baby-4ee7da",
         "eid": "someone-upstairs-limbo-b-599f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Someone Upstairs, Limbo Baby",
         "day": "Thu",
         "date": "2027-01-14",
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "East Village",
         "venue": "Mercury Lounge",
-        "address": "",
+        "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "indie",
+          "rock",
+          "21+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/14/someone-upstairs-limbo-baby-tickets"
         ],
@@ -3840,31 +3896,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/someone-upstairs-limbo-b-599f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-stephan-crump-otherlands-trio-42d317",
         "eid": "stephan-crump-otherlands-3891",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Stephan Crump 'Otherlands Trio' (w/ Darius Jones, Eric McPherson, Paul Cornish)",
         "day": "Thu",
         "date": "2027-01-14",
         "time": "7:30pm *&* 9pm",
         "start": "19:30",
         "end": "21:00",
-        "area": "",
+        "area": "Lower East Side",
         "venue": "close up jazz",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "154 Orchard Street, New York 10002",
+        "why": "Two sets on one night, with a Grammy-nominated bassist leading the trio.",
+        "summary": "Bassist and composer Stephan Crump leads the Otherlands Trio with saxophonist Darius Jones and drummer Eric McPherson.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27",
+        "tags": [
+          "jazz",
+          "live",
+          "trio"
+        ],
         "sources": [
           {
             "url": "https://www.viewcy.com/event/stephan_crump_otherl",
@@ -3879,10 +3939,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/stephan-crump-otherlands-3891.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
