@@ -5672,25 +5672,34 @@
         "id": "2027-01-18-music-yonder-mountain-string-band-c84208",
         "eid": "yonder-mountain-string-b-7be1",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Yonder Mountain String Band",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Sony Hall",
-        "address": "",
+        "address": "235 W 46th St, New York, NY 10036",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/22/yonder-mountain-string-band-tickets"
+        "tags": [
+          "live",
+          "bluegrass",
+          "concert",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/22/yonder-mountain-string-band-tickets",
+          "https://www.jambase.com/show/yonder-mountain-string-band-sony-hall-20270122",
+          "https://liveforlivemusic.com/news/yonder-mountain-string-band-2027-winter-tour/"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/yonder-mountain-string-band-new-york-new-york-01-22-2027/event/00006536FB2294AE"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sony%20Hall",
           "apple": "https://maps.apple.com/?q=Sony%20Hall"
@@ -5698,35 +5707,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/yonder-mountain-string-b-7be1.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Yonder Mountain String Band",
+            "instagram": "yondermountain",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-zero-presents-parra-for-cuva-s-6c435b",
         "eid": "zero-presents-parra-for-98e2",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "ZERO Presents: Parra For Cuva, Satori, Christopher Schwarzwälder, Elif, Rampue, Allen Hulsey, Lovecraft, Britta Arnold, Ksenyeah, ọba+flip, Rick Rosa",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "9pm–5am",
+        "start": "21:00",
+        "end": "05:00",
+        "area": "Clinton Hill",
         "venue": "Sela V Hotel",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/new-york-city-ny/zero-presents-parra-for-cuva-562625"
+        "address": "29 Ryerson Street, Brooklyn, NY 11205",
+        "why": "International artists and performers across a whole hotel, with Saturday running from 9pm to noon Sunday.",
+        "summary": "ZERO takes over the entire Sela V Hotel for the first edition of CIRQUE, a weekend festival somewhere between a traveling circus and a hotel party. The listed price is a pass for Friday and Saturday nights; a room comes only with hotel packages.",
+        "promoter": "ZERO",
+        "price": "$119.99",
+        "tags": [
+          "electronic",
+          "world",
+          "dj",
+          "house",
+          "festival",
+          "live"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/new-york-city-ny/zero-presents-parra-for-cuva-562625",
+          "https://dice.fm/event/m2x8g9-zero-presents-cirque-weekend-pass-22nd-jan-sela-v-hotel-new-york-city-tickets"
+        ],
+        "tickets": [
+          "https://dice.fm/event/m2x8g9-zero-presents-cirque-weekend-pass-22nd-jan-sela-v-hotel-new-york-city-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sela%20V%20Hotel",
           "apple": "https://maps.apple.com/?q=Sela%20V%20Hotel"
@@ -5734,35 +5760,95 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/zero-presents-parra-for-98e2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Parra For Cuva",
+            "instagram": null
+          },
+          {
+            "name": "Satori",
+            "instagram": null
+          },
+          {
+            "name": "Chris Schwarzwälder",
+            "instagram": null
+          },
+          {
+            "name": "Elif",
+            "instagram": null
+          },
+          {
+            "name": "Rampue",
+            "instagram": null
+          },
+          {
+            "name": "Allen Hulsey",
+            "instagram": null
+          },
+          {
+            "name": "Lovecraft",
+            "instagram": null
+          },
+          {
+            "name": "Britta Arnold",
+            "instagram": null
+          },
+          {
+            "name": "Ksenyeah",
+            "instagram": null
+          },
+          {
+            "name": "ọba+flip",
+            "instagram": null
+          },
+          {
+            "name": "Rick Rosa",
+            "instagram": null
+          },
+          {
+            "name": "Andy Szankay",
+            "instagram": null
+          },
+          {
+            "name": "Violetta",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-zoe-s-shift-test-36f8cf",
         "eid": "zoe-s-shift-test-d115",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Zoe's SHIFT Test",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "23:00-06:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "23:00",
+        "end": "06:00",
+        "area": "New York",
         "venue": "TBA",
         "address": "",
         "why": "",
-        "summary": "",
+        "summary": "An all-night house and techno night from the SHIFT party series, with BUNZ on the lineup.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "house",
+          "techno",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2351169"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2351169"
+        ],
         "maps": {},
         "coords": null,
         "coords_precise": false,
@@ -5770,7 +5856,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
