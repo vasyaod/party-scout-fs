@@ -1960,28 +1960,38 @@
         "id": "2027-01-18-music-the-8-bit-big-band-37feba",
         "eid": "the-8-bit-big-band-dd9d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The 8-Bit Big Band",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Koreatown",
         "venue": "The Wiltern",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "3790 Wilshire Blvd, Los Angeles, CA 90010",
+        "why": "Video game music rearranged for a full jazz orchestra by a Grammy-winning band.",
+        "summary": "A Grammy-winning jazz orchestra built around a love of video games and their soundtracks, expanding what the group calls \"The Great Video Game Songbook.\"",
+        "promoter": "MGP Live",
+        "price": "From $48.25",
+        "tags": [
+          "jazz",
+          "live",
+          "big band",
+          "video game music",
+          "live music"
+        ],
         "sources": [
           {
             "url": "https://www.livenation.com/venue/KovZpZAEAl6A/the-wiltern-events",
             "hidden": true
-          }
+          },
+          "https://www.mgplive.com/the-8-bit-big-band",
+          "https://www.jambase.com/show/the-8-bit-big-band-the-wiltern-20270123"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/the-8bit-big-band-los-angeles-california-01-23-2027/event/09006529D2AACBEE"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Wiltern",
           "apple": "https://maps.apple.com/?q=The%20Wiltern"
@@ -1989,11 +1999,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/the-8-bit-big-band-dd9d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The 8-Bit Big Band",
+            "instagram": "the8bitbigband",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-afters-tooneyverse-f7912a",
@@ -2980,7 +2997,7 @@
         "id": "2027-01-18-music-swimming-paul-5febde",
         "eid": "swimming-paul-d1a5",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Swimming Paul",
         "day": "Sat",
         "date": "2027-01-23",
@@ -2993,8 +3010,13 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$47–$54",
+        "tags": [
+          "edm",
+          "electronic",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://www.axs.com/events/1645234",
           "https://edmtrain.com/los-angeles-ca/swimming-paul-545260",
@@ -3011,7 +3033,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/swimming-paul-d1a5.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3023,21 +3045,27 @@
         "id": "2027-01-18-music-system-error-ashez-saturna-1b4d7d",
         "eid": "system-error-ashez-satur-7992",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "System Error: Ashez + Saturna",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "21:30",
         "start": "21:30",
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "TBA (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "why": "Ashez brings playful basslines and intricate percussion, with releases on Deep Dark & Dangerous and WAKAAN; Saturna blends organic textures and atmospheric melodies with deep sub-bass.",
+        "summary": "SYSTEM ERROR pairs Auckland's Ashez with Saturna from Canada's Pacific Northwest for a night on the deeper, more experimental side of bass music, on Hennessey Sound Design. 21+, secret location; the address goes to ticket holders on the day.",
+        "promoter": "SYSTEM ERROR",
+        "price": "$26+",
+        "tags": [
+          "bass",
+          "electronic",
+          "dj",
+          "experimental bass",
+          "21+"
+        ],
         "sources": [
           "https://posh.vip/e/system-error-ashez-saturna"
         ],
@@ -3046,11 +3074,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/system-error-ashez-satur-7992.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ashez",
+            "instagram": null
+          },
+          {
+            "name": "Saturna",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-valhalla-fest-9bcfa2",
@@ -3715,26 +3753,32 @@
         "name": "Super Warrior 5K",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "Los Angeles",
+        "time": "10:00",
+        "start": "10:00",
+        "end": "13:00",
+        "area": "Anaheim Hills",
         "venue": "Anaheim",
-        "address": "",
-        "why": "Every entry supports a local nonprofit that helps people with cancer pay for care.",
-        "summary": "A 5K run in Anaheim Hills to raise money for cancer patients who cannot pay for medical bills, housing, medication, or food. Runners are encouraged to dress up as a favorite hero.",
+        "address": "7600 E La Palma Ave, Anaheim, CA 92807",
+        "why": "Entry supports financial help for people with cancer who can't cover medical bills, housing, medication or food.",
+        "summary": "A chip-timed 5K and kids' fun run on the paved paths of Yorba Regional Park, hosted by the Anaheim nonprofit Stripes of a Warrior. Runners are encouraged to dress as their favorite warrior or superhero; strollers and dogs are welcome.",
         "promoter": "",
-        "price": "",
+        "price": "$34.40–$56",
         "tags": [
           "running",
           "charity",
           "outdoor",
-          "family"
+          "family",
+          "5k",
+          "fun run",
+          "family-friendly"
         ],
         "sources": [
-          "https://www.runguides.com/event/22897/super-warrior-5k"
+          "https://www.runguides.com/event/22897/super-warrior-5k",
+          "https://runsignup.com/Race/CA/Anaheim/SuperWarrior5K"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://runsignup.com/Race/CA/Anaheim/SuperWarrior5K"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Anaheim",
           "apple": "https://maps.apple.com/?q=Anaheim"
@@ -3742,7 +3786,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/super-warrior-5k-2482.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
