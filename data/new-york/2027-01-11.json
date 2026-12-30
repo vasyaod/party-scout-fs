@@ -7420,21 +7420,25 @@
         "id": "2027-01-11-music-the-machine-performs-pink-floy-8c5444",
         "eid": "the-machine-performs-pin-b6ef",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Machine performs Pink Floyd",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Sony Hall",
         "address": "235 W 46th St, New York, NY 10026",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "tribute",
+          "live",
+          "rock"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/16/the-machine-performs-pink-floyd-tickets"
         ],
@@ -7449,8 +7453,15 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17626955/1784455050.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Machine",
+            "instagram": "themachinelive",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-malcolm-x-betts-fly-baby-fly-f-e9a99a",
@@ -8689,25 +8700,35 @@
         "id": "2027-01-11-music-therapy-bk-e22e62",
         "eid": "therapy-bk-ea40",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Therapy BK",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Williamsburg",
         "venue": "Oberon",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "196 N 10th St, Brooklyn, NY, 11211",
+        "why": "A recurring night that puts queer, trans and POC partygoers at its center.",
+        "summary": "Therapy BK is a monthly party at Oberon, centered on queer, trans and people of color.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10",
+        "tags": [
+          "queer",
+          "trans",
+          "poc",
+          "dj",
+          "club night",
+          "dance",
+          "nightlife"
+        ],
         "sources": [
           "https://ra.co/events/2615354"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2615354"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Oberon",
           "apple": "https://maps.apple.com/?q=Oberon"
@@ -8718,7 +8739,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -8739,25 +8760,30 @@
         "id": "2027-01-11-music-ultraviolet-all-night-long-37f49b",
         "eid": "ultraviolet-all-night-lo-eb40",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Ultraviolet // ALL NIGHT LONG",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "21:00-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "03:00",
+        "area": "Williamsburg",
         "venue": "Gabriela",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "90 Wythe Ave, Brooklyn, NY 11249",
+        "why": "Ultraviolet has the whole night alone, a solo headline slot.",
+        "summary": "Ultraviolet gets the night to herself, and the dance floor is given over to where she takes the music.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free–$20",
+        "tags": [
+          "dj",
+          "nightlife"
+        ],
         "sources": [
           "https://ra.co/events/2617199"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617199"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Gabriela",
           "apple": "https://maps.apple.com/?q=Gabriela"
@@ -8765,10 +8791,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/ultraviolet-all-night-lo-eb40.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
