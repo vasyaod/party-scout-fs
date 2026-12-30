@@ -2612,28 +2612,33 @@
         "id": "2027-01-18-music-ayesha-alejandro-marenco-007d90",
         "eid": "ayesha-alejandro-marenco-041d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Ayesha, Alejandro Marenco",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "10pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "05:00",
+        "area": "East Village",
         "venue": "Smartbar",
         "address": "3730 N. Clark St; Chicago, IL 60613; United States",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$15-$20",
-        "tags": [],
+        "tags": [
+          "dj",
+          "nightclub"
+        ],
         "sources": [
           "https://edmtrain.com/chicago-il/ayesha-alejandro-marenco-561415",
           "https://www.etix.com/ticket/p/60488005",
           "https://ra.co/events/2610231",
           "https://smartbarchicago.com/event/statement-piece-9/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2610231"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Smartbar",
           "apple": "https://maps.apple.com/?q=Smartbar"
@@ -2644,7 +2649,7 @@
         "image": "https://images.ra.co/f0c2b8c79a1e699d56abffa8318713c417b567ef.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2677,15 +2682,18 @@
         "date": "2027-01-23",
         "time": "10 pm",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Sound-Bar",
         "address": "226 W. Ontario St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "$18.53-28.94",
-        "tags": [],
+        "tags": [
+          "live",
+          "concert"
+        ],
         "sources": [
           "https://wl.eventim.us/event/beachcrimes-at-sound-bar-or-chicago-il/712019?afflky=SoundBarChicago",
           "https://do312.com/events/2027/1/23/beachcrimes-tickets",
@@ -2703,7 +2711,7 @@
         "image": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZDA0OGMwNWUtZjYzZC00ODExLWExMjEtNmFkMzYwZGFiYTQxIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2715,21 +2723,28 @@
         "id": "2027-01-18-music-body-ball-d97d82",
         "eid": "body-ball-9854",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Body Ball",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "8:30 pm",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "River North",
         "venue": "House of Blues",
         "address": "329 N Dearborn St., Chicago, IL 60654",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "dj",
+          "dance party",
+          "hip hop",
+          "pop",
+          "18+"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/23/body-ball-tickets"
         ],
@@ -2744,35 +2759,43 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18211001/1797628630.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-bresh-at-cermak-hall-5e9f67",
         "eid": "bresh-at-cermak-hall-1a3d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "BRESH at Cermak Hall",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Chicago",
         "venue": "Radius",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
+        "why": "A DJ-driven party rather than a traditional live concert, with BRESH as the headliner.",
+        "summary": "A DJ-driven Latin party that mixes Latin pop, reggaeton, electronic beats and classic anthems from several decades, with a continuous stream of hits and high-energy dancing.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "latin",
+          "reggaeton",
+          "electronic",
+          "dj",
+          "pop"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2587553",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2587553"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
           "apple": "https://maps.apple.com/?q=Radius"
@@ -2781,9 +2804,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-18/bresh-at-cermak-hall-1a3d.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
