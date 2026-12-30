@@ -2773,28 +2773,36 @@
         "time": "22:00-04:00",
         "start": "22:00",
         "end": "04:00",
-        "area": "Chicago",
+        "area": "Pilsen",
         "venue": "Radius",
         "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
         "why": "A DJ-driven party rather than a traditional live concert, with BRESH as the headliner.",
         "summary": "A DJ-driven Latin party that mixes Latin pop, reggaeton, electronic beats and classic anthems from several decades, with a continuous stream of hits and high-energy dancing.",
-        "promoter": "",
+        "promoter": "Auris Presents",
         "price": "",
         "tags": [
           "latin",
           "reggaeton",
           "electronic",
           "dj",
-          "pop"
+          "pop",
+          "trap",
+          "18+"
         ],
         "sources": [
           {
             "url": "https://ra.co/events/2587553",
             "hidden": true
-          }
+          },
+          {
+            "url": "https://19hz.info/eventlisting_CHI.php",
+            "hidden": true
+          },
+          "https://www.radius-chicago.com/events/"
         ],
         "tickets": [
-          "https://ra.co/events/2587553"
+          "https://ra.co/events/2587553",
+          "https://www.axs.com/events/1704428/bresh-tickets"
         ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
@@ -2818,21 +2826,27 @@
         "id": "2027-01-18-music-dale-a-pitbull-experience-pitb-35bf06",
         "eid": "dale-a-pitbull-experienc-b0a4",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "¡DALE! A Pitbull Experience: Pitbull Hits + 2000s & 2010s Club Anthems",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "9 pm - 11:59 pm",
         "start": "21:00",
         "end": "23:59",
-        "area": "",
+        "area": "Joe's Bar",
         "venue": "Joe's Bar On Weed St.",
         "address": "940 W. Weed St, Chicago, IL 60642",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15–$60",
+        "tags": [
+          "pop",
+          "latin",
+          "edm",
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/23/dale-a-pitbull-experience-pitbull-hits-2000s-2010s-club-anthems-tickets"
         ],
@@ -2847,30 +2861,39 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35923698/8e821dc7-8bc6-4b8d-981f-7098cc8a1311.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-denny-love-show-love-tour-8df0f2",
         "eid": "denny-love-show-love-tou-330c",
         "track": "music",
-        "category": "",
+        "category": "Theater",
         "name": "Denny Love: Show Love Tour",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "7pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Lakeview",
         "venue": "The Vic Theatre",
-        "address": "",
+        "address": "3145 N Sheffield Ave, Chicago, IL 60657",
         "why": "",
-        "summary": "",
+        "summary": "Cancelled, according to Jam Productions. The show was to be a stand-up set by Denny Love, an actor and comedian from Los Angeles seen in Looking for Alaska and Mayor of Kingstown.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "theater",
+          "percussion",
+          "comedy",
+          "stand-up",
+          "cancelled"
+        ],
         "sources": [
-          "https://www.axs.com/events/1468953/denny-love-show-love-tour-tickets?cid=afffboea"
+          "https://www.axs.com/events/1468953/denny-love-show-love-tour-tickets?cid=afffboea",
+          "https://do312.com/events/2027/1/23/denny-love-show-love-tour-tickets",
+          "https://www.jamusa.com/events/detail/denny-love-show-love-tour-1468953"
         ],
         "tickets": [],
         "maps": {
@@ -2881,10 +2904,17 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-18/denny-love-show-love-tou-330c.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Denny Love",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-didjits-w-the-evictions-and-b-8a930c",
@@ -4724,21 +4754,26 @@
         "id": "2027-01-18-sports-community-book-swap-87c136",
         "eid": "community-book-swap-fa22",
         "track": "sports",
-        "category": "",
+        "category": "Market",
         "name": "Community Book Swap",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "10:30",
         "start": "10:30",
-        "end": null,
-        "area": "",
+        "end": "12:30",
+        "area": "River Forest",
         "venue": "Thatcher Woods Pavilion, 8030 Chicago Ave, River Forest, IL 60305, USA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "8030 Chicago Ave, River Forest, IL 60305, USA, River Forest, IL",
+        "why": "A bring-and-take book exchange run by the Forest Preserves of Cook County.",
+        "summary": "Bring in your gently used books and leave with some new-to-you ones. Warm beverages are provided.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "books",
+          "community",
+          "swap"
+        ],
         "sources": [
           "https://www.meetup.com/chicagohos/events/317840167/"
         ],
@@ -4750,31 +4785,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/community-book-swap-fa22.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-sports-desi-playhouse-bowling-games-w-1da5ee",
         "eid": "desi-playhouse-bowling-g-6221",
         "track": "sports",
-        "category": "",
+        "category": "Social",
         "name": "Desi Playhouse 🎳🥂 Bowling & Games with F.R.I.E.N.D.S (Limited spots)",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "19:30",
         "start": "19:30",
-        "end": null,
-        "area": "",
+        "end": "22:30",
+        "area": "West Loop",
         "venue": "Punch Bowl Social, 310 N Green St, Chicago, IL 60607, USA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "310 N Green St, Chicago, IL 60607, USA, Chicago, IL",
+        "why": "Four activities in one spot, all organized by the attendees rather than a host.",
+        "summary": "Bowling, arcade games and karaoke, with a gel blaster arena (laser tag meets paintball) when enough people show up, and drinks throughout. It is a community-led meetup, so the attendees run the games themselves.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "karaoke",
+          "games",
+          "social",
+          "free"
+        ],
         "sources": [
           "https://www.meetup.com/desi-indian-f-r-i-e-n-d-s-chicago-edition/events/317916856/"
         ],
@@ -4786,10 +4826,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/desi-playhouse-bowling-g-6221.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
