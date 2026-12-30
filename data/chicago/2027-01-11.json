@@ -3962,23 +3962,29 @@
         "id": "2027-01-11-music-think-floyd-usa-e9e747",
         "eid": "think-floyd-usa-0123",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Think Floyd Usa",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "7:30pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Lincoln Park",
         "venue": "Park West",
-        "address": "",
-        "why": "",
+        "address": "322 W Armitage Ave, Chicago, IL 60614",
+        "why": "Full-production staging with lights and video, performed by a nine-piece band.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "tribute",
+          "live"
+        ],
         "sources": [
-          "https://www.axs.com/events/1670866/think-floyd-usa-tickets?cid=afffboea"
+          "https://www.axs.com/events/1670866/think-floyd-usa-tickets?cid=afffboea",
+          "https://do312.com/events/2027/1/16/think-floyd-usa-tickets",
+          "https://www.jamusa.com/events/detail/think-floyd-usa-1670866"
         ],
         "tickets": [],
         "maps": {
@@ -3988,35 +3994,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/think-floyd-usa-0123.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Think Floyd USA",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-tortured-soul-1813ae",
         "eid": "tortured-soul-121b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Tortured Soul",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00-23:00",
-        "start": null,
+        "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Chicago",
         "venue": "Bassline",
         "address": "2239 S. Michigan Chicago Illinois 60608 USA",
         "why": "",
-        "summary": "",
+        "summary": "A fully live set of deep, soulful house with disco-infused grooves from Tortured Soul.",
         "promoter": "",
         "price": "33.85",
-        "tags": [],
+        "tags": [
+          "house",
+          "live",
+          "disco",
+          "soul",
+          "deep house"
+        ],
         "sources": [
           "https://ra.co/events/2612834"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612834"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=2239%20S.%20Michigan%20Chicago%20Illinois%2060608%20USA",
           "apple": "https://maps.apple.com/?q=2239%20S.%20Michigan%20Chicago%20Illinois%2060608%20USA"
@@ -4027,7 +4047,7 @@
         "image": "https://images.ra.co/8e14cb1ae1022895fdc7520fb7ad534fa1f16c73.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -4040,28 +4060,38 @@
         "id": "2027-01-11-music-warehouse-initiative-dennis-cr-ec6b63",
         "eid": "warehouse-initiative-den-73c5",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Warehouse Initiative: Dennis Cruz at Cermak Hall",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00-04:30",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:30",
+        "area": "Pilsen",
         "venue": "Radius",
-        "address": "",
+        "address": "640 West Cermak Road Chicago, Illinois 60616, USA",
         "why": "",
-        "summary": "",
+        "summary": "Warehouse Initiative's underground night, built for movement and late hours in a raw, industrial room.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "warehouse",
+          "underground",
+          "dj",
+          "club",
+          "tech house",
+          "electronic",
+          "18+"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2592955",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2592955"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Radius",
           "apple": "https://maps.apple.com/?q=Radius"
@@ -4070,9 +4100,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/warehouse-initiative-den-73c5.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5958,21 +5988,26 @@
         "id": "2027-01-11-sports-vballnetwork-saturday-at-marga-c7e2f4",
         "eid": "vballnetwork-saturday-at-d849",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "VballNetwork Saturday at Margate",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "09:30",
         "start": "09:30",
-        "end": null,
-        "area": "",
+        "end": "12:30",
+        "area": "Margate Park",
         "venue": "Margate Fieldhouse — park fitness center, 4921 N Marine Dr",
         "address": "4921 N Marine Dr, Chicago, IL",
-        "why": "",
-        "summary": "",
+        "why": "Competitive co-ed play at a low $10 cost.",
+        "summary": "Three hours of co-ed competitive volleyball at Margate Park, 36 players max.",
         "promoter": "The Chicago Beach Volleyball Meetup Group",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "volleyball",
+          "sports",
+          "co-ed",
+          "competitive"
+        ],
         "sources": [
           "https://www.meetup.com/volleyball-88/events/317754379/"
         ],
@@ -5987,28 +6022,32 @@
         "image": "https://secure.meetupstatic.com/photos/event/5/e/1/4/highres_483864084.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-sports-winterpalooza-caldwell-woods-4e6e11",
         "eid": "winterpalooza-caldwell-w-b020",
         "track": "sports",
-        "category": "",
+        "category": "Community",
         "name": "Winterpalooza @ Caldwell Woods",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:00",
+        "area": "Chicago",
         "venue": "Caldwell Woods Wellness Center, 6350 W Devon Ave",
         "address": "6350 W Devon Ave, Chicago, IL",
-        "why": "",
-        "summary": "",
+        "why": "A litter cleanup held as an MLK commemoration.",
+        "summary": "A community litter cleanup to commemorate MLK, along with winter activities.",
         "promoter": "Chicago Hiking, Outdoors, & Social Group",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "community",
+          "winter"
+        ],
         "sources": [
           "https://www.meetup.com/chicagohos/events/317911253/"
         ],
@@ -6023,7 +6062,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/e/7/6/f/highres_494519247.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

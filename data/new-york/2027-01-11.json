@@ -5230,23 +5230,30 @@
         "id": "2027-01-11-music-jackie-hollander-b86879",
         "eid": "jackie-hollander-42ab",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Jackie Hollander",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "11pm–4am",
+        "start": "23:00",
+        "end": "04:00",
+        "area": "Chelsea",
         "venue": "Marquee",
-        "address": "",
+        "address": "289 10th Avenue, New York, NY 10001",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "nightclub",
+          "21+",
+          "dj",
+          "club",
+          "nightlife"
+        ],
         "sources": [
-          "https://edmtrain.com/new-york-city-ny/jackie-hollander-559416"
+          "https://edmtrain.com/new-york-city-ny/jackie-hollander-559416",
+          "https://donyc.com/events/2027/1/15/jackie-hollander-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -5256,14 +5263,20 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/jackie-hollander-42ab.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Jackie Hollander"
+            "name": "Jackie Hollander",
+            "role": "headliner"
+          },
+          {
+            "name": "Kitty Gazza",
+            "instagram": null,
+            "role": "support"
           }
         ]
       },
@@ -5271,21 +5284,25 @@
         "id": "2027-01-11-music-joe-russo-s-almost-dead-4f054f",
         "eid": "joe-russo-s-almost-dead-bf1a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Joe Russo's Almost Dead",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Port Chester",
         "venue": "The Capitol Theatre",
-        "address": "",
+        "address": "149 Westchester Avenue, Port Chester, NY 10573",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$149",
+        "tags": [
+          "rock",
+          "jam",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/15/joe-russo-s-almost-dead-tickets"
         ],
@@ -5297,36 +5314,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/joe-russo-s-almost-dead-bf1a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-joey-beltram-lolsnake-oza-kilo-b8b803",
         "eid": "joey-beltram-lolsnake-oz-dd2b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Joey Beltram, LOLSNAKE, OZA + Kilopatrah Jones, maenad",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "21:30-03:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:30",
+        "end": "03:00",
+        "area": "New York",
         "venue": "Paragon",
         "address": "990 Broadway Brooklyn, NY",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "25",
-        "tags": [],
+        "tags": [
+          "21+",
+          "dj"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/joey-beltram-lolsnake-560889",
           "https://ra.co/events/2608050"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2608050"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=990%20Broadway%20Brooklyn%2C%20NY",
           "apple": "https://maps.apple.com/?q=990%20Broadway%20Brooklyn%2C%20NY"
@@ -5337,7 +5359,7 @@
         "image": "https://images.ra.co/06582c5ee2767e9bc009f47c53703de6afcdf804.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5364,25 +5386,32 @@
         "id": "2027-01-11-music-magic-city-presents-jubilee-al-90bf66",
         "eid": "magic-city-presents-jubi-56fe",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Magic City presents: Jubilee (all night), NIGELTHREETIMES, Maachew Bentley, Rico",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "22:00-05:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "05:00",
+        "area": "Greenpoint",
         "venue": "Good Room",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "98 Meserole Ave, Brooklyn, NY 11222 USA",
+        "why": "An all-night format, with Jubilee playing the full night from 22:00 to 05:00.",
+        "summary": "Genre-bending club sets from NIGELTHREETIMES and Maachew Bentley, a DJ and production duo known for their club and festival work.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$10–$20",
+        "tags": [
+          "dj",
+          "club",
+          "all-night",
+          "genre-bending"
+        ],
         "sources": [
           "https://ra.co/events/2593849"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2593849"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Good%20Room",
           "apple": "https://maps.apple.com/?q=Good%20Room"
@@ -5390,10 +5419,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/magic-city-presents-jubi-56fe.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5418,21 +5447,26 @@
         "id": "2027-01-11-music-malcolm-x-betts-fly-baby-fly-f-f03380",
         "eid": "malcolm-x-betts-fly-baby-a6bf",
         "track": "music",
-        "category": "",
+        "category": "Performance",
         "name": "Malcolm-x Betts: 'fly baby fly' (ft. Molly Lieber, GENG PTP), #2/7",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "5pm",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "mabou mines",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Part 2 of a seven-part series",
+        "summary": "Dance and visual artist Malcolm-x Betts performs a new work with Molly Lieber and GENG PTP. Betts's practice investigates embodiment for liberation, Black imagination, and the challenges placed on the physical body.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dance",
+          "performance",
+          "live",
+          "experimental"
+        ],
         "sources": [
           {
             "url": "https://www.maboumines.org/production/flybabyfly/",
@@ -5450,7 +5484,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
