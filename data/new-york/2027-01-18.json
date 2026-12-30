@@ -5008,19 +5008,22 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Williamsburg",
+        "area": "Greenpoint",
         "venue": "Warsaw",
         "address": "261 Driggs Ave, Brooklyn, NY 11222",
-        "why": "",
-        "summary": "",
+        "why": "It is Puzzle's first headlining show in New York.",
+        "summary": "Puzzle plays their first NYC headlining show at Warsaw, with 3L3D3P in support.",
         "promoter": "",
         "price": "",
         "tags": [
           "all ages",
-          "live"
+          "live",
+          "live music",
+          "concert"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/22/puzzle-tickets"
+          "https://donyc.com/events/2027/1/22/puzzle-tickets",
+          "https://ma.to/event/puzzle-at-warsaw-2027-01-22"
         ],
         "tickets": [],
         "maps": {
@@ -5034,31 +5037,52 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Puzzle",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "3L3D3P",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-recess-guava-dj-minky-lake-eff-f26df8",
         "eid": "recess-guava-dj-minky-la-7036",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "RECESS: GUAVA, dj Minky, Lake Effekt, 6dsoundsystem",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Bushwick",
         "venue": "Bossa Nova Civic Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1271 Myrtle Ave; Brooklyn, NY 11221; United States",
+        "why": "Go for UK breaks, bass and dub with room for experimentation.",
+        "summary": "A night of UK breaks, bass, dub, rhythm and experimentation.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "breaks",
+          "bass",
+          "dub",
+          "dj",
+          "free",
+          "uk breaks"
+        ],
         "sources": [
           "https://ra.co/events/2616387"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2616387"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Bossa%20Nova%20Civic%20Club",
           "apple": "https://maps.apple.com/?q=Bossa%20Nova%20Civic%20Club"
@@ -5069,7 +5093,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5088,29 +5112,38 @@
         "id": "2027-01-18-music-refuge-friday-doc-martin-mark-7974ab",
         "eid": "refuge-friday-doc-martin-1ec9",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Refuge Friday: Doc Martin & Mark Farina",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "09:00",
+        "area": "New York",
         "venue": "Refuge",
         "address": "366 Ten Eyck St, Brooklyn, NY 11206",
-        "why": "",
-        "summary": "",
+        "why": "Two veteran DJs playing a club whose custom sound system is the main draw.",
+        "summary": "A 500-capacity underground club built around REX, a custom four-point sound system with four 10-foot stacks surrounding the dance floor. Each night is curated to push that system to its full potential.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25–$35",
+        "tags": [
+          "dj",
+          "21+",
+          "nightclub",
+          "underground"
+        ],
         "sources": [
           "https://ra.co/events/2609348",
           {
             "url": "https://edmtrain.com/new-york-city-ny/refuge-friday-doc-martin-557980",
             "hidden": true
-          }
+          },
+          "https://www.eventbrite.com/e/refuge-friday-doc-martin-mark-farina-tickets-2005671410179?aff=RA"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2609348",
+          "https://www.eventbrite.com/e/refuge-friday-doc-martin-mark-farina-tickets-2005671410179?aff=RA"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=366%20Ten%20Eyck%20St%2C%20Brooklyn%2C%20NY%2011206",
           "apple": "https://maps.apple.com/?q=366%20Ten%20Eyck%20St%2C%20Brooklyn%2C%20NY%2011206"
@@ -5121,7 +5154,7 @@
         "image": "https://images.ra.co/2e7930dabd8716e107dd27c79e960ccadcad8729.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -5137,25 +5170,32 @@
         "id": "2027-01-18-music-reggaeton-on-houston-latin-reg-e99199",
         "eid": "reggaeton-on-houston-lat-bc5d",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Reggaeton on Houston - Latin & Reggaeton Party NYC",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "17:00",
         "start": "17:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Lower East Side",
         "venue": "San Antonios",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "247 Eldridge St, New York, NY 10002, US",
+        "why": "Cheap drink specials and free hot dogs on a reggaeton-only night.",
+        "summary": "A reggaeton night at San Antonios, billed as the city's #1 reggaeton bar, with drink specials and free hot dogs.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$17",
+        "tags": [
+          "reggaeton",
+          "latin",
+          "party",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2587960"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2587960"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=San%20Antonios",
           "apple": "https://maps.apple.com/?q=San%20Antonios"
@@ -5163,34 +5203,39 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/reggaeton-on-houston-lat-bc5d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-rich-dietz-8b208e",
         "eid": "rich-dietz-eb93",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Rich DietZ",
         "day": "Fri",
         "date": "2027-01-22",
-        "time": "",
-        "start": null,
+        "time": "11pm",
+        "start": "23:00",
         "end": null,
-        "area": "",
+        "area": "Times Square",
         "venue": "Nebula",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "135 W 41st St, New York, NY 10036",
+        "why": "A festival-circuit duo playing a club set in Times Square.",
+        "summary": "Rich DietZ is a duo from New Jersey that has played festival stages across the country. This stop is at Nebula in Times Square.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27–$38",
+        "tags": [
+          "dj",
+          "21+"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/rich-dietz-563483",
-          "https://edmtrain.com/tours/rich-dietz-30353"
+          "https://edmtrain.com/tours/rich-dietz-30353",
+          "https://donyc.com/events/2027/1/22/rich-dietz-tickets",
+          "https://spkeasy.com/Nebula-New-York/RICH-DIETZ?eid=EVE-BAYULQ"
         ],
         "tickets": [],
         "maps": {
@@ -5200,10 +5245,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/rich-dietz-eb93.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
