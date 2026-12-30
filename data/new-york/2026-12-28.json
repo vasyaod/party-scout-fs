@@ -24744,23 +24744,28 @@
         "time": "6pm-7:30pm",
         "start": "18:00",
         "end": "19:30",
-        "area": "East Village",
+        "area": "Park Slope",
         "venue": "barbès",
-        "address": "",
-        "why": "A rare chance to hear a veteran downtown New York saxophonist and his current trio in an intimate room.",
-        "summary": "Alto saxophonist Tim Berne leads a trio with guitarist Gregg Belisle-Chi and drummer Tom Rainey, playing improvised music built on R&B feeling, out-jazz freedom and careful composition. The guitar stays clear and the drums work as dialogue rather than backing.",
+        "address": "376 9th St, Brooklyn, NY",
+        "why": "Berne has built an expansive discography as a leader since first working with Julius Hemphill in the '70s; the NY Times calls his idiomatic signature one of the most distinctive in or around jazz.",
+        "summary": "Saxophonist Tim Berne opens a Saturday residency at Barbès, joined this week by Gregg Belisle-Chi on guitar, John Hébert on bass and Tom Rainey on drums.",
         "promoter": "",
-        "price": "",
+        "price": "$20",
         "tags": [
           "jazz",
           "improvised",
           "live",
-          "21+"
+          "21+",
+          "improvised music",
+          "residency"
         ],
         "sources": [
-          "https://nyc-noise.com/event/14825"
+          "https://nyc-noise.com/event/14825",
+          "https://www.viewcy.com/event/tim_berne__in_reside_16"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.viewcy.com/event/tim_berne__in_reside_16"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=barb%C3%A8s",
           "apple": "https://maps.apple.com/?q=barb%C3%A8s"
@@ -24772,27 +24777,49 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tim Berne",
+            "instagram": null
+          },
+          {
+            "name": "Gregg Belisle-Chi",
+            "instagram": null
+          },
+          {
+            "name": "Tom Rainey",
+            "instagram": null
+          },
+          {
+            "name": "John Hébert",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-beyonsk8-ft-dj-fade-friends-sk-ab1a79",
         "eid": "beyonsk8-ft-dj-fade-frie-f75b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Beyonsk8 ft DJ Fade & Friends (skate)",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Bushwick",
         "venue": "Xanadu",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "262 Starr St, Brooklyn, NY 11237",
+        "why": "The whole night is built around Beyoncé's music, with the rink as the dance floor.",
+        "summary": "Skate to Beyoncé's biggest hits and remixes while live DJs keep the energy high all night. Expect a party atmosphere on the rink, with plenty of singing along from the sidelines.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27",
+        "tags": [
+          "pop",
+          "r&b",
+          "dj"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/2/beyonsk8-ft-dj-fade-friends-skate-tickets"
         ],
@@ -24807,32 +24834,39 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35845185/eb1e0a3e-23c0-4d27-aa7e-f1eb339b5892.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2026-12-28-music-crash-course-with-swami-sound-afc3b5",
         "eid": "crash-course-with-swami-d923",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Crash Course with Swami Sound",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "15:00",
         "start": "15:00",
-        "end": null,
-        "area": "",
+        "end": "18:00",
+        "area": "East Village",
         "venue": "Silence Please",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "132 Bowery Floor 2, New York, NY 10013",
+        "why": "A free afternoon session that trades the club format for talk and open-ended listening.",
+        "summary": "Swami Sound's Crash Course is a daytime space for discovery, where he moves between cerebral and cathartic selections and runs conversations and probing questions with his contemporaries beyond the usual margins of nightlife.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "dj",
+          "talks",
+          "electronic"
+        ],
         "sources": [
           "https://ra.co/events/2618812"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2618812"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Silence%20Please",
           "apple": "https://maps.apple.com/?q=Silence%20Please"
@@ -24840,10 +24874,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/crash-course-with-swami-d923.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -24856,25 +24890,32 @@
         "id": "2026-12-28-music-deep-listening-with-robot-koch-a295e8",
         "eid": "deep-listening-with-robo-11ed",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Deep Listening with Robot Koch",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "11:00",
         "start": "11:00",
-        "end": null,
-        "area": "",
+        "end": "14:00",
+        "area": "Bowery",
         "venue": "Silence Please",
-        "address": "",
+        "address": "132 Bowery Floor 2, New York, NY 10013",
         "why": "",
-        "summary": "",
+        "summary": "An invitation to slow down and treat listening as a contemplative practice. Robot Koch weaves ambient electronics, organic textures and live acoustic instruments into an immersive listening journey, with a deliberately reduced palette that leaves room to notice subtle details.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "ambient",
+          "electronic",
+          "live",
+          "free"
+        ],
         "sources": [
           "https://ra.co/events/2618458"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2618458"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Silence%20Please",
           "apple": "https://maps.apple.com/?q=Silence%20Please"
@@ -24882,10 +24923,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/deep-listening-with-robo-11ed.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -24898,25 +24939,34 @@
         "id": "2026-12-28-music-fama-saturdays-first-saturday-687df7",
         "eid": "fama-saturdays-first-sat-5ea5",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "FAMA Saturdays First Saturday of 2027: Kass, Smiles, Ditto",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Inwood",
         "venue": "Fama New York",
-        "address": "",
+        "address": "3964 10th Ave, New York, NY 10034",
         "why": "",
-        "summary": "",
+        "summary": "Kass, Smiles and Ditto play reggaeton, dembow and Latin club sounds from 10PM until 4AM. Ladies free till 1AM with RSVP.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "reggaeton",
+          "dembow",
+          "latin",
+          "nightclub",
+          "free",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2619499"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2619499"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Fama%20New%20York",
           "apple": "https://maps.apple.com/?q=Fama%20New%20York"
@@ -24924,10 +24974,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/fama-saturdays-first-sat-5ea5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -24945,21 +24995,29 @@
         "id": "2026-12-28-music-gertie-laveda-kevin-wulf-warma-ae621f",
         "eid": "gertie-laveda-kevin-wulf-e454",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Gertie, Laveda, Kevin Wulf, Warmachine (EP Release)",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "7:30pm",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Ridgewood",
         "venue": "barbès",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A new EP launch, with four acts sharing one bill.",
+        "summary": "An EP release night with Gertie, Laveda, Kevin Wulf and Warmachine. Laveda bring a charged, experimental indie rock sound with 80s punk and 90s grunge edges and a noise-rock lean.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$12",
+        "tags": [
+          "indie rock",
+          "noise rock",
+          "live",
+          "punk",
+          "ep release",
+          "live music",
+          "all ages"
+        ],
         "sources": [
           {
             "url": "https://www.thetranspecos.com/#/events/206719",
@@ -24974,31 +25032,52 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/gertie-laveda-kevin-wulf-e454.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Gertie",
+            "instagram": null
+          },
+          {
+            "name": "Laveda",
+            "instagram": null
+          },
+          {
+            "name": "Kevin Wulf",
+            "instagram": null
+          },
+          {
+            "name": "Warmachine",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-masters-of-techno-showcase-ryt-031f17",
         "eid": "masters-of-techno-showca-9b3a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Masters Of Techno Showcase: RYTM, Industrial Techno Militia b2b Mav, A.S.A, 4YÛ, Tony Logan, HEXX000",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "The Meadows Brooklyn",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "techno",
+          "dj"
+        ],
         "sources": [
           "https://edmtrain.com/new-york-city-ny/masters-of-techno-showcase-rytm-564350"
         ],
@@ -25013,7 +25092,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
