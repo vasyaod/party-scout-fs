@@ -1303,7 +1303,7 @@
         "id": "2027-01-18-music-frontliner-vertile-192a35",
         "eid": "frontliner-vertile-45be",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Frontliner + Vertile",
         "day": "Fri",
         "date": "2027-01-22",
@@ -1313,17 +1313,23 @@
         "area": "Los Angeles",
         "venue": "Exchange (Los Angeles)",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Frontliner, one of hardstyle's best-known producers, is the headliner.",
+        "summary": "A hardstyle night with Frontliner and Vertile, two producers known for hard kicks and melodic, personality-driven tracks.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15–$70",
+        "tags": [
+          "hardstyle",
+          "dj",
+          "electronic"
+        ],
         "sources": [
           "https://www.tixr.com/groups/exchangela/events/frontliner-vertile-215420",
           "https://edmtrain.com/los-angeles-ca/frontliner-vertile-554363",
           "https://edmtrain.com/tours/frontliner-5213"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.tixr.com/groups/exchangela/events/frontliner-vertile-215420"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Exchange%20%28Los%20Angeles%29%2C%20Los%20Angeles",
           "apple": "https://maps.apple.com/?q=Exchange%20%28Los%20Angeles%29%2C%20Los%20Angeles"
@@ -1334,7 +1340,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/frontliner-vertile-1a9d.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1349,21 +1355,25 @@
         "id": "2027-01-18-music-josh-conway-plum-in-the-pit-to-ef3867",
         "eid": "josh-conway-plum-in-the-a370",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "josh conway: plum in the pit tour",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "22:30",
+        "area": "Hollywood",
         "venue": "Masonic Lodge at Hollywood Forever",
-        "address": "",
-        "why": "",
+        "address": "5970 Santa Monica Blvd, Los Angeles, CA 90038",
+        "why": "A solo outing from a Grammy-nominated band's co-founder.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$44.15",
+        "tags": [
+          "indie-pop",
+          "live",
+          "solo"
+        ],
         "sources": [
           {
             "url": "https://hollywoodforever.com/event/josh-conway-plum-in-the-pit-tour-2/",
@@ -1372,7 +1382,9 @@
           {
             "url": "https://hollywoodforever.com/events-calendar/",
             "hidden": true
-          }
+          },
+          "https://www.curationsla.com/2a8bead4-923f-48c1-b650-079f64367aa3-josh-conway-plum-in-the-pit-tour-20270123",
+          "https://www.ticketweb.com/event/josh-conway-plum-in-the-the-masonic-lodge-at-hollywood-tickets/15056683"
         ],
         "tickets": [],
         "maps": {
@@ -1382,35 +1394,46 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/josh-conway-plum-in-the-a370.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Josh Conway",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-kinahau-be7f4e",
         "eid": "kinahau-6d81",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Kinahau",
         "day": "Fri",
         "date": "2027-01-22",
         "time": "22:00",
         "start": "22:00",
         "end": "03:00",
-        "area": "",
+        "area": "Hollywood",
         "venue": "Sound Nightclub (Los Angeles)",
-        "address": "",
+        "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$31",
+        "tags": [
+          "dj",
+          "nightclub"
+        ],
         "sources": [
           "https://dice.fm/event/6af4ca525aa74e00010e8d31"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/6af4ca525aa74e00010e8d31"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sound%20Nightclub%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=Sound%20Nightclub%20%28Los%20Angeles%29"
@@ -1418,11 +1441,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/kinahau-6d81.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "KinAhau",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-lincoln-jesser-791d19",
