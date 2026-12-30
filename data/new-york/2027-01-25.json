@@ -782,14 +782,19 @@
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "Chinatown",
         "venue": "Downtown Music Gallery",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "13 Monroe St",
+        "why": "Free admission to an in-store concert on the east side of Chinatown.",
+        "summary": "Part of Downtown Music Gallery’s free weekly Tuesday performance series, held in the record store’s basement space. Donations are welcome.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "music",
+          "live music",
+          "in-store"
+        ],
         "sources": [
           {
             "url": "https://www.downtownmusicgallery.com/shows.php",
@@ -807,7 +812,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -850,26 +855,32 @@
         "id": "2027-01-25-music-free-tues-drew-mcdowall-27eb08",
         "eid": "free-tues-drew-mcdowall-769e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Free Tues: Drew McDowall",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "Williamsburg",
         "venue": "Union Pool",
-        "address": "",
+        "address": "484 Union Ave, Brooklyn, NY 11211",
         "why": "",
-        "summary": "",
+        "summary": "Part of Union Pool's free Tuesday series in January, with every show admitted free.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "free",
+          "21+",
+          "live"
+        ],
         "sources": [
           "https://dice.fm/event/okenxg-free-tuesday-drew-mcdowall-26th-jan-union-pool-new-york-tickets?lng=en-US",
           "https://donyc.com/events/2027/1/26/free-tuesday-drew-mcdowall-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/okenxg-free-tuesday-drew-mcdowall-26th-jan-union-pool-new-york-tickets?lng=en-US"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Union%20Pool",
           "apple": "https://maps.apple.com/?q=Union%20Pool"
@@ -877,31 +888,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/free-tues-drew-mcdowall-769e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Drew McDowall",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-inna-faliks-and-daniel-schlosb-ecda49",
         "eid": "inna-faliks-and-daniel-s-1060",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Inna Faliks and Daniel Schlosberg: Mahler 6 Album Release Performance",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Williamsburg",
         "venue": "National Sawdust",
-        "address": "",
-        "why": "",
+        "address": "80 N. 6th Street, Brooklyn, NY 11215",
+        "why": "Album release night for their recording of the Zemlinsky piano-four-hands version of Mahler's Sixth.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "classical",
+          "piano",
+          "live",
+          "album release"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/26/inna-faliks-and-daniel-schlosberg-mahler-6-album-release-performance-tickets"
         ],
@@ -913,10 +935,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/inna-faliks-and-daniel-s-1060.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7249,21 +7271,26 @@
         "id": "2027-01-25-sports-gensevoort-master-league-advan-d4ca9c",
         "eid": "gensevoort-master-league-fedc",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "⚽️✨🌙@Gensevoort 🥅Master League (Advanced football Session- INVITE ONLY)",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:15",
         "start": "20:15",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Meatpacking",
         "venue": "Gansevoort Peninsula, 427-429 Gansevoort St",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "427-429 Gansevoort St, New York, NY",
+        "why": "Teams are balanced by ability, fitness, position and chemistry, with coaching feedback during play.",
+        "summary": "Each session features six carefully balanced teams, taking into consideration player ability, fitness, positional fit, and on-field chemistry. The focus is technical development, match fitness, quick decision-making, and football IQ, with coaching and feedback both on and off the pitch.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "soccer",
+          "sports",
+          "coaching",
+          "competitive"
+        ],
         "sources": [
           "https://www.meetup.com/new-york-pick-up-soccer-group/events/317943740/"
         ],
@@ -7275,10 +7302,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/gensevoort-master-league-fedc.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
