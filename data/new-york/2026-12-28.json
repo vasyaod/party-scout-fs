@@ -19390,25 +19390,28 @@
         "name": "Turbz",
         "day": "Sat",
         "date": "2027-01-02",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "New York",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Lower East Side",
         "venue": "The Highlight Room New York",
-        "address": "",
+        "address": "145 Bowery, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
         "tags": [
           "nightlife",
-          "new-york"
+          "new-york",
+          "nightclub",
+          "21+"
         ],
         "sources": [
           {
             "url": "https://edmtrain.com/new-york-city-ny/turbz-562978",
             "hidden": true
-          }
+          },
+          "https://taogroup.com/event/1-2-2027-saturdays-the-highlight-room/"
         ],
         "tickets": [],
         "maps": {
@@ -19433,21 +19436,25 @@
         "id": "2026-12-28-music-two-headed-girl-sky-castles-at-d6982b",
         "eid": "two-headed-girl-sky-cast-9ac2",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Two Headed Girl, Sky Castles, At Risk, Desk Job",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "9 pm",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Mercury Lounge",
-        "address": "",
+        "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$12–$15",
+        "tags": [
+          "indie",
+          "rock",
+          "21+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/2/two-headed-girl-sky-castles-at-risk-desk-job-tickets"
         ],
@@ -19459,10 +19466,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35365749/bade57d5-001b-4951-9977-de1d53cb8ec1.png",
-        "image_generated": true,
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/two-headed-girl-sky-cast-9ac2.jpg",
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -20290,25 +20297,31 @@
         "id": "2026-12-28-music-k-tea-bbymutha-hood-house-a-fu-3a7abd",
         "eid": "k-tea-bbymutha-hood-hous-ab27",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "k.tea & Bbymutha @ HOOD HOUSE: a fundraiser for the Black Panther 3, Congo, Sudan",
         "day": "Sun",
         "date": "2027-01-03",
         "time": "15:00",
         "start": "15:00",
         "end": null,
-        "area": "",
+        "area": "Harlem",
         "venue": "Hometoharlem",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "246 Malcolm X Blvd, New York, NY 10027, USA",
+        "why": "Every dollar raised goes to the named causes, so the night is a fundraiser as much as a party.",
+        "summary": "HOOD HOUSE is a collaboration between Hood School NYC and House is Liberation, the underground dance community of New York. Every dollar raised goes to prisoner-support and grassroots liberation projects in the US, Congo and Sudan.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$45",
+        "tags": [
+          "house",
+          "dj",
+          "fundraiser"
+        ],
         "sources": [
           "https://ra.co/events/2606264"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2606264"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Hometoharlem",
           "apple": "https://maps.apple.com/?q=Hometoharlem"
@@ -20316,10 +20329,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/k-tea-bbymutha-hood-hous-ab27.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -20329,6 +20342,10 @@
           {
             "name": "Bbymutha",
             "instagram": "bbymutha"
+          },
+          {
+            "name": "ARCHANGEL (US)",
+            "instagram": null
           }
         ]
       },
