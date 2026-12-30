@@ -526,12 +526,12 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "East Village",
+        "area": "Lower East Side",
         "venue": "Arlene's Grocery",
         "address": "95 Stanton St., New York, NY 10002",
         "why": "Food Court People's debut \"we have that at home\" (2025) is intimate, sincere and slightly chaotic.",
         "summary": "Village Pickers and Food Court People, with special guests, play Arlene's Grocery on Stanton Street. Food Court People is a New York City indie jazz-rock duo whose songs drift between chamber pop, indie rock and improvisation, with small production details that stick in your head.",
-        "promoter": "",
+        "promoter": "Tealeaf Collective",
         "price": "$10–$15",
         "tags": [
           "indie",
@@ -541,9 +541,12 @@
           "21+"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/25/village-pickers-food-court-people-tbd-tickets"
+          "https://donyc.com/events/2027/1/25/village-pickers-food-court-people-tbd-tickets",
+          "https://aftontickets.com/event/buyticket/el950g23j2"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://aftontickets.com/event/buyticket/el950g23j2"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Arlene%27s%20Grocery",
           "apple": "https://maps.apple.com/?q=Arlene%27s%20Grocery"
@@ -555,27 +558,42 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Village Pickers",
+            "instagram": null
+          },
+          {
+            "name": "Food Court People",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-what-s-so-damn-funny-the-music-cf76e5",
         "eid": "what-s-so-damn-funny-the-c2e2",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "What's So Damn Funny? The Music of Spike Jones, Captain Beefheart, Frank Zappa, and More!",
         "day": "Mon",
         "date": "2027-01-25",
         "time": "20:30",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Iridium Jazz Club",
-        "address": "",
-        "why": "",
+        "address": "1650 Broadway, New York, NY 10019",
+        "why": "A rare evening of Spike Jones, Captain Beefheart and Frank Zappa tunes, tied together under one comedic-musical banner.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$39",
+        "tags": [
+          "jazz",
+          "comedy",
+          "live",
+          "21+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/25/what-s-so-damn-funny-the-music-of-spike-jones-captain-beefheart-frank-zappa-and-more-tickets"
         ],
@@ -587,36 +605,46 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/what-s-so-damn-funny-the-c2e2.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-yazmin-lacey-beebab",
         "eid": "yazmin-lacey-c7bb",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Yazmin Lacey",
         "day": "Mon",
         "date": "2027-01-25",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Blue Note Jazz Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "131 West Third Street, New York, NY 10012",
+        "why": "Hers is the voice on Ezra Collective's God Gave Me Feet For Dancing.",
+        "summary": "East London singer Yazmin Lacey takes the Blue Note stage. Raised in Manor Park, she worked in youth work and began her singing career at 27.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$38–$55",
+        "tags": [
+          "jazz",
+          "soul",
+          "live",
+          "neo-soul",
+          "r&b",
+          "live-music"
+        ],
         "sources": [
           {
             "url": "https://donyc.com/events",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2027/1/25/yazmin-lacey-tickets-3e0nbpr",
+          "https://donyc.com/events/2027/1/25/yazmin-lacey-tickets",
+          "https://www.bluenotejazz.com/nyc/tm-event/yazmin-lacey-3/"
         ],
         "tickets": [],
         "maps": {
@@ -626,11 +654,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/yazmin-lacey-c7bb.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Yazmin Lacey",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-anais-the-hoops-ella-blankensh-cc4af4",
