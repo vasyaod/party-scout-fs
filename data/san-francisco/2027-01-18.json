@@ -5432,20 +5432,25 @@
         "area": "Civic Center",
         "venue": "Herbst Theatre",
         "address": "401 Van Ness Ave, San Francisco, CA 94102",
-        "why": "A SF Sketchfest tribute built around a live conversation with a festival favorite rather than a standard set.",
-        "summary": "An evening of conversation and laughter celebrating festival favorite Atsuko Okatsuka, an award-winning comedian, actor and writer known for sold-out shows worldwide.",
+        "why": "A tribute night in conversation with the comic Just For Laughs named Breakout Comedy Star of the Year in 2026.",
+        "summary": "SF Sketchfest celebrates festival favorite Atsuko Okatsuka with an evening of conversation and laughter about an award-winning comedian, actor and writer whose stand-up specials include \"The Intruder\" and \"Father\".",
         "promoter": "",
-        "price": "",
+        "price": "$33.10–74.10",
         "tags": [
           "comedy",
           "stand-up",
           "talk",
-          "live"
+          "live",
+          "conversation",
+          "sf-sketchfest"
         ],
         "sources": [
-          "https://dothebay.com/events/2027/1/24/an-evening-with-atsuko-okatsuka-in-conversation-an-sf-sketchfest-tribute-tickets"
+          "https://dothebay.com/events/2027/1/24/an-evening-with-atsuko-okatsuka-in-conversation-an-sf-sketchfest-tribute-tickets",
+          "https://www.cityboxoffice.com/eventperformances.asp?evt=3366"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.cityboxoffice.com/eventperformances.asp?evt=3366"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Herbst%20Theatre",
           "apple": "https://maps.apple.com/?q=Herbst%20Theatre"
@@ -5457,31 +5462,44 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Atsuko Okatsuka",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-my-dead-dad-s-screenplay-1d7798",
         "eid": "my-dead-dad-s-screenplay-b2f0",
         "track": "music",
-        "category": "",
+        "category": "Comedy",
         "name": "My Dead Dad's Screenplay",
         "day": "Sun",
         "date": "2027-01-24",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "14:30",
+        "area": "SoMa",
         "venue": "Barbary Stage",
-        "address": "",
-        "why": "",
+        "address": "215 Jackson St, San Francisco, CA 94111",
+        "why": "A fictional screenplay read by a lineup of comedians, a comedic take on a father's unfinished 1990s Cold War thriller.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/24/my-dead-dad-s-screenplay-tickets"
+        "price": "$42–$53",
+        "tags": [
+          "comedy",
+          "live",
+          "reading"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/24/my-dead-dad-s-screenplay-tickets",
+          "https://www.eventbrite.com/e/my-dead-dads-screenplay-tickets-2004600559235?aff=oddtdtcreator&keep_tld=true"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/my-dead-dads-screenplay-tickets-2004600559235?aff=oddtdtcreator&keep_tld=true"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Barbary%20Stage",
           "apple": "https://maps.apple.com/?q=Barbary%20Stage"
@@ -5490,9 +5508,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/my-dead-dad-s-screenplay-b2f0.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
