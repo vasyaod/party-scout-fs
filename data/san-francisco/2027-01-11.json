@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "tracks": {
     "music": [
       {
@@ -5774,23 +5774,29 @@
         "id": "2027-01-11-music-drunk-shrek-9a1a43",
         "eid": "drunk-shrek-a859",
         "track": "music",
-        "category": "",
+        "category": "Comedy",
         "name": "Drunk Shrek",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Union Square",
         "venue": "August Hall",
-        "address": "",
+        "address": "420 Mason St, San Francisco, CA 94102",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "live",
+          "21+",
+          "SF Sketchfest"
+        ],
         "sources": [
-          "https://dothebay.com/events/2027/1/17/sf-sketchfest-drunk-shrek-tickets"
+          "https://dothebay.com/events/2027/1/17/sf-sketchfest-drunk-shrek-tickets",
+          "https://sfsketchfest.com/2027-lineup/"
         ],
         "tickets": [],
         "maps": {
@@ -5800,35 +5806,80 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/drunk-shrek-a859.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lady Adelaide",
+            "instagram": null
+          },
+          {
+            "name": "Hasan Khadair",
+            "instagram": null
+          },
+          {
+            "name": "FunkyFrogBait",
+            "instagram": null
+          },
+          {
+            "name": "Arasha",
+            "instagram": null
+          },
+          {
+            "name": "HTHAZE",
+            "instagram": null
+          },
+          {
+            "name": "Tyler Bender",
+            "instagram": null
+          },
+          {
+            "name": "Molly Russo",
+            "instagram": null
+          },
+          {
+            "name": "jeremy_on_easy",
+            "instagram": null
+          },
+          {
+            "name": "Isaiah Crews",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-dungeons-darby-012c51",
         "eid": "dungeons-darby-efb9",
         "track": "music",
-        "category": "",
+        "category": "Comedy",
         "name": "Dungeons & Darby",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "15:00",
+        "area": "Union Square",
         "venue": "Marines' Memorial Theatre",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "609 Sutter Street, San Francisco, CA 94102",
+        "why": "A live D&D one-shot with Rhys Darby as a player, not a standard stand-up set.",
+        "summary": "Comedian Rhys Darby plays Dungeons & Dragons live on stage, with his longtime friend Steve Wrigley as Dungeon Master. Over two hours, with special guests, they run one of Wrigley's favourite fast-paced one-shot adventures.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/17/dungeons-darby-tickets"
+        "price": "$35–$57",
+        "tags": [
+          "comedy",
+          "live",
+          "tabletop"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/dungeons-darby-tickets",
+          "https://www.eventbrite.com/e/dungeons-darby-tickets-2004662588767?aff=oddtdtcreator&keep_tld=true"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/dungeons-darby-tickets-2004662588767?aff=oddtdtcreator&keep_tld=true"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Marines%27%20Memorial%20Theatre",
           "apple": "https://maps.apple.com/?q=Marines%27%20Memorial%20Theatre"
@@ -5836,35 +5887,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/dungeons-darby-efb9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-hot-guy-draft-61748f",
         "eid": "hot-guy-draft-1d68",
         "track": "music",
-        "category": "",
+        "category": "Comedy",
         "name": "Hot Guy Draft",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "13:00",
         "start": "13:00",
-        "end": null,
-        "area": "",
+        "end": "14:30",
+        "area": "SoMa",
         "venue": "Barbary Stage",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "215 Jackson St, San Francisco, CA 94111",
+        "why": "Part of SF Sketchfest, the San Francisco Comedy Festival.",
+        "summary": "A comedy game show that mixes the format of fantasy sports with the drama of pop culture. Hosted by thirst expert Kenice Mobley and play-by-play analyst James Hamilton, with Resident Hot Guy Jay Jurden and guests Skyler Higley, Hayden Johnson, Nori Reed, and Phoebe Robinson.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dothebay.com/events/2027/1/17/hot-guy-draft-tickets"
+        "price": "$38–$49",
+        "tags": [
+          "comedy",
+          "live",
+          "game show"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dothebay.com/events/2027/1/17/hot-guy-draft-tickets",
+          "https://www.eventbrite.com/e/hot-guy-draft-tickets-2004607149948?aff=oddtdtcreator"
+        ],
+        "tickets": [
+          "https://www.eventbrite.com/e/hot-guy-draft-tickets-2004607149948?aff=oddtdtcreator"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Barbary%20Stage",
           "apple": "https://maps.apple.com/?q=Barbary%20Stage"
@@ -5872,10 +5930,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-11/hot-guy-draft-1d68.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6903,21 +6961,25 @@
         "id": "2027-01-11-sports-kennedy-drive-8k-28d41a",
         "eid": "kennedy-drive-8k-484a",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Kennedy Drive 8K",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "",
         "start": null,
         "end": null,
-        "area": "",
+        "area": "SF",
         "venue": "Golden Gate Park, San Francisco",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "The course is an out-and-back that turns at the Kezar Drive barricade.",
+        "summary": "An 8K run through Golden Gate Park. Runners go uphill eastbound on Middle Drive, take the Overlook Drive path, turn left onto Transverse Drive and right onto Kennedy Drive, then continue east to the barricade at Kezar Drive, turn around and return the same way to the finish.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "running",
+          "outdoor",
+          "race"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com",
@@ -6935,7 +6997,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ]
