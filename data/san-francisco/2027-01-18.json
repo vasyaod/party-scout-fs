@@ -5,7 +5,7 @@
   "location": "San Francisco & Bay Area",
   "city": "san-francisco",
   "city_label": "San Francisco",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-30",
   "tracks": {
     "music": [
       {
@@ -4486,21 +4486,25 @@
         "id": "2027-01-18-music-freakyoke-karaoke-1-18-fa6dc1",
         "eid": "freakyoke-karaoke-1-18-af76",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Freakyoke Karaoke 1/18",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Oakland",
         "venue": "Thee Stork Club",
-        "address": "",
+        "address": "2330 Telegraph Ave, Oakland, CA 94612",
         "why": "",
-        "summary": "",
+        "summary": "A karaoke night at Thee Stork Club where anyone can take the mic, in a supportive space for singing and letting loose.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "karaoke",
+          "free",
+          "live"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/18/freakyoke-karaoke-1-18-tickets"
         ],
@@ -4512,31 +4516,37 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/freakyoke-karaoke-1-18-af76.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-limited-edition-rivals-replica-ecbf69",
         "eid": "limited-edition-rivals-r-bd10",
         "track": "music",
-        "category": "",
+        "category": "Sports",
         "name": "Limited Edition Rivals Replica Game Ball From Spalding®",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "12:00",
         "start": "12:00",
         "end": null,
-        "area": "",
+        "area": "Sacramento",
         "venue": "Golden 1 Center",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "500 David J Stern Walk, Sacramento, CA 95814",
+        "why": "The two-team design commemorates 75 years of the Globetrotters–Generals rivalry.",
+        "summary": "An optional ticket upgrade, not a ticket to the game: a Spalding replica ball, half Harlem Globetrotters and half Washington Generals. Pick it up at the Globetrotters merchandise stand inside the venue on game day, before, at half-time or after.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "sports",
+          "basketball",
+          "live",
+          "Harlem Globetrotters",
+          "ticket add-on"
+        ],
         "sources": [
           "https://dothebay.com/events/2027/1/18/limited-edition-rivals-replica-game-ball-from-spalding-tickets"
         ],
@@ -4548,40 +4558,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/limited-edition-rivals-r-bd10.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-spatial-sound-bath-an-envelop-742576",
         "eid": "spatial-sound-bath-an-en-6b09",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Spatial Sound Bath An Envelop Immersive Experience",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "7:00 PM",
         "start": "19:00",
-        "end": null,
+        "end": "20:15",
         "area": "San Francisco",
         "venue": "The Midway",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "900 Marin Street, San Francisco, CA 94124",
+        "why": "A 32-speaker spatial sound system.",
+        "summary": "Relax and rejuvenate your whole being within a beautiful 32-speaker spatial sound bath.",
         "promoter": "",
         "price": "$27.13",
-        "tags": [],
+        "tags": [
+          "ambient",
+          "immersive",
+          "sound bath",
+          "wellness"
+        ],
         "sources": [
           {
             "url": "https://themidwaysf.com/Events/",
             "hidden": true
           },
           "https://www.eventbrite.com/e/spatial-sound-bath-envelop-sf-7pm-tickets-2007735930214",
-          "https://www.eventbrite.com/e/spatial-sound-bath-envelop-sf-9pm-tickets-2007736579155"
+          {
+            "url": "https://www.eventbrite.com/e/spatial-sound-bath-envelop-sf-9pm-tickets-2007736579155",
+            "hidden": true
+          }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/spatial-sound-bath-envelop-sf-7pm-tickets-2007735930214"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Midway",
           "apple": "https://maps.apple.com/?q=The%20Midway"
@@ -4589,10 +4609,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/spatial-sound-bath-envel-cf15.jpg",
-        "image_generated": true,
+        "image": "https://api.party-scout.app/img/san-francisco/2027-01-18/spatial-sound-bath-an-en-6b09.jpg",
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
