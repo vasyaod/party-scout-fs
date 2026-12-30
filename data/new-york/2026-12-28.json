@@ -24547,7 +24547,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$65",
         "tags": [
           "nightlife",
           "weekend"
@@ -24567,27 +24567,87 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Ron Like Hell",
+            "instagram": null
+          },
+          {
+            "name": "livwutang",
+            "instagram": null
+          },
+          {
+            "name": "Objekt",
+            "instagram": null
+          },
+          {
+            "name": "Ben UFO",
+            "instagram": null
+          },
+          {
+            "name": "CCL",
+            "instagram": null
+          },
+          {
+            "name": "deep creep",
+            "instagram": null
+          },
+          {
+            "name": "Reptant",
+            "instagram": null
+          },
+          {
+            "name": "Nicolas Lutz",
+            "instagram": null
+          },
+          {
+            "name": "CEM",
+            "instagram": null
+          },
+          {
+            "name": "Lauren Flax & S4M23",
+            "instagram": null
+          },
+          {
+            "name": "Eamon Harkin",
+            "instagram": null
+          },
+          {
+            "name": "Mike Servito & Shaun J. Wright",
+            "instagram": null
+          },
+          {
+            "name": "Eris Drew & Octo Octa",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-alanis-morissette-03ab47",
         "eid": "alanis-morissette-e2cf",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Alanis Morissette",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "8 pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Atlantic City",
         "venue": "Hard Rock Hotel & Casino",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1000 Boardwalk, Atlantic City, NJ 08401",
+        "why": "A rare chance to hear the defining voice of 1990s alternative rock live at the Jersey Shore.",
+        "summary": "Alanis Morissette brings her 1990s alternative hits, including the songs from \"Jagged Little Pill,\" to the Hard Rock Live stage for a concert built around her emotionally candid songwriting and expressive vocals.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "alternative rock",
+          "pop",
+          "live",
+          "pop rock",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/2/alanis-morissette-tickets"
         ],
@@ -24602,32 +24662,47 @@
         "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35173460/eb6f9e1f-b09c-4ced-b281-d459680ab555.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Alanis Morissette",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-animal-saturday-w-playplay-hea-cfe269",
         "eid": "animal-saturday-w-playpl-559c",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "ANIMAL Saturday w/ PlayPlay, Headphones Girl and DJ Shannon",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "16:00",
         "start": "16:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Williamsburg",
         "venue": "ANIMAL NYC",
-        "address": "",
+        "address": "307 Meeker Ave, Brooklyn, NY 11211",
         "why": "",
-        "summary": "",
+        "summary": "PlayPlay and Headphones Girl open the decks, with DJ Shannon taking over later in the night at this queer bar.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free before 10pm, $10 after",
+        "tags": [
+          "dj",
+          "queer",
+          "late-night",
+          "day party",
+          "club"
+        ],
         "sources": [
           "https://ra.co/events/2619546"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2619546"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20NYC",
           "apple": "https://maps.apple.com/?q=ANIMAL%20NYC"
@@ -24635,23 +24710,26 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/animal-saturday-w-playpl-559c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "PlayPlay",
-            "instagram": "playplayyy"
+            "instagram": "playplayyy",
+            "set_time": "16:00"
           },
           {
             "name": "Headphones Girl",
-            "instagram": "_headphonesgirl"
+            "instagram": "_headphonesgirl",
+            "set_time": "16:00"
           },
           {
             "name": "DJ Shannon",
-            "instagram": "shannon1DJ"
+            "instagram": "shannon1DJ",
+            "set_time": "22:00"
           }
         ]
       },
@@ -24659,21 +24737,26 @@
         "id": "2026-12-28-music-berne-sat-1-5-tim-berne-w-greg-a918ca",
         "eid": "berne-sat-1-5-tim-berne-6462",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Berne Sat #1/5: Tim Berne (w/ Gregg Belisle-Chi, Tom Rainey, John Hébert)",
         "day": "Sat",
         "date": "2027-01-02",
         "time": "6pm-7:30pm",
         "start": "18:00",
         "end": "19:30",
-        "area": "",
+        "area": "East Village",
         "venue": "barbès",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A rare chance to hear a veteran downtown New York saxophonist and his current trio in an intimate room.",
+        "summary": "Alto saxophonist Tim Berne leads a trio with guitarist Gregg Belisle-Chi and drummer Tom Rainey, playing improvised music built on R&B feeling, out-jazz freedom and careful composition. The guitar stays clear and the drums work as dialogue rather than backing.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "improvised",
+          "live",
+          "21+"
+        ],
         "sources": [
           "https://nyc-noise.com/event/14825"
         ],
@@ -24685,10 +24768,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/berne-sat-1-5-tim-berne-6462.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
