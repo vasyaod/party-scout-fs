@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-30",
   "tracks": {
     "music": [
       {
@@ -159,26 +159,34 @@
         "id": "2027-01-18-music-afters-tooneyverse-69a7ae",
         "eid": "afters-tooneyverse-1294",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Afters @ Tooneyverse",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "5am-12pm",
         "start": "05:00",
         "end": "12:00",
-        "area": "",
+        "area": "Downtown LA",
         "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1253 S Los Angeles St (Ste C), Los Angeles, CA 90015, USA",
+        "why": "A late-morning afters with a complimentary cocktail included in entry.",
+        "summary": "Keep the night going at Tooneyverse Afters with house, EDM, hip-hop and pop in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "house",
+          "edm",
+          "hip-hop",
+          "pop",
+          "21+"
+        ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-18",
           "https://ra.co/events/2617929"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617929"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1253%20S%20Los%20Angeles%20St%20Ste%20C%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=1253%20S%20Los%20Angeles%20St%20Ste%20C%20%28Los%20Angeles%29"
@@ -186,31 +194,38 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/afters-tooneyverse-1294.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-talib-kweli-friends-residency-2bb6d5",
         "eid": "talib-kweli-friends-resi-1b39",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Talib Kweli & Friends Residency",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
+        "why": "A lyricism-first hip hop artist who has worked with J Dilla, Madlib and Just Blaze, playing a seated club room.",
+        "summary": "Talib Kweli, the Brooklyn-based MC known for Black Star with yasiin bey and Reflection Eternal with Hi-Tek, returns to Blue Note Los Angeles by popular demand. Sets at 7:00 PM and 9:30 PM.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "hip hop",
+          "live",
+          "residency",
+          "21+",
+          "rap",
+          "live music"
+        ],
         "sources": [
           "https://www.bluenotejazz.com/la/tm-event/talib-kweli-friends-residency-7/"
         ],
@@ -222,11 +237,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/talib-kweli-friends-resi-1b39.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Talib Kweli",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-afters-tooneyverse-9cc037",
@@ -3135,23 +3157,33 @@
         "id": "2027-01-18-sports-midnight-runners-los-angeles-m-bb1398",
         "eid": "midnight-runners-los-ang-502a",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Midnight Runners Los Angeles Monday 5K",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Santa Monica",
         "venue": "Library Alehouse, Santa Monica",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A Monday night beach run with music, group exercises and a social afterwards, from a volunteer-led global running community.",
+        "summary": "A free 5K boot camp run from Library Alehouse in Santa Monica: warmup on the beach bike path, three stops for group exercises, and captains carrying speakers with music. Post-run drinks and social back at the Alehouse.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "5k",
+          "run",
+          "social",
+          "run club",
+          "boot camp",
+          "beach",
+          "free"
+        ],
         "sources": [
-          "https://www.strava.com/clubs/480282"
+          "https://www.strava.com/clubs/480282",
+          "https://www.strava.com/clubs/losangelesmidnightrunners",
+          "https://www.midnightrunners.com/cities/los-angeles"
         ],
         "tickets": [],
         "maps": {
@@ -3164,7 +3196,7 @@
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/midnight-runners-los-ang-502a.jpg",
         "image_generated": true,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {

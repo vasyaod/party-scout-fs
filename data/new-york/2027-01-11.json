@@ -7370,23 +7370,28 @@
         "id": "2027-01-11-music-lez-zeppelin-39db60",
         "eid": "lez-zeppelin-2b16",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Lez Zeppelin",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "7 pm",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Gramercy",
         "venue": "The Gramercy Theatre",
         "address": "127 East 23rd Street, New York, NY 10010",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "tribute",
+          "live"
+        ],
         "sources": [
-          "https://donyc.com/events/2027/1/16/lez-zeppelin-tickets"
+          "https://donyc.com/events/2027/1/16/lez-zeppelin-tickets",
+          "https://www.livenation.com/event/k7vGF_2B0wbCg/lez-zeppelin-perform-led-zeppelin-s-1977-msg-show"
         ],
         "tickets": [],
         "maps": {
@@ -7399,8 +7404,14 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17694275/1787791584.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Lez Zeppelin",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-the-machine-performs-pink-floy-8c5444",
@@ -7442,28 +7453,36 @@
         "id": "2027-01-11-music-malcolm-x-betts-fly-baby-fly-f-e9a99a",
         "eid": "malcolm-x-betts-fly-baby-fedf",
         "track": "music",
-        "category": "",
+        "category": "Performance",
         "name": "Malcolm-x Betts: 'fly baby fly' (ft. Molly Lieber, GENG PTP), #3/7",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "6pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "East Village",
         "venue": "mabou mines",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "It begins partly with Betts's childhood loss of a cousin to AIDS, and carries that memory as weight and rhythm instead of telling the story.",
+        "summary": "A dance by choreographer and visual artist Malcolm-x Betts, made with dancer Molly Lieber and sound designer GENG PTP. Two bodies brace, yield and collide across sacred objects and vibrating sound in a 60-minute work about grief and attachment.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25–$50 sliding scale",
+        "tags": [
+          "dance",
+          "performance",
+          "live",
+          "art",
+          "experimental"
+        ],
         "sources": [
           {
             "url": "https://www.maboumines.org/production/flybabyfly/",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "http://maboumines.vbotickets.com/event/fly_baby_fly/209772"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=mabou%20mines",
           "apple": "https://maps.apple.com/?q=mabou%20mines"
@@ -7471,31 +7490,47 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/malcolm-x-betts-fly-baby-fedf.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Malcolm-x Betts"
+          },
+          {
+            "name": "Molly Lieber"
+          },
+          {
+            "name": "GENG PTP"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-mary-prescott-ancestral-table-64f456",
         "eid": "mary-prescott-ancestral-46ac",
         "track": "music",
-        "category": "",
+        "category": "Performance",
         "name": "Mary Prescott: 'Ancestral Table,' Night #2/2",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "8pm",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "roulette",
         "address": "",
         "why": "",
-        "summary": "",
+        "summary": "Thai-American artist and pianist Mary Prescott uses her Thai mother's family recipes to explore matrilineal heritage passed down through food, and the migration, ecology, culture and community it carries.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "performance art",
+          "experimental",
+          "music"
+        ],
         "sources": [
           "https://roulette.org/event/mary-prescott-ancestral-table-2/"
         ],
@@ -7507,10 +7542,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/mary-prescott-ancestral-46ac.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
