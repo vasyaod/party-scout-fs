@@ -7630,17 +7630,21 @@
         "time": "23:00-05:00",
         "start": "23:00",
         "end": "05:00",
-        "area": "Los Angeles",
+        "area": "New York",
         "venue": "TBA",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A 4-point sound system and lounge-style seating set it apart from a typical club night.",
+        "summary": "An intimate night of abstract, experimental and ambient electronic music from the Motion Ward label, with live and DJ sets through the night. Highlights include a savory snack, a 4-point sound system and comfortable zones to sit and lie down.",
         "promoter": "",
         "price": "$25",
         "tags": [
           "nightclub",
           "dj",
-          "21+"
+          "21+",
+          "electronic",
+          "ambient",
+          "experimental",
+          "live"
         ],
         "sources": [
           "https://ra.co/events/2613661"
@@ -7678,21 +7682,31 @@
         "name": "Neek",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "",
+        "time": "10pm–4am",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "New York",
         "venue": "MAD Radio NYC",
         "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://edmtrain.com/new-york-city-ny/neek-562856"
+        "why": "NEEK returns as the special headliner.",
+        "summary": "Hard Dance NYC presents a hard dance underground night with raw, industrial, hard techno and hardstyle artists, headlined by NEEK. The NYC underground venue is still TBA.",
+        "promoter": "SKØRN",
+        "price": "From $28.49",
+        "tags": [
+          "nightlife",
+          "event",
+          "hard dance",
+          "hardstyle",
+          "hard techno",
+          "industrial"
         ],
-        "tickets": [],
+        "sources": [
+          "https://edmtrain.com/new-york-city-ny/neek-562856",
+          "https://posh.vip/e/realm-of-impurity"
+        ],
+        "tickets": [
+          "https://posh.vip/e/realm-of-impurity"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=MAD%20Radio%20NYC",
           "apple": "https://maps.apple.com/?q=MAD%20Radio%20NYC"
@@ -7701,13 +7715,14 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/new-york/2027-01-11/neek-6ac3.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
-            "name": "Neek"
+            "name": "Neek",
+            "role": "headliner"
           }
         ]
       },
@@ -7715,27 +7730,38 @@
         "id": "2027-01-11-music-nicole-moudaber-37c0da",
         "eid": "nicole-moudaber-fa6f",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Nicole Moudaber",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "East Williamsburg",
         "venue": "Brooklyn Pacha",
         "address": "140 Stewart Ave, BROOKLYN, NY 11237, UNITED STATES",
-        "why": "",
-        "summary": "",
+        "why": "Moudaber, founder of MoodCollective, is known for high-energy techno and tech-house sets that move between shades of house and beyond.",
+        "summary": "Nicole Moudaber brings the IN THE MOOD party to Brooklyn Pacha, with Patrick Mason, Easttown and Idriss D joining the night.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$40–$130",
+        "tags": [
+          "techno",
+          "tech-house",
+          "house",
+          "dj",
+          "tech house"
+        ],
         "sources": [
           "https://ra.co/events/2589729",
           "https://donyc.com/events/2027/1/16/nicole-moudaber-tickets",
-          "https://edmtrain.com/new-york-city-ny/nicole-moudaber-patrick-mason-548117"
+          "https://edmtrain.com/new-york-city-ny/nicole-moudaber-patrick-mason-548117",
+          "https://brooklynpacha.com/events/nicole-moudaber-16-01-27",
+          "https://dice.fm/event/bvlv2x-nicole-moudaber-16th-jan-pacha-new-york-new-york-city-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2589729",
+          "https://brooklynpacha.com/events/nicole-moudaber-16-01-27"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=140%20Stewart%20Ave%2C%20BROOKLYN%2C%20NY%2011237%2C%20UNITED%20STATES",
           "apple": "https://maps.apple.com/?q=140%20Stewart%20Ave%2C%20BROOKLYN%2C%20NY%2011237%2C%20UNITED%20STATES"
@@ -7746,7 +7772,7 @@
         "image": "https://images.ra.co/a9f201682880b81231e67e57803321f7f7011b85.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7770,25 +7796,33 @@
         "id": "2027-01-11-music-north-star-778cea",
         "eid": "north-star-a348",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "North Star",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Williamsburg",
         "venue": "Eris",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "167 Graham Ave. Brooklyn, NY 11206",
+        "why": "Ruzz's heaviest bass night yet, with a winter edition of the lineup.",
+        "summary": "Ruzz presents a late-night bass bill of dubstep, trap, drum & bass and UK garage, running until 4am. A cozy lodge room lets you recharge and warm up between sets.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$25",
+        "tags": [
+          "dubstep",
+          "trap",
+          "drum and bass",
+          "ukg",
+          "bass"
+        ],
         "sources": [
           "https://ra.co/events/2611111"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2611111"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Eris",
           "apple": "https://maps.apple.com/?q=Eris"
@@ -7796,10 +7830,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/north-star-a348.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7826,25 +7860,32 @@
         "id": "2027-01-11-music-nuvora-invites-jewel-kid-elyon-d35e38",
         "eid": "nuvora-invites-jewel-kid-4d19",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "nuvora invites Jewel Kid + Elyonn",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "21:00-04:00",
-        "start": null,
-        "end": null,
-        "area": "",
+        "start": "21:00",
+        "end": "04:00",
+        "area": "Midtown",
         "venue": "Eden",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "20 West 36th Street, New York, NY US 10018",
+        "why": "Jewel Kid's signature dancefloor energy paired with ELYONN's hypnotic selections.",
+        "summary": "A night dedicated to the deeper, more immersive side of electronic music, with Maltese DJ and producer Jewel Kid and ELYONN playing melodic house, progressive house and techno. The sets are built around driving rhythms, atmospheric melodies and late-night dancefloor energy.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "melodic house",
+          "techno",
+          "progressive house",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2594292"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2594292"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Eden",
           "apple": "https://maps.apple.com/?q=Eden"
@@ -7852,10 +7893,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-11/nuvora-invites-jewel-kid-4d19.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -11303,21 +11344,25 @@
         "id": "2027-01-11-sports-new-year-hike-a5ba70",
         "eid": "new-year-hike-67ff",
         "track": "sports",
-        "category": "",
+        "category": "Outdoor",
         "name": "New Year Hike ❄️",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "17:00",
+        "area": "New York",
         "venue": "Newport mall, Jersey City, Newport mall",
         "address": "Newport mall, Jersey City, NJ",
-        "why": "",
-        "summary": "",
+        "why": "Carpool-only group hike with the trail still to be picked.",
+        "summary": "A carpool-only group hike in January. The trail and meeting spot are still to be chosen, and a ~9 AM meetup is planned.",
         "promoter": "",
         "price": "$5",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "hiking",
+          "group"
+        ],
         "sources": [
           "https://www.meetup.com/jersey-city-hikers/events/317926976/",
           "https://www.meetup.com/jersey-city-hiking/events/317926962/"
@@ -11333,7 +11378,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/1/a/f/a/highres_534966906.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
