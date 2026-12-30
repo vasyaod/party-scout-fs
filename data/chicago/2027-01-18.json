@@ -5,7 +5,7 @@
   "location": "Chicago & Suburbs",
   "city": "chicago",
   "city_label": "Chicago",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-30",
   "tracks": {
     "music": [
       {
@@ -3788,21 +3788,26 @@
         "id": "2027-01-18-sports-01-18-2027-mon-pickleball-10am-7bf50a",
         "eid": "01-18-2027-mon-picklebal-5e20",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "01/18/2027 MON. PICKLEBALL 10AM-12PM 260 W. NORTH AV. VILLA PARK, “NEW EVENT”",
         "day": "Mon",
         "date": "2027-01-18",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:00",
+        "area": "Villa Park",
         "venue": "Picklr, 260 W North Avenue, Villa Park, IL",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "260 W North Avenue,, Villa Park, IL",
+        "why": "A fresh new location for the Indy pickleball meetup, with an optional beginner lesson offered alongside open play.",
+        "summary": "Monday morning open play at Picklr's Villa Park Salt Creek location, with courts for all skill levels over the age of 21. Each player pays $7 for two hours of play; Picklr members pay their membership rate.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "pickleball",
+          "sports",
+          "open play",
+          "beginners"
+        ],
         "sources": [
           "https://www.meetup.com/indy-pickleball-and-more/events/317803547/"
         ],
@@ -3814,10 +3819,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-18/01-18-2027-mon-picklebal-5e20.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
