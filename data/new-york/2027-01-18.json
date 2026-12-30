@@ -3324,20 +3324,26 @@
         "area": "Williamsburg",
         "venue": "National Sawdust",
         "address": "80 N. 6th Street, Brooklyn, NY 11215",
-        "why": "Two chamber operas on one bill.",
-        "summary": "An evening of two visionary chamber operas about women who listen for voices the world cannot yet hear.",
+        "why": "HILMA portrays painter Hilma af Klint, bringing her visionary canvases to life through light, projection and movement, with mezzo-soprano Catherine Martin in the title role.",
+        "summary": "An evening of two chamber operas at National Sawdust, part of PROTOTYPE Festival: a 30-minute piano-only work-in-development of The Red Thread (music by Wang Lu, libretto by Deborah Brevoort), then the fully staged world premiere of HILMA by Daniel Zlatkin. Doors 6:30pm.",
         "promoter": "",
         "price": "",
         "tags": [
           "opera",
           "chamber",
           "live",
-          "classical"
+          "classical",
+          "world premiere",
+          "prototype festival",
+          "seated"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/21/seen-and-unseen-tickets"
+          "https://donyc.com/events/2027/1/21/seen-and-unseen-tickets",
+          "https://www.nationalsawdust.org/event/the-seen-and-the-unseen-1-21-27"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ci.ovationtix.com/36490/performance/11854368"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=National%20Sawdust",
           "apple": "https://maps.apple.com/?q=National%20Sawdust"
@@ -3349,31 +3355,52 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Catherine Martin",
+            "instagram": null
+          },
+          {
+            "name": "Abdiel Vázquez",
+            "instagram": null
+          },
+          {
+            "name": "Anthony Cheung",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-sob-s-presents-the-g-simone-ex-08d1a1",
         "eid": "sob-s-presents-the-g-sim-88e7",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "SOB's presents: The G Simone Experience: Birthday Celebration",
         "day": "Thu",
         "date": "2027-01-21",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "SoHo",
         "venue": "SOBs",
-        "address": "",
+        "address": "204 Varick Street, New York, NY 10014-4810, USA",
         "why": "",
-        "summary": "",
+        "summary": "Simone \"GSimone\" Parker and the BDP family celebrate her birthday with music, dancing, gifts and special guests. DJ Kenny Parker and DJ Tony Touch play, plus a live dance performance.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$30",
+        "tags": [
+          "hip hop",
+          "dj",
+          "live",
+          "party"
+        ],
         "sources": [
           "https://ra.co/events/2587700"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2587700"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=SOBs",
           "apple": "https://maps.apple.com/?q=SOBs"
@@ -3381,10 +3408,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/sob-s-presents-the-g-sim-88e7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -3400,21 +3427,26 @@
         "id": "2027-01-18-music-sofar-sounds-williamsburg-355c58",
         "eid": "sofar-sounds-williamsbur-3d08",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sofar Sounds - Williamsburg",
         "day": "Thu",
         "date": "2027-01-21",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Sofar Sounds - Secret Location",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$28",
+        "tags": [
+          "live",
+          "indie",
+          "intimate",
+          "secret venue"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/21/sofar-sounds-williamsburg-tickets"
         ],
@@ -3423,31 +3455,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/sofar-sounds-williamsbur-3d08.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-sugar-house-89250f",
         "eid": "sugar-house-6de9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sugar House",
         "day": "Thu",
         "date": "2027-01-21",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Port Chester",
         "venue": "Garcia's at The Cap",
-        "address": "",
+        "address": "145 Westchester Ave, Port Chester, NY 10573",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$28+",
+        "tags": [
+          "21+",
+          "live",
+          "live music"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/21/sugar-house-tickets"
         ],
@@ -3462,33 +3498,45 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sugar House",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-talon-ep-release-party-1ec44e",
         "eid": "talon-ep-release-party-a13b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Talon (EP Release Party)",
         "day": "Thu",
         "date": "2027-01-21",
         "time": "19:00",
         "start": "19:00",
         "end": "22:00",
-        "area": "",
+        "area": "Bushwick",
         "venue": "Elsewhere",
-        "address": "",
+        "address": "599 Johnson Avenue, Brooklyn, NY 11237",
         "why": "",
-        "summary": "",
+        "summary": "An EP release party for Talon, with Stupid Lucky also on the bill. Talon plays rock and grunge-pop.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$21–$28",
+        "tags": [
+          "rock",
+          "grunge-pop",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/21/talon-ep-release-party-tickets",
           "https://www.eventbrite.com/e/talon-ep-release-party-stupid-lucky-mareko-and-the-slores-tickets-2003006283714"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/talon-ep-release-party-stupid-lucky-mareko-and-the-slores-tickets-2003006283714"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Elsewhere",
           "apple": "https://maps.apple.com/?q=Elsewhere"
@@ -3496,11 +3544,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/talon-ep-release-party-a13b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Talon",
+            "instagram": null
+          },
+          {
+            "name": "Stupid Lucky",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-temachii-28e9db",
