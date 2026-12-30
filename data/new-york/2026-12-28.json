@@ -22707,19 +22707,24 @@
         "time": "10pm",
         "start": "22:00",
         "end": null,
-        "area": "New York",
+        "area": "Williamsburg",
         "venue": "The Woods",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A \"best of 2026\" setlist billed as straight bangers all night, free if you get in before 10pm.",
+        "summary": "Electric '77's New Year's Eve send-off draws on its favorite club pop and indie sleaze parties of 2026, with DJ Chase Coppins spinning new releases and throwbacks from Charli XCX and Slayyyter to MGMT and Passion Pit. 21+.",
         "promoter": "",
-        "price": "",
+        "price": "Free before 10pm, $10 after",
         "tags": [
           "party",
-          "new year's eve"
+          "new year's eve",
+          "NYE",
+          "club pop",
+          "indie sleaze",
+          "dance party"
         ],
         "sources": [
-          "https://www.instagram.com/electric77.nyc/p/DhBdqW8m9IL/"
+          "https://www.instagram.com/electric77.nyc/p/DhBdqW8m9IL/",
+          "https://www.theskint.com/"
         ],
         "tickets": [],
         "maps": {
@@ -22729,11 +22734,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/the-last-rager-of-2026-t-11ec.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chase Coppins",
+            "instagram": "djchasecoppins",
+            "set_time": "22:30"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-new-year-s-eve-2027-nyc-new-ye-512586",
@@ -23597,23 +23609,31 @@
         "id": "2026-12-28-music-times-square-new-year-s-eve-ba-f10761",
         "eid": "times-square-new-year-s-b696",
         "track": "music",
-        "category": "",
+        "category": "Festival",
         "name": "Times Square New Year's Eve Ball Drop",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "6pm",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Times Square",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "No tickets needed: viewing areas open at 3pm, first come, first served.",
+        "summary": "The Ball is lit and raised atop One Times Square at 6pm, with live performances through the night until the 60-second descent at 11:59pm, then confetti and pyrotechnics at midnight.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "countdown",
+          "new-years-eve",
+          "nye",
+          "free",
+          "live music"
+        ],
         "sources": [
-          "https://www.timessquarenyc.org/nye/nye-live"
+          "https://www.timessquarenyc.org/nye/nye-live",
+          "https://www.timessquarenyc.org/nye/nye-faq"
         ],
         "tickets": [],
         "maps": {
@@ -23623,11 +23643,65 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/times-square-new-year-s-b696.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Train",
+            "set_time": "18:15"
+          },
+          {
+            "name": "Bebe Rexha",
+            "set_time": "19:16"
+          },
+          {
+            "name": "Lainey Wilson",
+            "set_time": "23:37"
+          },
+          {
+            "name": "Carly Rae Jepsen",
+            "set_time": "21:36"
+          },
+          {
+            "name": "Boyz II Men",
+            "set_time": "22:34"
+          },
+          {
+            "name": "Fitz and the Tantrums",
+            "set_time": "20:10"
+          },
+          {
+            "name": "Jessica Vosk",
+            "set_time": "19:00"
+          },
+          {
+            "name": "Ashe",
+            "set_time": "21:19"
+          },
+          {
+            "name": "The Womack Sisters",
+            "set_time": "20:26"
+          },
+          {
+            "name": "Chino y Nacho",
+            "set_time": "22:03"
+          },
+          {
+            "name": "Guaynaa",
+            "set_time": "23:05"
+          },
+          {
+            "name": "Zak Downtown",
+            "set_time": "22:13"
+          },
+          {
+            "name": "DJ Shawna",
+            "set_time": "18:09"
+          }
+        ]
       },
       {
         "id": "2026-12-28-music-zoo-nye-in-mamdanistan-573ce7",
@@ -27383,21 +27457,32 @@
         "id": "2026-12-28-sports-time-s-up-new-year-s-eve-bike-153d4c",
         "eid": "time-s-up-new-year-s-eve-4331",
         "track": "sports",
-        "category": "",
+        "category": "Festival",
         "name": "Time's Up! New Year's Eve Bike Ride and After Party",
         "day": "Thu",
         "date": "2026-12-31",
         "time": "9:45pm",
         "start": "21:45",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Washington Square Arch",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Ride into the new year and dance in the middle of Central Park; dress festive and bring noisemakers.",
+        "summary": "A New Year's Eve ride on bikes or skates that meets at the Washington Square Arch and ends at Belvedere Castle in Central Park with a free dance party and fireworks.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "dance",
+          "community",
+          "bike",
+          "bike ride",
+          "skating",
+          "new year's eve",
+          "dance party",
+          "fireworks",
+          "free"
+        ],
         "sources": [
           "https://times-up.org/news/new-years-eve-bike-ride/"
         ],
@@ -27409,10 +27494,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2026-12-28/time-s-up-new-year-s-eve-4331.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
