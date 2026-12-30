@@ -482,26 +482,33 @@
         "id": "2027-01-18-music-the-fearless-flyers-96fc7b",
         "eid": "the-fearless-flyers-25c0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Fearless Flyers",
         "day": "Wed",
         "date": "2027-01-20",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Blue Note Los Angeles",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6372 W Sunset Blvd, Los Angeles, CA 90028",
+        "why": "Vulfpeck members Cory Wong and Joe Dart play with Nate Smith and Mark Lettieri.",
+        "summary": "A funk band and Vulfpeck offshoot: Cory Wong on guitar and Joe Dart on bass, with Nate Smith on drums and Mark Lettieri on baritone guitar.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$18.91–$78.47",
+        "tags": [
+          "jazz",
+          "funk",
+          "instrumental",
+          "live",
+          "live music"
+        ],
         "sources": [
           {
             "url": "https://www.bluenotejazz.com/la/tm-event/the-fearless-flyers/",
             "hidden": true
-          }
+          },
+          "https://events.extrachill.com/events/the-fearless-flyers-2"
         ],
         "tickets": [],
         "maps": {
@@ -511,11 +518,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/the-fearless-flyers-25c0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Fearless Flyers",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-filthy-animal-2e8088",
@@ -2970,21 +2984,27 @@
         "id": "2027-01-18-sports-wednesday-pickleball-b7016c",
         "eid": "wednesday-pickleball-72d4",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Wednesday Pickleball",
         "day": "Wed",
         "date": "2027-01-20",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "21:00",
+        "area": "Westwood",
         "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "1350 Sepulveda Blvd, Los Angeles, CA",
+        "why": "Music on hand and a social, co-ed crowd rather than a drill.",
+        "summary": "An evening of co-ed recreational pickleball outdoors, with fitness, fun, and music on hand.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "pickleball",
+          "sports",
+          "social",
+          "outdoor",
+          "music"
+        ],
         "sources": [
           "https://www.meetup.com/dinksanddrinksclub/events/317963245/"
         ],
@@ -2996,10 +3016,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-18/wednesday-pickleball-72d4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
