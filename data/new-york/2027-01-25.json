@@ -819,21 +819,25 @@
         "id": "2027-01-25-music-the-flaming-lips-fd9e46",
         "eid": "the-flaming-lips-47b4",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Flaming Lips",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Gramercy",
         "venue": "Irving Plaza",
-        "address": "",
+        "address": "17 Irving Place, New York, NY 10003",
         "why": "",
-        "summary": "",
+        "summary": "A live alternative rock concert.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "alternative",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/26/the-flaming-lips-tickets"
         ],
@@ -845,10 +849,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/the-flaming-lips-47b4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -1175,21 +1179,26 @@
         "id": "2027-01-25-music-saron-crenshaw-acoustic-0322f2",
         "eid": "saron-crenshaw-acoustic-035f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "SaRon Crenshaw Acoustic",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Terra Blues",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "149 Bleecker St, New York, NY 10012",
+        "why": "A solo acoustic set from a performer who travels the country playing jazz and blues.",
+        "summary": "Jazz and blues guitarist SaRon Crenshaw plays an acoustic set, moving through the room with his guitar, with a deep love for the blues at the center of the performance.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "blues",
+          "jazz",
+          "live",
+          "acoustic"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/26/saron-crenshaw-acoustic-tickets"
         ],
@@ -1201,31 +1210,41 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/saron-crenshaw-acoustic-035f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SaRon Crenshaw",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-stanley-clarke-ad4377",
         "eid": "stanley-clarke-2ef4",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Stanley Clarke",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Blue Note Jazz Club",
-        "address": "",
+        "address": "131 West Third Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$61–$78",
+        "tags": [
+          "jazz",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/26/stanley-clarke-tickets"
         ],
@@ -1237,35 +1256,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/stanley-clarke-2ef4.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-vilnius-jazz-ensemble-c4fbbd",
         "eid": "vilnius-jazz-ensemble-14aa",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Vilnius Jazz Ensemble",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "East Village",
         "venue": "Drom",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "85 Ave A, New York, NY 10009",
+        "why": "A stop on the ensemble's US tour, with local musicians joining for a cross-Atlantic set.",
+        "summary": "Vilnius JJAZZ Ensemble, led by composer and trombonist Jievaras Jasinskis, plays horn-driven contemporary jazz with rhythmically intricate original compositions, bold improvisation, and influences from fusion, rock and electronic music. Punchy brass and saxophone lines move between lyrical passages and collective energy, joined by American musicians for a Lithuanian–American collaboration.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/26/vilnius-jazz-ensemble-tickets"
+        "price": "Free",
+        "tags": [
+          "jazz",
+          "live",
+          "fusion",
+          "contemporary jazz"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/26/vilnius-jazz-ensemble-tickets",
+          "https://dromnyc.com/event/vilnius-jazz-ensemble/"
+        ],
+        "tickets": [
+          "https://dice.fm/event/6dyyq7-vilnius-jjazz-ensemble-26th-jan-drom-new-york-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Drom",
           "apple": "https://maps.apple.com/?q=Drom"
@@ -1273,11 +1300,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/vilnius-jazz-ensemble-14aa.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Vilnius Jazz Ensemble",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-wolves-in-the-throne-room-with-b07aa0",

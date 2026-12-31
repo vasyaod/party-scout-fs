@@ -6432,21 +6432,24 @@
         "time": "23:30",
         "start": "23:30",
         "end": null,
-        "area": "New York",
+        "area": "Williamsburg",
         "venue": "Brooklyn Bowl",
         "address": "61 Wythe Avenue, Brooklyn, NY 11249",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
+        "price": "$22–$24",
         "tags": [
           "indie folk",
           "dj"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/23/folk-night-out-an-indie-folk-dj-night-tickets"
+          "https://donyc.com/events/2027/1/23/folk-night-out-an-indie-folk-dj-night-tickets",
+          "https://www.ticketmaster.com/folk-night-out-an-indie-folk-brooklyn-new-york-01-23-2027/event/0000656CE5D07EBC"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/folk-night-out-an-indie-folk-brooklyn-new-york-01-23-2027/event/0000656CE5D07EBC"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=61%20Wythe%20Avenue%2C%20Brooklyn%2C%20NY%2011249",
           "apple": "https://maps.apple.com/?q=61%20Wythe%20Avenue%2C%20Brooklyn%2C%20NY%2011249"
@@ -6458,31 +6461,43 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Folk Night Out",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-18-music-g-i-n-a-all-night-long-bb5fe6",
         "eid": "g-i-n-a-all-night-long-3a4b",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "G I N A // ALL NIGHT LONG",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Williamsburg",
         "venue": "Gabriela",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "90 Wythe Ave, Brooklyn, NY 11249",
+        "why": "A dark-side set that runs until dawn.",
+        "summary": "G I N A takes the night to the dark side, with a playful, mischievous streak that runs until dawn. Gabriela is an intimate club built around an energetic dance floor.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free–$20",
+        "tags": [
+          "dj",
+          "free",
+          "dance"
+        ],
         "sources": [
           "https://ra.co/events/2617207"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2617207"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Gabriela",
           "apple": "https://maps.apple.com/?q=Gabriela"
@@ -6490,10 +6505,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/g-i-n-a-all-night-long-3a4b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6506,21 +6521,27 @@
         "id": "2027-01-18-music-grace-potter-pokey-lafarge-ffb21a",
         "eid": "grace-potter-pokey-lafar-1ef2",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Grace Potter, Pokey LaFarge",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Beacon Theatre",
         "address": "2124 Broadway, New York, NY 10023",
-        "why": "",
-        "summary": "",
+        "why": "Potter's rock energy is paired with LaFarge's old-time jazz and western swing.",
+        "summary": "Rock singer Grace Potter brings forceful vocals and roots-rock songwriting to the bill. Pokey LaFarge threads early jazz, country blues and western swing into his set.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "roots",
+          "jazz",
+          "country",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/23/grace-potter-pokey-lafarge-tickets"
         ],
@@ -6535,32 +6556,38 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18071186/1794799108.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-music-h0l0-presents-rhadoo-special-g-23a1bb",
         "eid": "h0l0-presents-rhadoo-spe-aa83",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "H0L0 presents: Rhadoo, Special Guest & More",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "08:00",
+        "area": "Ridgewood",
         "venue": "H0L0",
-        "address": "",
+        "address": "1090 Wyckoff Ave, Queens, NY 11385, United States",
         "why": "",
-        "summary": "",
+        "summary": "A no-frills DIY night at H0L0 in Queens, with a mix of local and international acts across genres.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "club",
+          "diy",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2611977"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2611977"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=H0L0",
           "apple": "https://maps.apple.com/?q=H0L0"
@@ -6568,10 +6595,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/h0l0-presents-rhadoo-spe-aa83.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10475,21 +10502,27 @@
         "id": "2027-01-18-sports-founders-running-club-new-york-aac64a",
         "eid": "founders-running-club-ne-cb39",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Founders Running Club :: New York",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "09:00",
         "start": "09:00",
-        "end": null,
-        "area": "",
+        "end": "10:00",
+        "area": "West Village",
         "venue": "Abingdon Square Park, NE Corner of W. 12th Street & Hudson Street",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "NE Corner of W. 12th Street & Hudson Street, New York, NY",
+        "why": "A conversational-pace run that ends with coffee and networking.",
+        "summary": "Weekly easy runs for founders, investors, tech and creative people, paced so anyone can join, with a pacer available if you want one. The run finishes with coffee and conversation at a nearby coffee shop.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "running",
+          "free",
+          "outdoor",
+          "networking",
+          "community"
+        ],
         "sources": [
           "https://www.meetup.com/founders-running-club-new-york/events/317824351/"
         ],
@@ -10501,31 +10534,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/founders-running-club-ne-cb39.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-18-sports-galactic-night-snow-tubing-414570",
         "eid": "galactic-night-snow-tubi-23d9",
         "track": "sports",
-        "category": "",
+        "category": "Outdoor",
         "name": "Galactic Night Snow Tubing",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "15:00",
         "start": "15:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Meatpacking",
         "venue": "The Standard Biergarten, 848 Washington St, New York, NY 10014, USA",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "848 Washington St, New York, NY 10014, USA, New York, NY",
+        "why": "Round-trip transport from the city is included, so no driving.",
+        "summary": "Snowtubing at Camelback Mountain in the Poconos, where the park's lanes glow with LED lights, music and lasers after dark. Ride the conveyor back up after each run, then eat and drink before the ride back to the city.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "snow",
+          "music",
+          "day trip"
+        ],
         "sources": [
           "https://www.meetup.com/outsiders-ny/events/317405878/"
         ],
@@ -10537,10 +10575,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/galactic-night-snow-tubi-23d9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
