@@ -83,6 +83,23 @@ def _index(fn):
     return apply
 
 
+def _index_as_the_service_writes_it(root):
+    """Every week of the city gets all three counts, whatever lists its file has."""
+    def apply(index):
+        for entry in index["weeks"]:
+            tracks = read(root, CITY, f"{entry['week_start']}.json")["tracks"]
+            entry["counts"] = {t: len(tracks.get(t, [])) for t in ("music", "sports", "other")}
+
+    _index(apply)(root)
+
+
+def move_to_other(week):
+    """Move the first music card to `other`; its `id` and `eid` stay."""
+    event = week["tracks"]["music"].pop(0)
+    event["track"] = "other"
+    week["tracks"].setdefault("other", []).append(event)
+
+
 def _stats(fn):
     def apply(root):
         stats = read(root, "stats.json")
@@ -152,6 +169,7 @@ CASES = [
     ("event-empty-field", _week(lambda w: first_event(w).update(enriched=1, area=""))),
     ("event-bad-track", _week(lambda w: first_event(w).__setitem__("track", "comedy"))),
     ("event-track-mismatch", _week(lambda w: first_event(w).__setitem__("track", "sports"))),
+    ("event-track-mismatch", _week(lambda w: first_event(w).__setitem__("track", "other"))),
     ("event-date-format", _week(lambda w: first_event(w).__setitem__("date", "08/20/2026"))),
     ("event-date-format", _week(lambda w: first_event(w).__setitem__("date", "2026-02-30"))),
     ("event-date-outside-window", _week(lambda w: first_event(w).__setitem__("date", day_before(w["window"])))),
@@ -186,6 +204,9 @@ CASES = [
     ("event-duplicate-id", _week(lambda w: w["tracks"]["music"].append(dict(first_event(w), eid="dup-1")))),
     ("event-duplicate-eid", _week(lambda w: w["tracks"]["music"].append(dict(first_event(w), id="dup-1")))),
     ("index-count-mismatch", _index(lambda d: d["weeks"][0]["counts"].__setitem__("music", 999))),
+    # Only `other` may be missing on one side, and only as zero.
+    ("index-count-mismatch", _index(lambda d: d["weeks"][0]["counts"].__setitem__("other", 999))),
+    ("index-count-mismatch", _index(lambda d: d["weeks"][0]["counts"].__setitem__("comedy", 0))),
     ("index-extra-week", _index(lambda d: d["weeks"].insert(0, dict(d["weeks"][0], week_start=week_after(d["weeks"][0]["week_start"]))))),
     ("index-missing-week", _index(lambda d: d["weeks"].pop(0))),
     ("index-order", _index(lambda d: d["weeks"].reverse())),
@@ -339,6 +360,24 @@ def main() -> int:
             result.stdout + result.stderr,
         )
         shutil.rmtree(root)
+
+        # Issue #61: the third track. The other weeks' files may lack the key.
+        for label, edits in (
+            ("an empty tracks.other, not in the index yet",
+             [_week(lambda w: w["tracks"].__setitem__("other", []))]),
+            ("counts.other = 0 for week files without the key",
+             [_week(lambda w: w["tracks"].pop("other", None)), _index_as_the_service_writes_it]),
+            ("a card moved to tracks.other",
+             [_week(move_to_other), _index_as_the_service_writes_it]),
+        ):
+            root = os.path.join(tmp, "other-track")
+            shutil.copytree(pristine, root)
+            for edit in edits:
+                edit(root)
+            result = run(root)
+            expect(f"track other: {label} is not reported", result.returncode == 0,
+                   result.stdout + result.stderr)
+            shutil.rmtree(root)
 
         # Issue #25: the legitimate edges of the value checks stay quiet — an
         # http:// link, `""` image, whole-field `null` coords, the extreme

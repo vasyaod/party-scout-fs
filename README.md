@@ -1,6 +1,6 @@
 # Party Scout FS
 
-Public weekly database of events (music + sports) in San Francisco, Los Angeles,
+Public weekly database of events (music, sports and other) in San Francisco, Los Angeles,
 Chicago and New York, one report per city and week. Powers a small GitHub Pages site that reads the JSON straight from `data/`.
 
 **🌐 Live site: https://vasyaod.github.io/party-scout-fs/**

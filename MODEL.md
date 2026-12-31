@@ -51,11 +51,14 @@ List of that city's weeks, newest first. The site reads it to build the week dro
       "week_start": "2026-06-22",
       "window": "2026-06-25..2026-06-28",
       "title": "SF Pride weekend",
-      "counts": { "music": 19, "sports": 10 }
+      "counts": { "music": 19, "sports": 10, "other": 3 }
     }
   ]
 }
 ```
+
+`counts` is the number of cards on each track. A missing `other` means `0`: entries
+written before that track existed have two keys.
 
 ## `data/<city>/<week_start>.json` — one week
 
@@ -73,7 +76,8 @@ Jun 25–28 2026 weekend → `2026-06-22.json`). Carries `city` + `city_label` t
   "generated_at": "2026-06-25",
   "tracks": {
     "music":  [ <event>, ... ],
-    "sports": [ <event>, ... ]
+    "sports": [ <event>, ... ],
+    "other":  [ <event>, ... ]
   }
 }
 ```
@@ -86,7 +90,7 @@ Jun 25–28 2026 weekend → `2026-06-22.json`). Carries `city` + `city_label` t
 | `city` / `city_label` | string | City slug (`san-francisco`) + display label (`San Francisco`). Names the `data/<city>/` partition. |
 | `location` | string | Default `"San Francisco & Bay Area"`. |
 | `generated_at` | string `YYYY-MM-DD` | When the report was built. |
-| `tracks.music` / `tracks.sports` | array&lt;event&gt; | The two ranked tracks. |
+| `tracks.music` / `tracks.sports` / `tracks.other` | array&lt;event&gt; | The three ranked tracks. What each holds: REQUIREMENTS rule 3d-ii. `other` may be empty, and is missing from week files written before it existed; both mean no such cards. |
 
 ## `<event>`
 
@@ -133,9 +137,9 @@ Jun 25–28 2026 weekend → `2026-06-22.json`). Carries `city` + `city_label` t
 
 | Field | Type | Notes |
 |-------|------|-------|
-| `id` | string | **Stable** per event/week — derived from week + track + name/day/area/venue. Used for **MERGE** matching; survives re-runs so the same event is tracked over time. |
+| `id` | string | **Stable** per event/week — derived from week + track + name/day/area/venue. Used for **MERGE** matching; survives re-runs so the same event is tracked over time. It is not derived again when a card moves to another track, so the track name inside it can be the old one: read `track`, never the `id`. |
 | `eid` | string | Short, URL-safe, week-unique **selection id** (e.g. `kaskade-90bf`). For UI deep-linking only — the card's DOM id and the `/#<eid>` anchor. **Not** used for merging. |
-| `track` | string | `"music"` or `"sports"`. |
+| `track` | string | `"music"`, `"sports"` or `"other"` (a real event that is neither). Always the list the card is in. See REQUIREMENTS rule 3d-ii. |
 | `category` | string | Sub-genre/type label, e.g. `House`, `Moto`. |
 | `name` | string | Event name (shown as the card title; not a link). |
 | `day` | string | `Fri` / `Sat` / `Sun` / `Sat/Sun` etc. |

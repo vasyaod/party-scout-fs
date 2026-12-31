@@ -85,7 +85,7 @@ GAME = {
 
 
 def week(events):
-    tracks = {"music": [], "sports": []}
+    tracks = {"music": [], "sports": [], "other": []}
     for event in events:
         tracks[event.get("track", "music")].append(event)
     return {"week_start": "2026-09-14", "tracks": tracks}
@@ -245,6 +245,12 @@ CASES = [
         ],
         1,
         ["1 event(s) removed", "ev-other", "it was not on `sports`"],
+    ),
+    (
+        "a card moved to another track, same id, is not a removal",
+        [([GAME, OTHER], "publish"), ([dict(GAME, track="other"), OTHER], "move a card")],
+        0,
+        ["no event removed"],
     ),
     (
         "an off-track trailer with an unknown reason fails",
