@@ -4681,12 +4681,12 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Los Angeles",
+        "area": "West Hollywood",
         "venue": "Whisky a Go Go",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "8901 Sunset Blvd, West Hollywood, CA 90069",
+        "why": "A night of rock 'n' roll at an iconic Sunset Strip venue, with a surprise headliner still to be announced.",
+        "summary": "Big Machine Rock takes over the Sunset Strip for two nights of live rock, with this first, invite-only night at the Whisky a Go Go. You RSVP through Partiful, and space is limited.",
+        "promoter": "Big Machine Rock",
         "price": "",
         "tags": [
           "live",
@@ -4695,7 +4695,9 @@
         "sources": [
           "https://www.whiskyagogo.com/tm-event/bmr-on-sunset-boulevard-day-1/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://partiful.com/e/mdgShl3CcUIixLd8MRiH"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Whisky%20a%20Go%20Go",
           "apple": "https://maps.apple.com/?q=Whisky%20a%20Go%20Go"
@@ -4707,27 +4709,43 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Sludge Mother",
+            "instagram": null
+          },
+          {
+            "name": "Olive Vox",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-latin-night-with-adelaide-pila-206b96",
         "eid": "latin-night-with-adelaid-0fb5",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Latin Night With Adelaide Pilar And Friends",
         "day": "Tue",
         "date": "2027-01-12",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Mid-City",
         "venue": "The Mint",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6010 West Pico Boulevard, Los Angeles, CA 90035",
+        "why": "Members of Santana, Ozomatli and Chicano Batman sit in as special guests.",
+        "summary": "Adelaide Pilar and her band host a Latin night of cumbia, Latin rock and funk. Special guests Andy Vargas and Salvador Santana (Santana), Raul Pacheco and Asdru Sierra (Ozomatli), and Eduardo Arenas (Chicano Batman) join them.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "latin",
+          "cumbia",
+          "latin rock",
+          "funk",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/latin-night-with-adelaide-pilar-and-friends-tickets"
         ],
@@ -4739,31 +4757,37 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/latin-night-with-adelaid-0fb5.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-mozart-beethoven-schubert-e6f4af",
         "eid": "mozart-beethoven-schuber-9776",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Mozart, Beethoven & Schubert",
         "day": "Tue",
         "date": "2027-01-12",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Downtown",
         "venue": "Walt Disney Concert Hall",
-        "address": "",
+        "address": "135 N. Grand Ave., Los Angeles, CA 90012",
         "why": "",
-        "summary": "",
+        "summary": "Five cellists perform a hair-raising arrangement of Schubert's Erlkönig, followed by Schubert's serene String Quartet No. 13 'Rosamunde' after two playful clarinet trios by Mozart and Beethoven.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "classical",
+          "chamber music",
+          "live",
+          "clarinet",
+          "wine"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/chamber-music-wine-tickets"
         ],
@@ -4775,31 +4799,34 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/mozart-beethoven-schuber-9776.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-7aab4e",
         "eid": "olivia-rodrigo-the-unrav-50f9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Olivia Rodrigo: The Unraveled Tour",
         "day": "Tue",
         "date": "2027-01-12",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Inglewood",
         "venue": "Intuit Dome",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3930 W Century Blvd, Inglewood, CA 90303",
+        "why": "A headline arena show by a major pop artist.",
+        "summary": "Multi-platinum, three-time GRAMMY-winning artist Olivia Rodrigo headlines this arena concert.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "pop",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/olivia-rodrigo-the-unraveled-tour-tickets"
         ],
@@ -4811,10 +4838,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/olivia-rodrigo-the-unrav-50f9.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
