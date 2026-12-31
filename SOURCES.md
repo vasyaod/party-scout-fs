@@ -52,12 +52,16 @@ remote-browser `common` session — real Chrome, passes Cloudflare/JS),
 **`status` is how a source stops being scanned without being forgotten:**
 
 - `active` — worked normally.
-- `documented` — deliberately parked. Today that is the **San Diego** promoters:
-  they surfaced on the 19hz "Los Angeles" listing (which spans all SoCal) but are
-  genuinely San Diego, and there is no `san-diego` city here yet, so their events
-  have no week file to be filed into. RA agrees SD is its own region
-  (`ra.co/events/us/sandiego`, area 309, separate from LA's area 23). Do **not**
-  scout them into LA or SF; flip them to `active` if a San Diego city is added.
+- `documented` — deliberately parked. Today that is every **promoter** but Stern
+  Grove (`excluded`, below): the scan collects only `anchor`, `venue` and `directory`
+  entries (`source_registry.collect_sources`), so no scan reads a promoter's page, and
+  `active` would claim otherwise. Their shows reach us through the anchors and venue
+  calendars. The **San Diego** promoters have a second reason: they surfaced on the
+  19hz "Los Angeles" listing (which spans all SoCal) but are genuinely San Diego, and
+  there is no `san-diego` city here yet, so their events have no week file to be filed
+  into. RA agrees SD is its own region (`ra.co/events/us/sandiego`, area 309, separate
+  from LA's area 23). Do **not** scout them into LA or SF; if a San Diego city is
+  added, flip their Instagram handles to `active`.
   A `documented` handle is not in the scout's roster.
 - `excluded` — deliberately NOT scanned, with the reason in `notes`. Today:
   **Stern Grove Festival** (an annual once-a-year festival series, not the
@@ -138,11 +142,14 @@ here — a DJ or event anywhere in the region is an SF source. That is why 19hz 
 the **Bay Area** listing and why Oakland/Stockton DJs (Rafer Rawb, Dr1ft, Froggin)
 sit in this city. Only a genuinely different metro gets its own city.
 
-**Los Angeles (`los-angeles`)** has its anchor listings, its big promoters, and
-since issue #40 three venue entries — Hollywood Forever (the Masonic Lodge),
-The Wiltern, the Hollywood Bowl. It still has **no run/cycle crews yet** — add
-them as they surface via the 19hz LA listing or RA. The 19hz "Los Angeles"
-listing spans all of SoCal, so check each row is really LA before filing it.
+**Los Angeles (`los-angeles`)** has its anchor listings — 19hz, RA, EDMtrain,
+Eventbrite and DoLA, the city's DoStuff listing, which carries the rock and indie
+clubs — and five venue entries: Hollywood Forever (the Masonic Lodge), The Wiltern
+and the Hollywood Bowl (issue #40), Blue Note Los Angeles, and the Whisky a Go Go.
+Its big promoters are registered but parked (see `status` above). It still has **no
+run/cycle crews yet** — add them as they surface via the 19hz LA listing or RA. The
+19hz "Los Angeles" listing spans all of SoCal, so check each row is really LA before
+filing it.
 
 The venue entries are there because the aggregators are not enough on their own:
 a show at a traditional or independent venue is often listed on the venue's own
@@ -174,6 +181,18 @@ Not registered for these two cities, with what was tried on 2026-12-27:
 - Nowadays and Teksupport: no listing in the page, in the remote browser either.
 
 Their bigger nights reach us through RA, DoNYC, NYC Noise and Do312.
+
+Not registered for Los Angeles, with what was tried on 2026-12-31
+(party-scout-agent#405):
+
+- The Echo (theecho.com) and the Hollywood Palladium (hollywoodpalladium.com): HTTP 429
+  to a plain GET and in the remote browser alike.
+- The Roxy (theroxy.com/events): HTTP 403 in both.
+- The Viper Room (viperroom.com): no show list on the home page; its calendar page
+  refused a plain GET, and the remote browser was not tried.
+- Troubadour and The Mint: readable, but the home page is only a selection of shows.
+
+DoLA lists their shows.
 
 ---
 
