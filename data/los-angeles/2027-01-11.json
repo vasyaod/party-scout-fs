@@ -5159,9 +5159,9 @@
         "area": "Echo Park",
         "venue": "The Echo",
         "address": "1822 Sunset Blvd., Los Angeles, CA 90026",
-        "why": "",
+        "why": "A female-fronted Los Angeles band mixing garage rock, punk, power pop and alternative.",
         "summary": "High-octane garage rock with punk-infused pop energy, a gritty guitar-driven sound paired with catchy melodic hooks.",
-        "promoter": "",
+        "promoter": "The Echo & VLSF",
         "price": "",
         "tags": [
           "rock",
@@ -5172,7 +5172,9 @@
         "sources": [
           "https://dolosangeles.com/events/2027/1/13/killola-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/the-echo-vlsf-presents-killola-los-angeles-california-01-13-2027/event/090065821BAFBB1A"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
           "apple": "https://maps.apple.com/?q=The%20Echo"
@@ -5184,27 +5186,35 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Killola",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-linda-perry-022d95",
         "eid": "linda-perry-9d6d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Linda Perry",
         "day": "Wed",
         "date": "2027-01-13",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Largo",
-        "address": "",
+        "address": "366 N La Cienega Blvd., Los Angeles, CA 90048",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$50",
+        "tags": [
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/13/linda-perry-tickets"
         ],
@@ -5216,10 +5226,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/linda-perry-9d6d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -5262,25 +5272,31 @@
         "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-ed916b",
         "eid": "olivia-rodrigo-the-unrav-b505",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Olivia Rodrigo: The Unraveled Tour",
         "day": "Wed",
         "date": "2027-01-13",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Inglewood",
         "venue": "Intuit Dome",
-        "address": "",
+        "address": "3930 W Century Blvd, Inglewood, CA 90303",
         "why": "",
         "summary": "",
-        "promoter": "",
+        "promoter": "Live Nation",
         "price": "",
-        "tags": [],
+        "tags": [
+          "pop",
+          "arena",
+          "concert"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/13/olivia-rodrigo-the-unraveled-tour-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-13-2027/event/0900649DE7FE6418"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
           "apple": "https://maps.apple.com/?q=Intuit%20Dome"
@@ -5288,11 +5304,23 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/olivia-rodrigo-the-unrav-b505.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Olivia Rodrigo",
+            "instagram": "oliviarodrigo",
+            "role": "headliner"
+          },
+          {
+            "name": "Devon Again",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-open-house-night-6-2588f5",
