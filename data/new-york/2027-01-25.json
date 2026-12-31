@@ -3769,21 +3769,25 @@
         "id": "2027-01-25-music-danz-cm-77e12d",
         "eid": "danz-cm-30b0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Danz CM",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Mercury Lounge",
         "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$18–$20",
+        "tags": [
+          "pop",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/29/danz-cm-tickets",
           "https://edmtrain.com/tours/danz-cm-13988"
@@ -3799,7 +3803,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17892215/1790477168.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -3842,21 +3846,25 @@
         "id": "2027-01-25-music-elsewhere-presents-camoufly-99-7b0254",
         "eid": "elsewhere-presents-camou-bc02",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Elsewhere Presents: camoufly @ 99 Scott",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Bushwick",
         "venue": "99 Scott",
-        "address": "",
+        "address": "99 Scott Ave, Brooklyn, NY 11237",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$37–$44",
+        "tags": [
+          "electronic",
+          "club",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://www.elsewhere.club/events",
@@ -3868,7 +3876,9 @@
           },
           "https://ra.co/events/2607202"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607202"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=99%20Scott",
           "apple": "https://maps.apple.com/?q=99%20Scott"
@@ -3876,15 +3886,19 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/elsewhere-presents-camou-bc02.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "camoufly",
             "instagram": "camouflybeats"
+          },
+          {
+            "name": "99 SCOTT",
+            "instagram": null
           }
         ]
       },
@@ -3892,25 +3906,34 @@
         "id": "2027-01-25-music-endzeit-x-pr-g-architectural-b-07a49c",
         "eid": "endzeit-x-pr-g-architect-ea23",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Endzeit x PR: [g], Architectural, Barker, Cobahn, Kamran Sadeghi, Katatonic Silentio",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Gowanus",
         "venue": "public records",
-        "address": "",
+        "address": "233 Butler St, Brooklyn, NY 11217, USA",
         "why": "",
-        "summary": "",
+        "summary": "Endzeit brings long-form sets and meticulous sound design rooted in Pauline Oliveros' Deep Listening practice. Live sets from Kamran Sadeghi and Katatonic Silentio open into techno, noise and industrial textures, with dub and ambient from Architectural and electro and breakbeat from Barker later in the night.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27–$32",
+        "tags": [
+          "techno",
+          "ambient",
+          "live",
+          "dj",
+          "industrial"
+        ],
         "sources": [
+          "https://ra.co/events/2607196",
+          "https://donyc.com/events/2027/1/29/endzeit-x-pr-g-architectural-barker-more-tickets"
+        ],
+        "tickets": [
           "https://ra.co/events/2607196"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=public%20records",
           "apple": "https://maps.apple.com/?q=public%20records"
@@ -3918,10 +3941,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/endzeit-x-pr-g-architect-ea23.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -8273,16 +8296,26 @@
         "time": "05:55",
         "start": "05:55",
         "end": null,
-        "area": "",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A-level rotating paceline with up to 36 miles before coffee; it is a drop ride.",
+        "summary": "New York Cycle Club ride: 4-6 Central Park laps at endurance pace, followed by coffee at LPQ. Meet at 5:55am, wheels down at 6 sharp.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "NYCC members: $30/year or $10/month",
+        "tags": [
+          "pop",
+          "live",
+          "outdoor",
+          "cycling",
+          "group ride",
+          "paceline",
+          "Central Park"
+        ],
         "sources": [
-          "https://app.nycc.org/rides/YPokyJ"
+          "https://app.nycc.org/rides/YPokyJ",
+          "https://app.nycc.org/rides/JXkooj",
+          "https://nycc.org/who-we-are"
         ],
         "tickets": [],
         "maps": {
@@ -8295,28 +8328,34 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-sports-friday-night-adult-skate-dj-to-6c580a",
         "eid": "friday-night-adult-skate-c98d",
         "track": "sports",
-        "category": "",
+        "category": "Party",
         "name": "Friday Night Adult Skate / DJ Tony Touch + more",
         "day": "Fri",
         "date": "2027-01-29",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Bushwick",
         "venue": "Xanadu Roller Arts",
-        "address": "",
+        "address": "262 Starr St, Brooklyn, NY 11237",
         "why": "",
-        "summary": "",
+        "summary": "Adult roller-skate night at Xanadu, with DJ Tony Touch spinning r&b, 90s hip hop, house and soul on the rink, skating all night.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$33",
+        "tags": [
+          "r&b",
+          "hip hop",
+          "house",
+          "soul",
+          "dj"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/29/friday-night-adult-skate-dj-tony-touch-more-skate-all-night-tickets"
         ],
@@ -8328,10 +8367,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/friday-night-adult-skate-c98d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
