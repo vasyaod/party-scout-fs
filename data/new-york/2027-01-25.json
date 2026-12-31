@@ -5,7 +5,7 @@
   "location": "New York & Metro Area",
   "city": "new-york",
   "city_label": "New York",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "tracks": {
     "music": [
       {
@@ -956,21 +956,26 @@
         "id": "2027-01-25-music-kazimi-honey-vhs-puck-e850d9",
         "eid": "kazimi-honey-vhs-puck-aa3d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Kazimi, Honey Vhs, Puck",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "19:30",
         "start": "19:30",
         "end": null,
-        "area": "",
+        "area": "Ridgewood",
         "venue": "Cassette",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "68-38 Forest Avenue, Queens, NY 11385",
+        "why": "Three artists sharing their new music on one bill, with a headliner who has toured with SZA and Maggie Rogers.",
+        "summary": "A night of new music from Puck, Honey VHS and KAZIMI. Puck is a touring keyboardist for SZA, dhruv and Maggie Rogers who makes their own music, Honey VHS is an independent folk-rock band from Brooklyn, and KAZIMI is an indie-folk singer-songwriter.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$18",
+        "tags": [
+          "indie",
+          "folk",
+          "singer-songwriter",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/26/kazimi-honey-vhs-puck-tickets"
         ],
@@ -982,35 +987,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/kazimi-honey-vhs-puck-aa3d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-kinda-kinks-america-s-most-aut-922e89",
         "eid": "kinda-kinks-america-s-mo-d240",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Kinda Kinks - America's Most Authentic Kinks Tribute",
         "day": "Tue",
         "date": "2027-01-26",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Theater District",
         "venue": "Sony Hall",
-        "address": "",
+        "address": "235 W 46th St, New York, NY 10026",
         "why": "",
-        "summary": "",
+        "summary": "A tribute show playing the songs of The Kinks, the British rock band.",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/26/kinda-kinks-america-s-most-authentic-kinks-tribute-tickets"
+        "price": "From $34.65",
+        "tags": [
+          "rock",
+          "tribute",
+          "live"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/26/kinda-kinks-america-s-most-authentic-kinks-tribute-tickets",
+          "https://www.jambase.com/band/the-rubinoos"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/kinda-kinks-americas-most-authentic-kinks-new-york-new-york-01-26-2027/event/0000654EDB8824B1"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Sony%20Hall",
           "apple": "https://maps.apple.com/?q=Sony%20Hall"
@@ -1018,11 +1030,21 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/kinda-kinks-america-s-mo-d240.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Kinda Kinks",
+            "instagram": null
+          },
+          {
+            "name": "The Rubinoos",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-philip-glass-beyond-measure-180388",

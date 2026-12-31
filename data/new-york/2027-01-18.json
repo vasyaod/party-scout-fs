@@ -5,7 +5,7 @@
   "location": "New York & Metro Area",
   "city": "new-york",
   "city_label": "New York",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "tracks": {
     "music": [
       {
@@ -6070,23 +6070,30 @@
         "id": "2027-01-18-music-cat-dealers-2a1acc",
         "eid": "cat-dealers-32de",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Cat Dealers",
         "day": "Sat",
         "date": "2027-01-23",
-        "time": "",
-        "start": null,
+        "time": "11pm",
+        "start": "23:00",
         "end": null,
-        "area": "",
+        "area": "Nightlife/West Midtown",
         "venue": "Nebula",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "135 W 41st St, New York, NY 10036",
+        "why": "A duo with a Tomorrowland Mainstage run and a billion-plus streams, playing a club date in New York.",
+        "summary": "Brazilian house duo Cat Dealers, behind “Your Body” and “Gravity,” brings their house sound to Nebula on Saturday night, after playing Tomorrowland's Mainstage and earning over a billion streams worldwide.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$34–$45",
+        "tags": [
+          "house",
+          "electronic",
+          "dj",
+          "21+"
+        ],
         "sources": [
-          "https://edmtrain.com/new-york-city-ny/cat-dealers-561739"
+          "https://edmtrain.com/new-york-city-ny/cat-dealers-561739",
+          "https://donyc.com/events/2027/1/23/cat-dealers-tickets",
+          "https://spkeasy.com/Nebula-New-York/CAT-DEALERS?eid=EVE-099G37"
         ],
         "tickets": [],
         "maps": {
@@ -6097,9 +6104,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/new-york/2027-01-18/cat-dealers-32de.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6111,25 +6118,31 @@
         "id": "2027-01-18-music-centralpark-singlessunset-stro-b9d538",
         "eid": "centralpark-singlessunse-caa6",
         "track": "music",
-        "category": "",
+        "category": "Nightlife",
         "name": "CentralPark SinglesSunset Stroll",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "16:00",
         "start": "16:00",
-        "end": null,
-        "area": "",
+        "end": "17:30",
+        "area": "Upper East Side",
         "venue": "Central Park SummerStage",
-        "address": "",
+        "address": "830 Fifth Avenue; New York, NY 10065; United States",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25",
+        "tags": [
+          "singles",
+          "outdoor",
+          "21+"
+        ],
         "sources": [
           "https://ra.co/events/2614148"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2614148"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Central%20Park%20SummerStage",
           "apple": "https://maps.apple.com/?q=Central%20Park%20SummerStage"
@@ -6140,7 +6153,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -10382,21 +10395,26 @@
         "id": "2027-01-18-sports-central-park-saturday-run-and-0d6b9c",
         "eid": "central-park-saturday-ru-2304",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Central Park Saturday Run and Coffee Talk",
         "day": "Sat",
         "date": "2027-01-23",
         "time": "10:00",
         "start": "10:00",
-        "end": null,
-        "area": "",
+        "end": "12:00",
+        "area": "Midtown",
         "venue": "Central Park South & Avenue of the Americas",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Pick your distance, then coffee afterward.",
+        "summary": "A group run around Central Park in 2, 3, or 4 mile routes, with everyone welcome at their own pace, typically 9:00 to 11:00 min/mile. Coffee talk in the park or at a local cafe follows.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "running",
+          "free",
+          "outdoor",
+          "social"
+        ],
         "sources": [
           "https://www.meetup.com/social-striders-running-club/events/317693990/"
         ],
@@ -10408,10 +10426,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-18/central-park-saturday-ru-2304.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
