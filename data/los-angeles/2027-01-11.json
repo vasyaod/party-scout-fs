@@ -6235,25 +6235,31 @@
         "id": "2027-01-11-music-calibash-omar-courtz-jowell-y-596158",
         "eid": "calibash-omar-courtz-jow-598e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Calibash, Omar Courtz, Jowell y Randy, Zion, Alexis y Fido, Elena Rose, Aria Vega, Dei V, Clarent, Snow Tha Product, Darrel, Ale",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "South Park",
         "venue": "Crypto.com Arena",
         "address": "1111 S. Figueroa St,, Los Angeles, CA 90017",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "reggaeton",
+          "latin",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/calibash-omar-courtz-elena-rose-dei-v-clarent-jowel-y-randy-aria-vega-zion-darell-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.axs.com/events/1647422/calibash-2027-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1111%20S.%20Figueroa%20St%2C%2C%20Los%20Angeles%2C%20CA%2090017",
           "apple": "https://maps.apple.com/?q=1111%20S.%20Figueroa%20St%2C%2C%20Los%20Angeles%2C%20CA%2090017"
@@ -6264,28 +6270,77 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17951586/1791906510.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Omar Courtz",
+            "instagram": null
+          },
+          {
+            "name": "Jowell y Randy",
+            "instagram": null
+          },
+          {
+            "name": "Zion",
+            "instagram": null
+          },
+          {
+            "name": "Alexis y Fido",
+            "instagram": null
+          },
+          {
+            "name": "Elena Rose",
+            "instagram": null
+          },
+          {
+            "name": "Aria Vega",
+            "instagram": null
+          },
+          {
+            "name": "Dei V",
+            "instagram": null
+          },
+          {
+            "name": "Clarent",
+            "instagram": null
+          },
+          {
+            "name": "Snow Tha Product",
+            "instagram": null
+          },
+          {
+            "name": "Darell",
+            "instagram": null
+          },
+          {
+            "name": "Alex Sensation",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-cool-tite-nite-a-capricorn-par-8e08a3",
         "eid": "cool-tite-nite-a-caprico-6013",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Cool-Tite Nite: A Capricorn Party",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "17:00",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "South Pasadena",
         "venue": "Sid The Cat Auditorium",
-        "address": "",
+        "address": "1022 El Centro St, South Pasadena, CA 91030",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "dj",
+          "free"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/cool-tite-nite-a-capricorn-party-tickets"
         ],
@@ -6298,9 +6353,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/cool-tite-nite-a-caprico-6013.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8438,28 +8493,37 @@
         "id": "2027-01-11-sports-cabrillo-beach-5k-2ef546",
         "eid": "cabrillo-beach-5k-d372",
         "track": "sports",
-        "category": "",
+        "category": "Sports",
         "name": "Cabrillo Beach 5K",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "",
-        "start": null,
+        "time": "8:30 AM",
+        "start": "08:30",
         "end": null,
-        "area": "",
+        "area": "San Pedro",
         "venue": "Cabrillo Beach, San Pedro",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
+        "address": "3800 Stephen M White Dr, San Pedro, CA 90731",
+        "why": "Entry includes a T-shirt and a finisher medal.",
+        "summary": "The first annual Cabrillo Beach Run from Aztlan Athletics, with a 5K, a 10K and a no-shirt Top Dog Division.",
+        "promoter": "Aztlan Athletics",
+        "price": "$55",
+        "tags": [
+          "race",
+          "outdoor",
+          "5k",
+          "10k",
+          "running"
+        ],
         "sources": [
           {
             "url": "https://runningintheusa.com",
             "hidden": true
-          }
+          },
+          "https://runsignup.com/Race/CA/SanPedro/CabrilloBeach"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://runsignup.com/Race/Events/CA/SanPedro/CabrilloBeach"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Cabrillo%20Beach%2C%20San%20Pedro",
           "apple": "https://maps.apple.com/?q=Cabrillo%20Beach%2C%20San%20Pedro"
@@ -8467,10 +8531,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/cabrillo-beach-5k-d372.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
