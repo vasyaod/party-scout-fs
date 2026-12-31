@@ -6063,21 +6063,24 @@
         "id": "2027-01-25-music-the-coux-no-stupid-questions-3ffc5a",
         "eid": "the-coux-no-stupid-quest-9f05",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "The Coux, No Stupid Questions",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "21:00",
         "start": "21:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Mercury Lounge",
         "address": "217 E Houston St, New York, NY 10002",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "live",
+          "21+"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/30/the-coux-no-stupid-questions-tickets"
         ],
@@ -6092,7 +6095,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18080447/1794632537.png",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7422,30 +7425,34 @@
         "id": "2027-01-25-music-revision-rooftop-party-5b7033",
         "eid": "revision-rooftop-party-cb9e",
         "track": "music",
-        "category": "Nightclub",
+        "category": "Club",
         "name": "Revision Rooftop Party",
         "day": "Sat",
         "date": "2027-01-30",
-        "time": "",
-        "start": null,
-        "end": null,
-        "area": "New York",
+        "time": "22:00",
+        "start": "22:00",
+        "end": "04:00",
+        "area": "Chelsea",
         "venue": "PHD Rooftop at Dream Downtown",
-        "address": "",
-        "why": "Concert-style production on a rooftop with panoramic skyline views.",
-        "summary": "A high-energy rooftop nightclub with DJs spinning house, EDM, Top 40 remixes and throwbacks, and a concert-style production with views over the Hudson and the Empire State Building.",
-        "promoter": "",
-        "price": "",
+        "address": "355 W 16th St, New York, NY 10011",
+        "why": "Panoramic skyline views and rooftop lounge seating while a DJ plays at PHD Rooftop.",
+        "summary": "A weekly Saturday rooftop party on the 12th floor of the Dream Downtown hotel, with a house/EDM DJ, full-scale concert production and views from the Hudson River to the Empire State Building.",
+        "promoter": "Rose Gold Entertainment",
+        "price": "$29.99",
         "tags": [
           "house",
           "edm",
           "dj",
-          "rooftop"
+          "rooftop",
+          "21+"
         ],
         "sources": [
-          "https://edmtrain.com/new-york-city-ny/revision-rooftop-party-556034"
+          "https://edmtrain.com/new-york-city-ny/revision-rooftop-party-556034",
+          "https://dice.fm/event/kx69wo"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/kx69wo"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=PHD%20Rooftop%20at%20Dream%20Downtown",
           "apple": "https://maps.apple.com/?q=PHD%20Rooftop%20at%20Dream%20Downtown"
@@ -7453,35 +7460,48 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/revision-rooftop-party-cb9e.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Maxwel",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-roger-sanchez-cf0d98",
         "eid": "roger-sanchez-ea2a",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Roger Sanchez",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Bushwick",
         "venue": "Brooklyn Pacha",
-        "address": "",
+        "address": "140 Stewart Ave, BROOKLYN, NY 11237, UNITED STATES",
         "why": "",
-        "summary": "",
+        "summary": "Grammy-winning DJ Roger Sanchez, known for \"Another Chance\" and the Release Yourself Radio show with 1,200+ episodes, has been making music since he sold mixtapes on New York sidewalks in the 80s. This is his return to the city he came from.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$40–$120",
+        "tags": [
+          "house",
+          "dj",
+          "club"
+        ],
         "sources": [
+          "https://ra.co/events/2609157",
+          "https://donyc.com/events/2027/1/30/roger-sanchez-tickets"
+        ],
+        "tickets": [
           "https://ra.co/events/2609157"
         ],
-        "tickets": [],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Brooklyn%20Pacha",
           "apple": "https://maps.apple.com/?q=Brooklyn%20Pacha"
@@ -7489,10 +7509,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/roger-sanchez-ea2a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7504,26 +7524,32 @@
         "id": "2027-01-25-music-rothenberg-4-4-ned-rothenberg-53dbeb",
         "eid": "rothenberg-4-4-ned-rothe-ad1a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Rothenberg #4/4: Ned Rothenberg & Alec Goldfarb",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "20:30",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "The Stone",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "55 West 13th street, New York, NY",
+        "why": "The fourth and final night of a four-part Rothenberg series.",
+        "summary": "Ned Rothenberg, one of New York's most adventurous woodwind improvisers, has turned increasingly to formal composition in recent years. Freewheeling improvisation and chamber music are among the facets of his work.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$15",
+        "tags": [
+          "jazz",
+          "improv",
+          "experimental",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://nyc-noise.com/",
             "hidden": true
-          }
+          },
+          "https://donyc.com/events/2027/1/30/short-cuts-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -7533,35 +7559,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/rothenberg-4-4-ned-rothe-ad1a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-s-una-0e1e30",
         "eid": "s-una-0a98",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "SᴬUNA",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "06:00",
+        "area": "Bushwick",
         "venue": "3 Dollar Bill",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "260 Meserole St, Brooklyn, NY, 11206, USA",
+        "why": "A two-room format with an immersive third space, making its international debut in Brooklyn.",
+        "summary": "Two rooms under one roof: INFRARED, warm and euphoric house with infectious grooves and soulful vocals, and CRYO, a raw, hypnotic, deeper take on underground sounds. A third space, the Steam Room, adds immersive visual installations and spontaneous moments of connection.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "house",
+          "techno",
+          "immersive",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2607400"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607400"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=3%20Dollar%20Bill",
           "apple": "https://maps.apple.com/?q=3%20Dollar%20Bill"
@@ -7569,31 +7602,45 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/s-una-0a98.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Release: 1/4/27",
+            "instagram": null
+          },
+          {
+            "name": "12 noon",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-saturday-soul-music-brunch-car-04bb26",
         "eid": "saturday-soul-music-brun-48f7",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Saturday Soul Music Brunch: Carlton Jumel Smith",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "13:00",
         "start": "13:00",
         "end": null,
-        "area": "",
+        "area": "Greenwich Village",
         "venue": "Blue Note Jazz Club",
-        "address": "",
+        "address": "131 West Third Street, New York, NY 10012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$27–$32",
+        "tags": [
+          "soul",
+          "brunch",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/30/saturday-soul-music-brunch-carlton-jumel-smith-tickets"
         ],
@@ -7605,31 +7652,34 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/saturday-soul-music-brun-48f7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-steve-forbert-881f23",
         "eid": "steve-forbert-5721",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Steve Forbert",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "20:30",
         "start": "20:30",
         "end": null,
-        "area": "",
+        "area": "Midtown",
         "venue": "Iridium Jazz Club",
-        "address": "",
+        "address": "1650 Broadway, New York, NY 10019",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$51–$57",
+        "tags": [
+          "live",
+          "concert"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/30/steve-forbert-tickets"
         ],
@@ -7641,10 +7691,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/steve-forbert-5721.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
