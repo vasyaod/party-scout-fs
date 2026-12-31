@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-31",
   "tracks": {
     "music": [
       {
@@ -252,7 +252,8 @@
           {
             "url": "https://www.axs.com/events/1496227",
             "hidden": true
-          }
+          },
+          "https://dolosangeles.com/events/2027/1/16/seth-david-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -270,6 +271,12 @@
         "lineup": [
           {
             "name": "Seth David & Jason Leech"
+          },
+          {
+            "name": "Seth David"
+          },
+          {
+            "name": "Jason Leech"
           }
         ]
       },
@@ -281,7 +288,7 @@
         "name": "An Evening with Lord Huron",
         "day": "Mon",
         "date": "2027-01-11",
-        "time": "Doors 6:30 PM, show 8 PM",
+        "time": "18:30",
         "start": "18:30",
         "end": null,
         "area": "Koreatown",
@@ -300,7 +307,8 @@
         "sources": [
           "https://www.ticketmaster.com/an-evening-with-lord-huron-los-angeles-california-01-11-2027/event/090064FDB5188E14",
           "https://www.livenation.com/event/vvG10Z_2UgkFzf/an-evening-with-lord-huron",
-          "https://events.extrachill.com/events/an-evening-with-lord-huron-15"
+          "https://events.extrachill.com/events/an-evening-with-lord-huron-15",
+          "https://dolosangeles.com/events/2027/1/11/an-evening-with-lord-huron-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -310,7 +318,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/an-evening-with-lord-hur-a4e2.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33722018/6c63498c-0593-4653-b3b0-cea3aae90e06.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -331,7 +339,7 @@
         "name": "An Evening with Lord Huron",
         "day": "Tue",
         "date": "2027-01-12",
-        "time": "Doors 6:30pm, show 8pm",
+        "time": "18:30",
         "start": "18:30",
         "end": null,
         "area": "Koreatown",
@@ -348,7 +356,9 @@
         ],
         "sources": [
           "https://www.ticketmaster.com/an-evening-with-lord-huron-los-angeles-california-01-12-2027/event/090064FED932CAE2",
-          "https://www.lordhuron.com/tour"
+          "https://www.lordhuron.com/tour",
+          "https://www.livenation.com/event/vvG10Z_2D_Gilx/an-evening-with-lord-huron",
+          "https://dolosangeles.com/events/2027/1/12/an-evening-with-lord-huron-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -358,7 +368,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/an-evening-with-lord-hur-a84c.jpg",
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33849553/ec7ee0f0-1061-4399-99b5-170987692a83.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -379,7 +389,7 @@
         "name": "Shock Regime",
         "day": "Tue",
         "date": "2027-01-12",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -419,7 +429,7 @@
         "name": "Clinic Ft. Amore",
         "day": "Wed",
         "date": "2027-01-13",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -459,7 +469,7 @@
         "name": "Immersion (Colin Newman and Malka Spigel)",
         "day": "Wed",
         "date": "2027-01-13",
-        "time": "8pm-11pm",
+        "time": "20:00",
         "start": "20:00",
         "end": "23:00",
         "area": "Los Angeles",
@@ -501,16 +511,16 @@
         "name": "ALIGNMENT",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "21:00-01:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "01:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "Somewhere Special",
-        "address": "929 S Broadway, Los Angeles, CA 90015",
+        "address": "929 S Broadway, Los Angeles, CA 90015, USA",
         "why": "Free with RSVP: four techno DJs on a downtown rooftop on a weeknight.",
         "summary": "A Thursday night of driving and hypnotic techno on the rooftop at Somewhere Special, the bar atop STILE in DTLA, with Doostah, Pash, Waleed ZD and Marea, presented by XETA and Unassigned.",
         "promoter": "",
-        "price": "Free with RSVP",
+        "price": "free w/rsvp",
         "tags": [
           "techno",
           "rooftop",
@@ -518,7 +528,14 @@
           "DTLA"
         ],
         "sources": [
-          "https://ra.co/events/2615172"
+          {
+            "url": "https://ra.co/events/2615172",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/alignment-xeta-unassigned-doostah-563940",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2615172"
@@ -549,6 +566,9 @@
           },
           {
             "name": "Marea"
+          },
+          {
+            "name": "PASH"
           }
         ]
       },
@@ -560,7 +580,7 @@
         "name": "Dance Electric",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "9pm",
+        "time": "21:00",
         "start": "21:00",
         "end": "01:40",
         "area": "Costa Mesa",
@@ -695,7 +715,7 @@
         "end": null,
         "area": "Koreatown",
         "venue": "The Wiltern",
-        "address": "",
+        "address": "3790 Wilshire Blvd, Los Angeles, CA 90010",
         "why": "A rare chance to hear the Korra score performed live, on a tour marking the series' 15th anniversary.",
         "summary": "Nickelodeon's The Legend of Korra comes to The Wiltern as a concert, with a live orchestra playing Jeremy Zuckerman's score.",
         "promoter": "",
@@ -708,7 +728,9 @@
         ],
         "sources": [
           "https://www.ticketmaster.com/the-legend-of-korra-in-concert-los-angeles-california-01-14-2027/event/090064E8B9F09859",
-          "https://www.legendofkorrainconcert.com/"
+          "https://www.legendofkorrainconcert.com/",
+          "https://www.livenation.com/event/vvG10Z_CxyHa-_/the-legend-of-korra-in-concert-tour",
+          "https://dolosangeles.com/events/2027/1/14/the-legend-of-korra-in-concert-tour-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -718,7 +740,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/the-legend-of-korra-in-c-6864.jpg",
+        "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17617725/1785084506.png",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -732,16 +754,16 @@
         "name": "MUSEO 006 (Winter Residency)",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "Long Beach",
+        "area": "Long Beach/Los Angeles",
         "venue": "Que Sera",
         "address": "1923 E 7th St, Long Beach, CA 90813",
         "why": "A $10 Thursday techno night in an intimate Long Beach bar, from a curated series now on its sixth chapter.",
         "summary": "The sixth installment of MUSEO, a techno series curated by Shay De Castro, takes over Que Sera in Long Beach from 9pm to 2am with a sound built around nature and machines.",
         "promoter": "MUSEO",
-        "price": "$10",
+        "price": "$15-40",
         "tags": [
           "techno",
           "underground",
@@ -749,7 +771,10 @@
           "long beach"
         ],
         "sources": [
-          "https://ra.co/events/2612979"
+          {
+            "url": "https://ra.co/events/2612979",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2612979"
@@ -765,7 +790,20 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Chris Miranda"
+          },
+          {
+            "name": "GRYDER",
+            "instagram": "gryder_ofc"
+          },
+          {
+            "name": "ziah",
+            "instagram": "ziah.av"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-4b-389d1d",
@@ -828,7 +866,7 @@
         "name": "ABSTRACT: LA. feat. BENNETT, NEKTER, & Casska",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-04:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "Los Angeles",
@@ -881,7 +919,7 @@
         "name": "body wave: Apiento B2B Tavish + body wave DJs",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-02:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -890,10 +928,13 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "free",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2611173"
+          {
+            "url": "https://ra.co/events/2611173",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2611173"
@@ -1001,7 +1042,7 @@
         "name": "Dead X",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "9pm-2am",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Huntington Beach",
@@ -1097,7 +1138,7 @@
         "name": "Entangled Mind, Dela Moon, Sitka, Swissalpz + Sound Healing",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1170,10 +1211,10 @@
         "name": "G4RAGE",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-04:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
-        "area": "Los Angeles",
+        "area": "DTLA/Los Angeles",
         "venue": "TBA",
         "address": "",
         "why": "",
@@ -1244,7 +1285,10 @@
         "tags": [],
         "sources": [
           "https://edmtrain.com/los-angeles-ca/incognito-joyhauser-4-hour-set-joyhauser-562693",
-          "https://ra.co/events/2611576"
+          {
+            "url": "https://ra.co/events/2611576",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2611576"
@@ -1537,12 +1581,12 @@
         "name": "Mutate: Pawlowski x Airod x Flash Gea",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-03:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
         "venue": "Exchange LA",
-        "address": "618 S. Spring St., Los Angeles, CA 90014",
+        "address": "618 S Spring St, Los Angeles, CA 90014, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -1555,7 +1599,10 @@
         ],
         "sources": [
           "https://ra.co/events/2586586",
-          "https://edmtrain.com/los-angeles-ca/mutate-pawlowski-553480",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/mutate-pawlowski-553480",
+            "hidden": true
+          },
           "https://www.ticketweb.com/event/pawlowski-x-airod-x-flash-exchange-la-tickets/14448014?REFID=clientsitewp&_gl=1*1ywced1*_gcl_au*MjExMjc1Njk3MS4xNzk1MDQ3ODk2LjI3ODQxMDMwMC4xNzk1MDQ3OTAxLjE3OTUwNDc5MDAuMTQwNzQzNjI3Mi4xNzk1MDQ3OTAxLjE3OTUwNDc5MDA.*_ga*NjMzMzAyOTA4LjE3ODcxOTM1Nzg.*_ga_BTS527YBS4*czE3OTUwNDc5MDAkbzExJGcwJHQxNzk1MDQ3OTk3JGo2MCRsMCRoOTU3NzYxMDU5"
         ],
         "tickets": [
@@ -1594,7 +1641,7 @@
         "name": "Nocturna: Per Hammar, Truncate, Madeline, Swan Drama, Max Gor, Semko (Live), Adam Rose, Yanaiv, Capes B2B Adult Hits, Nanaceba B2B Stepushin, Hazy B2B H.U.D.L, Komlev, Dvvid, Rubbermiro, Blind Mutation, Vortic",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "10pm-6am",
+        "time": "22:00",
         "start": "22:00",
         "end": "06:00",
         "area": "DTLA/Los Angeles",
@@ -1603,7 +1650,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$40-55",
+        "price": "$55",
         "tags": [
           "techno",
           "minimal",
@@ -1696,7 +1743,7 @@
         "name": "Origin Presents Hotlap",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-03:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -1714,7 +1761,10 @@
         ],
         "sources": [
           "https://ra.co/events/2603194",
-          "https://www.eventbrite.com/e/origin-presents-hotlap-tickets-2005489142010"
+          {
+            "url": "https://www.eventbrite.com/e/origin-presents-hotlap-tickets-2005489142010",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2603194",
@@ -1746,7 +1796,7 @@
         "name": "PROMISCUOUS",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:30-02:00",
+        "time": "21:30",
         "start": "21:30",
         "end": "02:00",
         "area": "Mid-City",
@@ -1866,7 +1916,7 @@
         "name": "Road To Grimefest: Felmax, Bvbyicey, Avada, Beegurtt, Pswervin, Perpoli, Coilz, D_Vazzz",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "10pm-4am",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "Los Angeles",
@@ -1875,7 +1925,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$16 pre",
+        "price": "$10-25",
         "tags": [
           "dubstep",
           "bass music",
@@ -1883,7 +1933,8 @@
         ],
         "sources": [
           "https://www.secrettunnel.app/event/6b116dcbc2d38cda503cd6f0?promo=XIHILO",
-          "https://ra.co/events/2602676"
+          "https://ra.co/events/2602676",
+          "https://www.secrettunnel.app/event/6b116dcbc2d38cda503cd6f0/p_19HZ"
         ],
         "tickets": [
           "https://ra.co/events/2602676"
@@ -1932,7 +1983,7 @@
         "name": "We Luv House: Durty Sanch, Grls2, Gio.B, Burgoin X Estibi, A_Beeshake x DJ Alby B",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -1991,7 +2042,7 @@
         "name": "AlphaTheta x FEMME HOUSE present: DJ Playground at District 28",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "16:00-20:00",
+        "time": "16:00",
         "start": "16:00",
         "end": "20:00",
         "area": "Los Angeles",
@@ -2000,11 +2051,14 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "Free",
+        "price": "$0",
         "tags": [],
         "sources": [
           "https://ra.co/events/2611499",
-          "https://edmtrain.com/los-angeles-ca/alphatheta-x-femme-house-present-dj-playground-at-district-28-mini-bear-561787",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/alphatheta-x-femme-house-present-dj-playground-at-district-28-mini-bear-561787",
+            "hidden": true
+          },
           "https://posh.vip/e/alphatheta-x-femme-house-present-dj-playground-at-district-28"
         ],
         "tickets": [
@@ -2042,7 +2096,7 @@
         "name": "Backrooms Rave",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00-03:00",
+        "time": "21:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -2099,7 +2153,7 @@
         "name": "Celebrating David Bowie All Star 80th Birthday Concert",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "",
+        "time": "19:00",
         "start": "19:00",
         "end": null,
         "area": "Los Angeles",
@@ -2201,7 +2255,7 @@
         "name": "District 28 Festival",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "16:00-04:00",
+        "time": "16:00",
         "start": "16:00",
         "end": "04:00",
         "area": "Los Angeles",
@@ -2214,7 +2268,10 @@
         "tags": [],
         "sources": [
           "https://ra.co/events/2611494",
-          "https://edmtrain.com/los-angeles-ca/district-28-festival-561786",
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/district-28-festival-561786",
+            "hidden": true
+          },
           "https://posh.vip/e/district-28"
         ],
         "tickets": [
@@ -2358,12 +2415,12 @@
         "name": "Dreamstate presents: Subculture x Kearnage",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "22:00-04:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "Los Angeles",
         "venue": "Avalon Hollywood",
-        "address": "1735 Vine Street, Hollywood, CA 90028",
+        "address": "1735 Vine St, Los Angeles, CA 90028, USA",
         "why": "",
         "summary": "",
         "promoter": "",
@@ -2373,8 +2430,14 @@
         ],
         "sources": [
           "https://ra.co/events/2593012",
-          "https://edmtrain.com/los-angeles-ca/subculture-kearnage-555827",
-          "https://www.ticketweb.com/event/subculture-x-kearnage-one-night-avalon-hollywood-tickets/15067823?REFID=clientsitewp&_gl=1*hevu8g*_gcl_au*MTUzNTQ0NTQ3NS4xNzk2NTA5ODY5*_ga*NzUxODE5NzU3LjE3OTY1MDk4Njk.*_ga_WTS03C64DC*czE3OTY1MDk4NjkkbzEkZzAkdDE3OTY1MDk4NjkkajYwJGwwJGgxMzA1MTg4Njg0"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/subculture-kearnage-555827",
+            "hidden": true
+          },
+          {
+            "url": "https://www.ticketweb.com/event/subculture-x-kearnage-one-night-avalon-hollywood-tickets/15067823?REFID=clientsitewp&_gl=1*hevu8g*_gcl_au*MTUzNTQ0NTQ3NS4xNzk2NTA5ODY5*_ga*NzUxODE5NzU3LjE3OTY1MDk4Njk.*_ga_WTS03C64DC*czE3OTY1MDk4NjkkbzEkZzAkdDE3OTY1MDk4NjkkajYwJGwwJGgxMzA1MTg4Njg0",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2593012"
@@ -2406,6 +2469,135 @@
           },
           {
             "name": "Key4050"
+          },
+          {
+            "name": "Subculture"
+          },
+          {
+            "name": "Kearnage"
+          },
+          {
+            "name": "Bryan Kearney (Karney Set)"
+          },
+          {
+            "name": "Key4050 (Bryan Kearney & John O'Callaghan)"
+          },
+          {
+            "name": "DJ Flapjack"
+          },
+          {
+            "name": "PurityLeech"
+          },
+          {
+            "name": "Enable Secret"
+          },
+          {
+            "name": "Z3r0grrl"
+          },
+          {
+            "name": "RAGETRAIN"
+          },
+          {
+            "name": "Melissa Brooks"
+          },
+          {
+            "name": "Eli Escobar"
+          },
+          {
+            "name": "Luci"
+          },
+          {
+            "name": "Wenzday"
+          },
+          {
+            "name": "CQUESTT"
+          },
+          {
+            "name": "Palina La Diva"
+          },
+          {
+            "name": "Tara Dikhof"
+          },
+          {
+            "name": "Bri Giger"
+          },
+          {
+            "name": "Crux My Heart"
+          },
+          {
+            "name": "Dani Ashley"
+          },
+          {
+            "name": "DJ Xssy"
+          },
+          {
+            "name": "DJ Full Xposure"
+          },
+          {
+            "name": "DJ Preciosa"
+          },
+          {
+            "name": "IXGEMINI"
+          },
+          {
+            "name": "Kara Levchenko"
+          },
+          {
+            "name": "Kitty Logic"
+          },
+          {
+            "name": "Mini Bear"
+          },
+          {
+            "name": "Sim Ivy"
+          },
+          {
+            "name": "Starya"
+          },
+          {
+            "name": "Venessa Michaels"
+          },
+          {
+            "name": "Pachanga Boys"
+          },
+          {
+            "name": "Flabbergast"
+          },
+          {
+            "name": "Stacy Christine"
+          },
+          {
+            "name": "Mike Servito"
+          },
+          {
+            "name": "Masha Mar"
+          },
+          {
+            "name": "GENESI"
+          },
+          {
+            "name": "Mob Tactics"
+          },
+          {
+            "name": "DJ Nightstalker"
+          },
+          {
+            "name": "S-Doobie"
+          },
+          {
+            "name": "Chrome Mami"
+          },
+          {
+            "name": "MC Dino"
+          },
+          {
+            "name": "Noizu"
+          },
+          {
+            "name": "Airwolf Paradise"
+          },
+          {
+            "name": "Galo"
           }
         ]
       },
@@ -2469,7 +2661,7 @@
         "name": "Eli Escobar",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "10pm-4am",
+        "time": "22:00",
         "start": "22:00",
         "end": "04:00",
         "area": "DTLA/Los Angeles",
@@ -2509,6 +2701,9 @@
           {
             "name": "Eli Escobar",
             "instagram": "eliescobarnyc"
+          },
+          {
+            "name": "(all-night-long)"
           }
         ]
       },
@@ -2584,7 +2779,7 @@
         "name": "Happy Happy Hardcore: DJ Flapjack, Metaroom, 4Evrx, Purityleech, Enable Secret",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "8pm-2am",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "DTLA/Los Angeles",
@@ -2653,7 +2848,7 @@
         "name": "Jenny Woo",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "DTLA",
@@ -2789,7 +2984,7 @@
         "name": "Ohgeesy, Ceos. Jertz, Rick Silver, Sakuraxo, Ojjisin",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "10pm-2am",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "DTLA/Los Angeles",
@@ -2810,7 +3005,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/ohgeesy-ceos-jertz-rick-abe5.jpg",
+        "image": "https://images.posh.vip/originals/6aa345d3fa961e00c88e4483",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -2913,16 +3108,16 @@
         "name": "Pachanga Boys (Open-To-Close)",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
-        "area": "DTLA",
+        "area": "Los Angeles",
         "venue": "Porter Street Studio",
         "address": "2341 East Olympic Boulevard, Los Angeles, California 90021, United States",
         "why": "A five-hour open-to-close set gives the duo room to stretch out, instead of the usual short festival-style slot.",
         "summary": "Pachanga Boys play all night, open-to-close, for five hours at Porter Street Studio, presented by Stranger Than and In Between. 21+.",
         "promoter": "Stranger Than x In Between",
-        "price": "$40.74",
+        "price": "$41+",
         "tags": [
           "deep house",
           "electronica",
@@ -2930,8 +3125,14 @@
           "21+"
         ],
         "sources": [
-          "https://ra.co/events/2612445",
-          "https://edmtrain.com/los-angeles-ca/pachanga-boys-562396",
+          {
+            "url": "https://ra.co/events/2612445",
+            "hidden": true
+          },
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/pachanga-boys-562396",
+            "hidden": true
+          },
           "https://dice.fm/event/g756dp-pachanga-boys-open-to-close-16th-jan-porter-street-studio-los-angeles-tickets"
         ],
         "tickets": [
@@ -2965,7 +3166,7 @@
         "name": "Ragetrain, I-So, Rizarekt, Cecylia",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "11:45pm-5am",
+        "time": "23:45",
         "start": "23:45",
         "end": "05:00",
         "area": "Los Angeles",
@@ -2991,7 +3192,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/ragetrain-i-so-rizarekt-b579.jpg",
+        "image": "https://images.posh.vip/originals/6af7a2236cbf5147c4a606b8",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3172,7 +3373,7 @@
         "name": "Cure For Youth",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "20:00-02:00",
+        "time": "20:00",
         "start": "20:00",
         "end": "02:00",
         "area": "DTLA",
@@ -3231,7 +3432,7 @@
         "name": "JOOK",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "20:00-03:30",
+        "time": "20:00",
         "start": "20:00",
         "end": "03:30",
         "area": "Los Angeles",
@@ -3240,10 +3441,14 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "$28.50 - $65.00",
+        "price": "$28.50-65",
         "tags": [],
         "sources": [
-          "https://ra.co/events/2613370"
+          "https://ra.co/events/2613370",
+          {
+            "url": "https://shotgun.live/en/events/jook",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2613370"
@@ -3252,7 +3457,7 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/jook-8f4c.jpg",
+        "image": "https://images.ra.co/fe5b2ca37e65e91a136b27661f52d51a0fe0839d.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
@@ -3331,7 +3536,7 @@
         "name": "Night Trip: Noizu, Airwolf Paradise, Galo",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "22:00-06:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -3435,7 +3640,7 @@
         "name": "Snakehips",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "10pm-3am",
+        "time": "22:00",
         "start": "22:00",
         "end": "03:00",
         "area": "Los Angeles",
@@ -3451,8 +3656,12 @@
         ],
         "sources": [
           "https://edmtrain.com/los-angeles-ca/snakehips-563515",
-          "https://dice.fm/event/w8w5xv-snakehips-17th-jan-sound-nightclub-los-angeles-tickets",
-          "https://www.soundnightclub.com/"
+          {
+            "url": "https://dice.fm/event/w8w5xv-snakehips-17th-jan-sound-nightclub-los-angeles-tickets",
+            "hidden": true
+          },
+          "https://www.soundnightclub.com/",
+          "https://dolosangeles.com/events/2027/1/17/snakehips-tickets"
         ],
         "tickets": [
           "https://link.dice.fm/Tf937f35342b"
@@ -3485,7 +3694,7 @@
         "name": "Sunday Sessions La (Vinyl Only) Open Air: Krane, Alkmst",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "6pm-12am",
+        "time": "18:00",
         "start": "18:00",
         "end": "00:00",
         "area": "Los Angeles",
@@ -3494,7 +3703,7 @@
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "free b4 7pm / $23-34",
+        "price": "0-35",
         "tags": [
           "tech house",
           "deep house",
@@ -3587,16 +3796,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Mon",
         "date": "2027-01-11",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
         "why": "An after-hours continuation of the night, held in an art space.",
         "summary": "Join us in Downtown Los Angeles for house, EDM, hip-hop and pop in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -3605,8 +3814,14 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-11",
-          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564490",
-          "https://ra.co/events/2617921"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564490",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2617921",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2617921"
@@ -3632,16 +3847,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Tue",
         "date": "2027-01-12",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
         "why": "",
         "summary": "An after-hours party with house, EDM, hip-hop and pop, in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -3650,8 +3865,14 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-12",
-          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564491",
-          "https://ra.co/events/2617922"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564491",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2617922",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2617922"
@@ -3677,16 +3898,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Wed",
         "date": "2027-01-13",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
         "why": "",
         "summary": "House, EDM, hip-hop and pop in a space where music, art and nightlife come together, keeping the night going after hours.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -3695,8 +3916,14 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-13",
-          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564492",
-          "https://ra.co/events/2617923"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564492",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2617923",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2617923"
@@ -3722,7 +3949,7 @@
         "name": "FILTHY ANIMAL",
         "day": "Wed",
         "date": "2027-01-13",
-        "time": "19:00-02:00",
+        "time": "19:00",
         "start": "19:00",
         "end": "02:00",
         "area": "Arts District",
@@ -3731,7 +3958,7 @@
         "why": "Open to all with every kind of fetish gear encouraged, and showing up in gear gets you in free.",
         "summary": "A Wednesday night for queers in gear at ANIMAL LA, with all-night happy hour, coat check and Dick Ensalada playing 8 PM to midnight.",
         "promoter": "",
-        "price": "$5 after 7 PM; free in gear",
+        "price": "$5",
         "tags": [
           "queer",
           "fetish",
@@ -3739,7 +3966,10 @@
           "happy hour"
         ],
         "sources": [
-          "https://ra.co/events/2616453"
+          {
+            "url": "https://ra.co/events/2616453",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2616453"
@@ -3772,16 +4002,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Thu",
         "date": "2027-01-14",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
         "why": "An afterparty built to keep the night going, running into the morning.",
         "summary": "House, EDM, hip-hop and pop in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -3790,8 +4020,14 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-14",
-          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564493",
-          "https://ra.co/events/2617924"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564493",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2617924",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2617924"
@@ -3885,16 +4121,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St (Ste C), Los Angeles, CA 90015, USA",
         "why": "",
         "summary": "An afters for house, EDM, hip-hop and pop, in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -3903,7 +4139,11 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-15",
-          "https://ra.co/events/2617925"
+          {
+            "url": "https://ra.co/events/2617925",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564495"
         ],
         "tickets": [
           "https://ra.co/events/2617925"
@@ -3929,7 +4169,7 @@
         "name": "Bun Shop LA",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "21:00-02:00",
+        "time": "21:00",
         "start": "21:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -3947,7 +4187,8 @@
           "dancers"
         ],
         "sources": [
-          "https://ra.co/events/2617878"
+          "https://ra.co/events/2617878",
+          "https://www.eventbrite.com/e/bun-shop-los-angeles-apron-party-mark-kanemura-tickets-2007379542248"
         ],
         "tickets": [
           "https://ra.co/events/2617878"
@@ -3978,7 +4219,7 @@
         "name": "INFIERNO",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-02:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Koreatown",
@@ -4027,7 +4268,7 @@
         "name": "THE ONE HUNDRED",
         "day": "Fri",
         "date": "2027-01-15",
-        "time": "22:00-02:00",
+        "time": "22:00",
         "start": "22:00",
         "end": "02:00",
         "area": "Los Angeles",
@@ -4036,7 +4277,7 @@
         "why": "",
         "summary": "Underground house music with residents Juliet Mendoza & Samo, plus a special live performance, in an intimate room capped at 100 people with one dance floor.",
         "promoter": "",
-        "price": "$10",
+        "price": "$11.5",
         "tags": [
           "house",
           "underground",
@@ -4044,7 +4285,10 @@
           "dj"
         ],
         "sources": [
-          "https://ra.co/events/2615498"
+          {
+            "url": "https://ra.co/events/2615498",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2615498"
@@ -4079,16 +4323,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St (Ste C), Los Angeles, CA 90015, USA",
         "why": "It keeps the night going past the usual closing hours.",
         "summary": "An afters after-party with house, EDM, hip-hop and pop, in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -4097,7 +4341,11 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-16",
-          "https://ra.co/events/2617926"
+          {
+            "url": "https://ra.co/events/2617926",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564496"
         ],
         "tickets": [
           "https://ra.co/events/2617926"
@@ -4123,7 +4371,7 @@
         "name": "INCOGNITO presents Mob Tactics (UK), Nightstalker b2b S-Doobie, MC Dino",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "23:00-05:00",
+        "time": "23:00",
         "start": "23:00",
         "end": "05:00",
         "area": "Los Angeles",
@@ -4132,7 +4380,7 @@
         "why": "Mob Tactics headline, with a rare B2B of West Coast DnB icons.",
         "summary": "A night of high-octane neurofunk and drum and bass, headlined by UK producer Mob Tactics, with a B2B set from West Coast icons S-Doobie and Nightstalker with MC Dino. Chrome Mami sets the tone early in the night.",
         "promoter": "",
-        "price": "$15–$40",
+        "price": "$15-40",
         "tags": [
           "drum and bass",
           "neurofunk",
@@ -4140,7 +4388,11 @@
           "warehouse"
         ],
         "sources": [
-          "https://ra.co/events/2616964"
+          {
+            "url": "https://ra.co/events/2616964",
+            "hidden": true
+          },
+          "https://edmtrain.com/los-angeles-ca/incognito-mob-tactics-564162"
         ],
         "tickets": [
           "https://ra.co/events/2616964"
@@ -4177,16 +4429,16 @@
         "name": "Afters @ Tooneyverse",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "5am-12pm",
+        "time": "05:00",
         "start": "05:00",
         "end": "12:00",
         "area": "Los Angeles",
-        "venue": "1253 S Los Angeles St Ste C (Los Angeles)",
+        "venue": "Tooneyverse",
         "address": "1253 S Los Angeles St, Los Angeles, CA 90015, USA",
         "why": "An afterparty that carries the night on into the early morning.",
         "summary": "Keep the night going with house, EDM, hip-hop and pop in a space where music, art and nightlife come together.",
         "promoter": "",
-        "price": "$15+",
+        "price": "$15",
         "tags": [
           "house",
           "edm",
@@ -4195,8 +4447,14 @@
         ],
         "sources": [
           "https://fka.social/events/afters-tooneyverse-2027-01-17",
-          "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564497",
-          "https://ra.co/events/2617927"
+          {
+            "url": "https://edmtrain.com/los-angeles-ca/afters-tooneyverse-564497",
+            "hidden": true
+          },
+          {
+            "url": "https://ra.co/events/2617927",
+            "hidden": true
+          }
         ],
         "tickets": [
           "https://ra.co/events/2617927"
@@ -4222,7 +4480,7 @@
         "name": "Colours 87",
         "day": "Sun",
         "date": "2027-01-17",
-        "time": "14:00-18:00",
+        "time": "14:00",
         "start": "14:00",
         "end": null,
         "area": "Arts District",
@@ -4239,7 +4497,10 @@
           "queer bar"
         ],
         "sources": [
-          "https://ra.co/events/2616455",
+          {
+            "url": "https://ra.co/events/2616455",
+            "hidden": true
+          },
           "https://animal.la/#schedule"
         ],
         "tickets": [
@@ -4327,6 +4588,2369 @@
             "name": "Chrome Mami"
           }
         ]
+      },
+      {
+        "id": "2027-01-11-music-mint-mondays-eric-mcfadden-and-d230b7",
+        "eid": "mint-mondays-eric-mcfadd-cc4d",
+        "track": "music",
+        "category": "",
+        "name": "Mint Mondays: Eric McFadden and Friends",
+        "day": "Mon",
+        "date": "2027-01-11",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Mint",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/11/mint-mondays-eric-mcfadden-and-friends-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Mint",
+          "apple": "https://maps.apple.com/?q=The%20Mint"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-open-house-night-4-29af68",
+        "eid": "open-house-night-4-48d6",
+        "track": "music",
+        "category": "",
+        "name": "OPEN HOUSE (Night 4)",
+        "day": "Mon",
+        "date": "2027-01-11",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/11/open-house-night-4-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-bmr-on-sunset-boulevard-day-1-91e5da",
+        "eid": "bmr-on-sunset-boulevard-4cfd",
+        "track": "music",
+        "category": "",
+        "name": "BMR on Sunset Boulevard - Day 1",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Whisky a Go Go",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.whiskyagogo.com/tm-event/bmr-on-sunset-boulevard-day-1/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Whisky%20a%20Go%20Go",
+          "apple": "https://maps.apple.com/?q=Whisky%20a%20Go%20Go"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-latin-night-with-adelaide-pila-206b96",
+        "eid": "latin-night-with-adelaid-0fb5",
+        "track": "music",
+        "category": "",
+        "name": "Latin Night With Adelaide Pilar And Friends",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Mint",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/latin-night-with-adelaide-pilar-and-friends-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Mint",
+          "apple": "https://maps.apple.com/?q=The%20Mint"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-mozart-beethoven-schubert-e6f4af",
+        "eid": "mozart-beethoven-schuber-9776",
+        "track": "music",
+        "category": "",
+        "name": "Mozart, Beethoven & Schubert",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/chamber-music-wine-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-7aab4e",
+        "eid": "olivia-rodrigo-the-unrav-50f9",
+        "track": "music",
+        "category": "",
+        "name": "Olivia Rodrigo: The Unraveled Tour",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Intuit Dome",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/olivia-rodrigo-the-unraveled-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
+          "apple": "https://maps.apple.com/?q=Intuit%20Dome"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-open-house-night-5-07333b",
+        "eid": "open-house-night-5-9ad7",
+        "track": "music",
+        "category": "",
+        "name": "OPEN HOUSE (Night 5)",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/open-house-night-5-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-other-delights-and-star-parks-8fe94f",
+        "eid": "other-delights-and-star-741a",
+        "track": "music",
+        "category": "",
+        "name": "Other Delights and Star Parks w/ GABI JR",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Airliner",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/other-delights-and-star-parks-w-gabi-jr-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Airliner",
+          "apple": "https://maps.apple.com/?q=The%20Airliner"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-ovrkast-still-striking-tour-00c3f6",
+        "eid": "ovrkast-still-striking-t-b689",
+        "track": "music",
+        "category": "",
+        "name": "Ovrkast - Still Striking Tour",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Echo",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/ovrkast-still-striking-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
+          "apple": "https://maps.apple.com/?q=The%20Echo"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-wfnm-showcase-mixer-at-revolve-04118b",
+        "eid": "wfnm-showcase-mixer-at-r-9883",
+        "track": "music",
+        "category": "",
+        "name": "Wfnm Showcase & Mixer At Revolver (January)",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Bar Lubitsch",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/wfnm-showcase-mixer-at-revolver-january-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Lubitsch",
+          "apple": "https://maps.apple.com/?q=Bar%20Lubitsch"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-when-i-m-home-music-of-the-ody-e1743f",
+        "eid": "when-i-m-home-music-of-t-142d",
+        "track": "music",
+        "category": "",
+        "name": "When I’M Home: Music Of The Odyssey Live",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Shrine Auditorium & Expo Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/12/when-i-m-home-music-of-the-odyssey-live-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Shrine%20Auditorium%20%26%20Expo%20Hall",
+          "apple": "https://maps.apple.com/?q=Shrine%20Auditorium%20%26%20Expo%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-christian-inman-saint-melusine-774e27",
+        "eid": "christian-inman-saint-me-a2de",
+        "track": "music",
+        "category": "",
+        "name": "Christian Inman, saint MELUSINE, Ella Beyer, Piper Connolly, The Habit, Eureka",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Bar Lubitsch",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/christian-inman-saint-melusine-ella-beyer-piper-connolly-the-habit-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Lubitsch",
+          "apple": "https://maps.apple.com/?q=Bar%20Lubitsch"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-killola-e412ad",
+        "eid": "killola-1ca6",
+        "track": "music",
+        "category": "",
+        "name": "Killola",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Echo",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/killola-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
+          "apple": "https://maps.apple.com/?q=The%20Echo"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-linda-perry-022d95",
+        "eid": "linda-perry-9d6d",
+        "track": "music",
+        "category": "",
+        "name": "Linda Perry",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Largo",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/linda-perry-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Largo",
+          "apple": "https://maps.apple.com/?q=Largo"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-the-mountain-goats-solo-dd8f0d",
+        "eid": "the-mountain-goats-solo-988a",
+        "track": "music",
+        "category": "",
+        "name": "The Mountain Goats (Solo)",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "The Glass House Pomona",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/the-mountain-goats-solo-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Glass%20House%20Pomona",
+          "apple": "https://maps.apple.com/?q=The%20Glass%20House%20Pomona"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-ed916b",
+        "eid": "olivia-rodrigo-the-unrav-b505",
+        "track": "music",
+        "category": "",
+        "name": "Olivia Rodrigo: The Unraveled Tour",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Intuit Dome",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/olivia-rodrigo-the-unraveled-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
+          "apple": "https://maps.apple.com/?q=Intuit%20Dome"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-open-house-night-6-2588f5",
+        "eid": "open-house-night-6-9788",
+        "track": "music",
+        "category": "",
+        "name": "OPEN HOUSE (Night 6)",
+        "day": "Wed",
+        "date": "2027-01-13",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/13/open-house-night-6-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-camerata-pacifica-presents-bac-300fff",
+        "eid": "camerata-pacifica-presen-e500",
+        "track": "music",
+        "category": "",
+        "name": "Camerata Pacifica Presents Bach, de Falla, Strauss, & More",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Colburn School",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/camerata-pacifica-presents-bach-de-falla-strauss-more-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Colburn%20School",
+          "apple": "https://maps.apple.com/?q=Colburn%20School"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-cater-2-u-feat-dj-pr95-dj-vapi-1512d9",
+        "eid": "cater-2-u-feat-dj-pr95-d-0cd4",
+        "track": "music",
+        "category": "",
+        "name": "Cater 2 U feat. DJ PR95 + DJ Vapid Hoe",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "Gold Diggers",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2620464"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gold%20Diggers",
+          "apple": "https://maps.apple.com/?q=Gold%20Diggers"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ PR95"
+          },
+          {
+            "name": "DJ Vapid Hoe"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-dj-crenshaw-7c81c1",
+        "eid": "dj-crenshaw-645a",
+        "track": "music",
+        "category": "",
+        "name": "DJ Crenshaw",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/dj-crenshaw-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-drippin-so-pretty-funeral-albu-01c127",
+        "eid": "drippin-so-pretty-funera-fe2c",
+        "track": "music",
+        "category": "",
+        "name": "Drippin So Pretty “Funeral” Album Release Show",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "El Cid",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/dripping-so-pretty-funeral-album-release-show-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=El%20Cid",
+          "apple": "https://maps.apple.com/?q=El%20Cid"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-fooz-fighters-a-tribute-to-foo-f44c15",
+        "eid": "fooz-fighters-a-tribute-374c",
+        "track": "music",
+        "category": "",
+        "name": "Fooz Fighters - A Tribute to Foo Fighters",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Whisky a Go Go",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $23.15",
+        "tags": [],
+        "sources": [
+          "https://www.whiskyagogo.com/tm-event/fooz-fighters-tribute-to-foo-fighters/",
+          "https://dolosangeles.com/events/2027/1/14/fooz-fighters-tribute-to-foo-fighters-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Whisky%20a%20Go%20Go",
+          "apple": "https://maps.apple.com/?q=Whisky%20a%20Go%20Go"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-greensky-bluegrass-magoo-1e576d",
+        "eid": "greensky-bluegrass-magoo-b28a",
+        "track": "music",
+        "category": "",
+        "name": "Greensky Bluegrass, Magoo",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "",
+        "venue": "The Bellwether",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/greensky-bluegrass-magoo-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Bellwether",
+          "apple": "https://maps.apple.com/?q=The%20Bellwether"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-la-reezy-b98bf6",
+        "eid": "la-reezy-22b2",
+        "track": "music",
+        "category": "",
+        "name": "La Reezy",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Echo",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/la-reezy-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
+          "apple": "https://maps.apple.com/?q=The%20Echo"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-little-miss-nasty-80cc75",
+        "eid": "little-miss-nasty-1dff",
+        "track": "music",
+        "category": "",
+        "name": "Little Miss Nasty",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Harvelle's",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/little-miss-nasty-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Harvelle%27s",
+          "apple": "https://maps.apple.com/?q=Harvelle%27s"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-midnight-in-manhattan-a-night-37d714",
+        "eid": "midnight-in-manhattan-a-49d4",
+        "track": "music",
+        "category": "",
+        "name": "Midnight In Manhattan: a Night of Jazz, Bossa Nova, Soul & R&B Feat. Jazz Vocalist Lindsay Lucas",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "20:30",
+        "start": "20:30",
+        "end": null,
+        "area": "",
+        "venue": "Catalina Bar and Grill",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/midnight-in-manhattan-a-night-of-jazz-bossa-nova-soul-r-b-feat-jazz-vocalist-lindsay-lucas-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Catalina%20Bar%20and%20Grill",
+          "apple": "https://maps.apple.com/?q=Catalina%20Bar%20and%20Grill"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-neta-brooke-williams-makenna-l-1a99d4",
+        "eid": "neta-brooke-williams-mak-22b2",
+        "track": "music",
+        "category": "",
+        "name": "Neta, Brooke Williams, Makenna Lilly, Carly Glenn, Madame Reaper",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Bar Lubitsch",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/neta-brooke-williams-makenna-lilly-carly-glenn-madame-reaper-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Bar%20Lubitsch",
+          "apple": "https://maps.apple.com/?q=Bar%20Lubitsch"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-open-house-night-7-53609a",
+        "eid": "open-house-night-7-d413",
+        "track": "music",
+        "category": "",
+        "name": "OPEN HOUSE (Night 7)",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/open-house-night-7-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-seb-lowe-f0376a",
+        "eid": "seb-lowe-aa37",
+        "track": "music",
+        "category": "",
+        "name": "Seb Lowe",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "The Roxy Theatre",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/seb-lowe-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Roxy%20Theatre",
+          "apple": "https://maps.apple.com/?q=The%20Roxy%20Theatre"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-simply-beethoven-the-emperor-c-cd28e1",
+        "eid": "simply-beethoven-the-emp-b943",
+        "track": "music",
+        "category": "",
+        "name": "Simply Beethoven: The “Emperor” Concerto and Symphony No. 4",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/14/simply-beethoven-the-emperor-concerto-and-symphony-no-4-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-ultraviolet-9d0bb6",
+        "eid": "ultraviolet-6a1f",
+        "track": "music",
+        "category": "",
+        "name": "Ultraviolet",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "1720 (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $5-15",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2620400",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1720%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=1720%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-chapter-fridays-fe23dc",
+        "eid": "chapter-fridays-37a6",
+        "track": "music",
+        "category": "",
+        "name": "Chapter Fridays",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Jungle Hollywood (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free w/rsvp b4 11pm / $25+",
+        "tags": [],
+        "sources": [
+          "https://www.eventbrite.com/e/chapter-fridays-tickets-2008045674668"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jungle%20Hollywood%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Jungle%20Hollywood%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-the-iron-maidens-murderone-ult-873a3b",
+        "eid": "the-iron-maidens-murdero-f3de",
+        "track": "music",
+        "category": "",
+        "name": "The Iron Maidens, Murderone, Ultimate Sin",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Whisky a Go Go",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $28.30",
+        "tags": [],
+        "sources": [
+          "https://www.whiskyagogo.com/tm-event/the-iron-maidens-the-worlds-only-all-female-tribute-to-iron-maiden/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Whisky%20a%20Go%20Go",
+          "apple": "https://maps.apple.com/?q=Whisky%20a%20Go%20Go"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-an-evening-with-the-english-be-27f944",
+        "eid": "an-evening-with-the-engl-3f64",
+        "track": "music",
+        "category": "",
+        "name": "An evening with: The English Beat",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Pappy & Harriet's",
+        "address": "53688 Pioneertown Road, Pioneertown, CA 92268",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/an-evening-with-the-english-beat-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=53688%20Pioneertown%20Road%2C%20Pioneertown%2C%20CA%2092268",
+          "apple": "https://maps.apple.com/?q=53688%20Pioneertown%20Road%2C%20Pioneertown%2C%20CA%2092268"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35213613/8c13720c-639e-4d36-b60c-71e990d5b3f8.png",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-burndown-fest-21d1c0",
+        "eid": "burndown-fest-ea27",
+        "track": "music",
+        "category": "",
+        "name": "BurnDown Fest",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "15:30",
+        "start": "15:30",
+        "end": null,
+        "area": "",
+        "venue": "The Observatory",
+        "address": "3503 S. Harbor Blvd, Santa Ana, CA 92704",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/burndown-fest-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=3503%20S.%20Harbor%20Blvd%2C%20Santa%20Ana%2C%20CA%2092704",
+          "apple": "https://maps.apple.com/?q=3503%20S.%20Harbor%20Blvd%2C%20Santa%20Ana%2C%20CA%2092704"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18039558/1793926872.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-calibash-omar-courtz-jowell-y-596158",
+        "eid": "calibash-omar-courtz-jow-598e",
+        "track": "music",
+        "category": "",
+        "name": "Calibash, Omar Courtz, Jowell y Randy, Zion, Alexis y Fido, Elena Rose, Aria Vega, Dei V, Clarent, Snow Tha Product, Darrel, Ale",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Crypto.com Arena",
+        "address": "1111 S. Figueroa St,, Los Angeles, CA 90017",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/calibash-omar-courtz-elena-rose-dei-v-clarent-jowel-y-randy-aria-vega-zion-darell-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1111%20S.%20Figueroa%20St%2C%2C%20Los%20Angeles%2C%20CA%2090017",
+          "apple": "https://maps.apple.com/?q=1111%20S.%20Figueroa%20St%2C%2C%20Los%20Angeles%2C%20CA%2090017"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-17951586/1791906510.jpg",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-cool-tite-nite-a-capricorn-par-8e08a3",
+        "eid": "cool-tite-nite-a-caprico-6013",
+        "track": "music",
+        "category": "",
+        "name": "Cool-Tite Nite: A Capricorn Party",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/cool-tite-nite-a-capricorn-party-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/cool-tite-nite-a-caprico-6013.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-emmaline-be-my-valentine-tour-60c9f5",
+        "eid": "emmaline-be-my-valentine-b399",
+        "track": "music",
+        "category": "",
+        "name": "Emmaline: Be My Valentine Tour",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Mint",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/emmaline-be-my-valentine-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Mint",
+          "apple": "https://maps.apple.com/?q=The%20Mint"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/emmaline-be-my-valentine-b399.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-genesi-21805e",
+        "eid": "genesi-3532",
+        "track": "music",
+        "category": "",
+        "name": "Genesi",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Sound Nightclub (Los Angeles)",
+        "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "$36.26",
+        "tags": [],
+        "sources": [
+          "https://dice.fm/event/m2x3n9-genesi-16th-jan-sound-nightclub-los-angeles-tickets",
+          "https://edmtrain.com/los-angeles-ca/genesi-563942"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028",
+          "apple": "https://maps.apple.com/?q=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://dice-media.imgix.net/attachments/2026-12-23/42031087-84e3-48cd-981e-f5b44367925a.jpg?rect=0%2C233%2C1164%2C698",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-homegrown-ef3b0e",
+        "eid": "homegrown-c7ba",
+        "track": "music",
+        "category": "",
+        "name": "Homegrown",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "El Rey Theatre",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/homegrown-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=El%20Rey%20Theatre",
+          "apple": "https://maps.apple.com/?q=El%20Rey%20Theatre"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/homegrown-c7ba.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-the-hustle-disco-party-d53b4d",
+        "eid": "the-hustle-disco-party-33ab",
+        "track": "music",
+        "category": "",
+        "name": "The Hustle - Disco Party",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "23:00",
+        "start": "23:00",
+        "end": null,
+        "area": "",
+        "venue": "Gold Diggers",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2620468"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gold%20Diggers",
+          "apple": "https://maps.apple.com/?q=Gold%20Diggers"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "The Hustle"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-iheartradio-alter-ego-ed01da",
+        "eid": "iheartradio-alter-ego-cb59",
+        "track": "music",
+        "category": "",
+        "name": "iHEARTRADIO ALTer EGO",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Kia Forum",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/iheartradio-alter-ego-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Kia%20Forum",
+          "apple": "https://maps.apple.com/?q=The%20Kia%20Forum"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/iheartradio-alter-ego-cb59.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-integrate-aali-rehman-rn-ismo-1acd4a",
+        "eid": "integrate-aali-rehman-rn-7434",
+        "track": "music",
+        "category": "",
+        "name": "Integrate: Aali Rehman, Rn Ismo, Laff",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "21:00",
+        "start": "21:00",
+        "end": null,
+        "area": "",
+        "venue": "Library Bar (Los Angeles)",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "free",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://ra.co/events/2619025",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Library%20Bar%20%28Los%20Angeles%29",
+          "apple": "https://maps.apple.com/?q=Library%20Bar%20%28Los%20Angeles%29"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/integrate-aali-rehman-rn-7434.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Aali Rehman",
+            "instagram": "aalirehman"
+          },
+          {
+            "name": "RN ISMO",
+            "instagram": "rnismomusic"
+          },
+          {
+            "name": "LAFF"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-jodeci-35th-anniversary-tour-o-8f2ca4",
+        "eid": "jodeci-35th-anniversary-48c8",
+        "track": "music",
+        "category": "",
+        "name": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "20:00",
+        "start": "20:00",
+        "end": null,
+        "area": "",
+        "venue": "Toyota Arena",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/jodeci-35th-anniversary-tour-of-forever-my-lady-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Toyota%20Arena",
+          "apple": "https://maps.apple.com/?q=Toyota%20Arena"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/jodeci-35th-anniversary-48c8.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-joseph-night-2-e48eb2",
+        "eid": "joseph-night-2-f6a2",
+        "track": "music",
+        "category": "",
+        "name": "JOSEPH (Night 2)",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Gold Diggers",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/joseph-night-2-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gold%20Diggers",
+          "apple": "https://maps.apple.com/?q=Gold%20Diggers"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/joseph-night-2-f6a2.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-koo-koo-at-camille-s-3d96e8",
+        "eid": "koo-koo-at-camille-s-0fc8",
+        "track": "music",
+        "category": "",
+        "name": "Koo Koo - at Camille's",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "12:00",
+        "start": "12:00",
+        "end": null,
+        "area": "",
+        "venue": "The Bellwether",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/koo-koo-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Bellwether",
+          "apple": "https://maps.apple.com/?q=The%20Bellwether"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/koo-koo-at-camille-s-0fc8.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-4d143a",
+        "eid": "olivia-rodrigo-the-unrav-44f9",
+        "track": "music",
+        "category": "",
+        "name": "Olivia Rodrigo: The Unraveled Tour",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Intuit Dome",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/olivia-rodrigo-the-unraveled-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
+          "apple": "https://maps.apple.com/?q=Intuit%20Dome"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/olivia-rodrigo-the-unrav-44f9.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-pepper-30d809",
+        "eid": "pepper-cc7f",
+        "track": "music",
+        "category": "",
+        "name": "Pepper",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "House of Blues - Anaheim",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/pepper-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=House%20of%20Blues%20-%20Anaheim",
+          "apple": "https://maps.apple.com/?q=House%20of%20Blues%20-%20Anaheim"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/pepper-cc7f.jpg",
+        "image_generated": true,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-saint-saens-the-carnival-of-th-a4e4c4",
+        "eid": "saint-saens-the-carnival-da60",
+        "track": "music",
+        "category": "",
+        "name": "Saint-Saëns & The Carnival of the Animals",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "11:00",
+        "start": "11:00",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/symphonies-for-youth-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-seb-lowe-us-2027-77f205",
+        "eid": "seb-lowe-us-2027-1f6e",
+        "track": "music",
+        "category": "",
+        "name": "Seb Lowe: US 2027",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "18:30",
+        "start": "18:30",
+        "end": null,
+        "area": "",
+        "venue": "The Moroccan Lounge",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/seb-lowe-us-2027-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Moroccan%20Lounge",
+          "apple": "https://maps.apple.com/?q=The%20Moroccan%20Lounge"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-simply-beethoven-the-emperor-c-eebd2f",
+        "eid": "simply-beethoven-the-emp-0176",
+        "track": "music",
+        "category": "",
+        "name": "Simply Beethoven: The “Emperor” Concerto and Symphony No. 4",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/simply-beethoven-the-emperor-concerto-and-symphony-no-4-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-sister-nancy-the-fully-fullwoo-071714",
+        "eid": "sister-nancy-the-fully-f-c2e0",
+        "track": "music",
+        "category": "",
+        "name": "Sister Nancy & The Fully Fullwood Band, DJ Mysta Crooks",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Bellwether",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/16/sister-nancy-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Bellwether",
+          "apple": "https://maps.apple.com/?q=The%20Bellwether"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-soft-beat-at-club-teegee-house-ffc7d8",
+        "eid": "soft-beat-at-club-teegee-6c55",
+        "track": "music",
+        "category": "",
+        "name": "Soft Beat AT CLUB TEEGEE. HOUSE TECHNO DISCO",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "22:00",
+        "start": "22:00",
+        "end": null,
+        "area": "",
+        "venue": "Club Tee Gee",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2619829"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Club%20Tee%20Gee",
+          "apple": "https://maps.apple.com/?q=Club%20Tee%20Gee"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "LECHUGA"
+          },
+          {
+            "name": "HEART OF GOLD"
+          },
+          {
+            "name": "TS GO!"
+          },
+          {
+            "name": "Lily Ardalan",
+            "instagram": "lilyardalan"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-sonic-adventure-music-experien-a02d59",
+        "eid": "sonic-adventure-music-ex-66a9",
+        "track": "music",
+        "category": "",
+        "name": "Sonic Adventure Music Experience",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Whisky a Go Go",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $59.49",
+        "tags": [],
+        "sources": [
+          "https://www.whiskyagogo.com/tm-event/sonic-adventure-music-experience/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Whisky%20a%20Go%20Go",
+          "apple": "https://maps.apple.com/?q=Whisky%20a%20Go%20Go"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-szr-8c3f77",
+        "eid": "szr-8854",
+        "track": "music",
+        "category": "",
+        "name": "SZR",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "ANIMAL LA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://ra.co/events/2619775"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=ANIMAL%20LA",
+          "apple": "https://maps.apple.com/?q=ANIMAL%20LA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Von",
+            "instagram": "vonmusic"
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-dj-honey-9a8a8b",
+        "eid": "dj-honey-e66b",
+        "track": "music",
+        "category": "",
+        "name": "DJ Honey",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "17:00",
+        "start": "17:00",
+        "end": null,
+        "area": "",
+        "venue": "Sid The Cat Auditorium",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/dj-honey-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Sid%20The%20Cat%20Auditorium",
+          "apple": "https://maps.apple.com/?q=Sid%20The%20Cat%20Auditorium"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-gil-shaham-akira-eguchi-05854c",
+        "eid": "gil-shaham-akira-eguchi-f351",
+        "track": "music",
+        "category": "",
+        "name": "Gil Shaham Akira Eguchi",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "19:30",
+        "start": "19:30",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/gil-shaham-akira-eguchi-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-hot-dog-sundays-11db1b",
+        "eid": "hot-dog-sundays-2e5a",
+        "track": "music",
+        "category": "",
+        "name": "Hot Dog Sundays",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "El Cid",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/hot-dog-sundays-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=El%20Cid",
+          "apple": "https://maps.apple.com/?q=El%20Cid"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-9f31a6",
+        "eid": "olivia-rodrigo-the-unrav-723c",
+        "track": "music",
+        "category": "",
+        "name": "Olivia Rodrigo: The Unraveled Tour",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Intuit Dome",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/olivia-rodrigo-the-unraveled-tour-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
+          "apple": "https://maps.apple.com/?q=Intuit%20Dome"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-simply-beethoven-the-emperor-c-f17435",
+        "eid": "simply-beethoven-the-emp-7f94",
+        "track": "music",
+        "category": "",
+        "name": "Simply Beethoven: The “Emperor” Concerto and Symphony No. 4",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "14:00",
+        "start": "14:00",
+        "end": null,
+        "area": "",
+        "venue": "Walt Disney Concert Hall",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/simply-beethoven-the-emperor-concerto-and-symphony-no-4-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Walt%20Disney%20Concert%20Hall",
+          "apple": "https://maps.apple.com/?q=Walt%20Disney%20Concert%20Hall"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-sofar-sounds-marina-del-rey-59093e",
+        "eid": "sofar-sounds-marina-del-79a4",
+        "track": "music",
+        "category": "",
+        "name": "Sofar Sounds - Marina Del Rey",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "15:30",
+        "start": "15:30",
+        "end": null,
+        "area": "",
+        "venue": "Sofar Sounds - Secret Location",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/sofar-sounds-marina-del-rey-tickets"
+        ],
+        "tickets": [],
+        "maps": {},
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-sonic-adventure-music-experien-d09086",
+        "eid": "sonic-adventure-music-ex-3719",
+        "track": "music",
+        "category": "",
+        "name": "Sonic Adventure Music Experience",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "18:00",
+        "start": "18:00",
+        "end": null,
+        "area": "",
+        "venue": "Whisky a Go Go",
+        "address": "8901 Sunset Blvd, West Hollywood, CA 90069",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "From $59.49",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/sonic-adventure-music-experience-tickets",
+          "https://www.whiskyagogo.com/tm-event/sonic-adventure-music-experience-2/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=8901%20Sunset%20Blvd%2C%20West%20Hollywood%2C%20CA%2090069",
+          "apple": "https://maps.apple.com/?q=8901%20Sunset%20Blvd%2C%20West%20Hollywood%2C%20CA%2090069"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "https://i.ticketweb.com/i/00/13/13/26/54_Original.jpg?v=7",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true,
+        "lineup": [
+          {
+            "name": "SONIC ADVENTURE MUSIC EXPERIENCE",
+            "instagram": null
+          }
+        ]
+      },
+      {
+        "id": "2027-01-11-music-tender-misfit-84f698",
+        "eid": "tender-misfit-132c",
+        "track": "music",
+        "category": "",
+        "name": "Tender Misfit",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "The Echo",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/tender-misfit-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
+          "apple": "https://maps.apple.com/?q=The%20Echo"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-music-tommy-castro-and-the-painkille-770b50",
+        "eid": "tommy-castro-and-the-pai-d52d",
+        "track": "music",
+        "category": "",
+        "name": "Tommy Castro and The Painkillers",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "16:00",
+        "start": "16:00",
+        "end": null,
+        "area": "",
+        "venue": "The Mint",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/tommy-castro-and-the-painkillers-tickets"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Mint",
+          "apple": "https://maps.apple.com/?q=The%20Mint"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
       }
     ],
     "sports": [
@@ -4446,7 +7070,7 @@
         "name": "2027 Pickleball Lovers!! Join Our Weekend \"Social Dinkers\" Pickleball Community!",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "8am–2pm",
+        "time": "08:00",
         "start": "08:00",
         "end": "14:00",
         "area": "Los Angeles",
@@ -5275,6 +7899,372 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-sierra-club-griffith-park-tues-2850ff",
+        "eid": "sierra-club-griffith-par-3bd7",
+        "track": "sports",
+        "category": "",
+        "name": "Sierra Club Griffith Park Tuesday Evening Hikes",
+        "day": "Tue",
+        "date": "2027-01-12",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Merry Go Round Lot Two",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/sierra-club-griffith-park-hikes/events/317942237/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Merry%20Go%20Round%20Lot%20Two",
+          "apple": "https://maps.apple.com/?q=Merry%20Go%20Round%20Lot%20Two"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-co-ed-pickup-soccer-los-angele-93d908",
+        "eid": "co-ed-pickup-soccer-los-6f58",
+        "track": "sports",
+        "category": "",
+        "name": "Co-Ed Pickup Soccer Los Angeles (Playa Vista)",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "18:15",
+        "start": "18:15",
+        "end": null,
+        "area": "",
+        "venue": "Playa Vista",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/los-angeles-soccer-meetup-group-pezo/events/317962883/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Playa%20Vista",
+          "apple": "https://maps.apple.com/?q=Playa%20Vista"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-sierra-club-griffith-park-thur-0f1361",
+        "eid": "sierra-club-griffith-par-2e66",
+        "track": "sports",
+        "category": "",
+        "name": "Sierra Club Griffith Park Thursday Evening Hikes",
+        "day": "Thu",
+        "date": "2027-01-14",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Merry Go Round Lot Two",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/sierra-club-griffith-park-hikes/events/317945734/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Merry%20Go%20Round%20Lot%20Two",
+          "apple": "https://maps.apple.com/?q=Merry%20Go%20Round%20Lot%20Two"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-friday-pickleball-social-651cff",
+        "eid": "friday-pickleball-social-e7f5",
+        "track": "sports",
+        "category": "",
+        "name": "Friday Pickleball + Social",
+        "day": "Fri",
+        "date": "2027-01-15",
+        "time": "19:00",
+        "start": "19:00",
+        "end": null,
+        "area": "",
+        "venue": "Westwood Tennis Courts, 1350 Sepulveda Blvd",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/dinksanddrinksclub/events/317972945/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd",
+          "apple": "https://maps.apple.com/?q=Westwood%20Tennis%20Courts%2C%201350%20Sepulveda%20Blvd"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-cabrillo-beach-5k-2ef546",
+        "eid": "cabrillo-beach-5k-d372",
+        "track": "sports",
+        "category": "",
+        "name": "Cabrillo Beach 5K",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "",
+        "start": null,
+        "end": null,
+        "area": "",
+        "venue": "Cabrillo Beach, San Pedro",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://runningintheusa.com",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Cabrillo%20Beach%2C%20San%20Pedro",
+          "apple": "https://maps.apple.com/?q=Cabrillo%20Beach%2C%20San%20Pedro"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-new-date-27-new-year-s-adventu-c23f84",
+        "eid": "new-date-27-new-year-s-a-3503",
+        "track": "sports",
+        "category": "",
+        "name": "New date** 27 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's",
+        "day": "Sat",
+        "date": "2027-01-16",
+        "time": "08:30",
+        "start": "08:30",
+        "end": null,
+        "area": "",
+        "venue": "Trails Cafe, 2333 Fern Dell Drive, Griffith Park",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          {
+            "url": "https://www.meetup.com/lascootergroup/events/317675900/",
+            "hidden": true
+          }
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Trails%20Cafe%2C%202333%20Fern%20Dell%20Drive%2C%20Griffith%20Park",
+          "apple": "https://maps.apple.com/?q=Trails%20Cafe%2C%202333%20Fern%20Dell%20Drive%2C%20Griffith%20Park"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-cypress-park-to-the-la-river-5-d90fa5",
+        "eid": "cypress-park-to-the-la-r-ce31",
+        "track": "sports",
+        "category": "",
+        "name": "Cypress Park to the LA River 5K + Coffee",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "07:00",
+        "start": "07:00",
+        "end": null,
+        "area": "",
+        "venue": "1802 Coffee Roasters, 1206 Cypress Avenue",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/cypress-park-mt-washington-run-club/events/317990888/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue",
+          "apple": "https://maps.apple.com/?q=1802%20Coffee%20Roasters%2C%201206%20Cypress%20Avenue"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-griffith-observatory-group-hik-59db69",
+        "eid": "griffith-observatory-gro-de60",
+        "track": "sports",
+        "category": "",
+        "name": "Griffith Observatory Group Hike",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "Fern Dell Nature Trail, Fern Dell Dr, Los Angeles, CA 90027, USA",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/losangelesfunevents/events/318007342/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Fern%20Dell%20Nature%20Trail%2C%20Fern%20Dell%20Dr%2C%20Los%20Angeles%2C%20CA%2090027%2C%20USA",
+          "apple": "https://maps.apple.com/?q=Fern%20Dell%20Nature%20Trail%2C%20Fern%20Dell%20Dr%2C%20Los%20Angeles%2C%20CA%2090027%2C%20USA"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-hollywood-sign-hike-26e3d7",
+        "eid": "hollywood-sign-hike-a21c",
+        "track": "sports",
+        "category": "",
+        "name": "Hollywood sign hike",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "08:00",
+        "start": "08:00",
+        "end": null,
+        "area": "",
+        "venue": "The Trail Cafe, The Trails Cafe: 2333 Fern Dell Dr",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/happy-hour-backpacking/events/318032546/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=The%20Trail%20Cafe%2C%20The%20Trails%20Cafe%3A%202333%20Fern%20Dell%20Dr",
+          "apple": "https://maps.apple.com/?q=The%20Trail%20Cafe%2C%20The%20Trails%20Cafe%3A%202333%20Fern%20Dell%20Dr"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
+        "active": true
+      },
+      {
+        "id": "2027-01-11-sports-pkla-tba-c08759",
+        "eid": "pkla-tba-66e4",
+        "track": "sports",
+        "category": "",
+        "name": "PKLA ~ TBA",
+        "day": "Sun",
+        "date": "2027-01-17",
+        "time": "10:00",
+        "start": "10:00",
+        "end": null,
+        "area": "",
+        "venue": "Los Angeles",
+        "address": "",
+        "why": "",
+        "summary": "",
+        "promoter": "",
+        "price": "",
+        "tags": [],
+        "sources": [
+          "https://www.meetup.com/parkourla/events/317993738/"
+        ],
+        "tickets": [],
+        "maps": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Los%20Angeles",
+          "apple": "https://maps.apple.com/?q=Los%20Angeles"
+        },
+        "coords": null,
+        "coords_precise": false,
+        "ra": {},
+        "image": "",
+        "image_generated": false,
+        "popularity": 0,
+        "enriched": 0,
         "active": true
       }
     ]
