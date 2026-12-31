@@ -1877,25 +1877,34 @@
         "id": "2027-01-25-music-outer-heaven-presents-zayd-ee0d8e",
         "eid": "outer-heaven-presents-za-5dfe",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Outer Heaven presents: Zayd",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:00",
         "start": "20:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Lower East Side",
         "venue": "Outer Heaven",
-        "address": "",
-        "why": "",
+        "address": "191 Chrystie Street, New York, NY 10002",
+        "why": "One DJ on vinyl for the whole night.",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "dj",
+          "vinyl",
+          "all-night",
+          "all vinyl",
+          "all night long",
+          "residency"
+        ],
         "sources": [
           "https://ra.co/events/2612147"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2612147"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Outer%20Heaven",
           "apple": "https://maps.apple.com/?q=Outer%20Heaven"
@@ -1906,7 +1915,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -1918,25 +1927,33 @@
         "id": "2027-01-25-music-punk-night-luvr-girl-mars-the-ef4be0",
         "eid": "punk-night-luvr-girl-mar-5d7c",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "PUNK NIGHT: Luvr Girl / Mars & The Other Planets / RETROSEX / WARHEAD",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Arlene's Grocery",
-        "address": "",
+        "address": "95 Stanton St., New York, NY 10002",
         "why": "",
         "summary": "",
-        "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://donyc.com/events/2027/1/27/punk-night-luvr-girl-mars-the-other-planets-retrosex-warhead-tickets"
+        "promoter": "Tealeaf Collective",
+        "price": "$10–$15",
+        "tags": [
+          "punk",
+          "live",
+          "21+",
+          "live music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://donyc.com/events/2027/1/27/punk-night-luvr-girl-mars-the-other-planets-retrosex-warhead-tickets",
+          "https://aftontickets.com/event/buyticket/1o91nrw2je/punk-night-luvr-girl-mars-the-other-planets-retrosex-warhead"
+        ],
+        "tickets": [
+          "https://aftontickets.com/event/buyticket/1o91nrw2je/punk-night-luvr-girl-mars-the-other-planets-retrosex-warhead"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Arlene%27s%20Grocery",
           "apple": "https://maps.apple.com/?q=Arlene%27s%20Grocery"
@@ -1944,31 +1961,54 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/punk-night-luvr-girl-mar-5d7c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Luvr Girl",
+            "instagram": null
+          },
+          {
+            "name": "Mars & The Other Planets",
+            "instagram": null
+          },
+          {
+            "name": "RETROSEX",
+            "instagram": null
+          },
+          {
+            "name": "WARHEAD",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-randy-coleman-memorial-concert-80edfd",
         "eid": "randy-coleman-memorial-c-d37b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Randy Coleman Memorial Concert",
         "day": "Wed",
         "date": "2027-01-27",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Roulette",
         "address": "",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "jazz",
+          "experimental",
+          "live",
+          "chamber"
+        ],
         "sources": [
           {
             "url": "https://nyc-noise.com/",
@@ -1986,7 +2026,7 @@
         "image": "",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7647,19 +7687,24 @@
         "time": "05:40",
         "start": "05:40",
         "end": null,
-        "area": "New York",
+        "area": "Central Park",
         "venue": "Central Park",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "A gentler take on the club's Mid-Week Shuffle: Level A, four laps in a rotating paceline, drop ride.",
+        "summary": "A saner, gentler version of the regular Mid-Week Shuffle: a New York Cycle Club ride of four Central Park laps, 24 miles in a rotating paceline. Meet at Tavern on the Green at 5:40 AM; riders roll at 5:45 sharp.",
         "promoter": "",
-        "price": "",
+        "price": "NYCC members: $30/year or $10/month",
         "tags": [
           "outdoor",
-          "event"
+          "event",
+          "cycling",
+          "group ride",
+          "Central Park"
         ],
         "sources": [
-          "https://app.nycc.org/rides/JXkooj"
+          "https://app.nycc.org/rides/JXkooj",
+          "https://app.nycc.org/rides/jWbxbv",
+          "https://nycc.org/who-we-are"
         ],
         "tickets": [],
         "maps": {
