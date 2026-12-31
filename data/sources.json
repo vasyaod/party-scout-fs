@@ -441,6 +441,19 @@
       "notes": "LA discovery feed. Plain GET of the /d/ discovery listing (and /sports-and-fitness--events/) answers HTTP 405 with `x-amzn-waf-action: captcha` — an AWS WAF bot wall, measured 2026-09-18 from the agent pod — and a remote-browser URL jump to /d/ (or a click on its city link) meets the same \"Human Verification\" puzzle. Active again since party-scout-agent#182: collect's pre-read (`party-scanner/listing_fetch.py`) reads it in one ephemeral remote-browser session through the home page's own location picker (`eventbrite_home`, driven like a person), which renders the city's dated listing — measured ok/rbs 2026-10-06 on the live system. `fetch` must stay a page method so `listing_fetch.wants_page` picks it up. Its `parser` was dropped: `eb_demand.py` parses ONE event, this entry is a listing — event pages still price via the shared `eventbrite` entry."
     },
     {
+      "id": "dola",
+      "name": "DoLA",
+      "url": "https://dolosangeles.com/events/concerts-music-festivals",
+      "city": "los-angeles",
+      "kind": "anchor",
+      "use": ["listing"],
+      "track": ["music"],
+      "fetch": ["ephemeral-RBS"],
+      "status": "active",
+      "aliases": ["dolosangeles.com"],
+      "notes": "Los Angeles's DoStuff listing, the same platform as DoTheBay (`do415`), Do312 and DoNYC: one page per day at https://dolosangeles.com/events/YYYY/MM/D, and one per category. The scan reads the CONCERTS page of each day (/events/concerts-music-festivals/YYYY/MM/D, 20 events, most popular first), because the day's whole list is 100+ and puts club shows on its second page. Cloudflare answers plain HTTP with a 403; a remote-browser session reads it. It lists the rock and indie clubs whose own sites cannot be read (The Echo, The Roxy and the Palladium answer a bot check or a refusal, the Viper Room shows no calendar), plus the Troubadour, The Mint and the Whisky. Some rows are outside LA (San Bernardino, Anaheim): check the venue. Registered for vasyaod/party-scout-agent#405."
+    },
+    {
       "id": "funcheap-los-angeles",
       "name": "Funcheap LA",
       "url": "https://losangeles.funcheap.com",
@@ -508,6 +521,20 @@
       "aliases": ["bluenotejazz.com/la"],
       "notes": "6372 W Sunset Blvd (Hollywood). /la/shows/?list_view is the upcoming list, server-rendered, ~5 weeks ahead: each show is '<artist> Blue Note Los Angeles Nov 26 - 29' then one 'Thu, Nov 26 7:00 PM (Doors 5:00 PM)' line per seating (usually 7:00 and 9:30 PM), with a per-show page at /la/tm-event/<slug>/ and TicketWeb links per seating. Plain HTTP reads it. Use ?list_view: the bare /la/shows/ redirects to ?calendar_view, a month grid with no per-event links and no month on the day cells. Ticket prices are on TicketWeb (`ticketweb`); the show page itself only states a $20-per-person minimum. Registered for vasyaod/party-scout-agent#346: BJ The Chicago Kid (2026-11-25) and Kenny Garrett (2026-11-26..29) were on this calendar and unpublished."
     },
+    {
+      "id": "whisky-a-go-go",
+      "name": "Whisky a Go Go",
+      "url": "https://whiskyagogo.com/",
+      "city": "los-angeles",
+      "kind": "venue",
+      "use": ["listing", "price"],
+      "track": ["music"],
+      "focus": "rock / metal / tribute bills",
+      "fetch": ["HTTP"],
+      "status": "active",
+      "aliases": ["whiskyagogo.com"],
+      "notes": "8901 Sunset Blvd, West Hollywood. The homepage is the upcoming list, server-rendered, about two months ahead: each show is '<bill> Fri January 15, 2027 6:00 PM PST (Doors: 6:00 PM ) $28.30 - $723.55'. The top price is a table package: the entry price is the low one. Registered for vasyaod/party-scout-agent#405."
+    },
 
     {
       "id": "insomniac-events",
@@ -518,8 +545,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA: HARD Summer, Lost In Dreams, Factory 93 / Day Trip (it also runs national events, so check the city per event). Browse the site for the calendar; each event links out to its ticketer for price. IG @insomniacevents (942k) — see data/ig_handles.json."
+      "status": "documented",
+      "notes": "Site-verified LA: HARD Summer, Lost In Dreams, Factory 93 / Day Trip (it also runs national events, so check the city per event). Browse the site for the calendar; each event links out to its ticketer for price. IG @insomniacevents (942k) — see data/ig_handles.json. Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "brownies-and-lemonade",
@@ -530,8 +557,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA-based: Shrine / The Roxy / warehouse parties, plus national takeovers. IG @browniesandlemonade (201k)."
+      "status": "documented",
+      "notes": "Site-verified LA-based: Shrine / The Roxy / warehouse parties, plus national takeovers. IG @browniesandlemonade (201k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "goldenvoice",
@@ -542,8 +569,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA — AEG's LA arm: Greek Theatre, The Novo, El Rey, Shrine, Roxy. IG @goldenvoice (149k)."
+      "status": "documented",
+      "notes": "Site-verified LA — AEG's LA arm: Greek Theatre, The Novo, El Rey, Shrine, Roxy. IG @goldenvoice (149k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "restless-nites",
@@ -554,8 +581,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA — an LA nightlife guide/ticketing site with an LA city selector. IG @restlessnites (29k)."
+      "status": "documented",
+      "notes": "Site-verified LA — an LA nightlife guide/ticketing site with an LA city selector. IG @restlessnites (29k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "minimal-effort",
@@ -567,8 +594,8 @@
       "track": ["music"],
       "focus": "techno",
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA — Underrated Presents, Arts District warehouse techno. IG @minimaleffortla (21k)."
+      "status": "documented",
+      "notes": "Site-verified LA — Underrated Presents, Arts District warehouse techno. IG @minimaleffortla (21k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "subtract-music",
@@ -579,8 +606,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Site-verified LA metro — \"Subtract On The Pier\" and Love Long Beach Festival, both in Long Beach rather than LA proper. IG @subtractmusic (13k)."
+      "status": "documented",
+      "notes": "Site-verified LA metro — \"Subtract On The Pier\" and Love Long Beach Festival, both in Long Beach rather than LA proper. IG @subtractmusic (13k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "this-aint-bristol",
@@ -592,8 +619,8 @@
       "track": ["music"],
       "focus": "bass / house",
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "LA-associated bass/house label and party. The link is music-heavy rather than a calendar — confirm the venues at scan time. IG @thisaintbristol (13k)."
+      "status": "documented",
+      "notes": "LA-associated bass/house label and party. The link is music-heavy rather than a calendar — confirm the venues at scan time. IG @thisaintbristol (13k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "azure-day-party-socal",
@@ -604,8 +631,8 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP", "web_search"],
-      "status": "active",
-      "notes": "Orange County, not LA proper — every event is at The Bungalow, Huntington Beach. Greater-LA-ish, so kept, but label it honestly. IG @azuredaypartysocal (7k)."
+      "status": "documented",
+      "notes": "Orange County, not LA proper — every event is at The Bungalow, Huntington Beach. Greater-LA-ish, so kept, but label it honestly. IG @azuredaypartysocal (7k). Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
 
     {
@@ -876,9 +903,9 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["HTTP"],
-      "status": "active",
+      "status": "documented",
       "aliases": ["jamusa.com"],
-      "notes": "Chicago's independent concert promoter: The Vic, Park West, Riviera and rooms it rents. The homepage lists its shows with venue, doors and age; some are outside Chicago, so check the venue."
+      "notes": "Chicago's independent concert promoter: The Vic, Park West, Riviera and rooms it rents. The homepage lists its shows with venue, doors and age; some are outside Chicago, so check the venue. Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "auris-presents",
@@ -889,9 +916,9 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["ephemeral-RBS"],
-      "status": "active",
+      "status": "documented",
       "aliases": ["aurispresents.com"],
-      "notes": "The city's main house and techno promoter: Radius, Cermak Hall, Spybar, PRYSM/Serum, Smoke & Mirrors, Outset and the winter TRANSITIONS series. /events/ is loaded by script and paged; Checked 2026-12-27 its first page in a remote-browser session already ran from Dec 27 to Jan 1."
+      "notes": "The city's main house and techno promoter: Radius, Cermak Hall, Spybar, PRYSM/Serum, Smoke & Mirrors, Outset and the winter TRANSITIONS series. /events/ is loaded by script and paged; Checked 2026-12-27 its first page in a remote-browser session already ran from Dec 27 to Jan 1. Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
     {
       "id": "cara-chicago",
@@ -1233,9 +1260,9 @@
       "use": ["listing"],
       "track": ["music"],
       "fetch": ["ephemeral-RBS"],
-      "status": "active",
+      "status": "documented",
       "aliases": ["bowerypresents.com"],
-      "notes": "AEG's New York arm: Brooklyn Steel, Terminal 5, Racket, Webster Hall, Forest Hills Stadium. The shows are loaded by script, so it needs a render. Checked 2026-12-27: New Year's Eve at Brooklyn Steel, Terminal 5 and Racket, Beacon Theatre on Jan 23. The homepage covers the whole Northeast; keep the New York Metro rooms and the New Jersey ones near the city."
+      "notes": "AEG's New York arm: Brooklyn Steel, Terminal 5, Racket, Webster Hall, Forest Hills Stadium. The shows are loaded by script, so it needs a render. Checked 2026-12-27: New Year's Eve at Brooklyn Steel, Terminal 5 and Racket, Beacon Theatre on Jan 23. The homepage covers the whole Northeast; keep the New York Metro rooms and the New Jersey ones near the city. Parked 2026-12-31: collect never reads a promoter (party-scout-agent#405)."
     },
 
     {

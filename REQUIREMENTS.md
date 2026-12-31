@@ -37,7 +37,8 @@ Monday-dated within each city.
    MODEL.md lists, `tz` included.
 2. Add its sources to `data/sources.json`: its own general listings, venues and
    promoters, for both tracks, each one opened and seen to list events in the coming
-   weeks. An `active` source must be in a listed city, so 1 and 2 go together.
+   weeks. An `active` source must be in a listed city, so 1 and 2 go together. A
+   promoter goes in as `documented`: no scan reads one (SOURCES.md, `status`).
 3. Say what belongs to the metro, and what does not, in SOURCES.md ("What the cities
    mean"), and add the city to the table above.
 4. Add its emblem: `city-<slug>.png` in the site root, a 96×96 PNG with a transparent
