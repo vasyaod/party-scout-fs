@@ -32,10 +32,11 @@ TREE = {
         "tracks": {
             "music": [card("a-show", "music")],
             "sports": [card("bulls-vs-nets", "sports"), card("a-5k", "sports")],
+            "other": [],
         },
     },
     "data/chicago/index.json": {
-        "weeks": [{"week_start": MONDAY, "counts": {"music": 1, "sports": 2}}]
+        "weeks": [{"week_start": MONDAY, "counts": {"music": 1, "sports": 2, "other": 0}}]
     },
     "data/stats.json": {
         "total": {"n": 3},
@@ -107,7 +108,7 @@ class RemoveOffTrackTest(unittest.TestCase):
         self.assertEqual([c["eid"] for c in tracks["sports"]], ["a-5k"])
         self.assertEqual([c["eid"] for c in tracks["music"]], ["a-show"])
         index = self.read("data/chicago/index.json")
-        self.assertEqual(index["weeks"][0]["counts"], {"music": 1, "sports": 1})
+        self.assertEqual(index["weeks"][0]["counts"], {"music": 1, "sports": 1, "other": 0})
         stats = self.read("data/stats.json")
         city = stats["cities"][0]
         week = city["weeks"][0]

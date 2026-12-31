@@ -73,7 +73,7 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 WINDOW_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$")
 HHMM_RE = re.compile(r"^\d{2}:\d{2}$")
 WHITESPACE_RE = re.compile(r"\s")
-TRACKS = ("music", "sports")
+TRACKS = ("music", "sports", "other")
 
 # MODEL.md "## `data/<city>/<week_start>.json` — one week"
 WEEK_FIELDS = {
@@ -471,7 +471,9 @@ def check_index(rep: Report, city: str, weeks_on_disk: dict) -> None:
             tracks = week.get("tracks") if isinstance(week, dict) else None
             if isinstance(tracks, dict):
                 actual = {k: len(v) for k, v in tracks.items() if isinstance(v, list)}
-                if actual != counts:
+                # `other` came later (issue #61): the service counts it for every week
+                # of a city, also for week files written before the list existed.
+                if {"other": 0, **actual} != {"other": 0, **counts}:
                     rep.add("index-count-mismatch", at, f"{week_start}: index {counts} vs file {actual}")
         for field in ("window", "title"):
             if isinstance(entry.get(field), str) and entry[field] != week.get(field):

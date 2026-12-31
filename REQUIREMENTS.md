@@ -165,8 +165,8 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    belong in it. When the IG scout (or a scan) turns up a run-club / activity account,
    treat it as **on-genre**, not a "no nightlife → quiet pass" dismissal: its group
    runs / meetups are real in-window events and should be filed like any other (rule 3),
-   verified per rule 1. Music/nightlife is one track; active/social is the other — both
-   are wanted.
+   verified per rule 1. Music/nightlife, active/social and everything else are three
+   tracks (rule 3d-ii), and all of them are wanted.
 3d-i. **What counts as "activity" (the `sports/active` track) — read it broadly.** Any
    physical / movement-based pursuit is an activity and belongs on this track, whether
    it's a ticketed event, a race, a class, or a recurring free meetup. Non-exhaustive:
@@ -179,6 +179,25 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    people buy a ticket to watch is not an activity, but a group's own outing to one is
    (rule 3d). A spectator game already published comes out under rule 7. When unsure whether
    something is "sporty enough," default to **in** — breadth is wanted (rule 4).
+3d-ii. **Three tracks: `music`, `sports`, `other`.** The track decides whether a reader
+   sees the event at all: a music-only client shows `music` and nothing else.
+
+   | track | what it holds |
+   |---|---|
+   | `music` | concerts, club nights, DJ and holiday parties, karaoke, jam and listening sessions, burlesque, drag |
+   | `sports` | people **take part** in something physical (rule 3d-i): runs, rides, hikes, classes, pickup games, skating, dance lessons and socials |
+   | `other` | a real event that is neither: comedy, film, theater, talks, podcasts, markets, art walks, sightseeing tours, table games |
+
+   - **`other` is kept, never dropped**, and never filed as music because its venue or
+     its source is a music one. Every other rule here applies to it unchanged.
+   - **Taking part decides, not the soundtrack:** a skate night with a DJ or a dance
+     lesson is `sports`.
+   - `other` is not a place for new games people only watch: those are still not
+     collected (rule 3d-i). One already published as `music` does move here, because
+     rule 7 takes only `sports` games out.
+   - **A card on the wrong track is moved, not re-created** (rule 7a).
+   - A source's own `track` in `data/sources.json` stays music and/or sports. It says
+     what the source is read for, not what each of its events is.
 3e. **The weekly scan uses WEBSITES / APIs only — Instagram is a SEPARATE process.**
    The scheduled scan pulls from the web/API sources in SOURCES.md (19hz, RA,
    EDMtrain, Eventbrite, Dice, Tixr, TicketWeb, venue sites, Funcheap, Meetup, etc.).
@@ -229,6 +248,13 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
    `tools/check_no_event_deletions.py` enforces all of this; an undeclared removal, or
    a declaration that does not qualify, still fails. `tools/remove_off_track.py` makes
    the edit and prints the trailers.
+7a. **Moving a card to another track is not a removal.** When a card's track is wrong
+   (rule 3d-ii), an update that names its `id` moves it to the right list of the same
+   week file and sets its `track`.
+   Its `id`, `eid` and every other field stay as they are: likes, links and merges
+   point at them. So the `id` keeps the old track's name
+   (`2027-01-18-music-sketch-improv-…` on `other`), and that is correct. No trailer is
+   needed.
 
 ## Links & buttons (site)
 
@@ -321,7 +347,8 @@ browser geolocation if the user already granted it -> IP-based geolocation fallb
       picks one of ~10 palettes and one of several scene archetypes) so flyers do NOT all
       read as the same neon club shot — neighbours in a week look visibly different, but a
       re-run reproduces the same image family. Music track → a cinematic club/festival/rave
-      scene; sports track → a dynamic outdoor action scene. **Do NOT** pass the event
+      scene; sports track → a dynamic outdoor action scene; other → a theater, market or
+      museum scene. **Do NOT** pass the event
       `name`/`summary`/`why` as rendered text — that produced ugly, misspelled headline
       letters. Hard negative: "ABSOLUTELY NO text, no letters, no words, no typography, no
       logos, no signage, no faces." (The card UI already shows the title.)
