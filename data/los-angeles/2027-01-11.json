@@ -4830,7 +4830,9 @@
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/olivia-rodrigo-the-unraveled-tour-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-12-2027/event/0900649DE7C663B2"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
           "apple": "https://maps.apple.com/?q=Intuit%20Dome"
@@ -4842,27 +4844,48 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Olivia Rodrigo",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "The Last Dinner Party",
+            "instagram": null,
+            "role": "support"
+          },
+          {
+            "name": "Devon Again",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-open-house-night-5-07333b",
         "eid": "open-house-night-5-9ad7",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "OPEN HOUSE (Night 5)",
         "day": "Tue",
         "date": "2027-01-12",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "South Pasadena",
         "venue": "Sid The Cat Auditorium",
-        "address": "",
+        "address": "1022 El Centro St, South Pasadena, CA 91030",
         "why": "",
-        "summary": "",
+        "summary": "A free night of live new-music bands at Sid the Cat Auditorium, part of the venue's Open House series.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "live",
+          "free",
+          "all-ages"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/open-house-night-5-tickets"
         ],
@@ -4874,31 +4897,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/open-house-night-5-9ad7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-other-delights-and-star-parks-8fe94f",
         "eid": "other-delights-and-star-741a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Other Delights and Star Parks w/ GABI JR",
         "day": "Tue",
         "date": "2027-01-12",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Lincoln Heights",
         "venue": "The Airliner",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2419 N Broadway St, Los Angeles, CA 90031",
+        "why": "A double headliner bill opened by an interactive reading from GABI JR.",
+        "summary": "Heartfelt lyrics, whistling birds and classic Brazilian exotica from double headliners Other Delights and Star Parks. The night opens with an interactive reading from GABI JR of pages from their book.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$17",
+        "tags": [
+          "live",
+          "brazilian",
+          "exotica",
+          "21+"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/12/other-delights-and-star-parks-w-gabi-jr-tickets"
         ],
@@ -4910,10 +4938,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/other-delights-and-star-741a.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
