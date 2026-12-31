@@ -6106,13 +6106,13 @@
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "New York",
+        "area": "East Village",
         "venue": "Webster Hall",
         "address": "125 E. 11th Street, New York, NY 10003",
         "why": "Decades-themed format with a set running from the 80s to the 2000s, and 10% of proceeds going to a local nonprofit.",
         "summary": "A dance party for women, trans, and non-binary folks, running 6 to 10pm. DJ Helean spins 80s through 2000s pop, hip-hop, new wave, and R&B in a decades-themed format: 80s, then 90s, then 2000s, then a mixed closing hour.",
-        "promoter": "",
-        "price": "",
+        "promoter": "Earlybirds Club",
+        "price": "$41.30",
         "tags": [
           "dance",
           "pop",
@@ -6122,9 +6122,12 @@
           "dj"
         ],
         "sources": [
-          "https://donyc.com/events/2027/1/30/earlybirds-club-decades-party-tickets"
+          "https://donyc.com/events/2027/1/30/earlybirds-club-decades-party-tickets",
+          "https://early-birds.club/earlybird-events/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.axs.com/events/1705446/earlybirds-club-decades-party-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=125%20E.%2011th%20Street%2C%20New%20York%2C%20NY%2010003",
           "apple": "https://maps.apple.com/?q=125%20E.%2011th%20Street%2C%20New%20York%2C%20NY%2010003"
@@ -6136,27 +6139,36 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "DJ Taela Naomi",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-elsewhere-presents-camoufly-99-897827",
         "eid": "elsewhere-presents-camou-8f0f",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Elsewhere Presents: camoufly @ 99 Scott",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Bushwick",
         "venue": "99 Scott",
-        "address": "",
+        "address": "99 Scott Ave, Brooklyn, NY 11237",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$44",
+        "tags": [
+          "electronic",
+          "dj"
+        ],
         "sources": [
           "https://www.elsewhere.club/presents/2005927489118",
           {
@@ -6165,7 +6177,9 @@
           },
           "https://ra.co/events/2584888"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2584888"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=99%20Scott",
           "apple": "https://maps.apple.com/?q=99%20Scott"
@@ -6173,15 +6187,19 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/elsewhere-presents-camou-8f0f.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
             "name": "camoufly",
             "instagram": "camouflybeats"
+          },
+          {
+            "name": "99 SCOTT",
+            "instagram": null
           }
         ]
       },
@@ -6189,21 +6207,28 @@
         "id": "2027-01-25-music-gallowbraid-one-of-nine-mars-u-d2b9bb",
         "eid": "gallowbraid-one-of-nine-88e8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Gallowbraid, One of Nine, Mars Ultor",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "New York",
         "venue": "Saint Vitus Bar",
         "address": "1120 Manhattan Ave, Brooklyn, NY 11222",
-        "why": "",
+        "why": "Gallowbraid is a one-man project by Visigoth vocalist Jake Rogers.",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$53",
+        "tags": [
+          "black metal",
+          "metal",
+          "doom",
+          "folk",
+          "power metal",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/30/gallowbraid-one-of-nine-mars-ultor-tickets"
         ],
@@ -6218,7 +6243,7 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18120618/1795549666.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -6261,25 +6286,32 @@
         "id": "2027-01-25-music-house-of-yes-x-i-feel-present-a9fa15",
         "eid": "house-of-yes-x-i-feel-pr-1b8e",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "House of Yes x I FEEL PRESENT: FROZEN FANTASIES",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Bushwick",
         "venue": "House of Yes",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2 Wyckoff Avenue; Brooklyn, NY 11237; USA",
+        "why": "A frozen-fantasy theme with winter environments and performers spread across two rooms.",
+        "summary": "Two rooms of house, indie dance and disco for one long winter night, with immersive frozen environments, performers and unexpected moments throughout the space.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$50",
+        "tags": [
+          "house",
+          "indie dance",
+          "disco",
+          "immersive"
+        ],
         "sources": [
           "https://ra.co/events/2607149"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2607149"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=House%20of%20Yes",
           "apple": "https://maps.apple.com/?q=House%20of%20Yes"
@@ -6287,10 +6319,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/house-of-yes-x-i-feel-pr-1b8e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6309,25 +6341,31 @@
         "id": "2027-01-25-music-improv-nights-2027-a-tribute-t-53025e",
         "eid": "improv-nights-2027-a-tri-d6e7",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Improv Nights 2027: A Tribute to Derek Bailey, Night #3/3",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Boerum Hill",
         "venue": "Roulette",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "509 Atlantic Avenue, Brooklyn, NY 11217",
+        "why": "Master improvisers split into rotating small groups in a tradition inspired by Derek Bailey's Company Weeks, on a night curated by trombonist Jim Staley.",
+        "summary": "Master improvisers perform in rotating groupings in a tribute to the late guitarist Derek Bailey.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25 advance, $30 doors",
+        "tags": [
+          "improv",
+          "experimental",
+          "live"
+        ],
         "sources": [
           "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-3/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ci.ovationtix.com/36368/production/1292988"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Roulette",
           "apple": "https://maps.apple.com/?q=Roulette"
@@ -6335,35 +6373,79 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/improv-nights-2027-a-tri-d6e7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jim Staley",
+            "instagram": null
+          },
+          {
+            "name": "Ikue Mori",
+            "instagram": null
+          },
+          {
+            "name": "Zeena Parkins",
+            "instagram": null
+          },
+          {
+            "name": "Kenny Wollensen",
+            "instagram": null
+          },
+          {
+            "name": "Luke Stewart",
+            "instagram": null
+          },
+          {
+            "name": "Nate Wooley",
+            "instagram": null
+          },
+          {
+            "name": "Wendy Eisenberg",
+            "instagram": null
+          },
+          {
+            "name": "gabby fluke-mogul",
+            "instagram": null
+          },
+          {
+            "name": "Sylvie Courvoisier",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-imran-khan-live-in-new-york-3be3f2",
         "eid": "imran-khan-live-in-new-y-3045",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Imran Khan Live In New York",
         "day": "Sat",
         "date": "2027-01-30",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Hell's Kitchen",
         "venue": "Terminal 5",
         "address": "610 W. 56th St., New York, NY 10019",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "why": "His first-ever US tour, after a 20-year wait.",
+        "summary": "Imran Khan's first-ever US tour brings the anthems you know every word to, including Amplifier, Bewafa, Satisfya and Pata Chalgea, and the energy of hearing them live after a 20-year wait.",
+        "promoter": "Tamasha Collectives",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "concert",
+          "pop"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/30/imran-khan-live-in-new-york-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://tix.axs.com/AHStDAAAAACuvpjgAgAAAACv%2fv%2f%2f%2fwD%2f%2f%2f%2f%2fC0Jvd2VyeU5ZLVQ1AP%2f%2f%2f%2f%2f%2f%2f%2f%2f%2f"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=610%20W.%2056th%20St.%2C%20New%20York%2C%20NY%2010019",
           "apple": "https://maps.apple.com/?q=610%20W.%2056th%20St.%2C%20New%20York%2C%20NY%2010019"
@@ -6374,8 +6456,15 @@
         "image": "https://cloudinary-assets.dostuffmedia.com/res/dostuff-media/image/upload/event-18154125/1796323330.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Imran Khan",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-joseph-963d82",
