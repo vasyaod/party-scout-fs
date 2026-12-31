@@ -2556,21 +2556,27 @@
         "id": "2027-01-25-music-hans-williams-f88752",
         "eid": "hans-williams-680d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Hans Williams",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Lower East Side",
         "venue": "Bowery Ballroom",
-        "address": "",
+        "address": "6 Delancey St, New York, NY 10002",
         "why": "",
-        "summary": "",
+        "summary": "Singer-songwriter Hans Williams plays wistful, stirring alt-pop, with folk and acoustic sounds woven in and the mindscapes of his native Vermont running through it.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$22–$26",
+        "tags": [
+          "alt-pop",
+          "folk",
+          "singer-songwriter",
+          "acoustic",
+          "live"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/28/hans-williams-tickets"
         ],
@@ -2582,35 +2588,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/hans-williams-680d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-improv-nights-2027-a-tribute-t-dde8c0",
         "eid": "improv-nights-2027-a-tri-1716",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Improv Nights 2027: A Tribute to Derek Bailey, Night #1/3",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Boerum Hill",
         "venue": "Roulette",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Fifth annual three-night celebration of Bailey's legacy, with the lineup rotating across nights.",
+        "summary": "Three nights of improvised music honoring the late guitarist Derek Bailey, with master improvisers performing in rotating combinations.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25 advance, $30 doors",
+        "tags": [
+          "jazz",
+          "improvised",
+          "live",
+          "experimental"
+        ],
         "sources": [
           "https://roulette.org/event/improv-nights-2027-a-tribute-to-derek-bailey-night-1/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ci.ovationtix.com/36368/production/1292976"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Roulette",
           "apple": "https://maps.apple.com/?q=Roulette"
@@ -2618,36 +2631,89 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/improv-nights-2027-a-tri-1716.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "gabby fluke-mogul",
+            "instagram": null
+          },
+          {
+            "name": "Charles Burnham",
+            "instagram": null
+          },
+          {
+            "name": "Zeena Parkins",
+            "instagram": null
+          },
+          {
+            "name": "Tcheser Holmes",
+            "instagram": null
+          },
+          {
+            "name": "Chris Williams",
+            "instagram": null
+          },
+          {
+            "name": "Laura Ortman",
+            "instagram": null
+          },
+          {
+            "name": "Selendis Alexander Johnson",
+            "instagram": null
+          },
+          {
+            "name": "Ka Baird",
+            "instagram": null
+          },
+          {
+            "name": "Melissa Almaguer",
+            "instagram": null
+          },
+          {
+            "name": "Nava Dunkelman",
+            "instagram": null
+          },
+          {
+            "name": "Lester St. Louis",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-j-ember-that-graduate-slumpupp-0d02ab",
         "eid": "j-ember-that-graduate-sl-4e33",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "j ember, That Graduate, Slumpuppy",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "22:00",
+        "area": "Bushwick",
         "venue": "Elsewhere",
-        "address": "",
+        "address": "599 Johnson Ave, New York City, NY 11237",
         "why": "",
-        "summary": "",
+        "summary": "A concert with j ember performing in Zone One at Elsewhere, with indie and rock on the bill.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$28–$34",
+        "tags": [
+          "indie",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://www.elsewhere.club/events/1993710318231",
-          "https://donyc.com/events/2027/1/28/j-ember-that-graduate-tickets"
+          "https://donyc.com/events/2027/1/28/j-ember-that-graduate-tickets",
+          "https://www.eventbrite.com/e/j-ember-that-graduate-slumpuppy-tickets-1993710318231?aff=donyc"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.eventbrite.com/e/j-ember-that-graduate-slumpuppy-tickets-1993710318231?aff=donyc"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Elsewhere",
           "apple": "https://maps.apple.com/?q=Elsewhere"
@@ -2655,31 +2721,50 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/j-ember-that-graduate-sl-4e33.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "j ember",
+            "instagram": null
+          },
+          {
+            "name": "That Graduate",
+            "instagram": null
+          },
+          {
+            "name": "slumpuppy",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-joshua-idehen-90b92d",
         "eid": "joshua-idehen-b32b",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Joshua Idehen",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Williamsburg",
         "venue": "Baby's All Right",
-        "address": "",
+        "address": "146 Broadway, Brooklyn, NY 11211",
         "why": "",
-        "summary": "",
+        "summary": "Spoken word artist and musician Joshua Idehen performs poetry set to electronic production, with a dance element to the performance.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$22–$25",
+        "tags": [
+          "spoken word",
+          "live",
+          "dance",
+          "electronic"
+        ],
         "sources": [
           "https://donyc.com/events/2027/1/28/joshua-idehen-tickets"
         ],
@@ -2691,36 +2776,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/joshua-idehen-b32b.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-25-music-juliana-huxtable-b2b-jasss-9ea237",
         "eid": "juliana-huxtable-b2b-jas-9324",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Juliana Huxtable b2b JASSS",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "04:00",
+        "area": "Bushwick",
         "venue": "Signal",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "175 Morgan Ave, Brooklyn, NY 11237",
+        "why": "A back-to-back pairing of two artists whose work goes well beyond the dancefloor.",
+        "summary": "Juliana Huxtable and JASSS play a back-to-back set at Signal. Huxtable draws on techno, industrial, hardcore and experimental club sounds, and JASSS's productions explore sound design, industrial electronics and composition, for a night of music outside the usual club parameters.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "techno",
+          "industrial",
+          "experimental",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2611959",
           "https://edmtrain.com/tours/juliana-huxtable-12378"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2611959"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Signal",
           "apple": "https://maps.apple.com/?q=Signal"
@@ -2728,10 +2820,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/juliana-huxtable-b2b-jas-9324.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -2743,25 +2835,33 @@
         "id": "2027-01-25-music-kg-will-present-sounds-59542f",
         "eid": "kg-will-present-sounds-65c7",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "KG will Present Sounds",
         "day": "Thu",
         "date": "2027-01-28",
         "time": "19:00",
         "start": "19:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "Greenpoint",
         "venue": "Light & Sound Design",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "Deep listening on vintage Klipschorn horns, with food and comfortable seating.",
+        "summary": "A weekly deep listening session in a private Greenpoint loft, with a vintage 4-point Klipschorn sound system and cozy seating. The exact location is sent to ticket holders in the confirmation email; dinner is sold on site ($10–15).",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20–$30 sliding scale; free with work trade",
+        "tags": [
+          "live",
+          "music",
+          "deep listening",
+          "loft",
+          "hi-fi"
+        ],
         "sources": [
           "https://lightandsound.design/e/012827"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://lightandsound.design/e/012827/rsvp"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Light%20%26%20Sound%20Design",
           "apple": "https://maps.apple.com/?q=Light%20%26%20Sound%20Design"
@@ -2769,11 +2869,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/new-york/2027-01-25/kg-will-present-sounds-65c7.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "KG",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-25-music-kyle-sanna-everything-again-is-646442",
