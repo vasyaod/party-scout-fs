@@ -6629,22 +6629,27 @@
         "date": "2027-01-16",
         "time": "21:00",
         "start": "21:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "DTLA",
         "venue": "Library Bar (Los Angeles)",
-        "address": "",
+        "address": "630 W 6th St, Los Angeles, CA 90017",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "free",
-        "tags": [],
+        "tags": [
+          "live",
+          "music"
+        ],
         "sources": [
           {
             "url": "https://ra.co/events/2619025",
             "hidden": true
           }
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2619025"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Library%20Bar%20%28Los%20Angeles%29",
           "apple": "https://maps.apple.com/?q=Library%20Bar%20%28Los%20Angeles%29"
@@ -6653,9 +6658,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/integrate-aali-rehman-rn-7434.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -6675,25 +6680,31 @@
         "id": "2027-01-11-music-jodeci-35th-anniversary-tour-o-8f2ca4",
         "eid": "jodeci-35th-anniversary-48c8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Jodeci - 35th Anniversary Tour of Forever My Lady",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Ontario Center",
         "venue": "Toyota Arena",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "4000 Ontario Center, Ontario, CA 91764",
+        "why": "A 35th-anniversary tour of the group's 1991 debut, with the album's signature songs.",
+        "summary": "R&B group Jodeci's 35th anniversary tour celebrating their 1991 debut album Forever My Lady, with Eric Bellinger also on the bill.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "r&b",
+          "live",
+          "concert"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/jodeci-35th-anniversary-tour-of-forever-my-lady-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-ontario-california-01-16-2027/event/090064F8C7A6AA1D"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Toyota%20Arena",
           "apple": "https://maps.apple.com/?q=Toyota%20Arena"
@@ -6702,30 +6713,46 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/jodeci-35th-anniversary-48c8.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Jodeci",
+            "instagram": null
+          },
+          {
+            "name": "Eric Bellinger",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-joseph-night-2-e48eb2",
         "eid": "joseph-night-2-f6a2",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "JOSEPH (Night 2)",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Hollywood",
         "venue": "Gold Diggers",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "5632 Santa Monica Blvd., Los Angeles, CA 90038",
+        "why": "Marks 10 years since the debut album that featured \"White Flag\".",
+        "summary": "Sister trio JOSEPH celebrates the 10th anniversary of their debut album, I'm Alone, No You're Not, with their blend of indie pop, folk and rock and rich vocal harmonies. The night also draws on Closer to Happy (2026), their most personal record so far.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$63",
+        "tags": [
+          "indie pop",
+          "folk",
+          "rock",
+          "live",
+          "21+"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/joseph-night-2-tickets"
         ],
@@ -6738,30 +6765,36 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/joseph-night-2-f6a2.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-koo-koo-at-camille-s-3d96e8",
         "eid": "koo-koo-at-camille-s-0fc8",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Koo Koo - at Camille's",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "12:00",
         "start": "12:00",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "The Bellwether",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "333 S. Boylston St., Los Angeles, CA 90017",
+        "why": "A dance-along set from the band behind the viral classroom \"brain break\" videos.",
+        "summary": "Crowd-participation comedy and dance music from Koo Koo, a band that started as an experimental project built around audience participation. Their dance-along videos became classroom favorites and grew into a kids' music act and the TV show Oh Yeah Heck Yeah.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$30",
+        "tags": [
+          "comedy",
+          "dance",
+          "live",
+          "family",
+          "concert"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/koo-koo-tickets"
         ],
@@ -6774,9 +6807,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/koo-koo-at-camille-s-0fc8.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8622,15 +8655,20 @@
         "date": "2027-01-16",
         "time": "08:30",
         "start": "08:30",
-        "end": null,
-        "area": "",
+        "end": "13:00",
+        "area": "Griffith Park",
         "venue": "Trails Cafe, 2333 Fern Dell Drive, Griffith Park",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "2333 Fern Dell Drive, Griffith Park, Los Angeles, CA",
+        "why": "Nearly all of Mulholland in one half-day ride, with lunch at the coast.",
+        "summary": "A group scooter ride from Griffith Park to the ocean, taking Mulholland Drive almost the entire way, over 60 miles of twisty road. It ends with lunch at Spruzzo's in Malibu.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "outdoor",
+          "free",
+          "ride",
+          "scooter"
+        ],
         "sources": [
           {
             "url": "https://www.meetup.com/lascootergroup/events/317675900/",
@@ -8645,10 +8683,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/new-date-27-new-year-s-a-3503.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
