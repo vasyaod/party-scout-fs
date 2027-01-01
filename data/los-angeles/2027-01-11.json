@@ -5,7 +5,7 @@
   "location": "Los Angeles & SoCal",
   "city": "los-angeles",
   "city_label": "Los Angeles",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "tracks": {
     "music": [
       {
@@ -6362,21 +6362,26 @@
         "id": "2027-01-11-music-emmaline-be-my-valentine-tour-60c9f5",
         "eid": "emmaline-be-my-valentine-b399",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Emmaline: Be My Valentine Tour",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Mid-City",
         "venue": "The Mint",
-        "address": "",
+        "address": "6010 West Pico Boulevard, Los Angeles, CA 90035",
         "why": "",
-        "summary": "",
+        "summary": "Nashville-based vocalist, violinist and songwriter Emmaline brings her smoky, jazz-infused, genre-fluid voice to the stage for her Be My Valentine tour. She is an independent artist who has opened for Chaka Khan and Kenny G.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25",
+        "tags": [
+          "jazz",
+          "live",
+          "vocals",
+          "singer-songwriter"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/emmaline-be-my-valentine-tour-tickets"
         ],
@@ -6389,35 +6394,41 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/emmaline-be-my-valentine-b399.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-genesi-21805e",
         "eid": "genesi-3532",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Genesi",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "03:00",
+        "area": "Los Angeles",
         "venue": "Sound Nightclub (Los Angeles)",
         "address": "1642 N Las Palmas Ave, Los Angeles, CA 90028",
-        "why": "",
-        "summary": "",
+        "why": "A top-five ranked producer whose breakout track hit No. 1 on Beatport.",
+        "summary": "Italian DJ and producer GENESI plays house and techno built on melodic tension, driving percussion and heavy club grooves.",
         "promoter": "",
         "price": "$36.26",
-        "tags": [],
+        "tags": [
+          "house",
+          "techno",
+          "dj"
+        ],
         "sources": [
           "https://dice.fm/event/m2x3n9-genesi-16th-jan-sound-nightclub-los-angeles-tickets",
           "https://edmtrain.com/los-angeles-ca/genesi-563942"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://dice.fm/event/m2x3n9-genesi-16th-jan-sound-nightclub-los-angeles-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028",
           "apple": "https://maps.apple.com/?q=1642%20N%20Las%20Palmas%20Ave%2C%20Los%20Angeles%2C%20CA%2090028"
@@ -6428,32 +6439,37 @@
         "image": "https://dice-media.imgix.net/attachments/2026-12-23/42031087-84e3-48cd-981e-f5b44367925a.jpg?rect=0%2C233%2C1164%2C698",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-homegrown-ef3b0e",
         "eid": "homegrown-c7ba",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Homegrown",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Miracle Mile",
         "venue": "El Rey Theatre",
-        "address": "",
-        "why": "",
+        "address": "5515 Wilshire Boulevard, Los Angeles, CA 90036",
+        "why": "A no-gimmick rock band that focuses on playing live.",
         "summary": "",
-        "promoter": "",
+        "promoter": "Goldenvoice",
         "price": "",
-        "tags": [],
+        "tags": [
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/homegrown-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.axs.com/events/1527346/home-grown-tickets"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=El%20Rey%20Theatre",
           "apple": "https://maps.apple.com/?q=El%20Rey%20Theatre"
@@ -6462,10 +6478,21 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/homegrown-c7ba.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Homegrown",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Allister",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-the-hustle-disco-party-d53b4d",
@@ -6512,25 +6539,31 @@
         "id": "2027-01-11-music-iheartradio-alter-ego-ed01da",
         "eid": "iheartradio-alter-ego-cb59",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "iHEARTRADIO ALTer EGO",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Inglewood",
         "venue": "The Kia Forum",
-        "address": "",
-        "why": "",
-        "summary": "",
-        "promoter": "",
+        "address": "3900 W Manchester Blvd, Inglewood, CA 90305",
+        "why": "A full arena bill of several alternative rock acts in one night.",
+        "summary": "An arena bill of alternative and rock bands on one night at the Kia Forum.",
+        "promoter": "iHeartRadio",
         "price": "",
-        "tags": [],
+        "tags": [
+          "alternative",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/iheartradio-alter-ego-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.livenation.com/event/vv1AaZk4FGkeIu134/iheartradio-alter-ego-presented-by-capital-one"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Kia%20Forum",
           "apple": "https://maps.apple.com/?q=The%20Kia%20Forum"
@@ -6539,10 +6572,52 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/iheartradio-alter-ego-cb59.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Evanescence",
+            "instagram": null
+          },
+          {
+            "name": "The Offspring",
+            "instagram": null
+          },
+          {
+            "name": "Billy Corgan",
+            "instagram": null
+          },
+          {
+            "name": "Death Cab for Cutie",
+            "instagram": null
+          },
+          {
+            "name": "Slightly Stoopid",
+            "instagram": null
+          },
+          {
+            "name": "Modest Mouse",
+            "instagram": null
+          },
+          {
+            "name": "Young the Giant",
+            "instagram": null
+          },
+          {
+            "name": "The Warning",
+            "instagram": null
+          },
+          {
+            "name": "Temper City",
+            "instagram": null
+          },
+          {
+            "name": "Deryck Whibley",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-integrate-aali-rehman-rn-ismo-1acd4a",
