@@ -8857,26 +8857,33 @@
         "id": "2027-01-11-other-open-mic-comedy-652bcb",
         "eid": "open-mic-comedy-c79d",
         "track": "other",
-        "category": "",
+        "category": "Comedy",
         "name": "Open Mic Comedy",
         "day": "Sat",
         "date": "2027-01-16",
-        "time": "",
-        "start": null,
+        "time": "Midnight",
+        "start": "23:59",
         "end": null,
-        "area": "",
+        "area": "South Loop",
         "venue": "Reggies",
-        "address": "",
+        "address": "2105 S State St, Chicago, IL",
         "why": "",
-        "summary": "",
+        "summary": "A midnight comedy open mic at the G Spot, hosted by Michael Johnson and Marc LeValle in the Music Joint on the first floor of Reggies.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "open mic",
+          "live",
+          "stand-up",
+          "21+"
+        ],
         "sources": [
           {
             "url": "https://www.reggieslive.com/",
             "hidden": true
-          }
+          },
+          "https://www.reggieslive.com/show/open-mic-comedy-253/"
         ],
         "tickets": [],
         "maps": {
@@ -8886,36 +8893,51 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/open-mic-comedy-c79d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Michael Johnson",
+            "instagram": null
+          },
+          {
+            "name": "Marc LeValle",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-other-seth-meyers-live-early-show-eceed1",
         "eid": "seth-meyers-live-early-s-3beb",
         "track": "other",
-        "category": "",
+        "category": "Comedy",
         "name": "Seth Meyers: Live (early show)",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "17:00",
         "start": "17:00",
         "end": null,
-        "area": "",
+        "area": "Loop",
         "venue": "The Chicago Theatre",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "175 N State St, Chicago, IL 60601",
+        "why": "A late-night TV host performing a live stand-up set.",
+        "summary": "Stand-up comedy from Emmy Award-winning Late Night host Seth Meyers.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "stand-up",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://do312.com/events",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/16/seth-meyers-tickets-g0rerd9"
         ],
         "tickets": [],
         "maps": {
@@ -8926,37 +8948,44 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/seth-meyers-live-early-s-3beb.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-other-seth-meyers-live-75e27f",
         "eid": "seth-meyers-live-c908",
         "track": "other",
-        "category": "",
+        "category": "Comedy",
         "name": "Seth Meyers: Live",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Loop",
         "venue": "The Chicago Theatre",
-        "address": "",
+        "address": "175 N State St, Chicago, IL 60601",
         "why": "",
-        "summary": "",
+        "summary": "Emmy Award-winning comedian and Late Night host Seth Meyers performs an evening of stand-up comedy.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "standup",
+          "live"
+        ],
         "sources": [
           {
             "url": "https://do312.com/events",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/16/seth-meyers-tickets-g0rerd9"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/seth-meyers-live-chicago-illinois-01-16-2027/event/070064E8FEAB4DBC"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Chicago%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Chicago%20Theatre"
@@ -8964,11 +8993,18 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/seth-meyers-live-c908.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Seth Meyers",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-other-deray-davis-8c8769",
