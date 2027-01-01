@@ -6816,25 +6816,31 @@
         "id": "2027-01-11-music-olivia-rodrigo-the-unraveled-t-4d143a",
         "eid": "olivia-rodrigo-the-unrav-44f9",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Olivia Rodrigo: The Unraveled Tour",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Inglewood",
         "venue": "Intuit Dome",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "3930 W Century Blvd, Inglewood, CA 90303",
+        "why": "A headline arena tour for her new album, following her earlier sold-out arena runs.",
+        "summary": "Olivia Rodrigo headlines an arena show built around her pop-rock songs, supporting her third studio album, You Seem Pretty Sad for a Girl So in Love.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "pop",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/olivia-rodrigo-the-unraveled-tour-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-inglewood-california-01-16-2027/event/0900649DE84C64CD"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Intuit%20Dome",
           "apple": "https://maps.apple.com/?q=Intuit%20Dome"
@@ -6843,30 +6849,50 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/olivia-rodrigo-the-unrav-44f9.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Olivia Rodrigo",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "The Last Dinner Party",
+            "instagram": null
+          },
+          {
+            "name": "Devon Again",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-pepper-30d809",
         "eid": "pepper-cc7f",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Pepper",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Anaheim",
         "venue": "House of Blues - Anaheim",
-        "address": "",
+        "address": "400 W. Disney Way #337, Anaheim, CA 92802",
         "why": "",
-        "summary": "",
+        "summary": "Reggae-rock trio Pepper bring an energetic blend of reggae, punk and rock, with genre-crossing sounds and singalong favourites.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "reggae",
+          "punk",
+          "rock",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/pepper-tickets"
         ],
@@ -6879,9 +6905,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/pepper-cc7f.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
