@@ -5428,26 +5428,31 @@
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "Chicago",
+        "area": "South Loop",
         "venue": "Reggies",
         "address": "",
-        "why": "",
-        "summary": "",
+        "why": "The tribute covers King Crimson's eras from Greg Lake and John Wetton to Adrian Belew.",
+        "summary": "Indiscipline, a King Crimson tribute, performs the music of the 1981 album Discipline, with Triplets of Gonzo opening. Doors are at 7pm.",
         "promoter": "",
         "price": "",
         "tags": [
           "rock",
           "progressive rock",
           "tribute",
-          "live"
+          "live",
+          "prog rock",
+          "King Crimson"
         ],
         "sources": [
           {
             "url": "https://www.reggieslive.com/",
             "hidden": true
-          }
+          },
+          "https://www.reggieslive.com/show/indiscipline-4/"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/indiscipline-triplets-of-gonzo-reggies-banannas-shack-tickets/15139993"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Reggies",
           "apple": "https://maps.apple.com/?q=Reggies"
@@ -5455,33 +5460,49 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/indiscipline-triplets-of-47ca.jpg",
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Indiscipline",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Triplets of Gonzo",
+            "instagram": "tripletsofgonzo",
+            "role": "support",
+            "set_time": "20:00"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-john-roseboro-72bba1",
         "eid": "john-roseboro-3b33",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "John Roseboro",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Lincoln Square",
         "venue": "Schubas",
-        "address": "",
+        "address": "3159 N Southport Ave, Chicago, IL 60657",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "live"
+        ],
         "sources": [
-          "https://lh-st.com/shows/01-15-2027-john-roseboro-tnk/"
+          "https://lh-st.com/shows/01-15-2027-john-roseboro-tnk/",
+          "https://do312.com/events/2027/1/15/john-roseboro-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -5491,10 +5512,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/john-roseboro-3b33.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -8639,26 +8660,30 @@
         "id": "2027-01-11-other-marcello-hernandez-late-show-458b7a",
         "eid": "marcello-hernandez-late-fec0",
         "track": "other",
-        "category": "",
+        "category": "Concert",
         "name": "Marcello Hernández (late show)",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Loop",
         "venue": "The Chicago Theatre",
-        "address": "",
+        "address": "175 N State St, Chicago, IL 60601",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live",
+          "late night"
+        ],
         "sources": [
           {
             "url": "https://do312.com/events",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/15/marcello-hernandez-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -8669,37 +8694,42 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/marcello-hernandez-late-fec0.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-other-marcello-hernandez-e78add",
         "eid": "marcello-hernandez-ca01",
         "track": "other",
-        "category": "",
+        "category": "Concert",
         "name": "Marcello Hernández",
         "day": "Fri",
         "date": "2027-01-15",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Loop",
         "venue": "The Chicago Theatre",
-        "address": "",
+        "address": "175 N State St, Chicago, IL 60601",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "live"
+        ],
         "sources": [
           {
             "url": "https://do312.com/events",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/15/marcello-hernandez-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-15-2027/event/07006577D37A813A"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Chicago%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Chicago%20Theatre"
@@ -8708,10 +8738,17 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/marcello-hernandez-ca01.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Marcello Hernández",
+            "instagram": "marcellohdez",
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-other-open-mic-comedy-652bcb",
