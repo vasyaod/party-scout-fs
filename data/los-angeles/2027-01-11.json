@@ -6880,13 +6880,13 @@
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "Anaheim",
+        "area": "Anaheim Resort",
         "venue": "House of Blues - Anaheim",
         "address": "400 W. Disney Way #337, Anaheim, CA 92802",
         "why": "",
         "summary": "Reggae-rock trio Pepper bring an energetic blend of reggae, punk and rock, with genre-crossing sounds and singalong favourites.",
         "promoter": "",
-        "price": "",
+        "price": "From $40.10",
         "tags": [
           "reggae",
           "punk",
@@ -6894,9 +6894,12 @@
           "live"
         ],
         "sources": [
-          "https://dolosangeles.com/events/2027/1/16/pepper-tickets"
+          "https://dolosangeles.com/events/2027/1/16/pepper-tickets",
+          "https://www.jambase.com/band/pepper"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/pepper-anaheim-california-01-16-2027/event/0900655D0DB37154"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=House%20of%20Blues%20-%20Anaheim",
           "apple": "https://maps.apple.com/?q=House%20of%20Blues%20-%20Anaheim"
@@ -6908,27 +6911,44 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Pepper",
+            "instagram": null,
+            "role": "headliner"
+          },
+          {
+            "name": "Bumpin' Uglies",
+            "instagram": null,
+            "role": "support"
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-saint-saens-the-carnival-of-th-a4e4c4",
         "eid": "saint-saens-the-carnival-da60",
         "track": "music",
-        "category": "",
-        "name": "Saint-Saëns & The Carnival of the Animals",
+        "category": "Concert",
+        "name": "Saint-Saëns & The Carnival of the Animals",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "11:00",
         "start": "11:00",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "Walt Disney Concert Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "135 N. Grand Ave., Los Angeles, CA 90012",
+        "why": "A morning family concert with a full live orchestra at Walt Disney Concert Hall.",
+        "summary": "A 45-minute live orchestra concert for children that introduces Saint-Saëns through music and storytelling, with pre-concert activities for families.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25",
+        "tags": [
+          "classical",
+          "family",
+          "live",
+          "kids"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/symphonies-for-youth-tickets"
         ],
@@ -6940,31 +6960,35 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/saint-saens-the-carnival-da60.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-seb-lowe-us-2027-77f205",
         "eid": "seb-lowe-us-2027-1f6e",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Seb Lowe: US 2027",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "18:30",
         "start": "18:30",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "The Moroccan Lounge",
-        "address": "",
+        "address": "901 East 1st Street, Los Angeles, CA 90012",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "indie",
+          "live",
+          "all ages"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/seb-lowe-us-2027-tickets"
         ],
@@ -6976,31 +7000,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/seb-lowe-us-2027-1f6e.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-simply-beethoven-the-emperor-c-eebd2f",
         "eid": "simply-beethoven-the-emp-0176",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Simply Beethoven: The “Emperor” Concerto and Symphony No. 4",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "14:00",
         "start": "14:00",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "Walt Disney Concert Hall",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "135 N. Grand Ave., Los Angeles, CA 90012",
+        "why": "Buchbinder, one of Beethoven's foremost interpreters, closes out his complete concerto cycle here.",
+        "summary": "Rudolf Buchbinder completes his cycle of Beethoven's piano concertos with the towering Fifth, nicknamed \"Emperor\" for its ambition and grandeur. Conductor Xian Zhang opens the program with Beethoven's joyous Fourth Symphony.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$67",
+        "tags": [
+          "classical",
+          "orchestra",
+          "piano",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/simply-beethoven-the-emperor-concerto-and-symphony-no-4-tickets"
         ],
@@ -7012,31 +7041,36 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/simply-beethoven-the-emp-0176.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-sister-nancy-the-fully-fullwoo-071714",
         "eid": "sister-nancy-the-fully-f-c2e0",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sister Nancy & The Fully Fullwood Band, DJ Mysta Crooks",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "DTLA",
         "venue": "The Bellwether",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "333 S. Boylston St., Los Angeles, CA 90017",
+        "why": "A rare chance to see dancehall pioneer Sister Nancy live, known for the anthem \"Bam Bam.\"",
+        "summary": "Sister Nancy, a dancehall DJ and singer known as the first female dancehall DJ, performs with DJ Mysta Crooks and The Fully Fullwood Band.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$49",
+        "tags": [
+          "dancehall",
+          "reggae",
+          "dj",
+          "live"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/16/sister-nancy-tickets"
         ],
@@ -7048,35 +7082,43 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/sister-nancy-the-fully-f-c2e0.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-soft-beat-at-club-teegee-house-ffc7d8",
         "eid": "soft-beat-at-club-teegee-6c55",
         "track": "music",
-        "category": "",
+        "category": "Nightclub",
         "name": "Soft Beat AT CLUB TEEGEE. HOUSE TECHNO DISCO",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00",
         "start": "22:00",
-        "end": null,
-        "area": "",
+        "end": "02:00",
+        "area": "Club Tee Gee",
         "venue": "Club Tee Gee",
-        "address": "",
+        "address": "3210 Glendale Blvd, Los Angeles, CA 90039, USA",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "Free",
+        "tags": [
+          "house",
+          "techno",
+          "disco",
+          "free",
+          "dj"
+        ],
         "sources": [
           "https://ra.co/events/2619829"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://ra.co/events/2619829"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Club%20Tee%20Gee",
           "apple": "https://maps.apple.com/?q=Club%20Tee%20Gee"
@@ -7084,10 +7126,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/soft-beat-at-club-teegee-6c55.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
