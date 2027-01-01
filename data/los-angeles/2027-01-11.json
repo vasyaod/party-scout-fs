@@ -7509,21 +7509,25 @@
         "id": "2027-01-11-music-sonic-adventure-music-experien-d09086",
         "eid": "sonic-adventure-music-ex-3719",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Sonic Adventure Music Experience",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "18:00",
         "start": "18:00",
-        "end": null,
-        "area": "",
+        "end": "23:00",
+        "area": "Los Angeles",
         "venue": "Whisky a Go Go",
         "address": "8901 Sunset Blvd, West Hollywood, CA 90069",
         "why": "",
         "summary": "",
         "promoter": "",
         "price": "From $59.49",
-        "tags": [],
+        "tags": [
+          "live",
+          "concert",
+          "music"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/17/sonic-adventure-music-experience-tickets",
           "https://www.whiskyagogo.com/tm-event/sonic-adventure-music-experience-2/"
@@ -7539,7 +7543,7 @@
         "image": "https://i.ticketweb.com/i/00/13/13/26/54_Original.jpg?v=7",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true,
         "lineup": [
           {
@@ -7552,25 +7556,31 @@
         "id": "2027-01-11-music-tender-misfit-84f698",
         "eid": "tender-misfit-132c",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Tender Misfit",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "19:00",
         "start": "19:00",
         "end": null,
-        "area": "",
+        "area": "Echo Park",
         "venue": "The Echo",
-        "address": "",
+        "address": "1822 Sunset Blvd., Los Angeles, CA 90026",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
-        "sources": [
-          "https://dolosangeles.com/events/2027/1/17/tender-misfit-tickets"
+        "price": "From $23.50",
+        "tags": [
+          "live",
+          "music"
         ],
-        "tickets": [],
+        "sources": [
+          "https://dolosangeles.com/events/2027/1/17/tender-misfit-tickets",
+          "https://www.jambase.com/band/tender-misfit"
+        ],
+        "tickets": [
+          "https://www.ticketmaster.com/tender-misfit-los-angeles-california-01-17-2027/event/0900655D2BBDAC8D"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Echo",
           "apple": "https://maps.apple.com/?q=The%20Echo"
@@ -7578,31 +7588,42 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/tender-misfit-132c.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "Tender Misfit",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-music-tommy-castro-and-the-painkille-770b50",
         "eid": "tommy-castro-and-the-pai-d52d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Tommy Castro and The Painkillers",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "16:00",
         "start": "16:00",
         "end": null,
-        "area": "",
+        "area": "Los Angeles",
         "venue": "The Mint",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "6010 West Pico Boulevard, Los Angeles, CA 90035",
+        "why": "Ten-time Blues Music Award winner, with songs from his new album.",
+        "summary": "Blues guitarist, singer and bandleader Tommy Castro, a ten-time Blues Music Award winner, plays fiery, soulful blues and rock 'n' roll with his band The Painkillers. The set draws on Can't Stop Now, his 18th album, produced by Joe Bonamassa and Josh Smith.",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$25",
+        "tags": [
+          "blues",
+          "live",
+          "soul",
+          "rock"
+        ],
         "sources": [
           "https://dolosangeles.com/events/2027/1/17/tommy-castro-and-the-painkillers-tickets"
         ],
@@ -7614,10 +7635,10 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/los-angeles/2027-01-11/tommy-castro-and-the-pai-d52d.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
