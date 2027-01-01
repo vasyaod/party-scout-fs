@@ -5887,26 +5887,30 @@
         "id": "2027-01-11-music-them-i-with-kai-devega-isaac-p-a07a10",
         "eid": "them-i-with-kai-devega-i-c72a",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "Them & I with Kai Devega, Isaac Pedersen",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "20:00",
         "start": "20:00",
         "end": null,
-        "area": "",
+        "area": "Lincoln Park",
         "venue": "Schubas",
-        "address": "",
+        "address": "3159 N Southport Ave, Chicago, IL 60657",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "live",
+          "indie"
+        ],
         "sources": [
           {
             "url": "https://lh-st.com/",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/16/them-i-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -5917,35 +5921,39 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/them-i-with-kai-devega-i-c72a.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
         "id": "2027-01-11-music-xo-benson-with-majjie-fe1788",
         "eid": "xo-benson-with-majjie-bb0d",
         "track": "music",
-        "category": "",
+        "category": "Concert",
         "name": "xo.benson with Majjie",
         "day": "Sat",
         "date": "2027-01-16",
         "time": "22:00",
         "start": "22:00",
         "end": null,
-        "area": "",
+        "area": "Lakeview",
         "venue": "Schubas",
-        "address": "",
+        "address": "3159 N Southport Ave, Chicago, IL 60657",
         "why": "",
         "summary": "",
         "promoter": "",
-        "price": "",
-        "tags": [],
+        "price": "$20",
+        "tags": [
+          "live",
+          "concert"
+        ],
         "sources": [
           {
             "url": "https://lh-st.com/",
             "hidden": true
-          }
+          },
+          "https://do312.com/events/2027/1/16/them-i-tickets"
         ],
         "tickets": [],
         "maps": {
@@ -5956,9 +5964,9 @@
         "coords_precise": false,
         "ra": {},
         "image": "https://api.party-scout.app/img/chicago/2027-01-11/xo-benson-with-majjie-bb0d.jpg",
-        "image_generated": true,
+        "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       },
       {
@@ -7057,15 +7065,21 @@
         "date": "2027-01-16",
         "time": "12:30",
         "start": "12:30",
-        "end": null,
-        "area": "",
+        "end": "14:30",
+        "area": "Chicago",
         "venue": "Swallow Cliff Woods Pavilion & Cafe, IL Route 83 &, US-45, Palos Park, IL 60464, USA",
         "address": "IL Route 83 &, US-45, Palos Park, IL 60464, USA, Palos Park, IL",
-        "why": "",
-        "summary": "",
+        "why": "Free gear rental, so you can try snowshoes and crampons without buying them.",
+        "summary": "Rent snowshoes (weather dependent), crampons, trekking poles, binoculars and field guides for free, then hit the trail. It's a drop-in rental, not a guided hike, and rangers are on hand to answer questions, with a fire to warm up by.",
         "promoter": "",
         "price": "Free",
-        "tags": [],
+        "tags": [
+          "outdoor",
+          "free",
+          "hiking",
+          "winter",
+          "family"
+        ],
         "sources": [
           "https://www.meetup.com/chicagohos/events/317839960/"
         ],
@@ -7080,7 +7094,7 @@
         "image": "https://secure.meetupstatic.com/photos/event/e/7/6/f/highres_494519247.jpeg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
+        "enriched": 1,
         "active": true
       }
     ],
@@ -8939,7 +8953,9 @@
           },
           "https://do312.com/events/2027/1/16/seth-meyers-tickets-g0rerd9"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketmaster.com/seth-meyers-live-chicago-illinois-01-16-2027/event/07006506E21FA235"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=The%20Chicago%20Theatre",
           "apple": "https://maps.apple.com/?q=The%20Chicago%20Theatre"
@@ -8951,7 +8967,14 @@
         "image_generated": false,
         "popularity": 0,
         "enriched": 1,
-        "active": true
+        "active": true,
+        "lineup": [
+          {
+            "name": "Seth Meyers",
+            "instagram": null,
+            "role": "headliner"
+          }
+        ]
       },
       {
         "id": "2027-01-11-other-seth-meyers-live-75e27f",
@@ -9010,25 +9033,31 @@
         "id": "2027-01-11-other-deray-davis-8c8769",
         "eid": "deray-davis-9d74",
         "track": "other",
-        "category": "",
+        "category": "Comedy",
         "name": "DeRay Davis",
         "day": "Sun",
         "date": "2027-01-17",
         "time": "18:00",
         "start": "18:00",
         "end": null,
-        "area": "",
+        "area": "Woodfield",
         "venue": "Chicago Improv Comedy Club",
-        "address": "",
-        "why": "",
-        "summary": "",
+        "address": "5 Woodfield Mall, Schaumburg, IL 60173",
+        "why": "Headliner known from Empire and the Showtime special Power Play.",
+        "summary": "Stand-up from comedian-turned-actor DeRay Davis, who has a Showtime special, Power Play, and a run on Empire behind him. Expect a set from a comic who built his career across film and television.",
         "promoter": "",
         "price": "",
-        "tags": [],
+        "tags": [
+          "comedy",
+          "standup",
+          "live"
+        ],
         "sources": [
           "https://do312.com/events/2027/1/17/deray-davis-tickets"
         ],
-        "tickets": [],
+        "tickets": [
+          "https://www.ticketweb.com/event/deray-davis-chicago-improv-tickets/14430464?pl=chicagoimprov"
+        ],
         "maps": {
           "google": "https://www.google.com/maps/search/?api=1&query=Chicago%20Improv%20Comedy%20Club",
           "apple": "https://maps.apple.com/?q=Chicago%20Improv%20Comedy%20Club"
@@ -9036,11 +9065,17 @@
         "coords": null,
         "coords_precise": false,
         "ra": {},
-        "image": "",
+        "image": "https://api.party-scout.app/img/chicago/2027-01-11/deray-davis-9d74.jpg",
         "image_generated": false,
         "popularity": 0,
-        "enriched": 0,
-        "active": true
+        "enriched": 1,
+        "active": true,
+        "lineup": [
+          {
+            "name": "DeRay Davis",
+            "instagram": null
+          }
+        ]
       },
       {
         "id": "2027-01-11-other-ha-ha-ha-ha-ha-ha-ha-02c102",
